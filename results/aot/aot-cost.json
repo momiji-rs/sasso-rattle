@@ -1,0 +1,93 @@
+[
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 96733762,
+    "generate_ns": 702990,
+    "rustc_ns": 67683292,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 77892411,
+    "generate_ns": 578386,
+    "rustc_ns": 57294275,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 94341392,
+    "generate_ns": 681328,
+    "rustc_ns": 56933468,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 83415888,
+    "generate_ns": 667202,
+    "rustc_ns": 55948680,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 83886732,
+    "generate_ns": 488547,
+    "rustc_ns": 41856973,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 62809215,
+    "generate_ns": 515558,
+    "rustc_ns": 47029460,
+    "library_bytes": 8472
+  },
+  {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "training": {
+      "bootstrap": 2,
+      "series": 1,
+      "loop_guards": 1
+    },
+    "kernels": 3,
+    "profile_ns": 64677050,
+    "generate_ns": 533541,
+    "rustc_ns": 48369085,
+    "library_bytes": 8472
+  }
+]

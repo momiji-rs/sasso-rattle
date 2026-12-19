@@ -1,0 +1,770 @@
+{
+  "bootstrap": {
+    "vm": {
+      "attempts": 1915,
+      "lowerings": 1235,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 1235,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 467303
+    },
+    "reuse": {
+      "attempts": 1915,
+      "lowerings": 2,
+      "reuses": 1288,
+      "rejections": 55,
+      "vm": 1235,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 467303
+    },
+    "native": {
+      "attempts": 1915,
+      "lowerings": 2,
+      "reuses": 1288,
+      "rejections": 55,
+      "vm": 0,
+      "native": 1235,
+      "bailouts": 0,
+      "steps": 467303
+    }
+  },
+  "bulma": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "fontawesome": {
+    "vm": {
+      "attempts": 116,
+      "lowerings": 113,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 113,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 2900
+    },
+    "reuse": {
+      "attempts": 116,
+      "lowerings": 1,
+      "reuses": 112,
+      "rejections": 0,
+      "vm": 113,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 2900
+    },
+    "native": {
+      "attempts": 116,
+      "lowerings": 1,
+      "reuses": 112,
+      "rejections": 0,
+      "vm": 113,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 2900
+    }
+  },
+  "arithmetic": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "map_lookup": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "scope": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "large": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "each_map": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "extend_heavy": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "large_map_literal": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "legacy_deprecations": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "module_calls": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "selector_lists": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "user_functions": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "repeat": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "unique": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "guards": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "series": {
+    "vm": {
+      "attempts": 10,
+      "lowerings": 10,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 10,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 66760
+    },
+    "reuse": {
+      "attempts": 10,
+      "lowerings": 1,
+      "reuses": 9,
+      "rejections": 0,
+      "vm": 10,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 66760
+    },
+    "native": {
+      "attempts": 10,
+      "lowerings": 1,
+      "reuses": 9,
+      "rejections": 0,
+      "vm": 0,
+      "native": 10,
+      "bailouts": 0,
+      "steps": 66760
+    }
+  },
+  "loop_guards": {
+    "vm": {
+      "attempts": 8,
+      "lowerings": 6,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 6,
+      "native": 0,
+      "bailouts": 1,
+      "steps": 80
+    },
+    "reuse": {
+      "attempts": 8,
+      "lowerings": 1,
+      "reuses": 6,
+      "rejections": 1,
+      "vm": 6,
+      "native": 0,
+      "bailouts": 1,
+      "steps": 80
+    },
+    "native": {
+      "attempts": 8,
+      "lowerings": 1,
+      "reuses": 6,
+      "rejections": 1,
+      "vm": 0,
+      "native": 6,
+      "bailouts": 1,
+      "steps": 80
+    }
+  },
+  "tokens": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "template_guards": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "declarations": {
+    "vm": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "reuse": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    },
+    "native": {
+      "attempts": 0,
+      "lowerings": 0,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 0,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 0
+    }
+  },
+  "series_long": {
+    "vm": {
+      "attempts": 10,
+      "lowerings": 10,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 10,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 333000
+    },
+    "reuse": {
+      "attempts": 10,
+      "lowerings": 1,
+      "reuses": 9,
+      "rejections": 0,
+      "vm": 10,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 333000
+    },
+    "native": {
+      "attempts": 10,
+      "lowerings": 1,
+      "reuses": 9,
+      "rejections": 0,
+      "vm": 0,
+      "native": 10,
+      "bailouts": 0,
+      "steps": 333000
+    }
+  },
+  "changed": {
+    "vm": {
+      "attempts": 6,
+      "lowerings": 4,
+      "reuses": 0,
+      "rejections": 0,
+      "vm": 4,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 162
+    },
+    "reuse": {
+      "attempts": 6,
+      "lowerings": 2,
+      "reuses": 3,
+      "rejections": 1,
+      "vm": 4,
+      "native": 0,
+      "bailouts": 0,
+      "steps": 162
+    },
+    "native": {
+      "attempts": 6,
+      "lowerings": 2,
+      "reuses": 3,
+      "rejections": 1,
+      "vm": 2,
+      "native": 2,
+      "bailouts": 0,
+      "steps": 162
+    }
+  }
+}

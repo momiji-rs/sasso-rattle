@@ -1,0 +1,37 @@
+// Same operations as count-down, with different names and literals.
+@function shifted($left, $value) {
+  @while $left > 2 {
+    $value: $value + 7;
+    $left: $left - 2;
+  }
+  @return $value;
+}
+
+// The extra multiplication changes the register program.
+@function unfamiliar($n) {
+  $sum: 0;
+  @while $n > 0 {
+    $sum: $sum + $n * 3;
+    $n: $n - 1;
+  }
+  @return $sum;
+}
+
+$global: 2;
+@function captured($n) {
+  $sum: 0;
+  @while $n > 0 {
+    $sum: $sum + $global;
+    $n: $n - 1;
+  }
+  @return $sum;
+}
+
+.changed {
+  first: shifted(10, 4);
+  unit: shifted(8, 6px);
+  last: shifted(6, -1);
+  unseen: unfamiliar(9);
+  again: unfamiliar(5);
+  global: captured(3);
+}

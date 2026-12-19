@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十三 · 把 SassScript 迴圈編譯成原生程式碼
+
+把無單位數值的 `@while` 迴圈預先編成 Rust 後，在已啟動的程序內，刻意加重迴圈負載的案例比暫存器 VM 快 **12.97–13.00 倍**。Bootstrap 完整編譯只快 **1.03–1.06 倍**。光是重用兩份迴圈指令就能少執行 2.81% 的使用者模式指令，再換成原生程式碼則多省 3.09%。Bulma 沒有命中任何迴圈。
+
+每次開新程序編譯時，長迴圈案例的加速降至 **1.51–1.72 倍**，Bootstrap 則沒有穩定加速。三組原生程式碼都在建置時預先產生。若每次編譯 Sass 都重新產生並編譯 Rust，花的時間會超過省下的時間。
+
+[效能、建置成本與限制](results/aot/README.md) · [程式碼產生器](tools/aot_generate.py) · [生成的 Rust](results/aot/kernels.rs)
 
 ## 實驗十二 · 把 Sass 的值縮到 40 bytes，能省下多少成本？
 
@@ -154,6 +162,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-templates` | 量測記憶體內的完整編譯。另有[獨立程序量測](tools/template_process.py)。 |
 | `make test-values test-values-units test-value-matrix` | [安裝測試依賴](results/values/README.md#reproduce)後，核對值布局、單元測試及餘數修正。 |
 | `make bench-values` | 比較三種值布局和無單位數值捷徑的完整編譯成本。 |
+| `make test-aot test-aot-units` | [安裝測試依賴](results/aot/README.md#reproduce)後，比對四種模式的輸出及執行上限。 |
+| `make bench-aot` | 比較直譯、VM、重用指令與原生迴圈，另測每次開新程序的時間。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

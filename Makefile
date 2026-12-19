@@ -115,3 +115,4 @@ include templates/targets.mk
 include values/targets.mk
 include values/numeric.mk
 include values/remainder.mk
+include aot/targets.mk

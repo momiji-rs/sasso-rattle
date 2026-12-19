@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 13 · Compiling SassScript loops to native code
+
+Compiling numeric `@while` loops to Rust made a deliberately loop-heavy compilation **12.97–13.00× faster** than the register VM in a running process. Bootstrap improved **1.03–1.06×**. Just reusing its two loop plans saved 2.81% of user instructions. Native execution saved another 3.09% relative to reuse. Bulma reached no eligible loops.
+
+Including a fresh process per compilation reduced the long series gain to **1.51–1.72×**. Bootstrap showed no consistent speedup in this setup. The three kernels are built in advance. Generating and compiling them during a single Sass request would cost more than the time saved.
+
+[Timings and build costs](results/aot/README.md) · [Generator](tools/aot_generate.py) · [Generated Rust](results/aot/kernels.rs)
 
 ## Experiment 12 · What does a 40-byte Sass value save?
 
@@ -178,6 +186,8 @@ make test
 | `make bench-templates` | Compare full compiles in memory. Use the [process harness](tools/template_process.py) for one compile per process. |
 | `make test-values test-values-units test-value-matrix` | After [setup](results/values/README.md#reproduce), check compact layouts, unit tests and the separate modulo correction. |
 | `make bench-values` | Compare full compilations across three layouts and the numeric optimization. |
+| `make test-aot test-aot-units` | After [setup](results/aot/README.md#reproduce), check all four modes and the loop budget. |
+| `make bench-aot` | Compare tree evaluation, VM lowering, plan reuse and native loops, including fresh processes. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
