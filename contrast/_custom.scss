@@ -1,0 +1,5 @@
+$count: 0;
+@function div($x, $y) {
+  $count: $count + 1 !global;
+  @return $count;
+}

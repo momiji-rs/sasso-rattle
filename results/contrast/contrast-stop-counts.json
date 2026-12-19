@@ -1,0 +1,173 @@
+{
+  "inputs": 139,
+  "cases": {
+    "bulma": {
+      "expanded": {
+        "pair": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        },
+        "stop": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        }
+      },
+      "compressed": {
+        "pair": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        },
+        "stop": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        }
+      }
+    },
+    "contrast_mixed": {
+      "expanded": {
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        },
+        "stop": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        }
+      },
+      "compressed": {
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        },
+        "stop": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        }
+      }
+    },
+    "contrast_miss": {
+      "expanded": {
+        "pair": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "stop": {
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        }
+      },
+      "compressed": {
+        "pair": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "stop": {
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        }
+      }
+    },
+    "contrast_recover": {
+      "expanded": {
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 480,
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 480,
+          "whole.exec/0": 610,
+          "whole.expr/0": 8102,
+          "whole.scope/0": 578
+        },
+        "stop": {
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 11558,
+          "whole.scope/0": 1570
+        }
+      },
+      "compressed": {
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 480,
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 480,
+          "whole.exec/0": 610,
+          "whole.expr/0": 8102,
+          "whole.scope/0": 578
+        },
+        "stop": {
+          "contrast.fallback/0": 32,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 11558,
+          "whole.scope/0": 1570
+        }
+      }
+    }
+  }
+}

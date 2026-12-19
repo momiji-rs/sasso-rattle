@@ -1,0 +1,59 @@
+@use "sass:color" as c;
+@use "sass:math" as m;
+$count: 0;
+@function observed($x) {
+  $count: $count + 1 !global;
+  @if $count <= 2 { @warn "here"; }
+  @return $x;
+}
+$bg: gray;
+$base: 0.25;
+.test {
+  @each $fg, $x in (white, 0.5), (black, 0.1), (gray, 0.25), (white, 0.9) {
+    $ratio: 0;
+    $lighter: false;
+    $n: observed($x);
+    @if (c.channel($fg, "lightness", $space: hsl) > c.channel($bg, "lightness", $space: hsl)) {
+      $lighter: true;
+      $ratio: m.div(($n + 0.05), ($base + 0.05));
+    } @else {
+      $ratio: m.div(($base + 0.05), ($n + 0.05));
+    }
+    @if $ratio > 2 {
+      $child: $lighter;
+      hit: $child $ratio;
+      $ratio: -1;
+    }
+    after: $lighter $ratio $count;
+  }
+  // Miss on unitful input between successful iterations.
+  @each $fg, $x in (white, 1), (black, 2px), (gray, 0.25) {
+    $ratio: 0;
+    $lighter: false;
+    $n: observed($x);
+    @if c.channel($fg, "lightness", $space: hsl) > c.channel($bg, "lightness", $space: hsl) {
+      $lighter: true;
+      $ratio: m.div(($n + 0), ($base + 0));
+    } @else {
+      $ratio: m.div(($n + 0), ($base + 0));
+    }
+    @if $ratio > 1 { hit: $ratio; }
+    item: $count $lighter $ratio;
+  }
+  // The existing outer result must still be assigned when the plan fails.
+  $outer: 0;
+  @each $fg in white black {
+    $outer: 0;
+    $flag: false;
+    $n: observed(1);
+    @if c.channel($fg, "lightness", $space: hsl) > c.channel($bg, "lightness", $space: hsl) {
+      $flag: true;
+      $outer: m.div(($n + 1), (1 + 1));
+    } @else {
+      $outer: m.div(($n + 3), (1 + 1));
+    }
+    @if $outer > 1 { emitted: $flag; }
+  }
+  count: $count;
+  final: $outer;
+}

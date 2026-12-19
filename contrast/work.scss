@@ -1,0 +1,22 @@
+@use "sass:color";
+@use "sass:math";
+$bg: gray;
+$base: 0.25;
+.test {
+  $hits: 0;
+  @for $i from 1 through BATCHES {
+    @each $fg in COLORS {
+      $flag: false;
+      $ratio: 0;
+      $x: INPUT;
+      @if color.channel($fg, "lightness", $space: hsl) > color.channel($bg, "lightness", $space: hsl) {
+        $flag: true;
+        $ratio: math.div(($x + 0.05), ($base + 0.05));
+      } @else {
+        $ratio: math.div(($base + 0.05), ($x + 0.05));
+      }
+      @if $ratio > LIMIT { $hits: $hits + 1; }
+    }
+  }
+  hits: $hits;
+}

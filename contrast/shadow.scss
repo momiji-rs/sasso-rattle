@@ -1,0 +1,16 @@
+@use "sass:color";
+@use "custom" as math;
+$bg: gray;
+.test {
+  @each $fg in white black white {
+    $flag: false;
+    $ratio: 0;
+    @if color.channel($fg, "lightness", $space: hsl) > color.channel($bg, "lightness", $space: hsl) {
+      $flag: true;
+      $ratio: math.div((1 + 0), (2 + 0));
+    } @else {
+      $ratio: math.div((2 + 0), (1 + 0));
+    }
+    @if $ratio > 1 { observed: $ratio $flag; }
+  }
+}

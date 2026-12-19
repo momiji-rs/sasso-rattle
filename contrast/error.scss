@@ -1,0 +1,16 @@
+@use "sass:color";
+@use "sass:math";
+$bg: gray;
+.test {
+  @each $fg, $v in (white, 1), (black, 2), (white, 3) {
+    $flag: false;
+    $ratio: 0;
+    @if color.channel($fg, "lightness", $space: hsl) > color.channel($bg, "lightness", $space: hsl) {
+      $flag: true;
+      $ratio: math.div(($v + 1), (1 + 0));
+    } @else {
+      $ratio: math.div(($v + 0), (1 + 0));
+    }
+    @if $ratio > 2 { @error "late threshold"; }
+  }
+}

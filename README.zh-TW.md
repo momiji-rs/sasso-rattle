@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md) · [實驗三十五](results/contrast/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗三十五 · 相鄰的兩個 Sass 條件式能共用多少運算？
+
+將對比度計算和門檻判斷合併後，Bulma 少了 **41,454 次表達式求值**和 **9,261 次作用域建立**。在同一執行檔開啟這項最佳化，指令減少 2.23%，兩顆 CPU 的耗時比分別為 0.997 和 1.021 倍。
+
+搭配顏色重用後，相較實驗三十，完整編譯的使用者態指令減少 **5.205%**，CPU 週期減少 4.34–4.54%。合成迴圈每輪都不符合條件時，額外指令達 19.13%。第一次失敗就停用可將額外成本降至 0.90%，但也會錯過後續符合條件的迭代。
+
+[量測與限制](results/contrast/README.md) · [Rust 實作](contrast/plan.rs) · [交叉測試](tools/contrast_matrix.py)
 
 ## 實驗三十四 · Bulma 重複建立了多少次前景色？
 
@@ -357,6 +365,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-profile32`、`make test-profile32-owners`、`make bench-profile32`、`make bench-profile32-focus` | 比較實驗二十六、實驗三十和原版 sasso，量測指定 Sass 函式與 mixin 的成本 |
 | `make test-licm`、`make test-licm-units`、`make test-licm-spec`、`make test-licm-timed-spec`、`make bench-licm`、`make bench-licm-cycles` | 驗證迴圈開頭的運算重用，量測完整編譯的耗時、指令與 CPU 週期 |
 | `make test-shades`、`make test-shades-units`、`make test-shades-spec`、`make test-shades-timed-spec`、`make test-shades-trace`、`make bench-shades`、`make bench-shades-cycles`、`make bench-shades-memory` | 驗證顏色重用、記錄 HSL 呼叫順序並量測完整編譯 |
+| `make test-contrast`、`make test-contrast-units`、`make test-contrast-spec`、`make test-contrast-timed-spec`、`make test-contrast-matrix`、`make test-contrast-stop`、`make bench-contrast`、`make bench-contrast-cycles`、`make bench-contrast-memory`、`make bench-contrast-stop` | 驗證跨敘述融合，量測不同失敗處理策略 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

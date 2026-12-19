@@ -1,0 +1,844 @@
+{
+  "inputs": 138,
+  "errors": {
+    "version": "1.104.1",
+    "dart": [
+      [
+        "\"late threshold\"",
+        14,
+        22
+      ],
+      [
+        "\"late threshold\"",
+        14,
+        22
+      ]
+    ]
+  },
+  "boundary": {
+    "expanded": {
+      "dart": ".test {\n  value: 2;\n  value: 0.5;\n}",
+      "sasso": ".test {\n  above: 2;\n  value: 2;\n  value: 0.5;\n}",
+      "counts": {
+        "contrast.else/0": 1,
+        "contrast.enter/0": 1,
+        "contrast.plan/0": 1,
+        "contrast.skip/0": 1,
+        "contrast.then/0": 1,
+        "whole.exec/0": 5,
+        "whole.expr/0": 11,
+        "whole.scope/0": 3
+      }
+    },
+    "compressed": {
+      "dart": ".test{value:2;value:.5}",
+      "sasso": ".test{above:2;value:2;value:.5}",
+      "counts": {
+        "contrast.else/0": 1,
+        "contrast.enter/0": 1,
+        "contrast.plan/0": 1,
+        "contrast.skip/0": 1,
+        "contrast.then/0": 1,
+        "whole.exec/0": 5,
+        "whole.expr/0": 11,
+        "whole.scope/0": 3
+      }
+    }
+  },
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "branch": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "pair": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "colors": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "all": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "branch": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "pair": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "colors": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "all": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 42271,
+          "whole.expr/0": 240705,
+          "whole.scope/0": 22460
+        },
+        "branch": {
+          "contrast.else/0": 4851,
+          "contrast.plan/0": 441,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 33010,
+          "whole.expr/0": 208512,
+          "whole.scope/0": 13199
+        },
+        "pair": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        },
+        "colors": {
+          "whole.exec/0": 42271,
+          "whole.expr/0": 230871,
+          "whole.scope/0": 22460
+        },
+        "all": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 189417,
+          "whole.scope/0": 13199
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 42271,
+          "whole.expr/0": 240705,
+          "whole.scope/0": 22460
+        },
+        "branch": {
+          "contrast.else/0": 4851,
+          "contrast.plan/0": 441,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 33010,
+          "whole.expr/0": 208512,
+          "whole.scope/0": 13199
+        },
+        "pair": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 199251,
+          "whole.scope/0": 13199
+        },
+        "colors": {
+          "whole.exec/0": 42271,
+          "whole.expr/0": 230871,
+          "whole.scope/0": 22460
+        },
+        "all": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 189417,
+          "whole.scope/0": 13199
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "branch": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "pair": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "colors": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "all": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "branch": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "pair": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "colors": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "all": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "branch": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "pair": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "colors": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "all": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "branch": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "pair": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "colors": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "all": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        }
+      }
+    },
+    "contrast_guards": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 24,
+          "whole.expr/0": 184,
+          "whole.scope/0": 28
+        },
+        "branch": {
+          "contrast.else/0": 3,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 165,
+          "whole.scope/0": 22
+        },
+        "pair": {
+          "contrast.else/0": 3,
+          "contrast.enter/0": 2,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.skip/0": 4,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 159,
+          "whole.scope/0": 22
+        },
+        "colors": {
+          "whole.exec/0": 24,
+          "whole.expr/0": 184,
+          "whole.scope/0": 28
+        },
+        "all": {
+          "contrast.else/0": 3,
+          "contrast.enter/0": 2,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.skip/0": 4,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 159,
+          "whole.scope/0": 22
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 24,
+          "whole.expr/0": 184,
+          "whole.scope/0": 28
+        },
+        "branch": {
+          "contrast.else/0": 3,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 165,
+          "whole.scope/0": 22
+        },
+        "pair": {
+          "contrast.else/0": 3,
+          "contrast.enter/0": 2,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.skip/0": 4,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 159,
+          "whole.scope/0": 22
+        },
+        "colors": {
+          "whole.exec/0": 24,
+          "whole.expr/0": 184,
+          "whole.scope/0": 28
+        },
+        "all": {
+          "contrast.else/0": 3,
+          "contrast.enter/0": 2,
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 3,
+          "contrast.skip/0": 4,
+          "contrast.then/0": 3,
+          "whole.exec/0": 18,
+          "whole.expr/0": 159,
+          "whole.scope/0": 22
+        }
+      }
+    },
+    "contrast_shadow": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "branch": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "pair": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "colors": {
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "all": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "branch": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "pair": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "colors": {
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        },
+        "all": {
+          "contrast.fallback/0": 3,
+          "contrast.plan/0": 1,
+          "whole.exec/0": 11,
+          "whole.expr/0": 47,
+          "whole.scope/0": 10
+        }
+      }
+    },
+    "contrast_skip": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 2082,
+          "whole.expr/0": 6726,
+          "whole.scope/0": 1058
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 34
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 1024,
+          "contrast.then/0": 512,
+          "whole.exec/0": 34,
+          "whole.expr/0": 3142,
+          "whole.scope/0": 34
+        },
+        "colors": {
+          "whole.exec/0": 2082,
+          "whole.expr/0": 6726,
+          "whole.scope/0": 1058
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 1024,
+          "contrast.then/0": 512,
+          "whole.exec/0": 34,
+          "whole.expr/0": 3142,
+          "whole.scope/0": 34
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 2082,
+          "whole.expr/0": 6726,
+          "whole.scope/0": 1058
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 34
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 1024,
+          "contrast.then/0": 512,
+          "whole.exec/0": 34,
+          "whole.expr/0": 3142,
+          "whole.scope/0": 34
+        },
+        "colors": {
+          "whole.exec/0": 2082,
+          "whole.expr/0": 6726,
+          "whole.scope/0": 1058
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 1024,
+          "contrast.then/0": 512,
+          "whole.exec/0": 34,
+          "whole.expr/0": 3142,
+          "whole.scope/0": 34
+        }
+      }
+    },
+    "contrast_mixed": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 7238,
+          "whole.scope/0": 1570
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1570,
+          "whole.expr/0": 4678,
+          "whole.scope/0": 546
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        },
+        "colors": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 7238,
+          "whole.scope/0": 1570
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 7238,
+          "whole.scope/0": 1570
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1570,
+          "whole.expr/0": 4678,
+          "whole.scope/0": 546
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        },
+        "colors": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 7238,
+          "whole.scope/0": 1570
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 546,
+          "whole.expr/0": 3654,
+          "whole.scope/0": 546
+        }
+      }
+    },
+    "contrast_enter": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 3106,
+          "whole.expr/0": 7750,
+          "whole.scope/0": 2082
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 2082,
+          "whole.expr/0": 5190,
+          "whole.scope/0": 1058
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 1024,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 1058
+        },
+        "colors": {
+          "whole.exec/0": 3106,
+          "whole.expr/0": 7750,
+          "whole.scope/0": 2082
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 1024,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 1058
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 3106,
+          "whole.expr/0": 7750,
+          "whole.scope/0": 2082
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 2082,
+          "whole.expr/0": 5190,
+          "whole.scope/0": 1058
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 1024,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 1058
+        },
+        "colors": {
+          "whole.exec/0": 3106,
+          "whole.expr/0": 7750,
+          "whole.scope/0": 2082
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 1024,
+          "contrast.plan/0": 32,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1058,
+          "whole.expr/0": 4166,
+          "whole.scope/0": 1058
+        }
+      }
+    },
+    "contrast_short": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 3074,
+          "whole.expr/0": 8710,
+          "whole.scope/0": 2050
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 2050,
+          "whole.expr/0": 6150,
+          "whole.scope/0": 1026
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1026,
+          "whole.expr/0": 5126,
+          "whole.scope/0": 1026
+        },
+        "colors": {
+          "whole.exec/0": 3074,
+          "whole.expr/0": 8710,
+          "whole.scope/0": 2050
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1026,
+          "whole.expr/0": 5126,
+          "whole.scope/0": 1026
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 3074,
+          "whole.expr/0": 8710,
+          "whole.scope/0": 2050
+        },
+        "branch": {
+          "contrast.else/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 2050,
+          "whole.expr/0": 6150,
+          "whole.scope/0": 1026
+        },
+        "pair": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1026,
+          "whole.expr/0": 5126,
+          "whole.scope/0": 1026
+        },
+        "colors": {
+          "whole.exec/0": 3074,
+          "whole.expr/0": 8710,
+          "whole.scope/0": 2050
+        },
+        "all": {
+          "contrast.else/0": 512,
+          "contrast.enter/0": 512,
+          "contrast.plan/0": 512,
+          "contrast.skip/0": 512,
+          "contrast.then/0": 512,
+          "whole.exec/0": 1026,
+          "whole.expr/0": 5126,
+          "whole.scope/0": 1026
+        }
+      }
+    },
+    "contrast_miss": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "branch": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "pair": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "colors": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "all": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "branch": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "pair": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "colors": {
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        },
+        "all": {
+          "contrast.fallback/0": 1024,
+          "contrast.plan/0": 32,
+          "whole.exec/0": 2594,
+          "whole.expr/0": 15430,
+          "whole.scope/0": 1570
+        }
+      }
+    }
+  }
+}

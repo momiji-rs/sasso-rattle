@@ -1,0 +1,91 @@
+{
+  "loops": 144,
+  "styles": {
+    "expanded": {
+      "off": {
+        "whole.exec/0": 1273,
+        "whole.expr/0": 7302,
+        "whole.scope/0": 984
+      },
+      "branch": {
+        "contrast.else/0": 80,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6934,
+        "whole.scope/0": 872
+      },
+      "pair": {
+        "contrast.else/0": 80,
+        "contrast.enter/0": 4,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.skip/0": 24,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6906,
+        "whole.scope/0": 872
+      },
+      "colors": {
+        "whole.exec/0": 1273,
+        "whole.expr/0": 7302,
+        "whole.scope/0": 984
+      },
+      "all": {
+        "contrast.else/0": 80,
+        "contrast.enter/0": 4,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.skip/0": 24,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6906,
+        "whole.scope/0": 872
+      }
+    },
+    "compressed": {
+      "off": {
+        "whole.exec/0": 1273,
+        "whole.expr/0": 7302,
+        "whole.scope/0": 984
+      },
+      "branch": {
+        "contrast.else/0": 80,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6934,
+        "whole.scope/0": 872
+      },
+      "pair": {
+        "contrast.else/0": 80,
+        "contrast.enter/0": 4,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.skip/0": 24,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6906,
+        "whole.scope/0": 872
+      },
+      "colors": {
+        "whole.exec/0": 1273,
+        "whole.expr/0": 7302,
+        "whole.scope/0": 984
+      },
+      "all": {
+        "contrast.else/0": 80,
+        "contrast.enter/0": 4,
+        "contrast.fallback/0": 212,
+        "contrast.plan/0": 108,
+        "contrast.skip/0": 24,
+        "contrast.then/0": 32,
+        "whole.exec/0": 1161,
+        "whole.expr/0": 6906,
+        "whole.scope/0": 872
+      }
+    }
+  }
+}

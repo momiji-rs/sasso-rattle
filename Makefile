@@ -137,3 +137,4 @@ include dependencies/targets.mk
 include profile32/targets.mk
 include licm/targets.mk
 include shades/targets.mk
+include contrast/targets.mk
