@@ -1,0 +1,40 @@
+@use "sass:map" as m;
+@use "sass:list" as l;
+@use "sass:math" as n;
+@use "sass:color";
+@use "custom" as math;
+
+$h: -60deg;
+$s: 150%;
+$light: 40%;
+$seen: 0;
+@function tick() {
+  $seen: $seen + 1 !global;
+  @return $seen;
+}
+@mixin sample($h, $s, $light) {
+  tone: hsl($h, $s, $light);
+}
+.a {
+  @include sample($h, $s, $light);
+  @include sample(30, -20%, 50%);
+  @include sample(0.5turn, 83%, 15%);
+  @include sample(var(--h), 40%, 50%);
+  x: hsl(tick(), 60%, 20%);
+  y: n.div((tick() + 1), (tick() + 2));
+  z: math.div(4, 2);
+  q: n.div((3px + 2px), 2);
+  calls: $seen;
+}
+$map: ("a": null, 1in: ok, z: 0);
+@each $key in a, 96px, z, missing {
+  .b { i: l.index(m.keys($map), $key); }
+}
+.c {
+  $key: a;
+  $map: m.set($map, a, 12);
+  a: l.index(m.keys($map), $key);
+  $map: (b: 3, a: 1);
+  b: l.index(m.keys($map), $key);
+  mode: color.channel(hsl($h, $s, $light), "hue", $space: hsl);
+}

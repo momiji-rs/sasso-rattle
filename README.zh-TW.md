@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十九 · 內建函式可以省下哪些步驟？
+
+相較於實驗十八，直接處理數值型 `hsl()`、簡單的 `math.div()` 和鍵位置查詢等操作，讓 Bulma 少執行 **8.43%** 的指令，峰值記憶體從約 **52.9 MiB 降至 46.8 MiB**。每個程序編譯兩次，Bulma 按 CPU 時間計快了 **1.08–1.10 倍**，Bootstrap 幾乎不變。
+
+在 1,024 項 map 中每次查不同鍵，省去 `list.index(map.keys($table), $key)` 的暫存清單並按需建立位置索引，讓程序內完整編譯快了 **27.91–27.98 倍**。直接用 `map.get()` 查值的另一個測試快了 **7.30–7.39 倍**。兩個框架都沒用到新索引。
+
+[量測與正確性檢查](results/intrinsic/README.md) · [內建函式](intrinsic/ops.rs) · [位置索引](intrinsic/positions.rs)
 
 ## 實驗十八 · 迴圈裡哪些運算值得重用？
 
@@ -213,6 +221,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-storage test-storage-spec` | [安裝測試依賴](results/storage/README.md#reproduce)後，驗證八個執行檔，並比對固定版 sass-spec 的 UTF-8 SCSS 輸入。 |
 | `make profile-storage`、`make bench-storage`、`make bench-storage-follow` | 統計配置次數與容量，量測 AST 和 Sass 值的儲存方式。 |
 | `make test-recipe`、`make test-partial-spec`、`make bench-partial`、`make bench-recipe` | 驗證兩種部分求值策略，量測運算式重用和內建函式的固定參數處理。 |
+| `make test-positions`、`make test-intrinsic-spec`、`make bench-intrinsic`、`make bench-positions`、`make cpu-intrinsic` | 檢查內建函式和鍵位置索引，量測編譯時間與程序 CPU 時間。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

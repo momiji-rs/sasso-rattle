@@ -1,0 +1,118 @@
+{
+  "bootstrap": {
+    "intrinsic.map-get/0": 11807,
+    "intrinsic.map-has-key/0": 4138,
+    "intrinsic.type-of/0": 3547
+  },
+  "bulma": {
+    "intrinsic.bind/0": 9702,
+    "intrinsic.dispatch/0": 24,
+    "intrinsic.hsl/0": 11140,
+    "intrinsic.keys/0": 3477,
+    "intrinsic.ratio/0": 10953
+  },
+  "fontawesome": {},
+  "arithmetic": {},
+  "map_lookup": {},
+  "scope": {},
+  "large": {},
+  "each_map": {},
+  "extend_heavy": {
+    "intrinsic.dispatch/0": 6,
+    "intrinsic.hsl/0": 6
+  },
+  "large_map_literal": {},
+  "legacy_deprecations": {},
+  "module_calls": {
+    "intrinsic.ratio/0": 320
+  },
+  "selector_lists": {},
+  "user_functions": {},
+  "repeat": {},
+  "unique": {},
+  "guards": {
+    "intrinsic.dispatch/0": 3,
+    "intrinsic.hsl/0": 3
+  },
+  "series": {},
+  "loop_guards": {},
+  "tokens": {},
+  "template_guards": {},
+  "declarations": {},
+  "series_long": {},
+  "changed": {},
+  "scalar": {},
+  "train": {},
+  "fn_guards": {},
+  "batch": {},
+  "output_guards": {},
+  "extend_guards": {},
+  "matrix": {},
+  "sparse_64": {},
+  "sparse_256": {},
+  "sparse_512": {},
+  "late_512": {},
+  "sparse_4096": {},
+  "chains": {},
+  "repeated": {},
+  "storage_guards": {},
+  "expressions": {},
+  "collections": {},
+  "changing": {},
+  "units": {},
+  "partial_guards": {},
+  "formula": {
+    "intrinsic.ratio/0": 4096
+  },
+  "branch": {
+    "intrinsic.ratio/0": 4096
+  },
+  "varying": {
+    "intrinsic.ratio/0": 4096
+  },
+  "lookup_64": {},
+  "lookup_1024": {},
+  "rotate": {},
+  "shadow": {},
+  "swap": {},
+  "intrinsic_guards": {
+    "intrinsic.bind/0": 3,
+    "intrinsic.dispatch/0": 1,
+    "intrinsic.hsl/0": 6,
+    "intrinsic.keys/0": 6
+  },
+  "intrinsic_shadow": {
+    "intrinsic.bind/0": 1,
+    "intrinsic.hsl/0": 1,
+    "intrinsic.map-get/0": 1,
+    "intrinsic.map-has-key/0": 1,
+    "intrinsic.type-of/0": 1
+  },
+  "tones": {
+    "intrinsic.bind/0": 4096,
+    "intrinsic.hsl/0": 4096
+  },
+  "computed": {
+    "intrinsic.dispatch/0": 4096,
+    "intrinsic.hsl/0": 4096
+  },
+  "ratios": {
+    "intrinsic.ratio/0": 4096
+  },
+  "tiny": {
+    "intrinsic.keys/0": 1024
+  },
+  "first": {
+    "intrinsic.keys/0": 1024
+  },
+  "last": {
+    "intrinsic.keys/0": 1024
+  },
+  "changing_key": {
+    "intrinsic.keys/0": 1024
+  },
+  "early": {},
+  "mutating": {
+    "intrinsic.keys/0": 1024
+  }
+}

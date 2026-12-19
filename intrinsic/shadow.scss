@@ -1,0 +1,19 @@
+@use "sass:map";
+@use "custom" as math;
+$colors: (a: 1, b: 2);
+$h: 30;
+$s: 25%;
+$l: 50%;
+@mixin paint {
+  tone: hsl($h, $s, $l);
+  value: map-get($colors, a);
+  kind: type-of($h);
+  present: map-has-key($colors, b);
+  fake: math.div($h, 3);
+}
+.before { @include paint; }
+@function hsl($h, $s, $l) { @return other; }
+@function map_get($m, $key) { @return 800; }
+@function type_of($v) { @return data; }
+@function map_has_key($m, $key) { @return false; }
+.after { @include paint; }

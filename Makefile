@@ -121,3 +121,4 @@ include output/targets.mk
 include extend/targets.mk
 include storage/targets.mk
 include partial/targets.mk
+include intrinsic/targets.mk

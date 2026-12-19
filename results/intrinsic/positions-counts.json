@@ -1,0 +1,109 @@
+{
+  "bootstrap": {},
+  "bulma": {},
+  "fontawesome": {},
+  "arithmetic": {},
+  "map_lookup": {},
+  "scope": {},
+  "large": {},
+  "each_map": {},
+  "extend_heavy": {},
+  "large_map_literal": {
+    "position.scan/0": 1,
+    "position.switch/0": 1
+  },
+  "legacy_deprecations": {},
+  "module_calls": {},
+  "selector_lists": {},
+  "user_functions": {},
+  "repeat": {},
+  "unique": {},
+  "guards": {},
+  "series": {},
+  "loop_guards": {},
+  "tokens": {},
+  "template_guards": {},
+  "declarations": {},
+  "series_long": {},
+  "changed": {},
+  "scalar": {},
+  "train": {},
+  "fn_guards": {},
+  "batch": {},
+  "output_guards": {},
+  "extend_guards": {},
+  "matrix": {},
+  "sparse_64": {},
+  "sparse_256": {},
+  "sparse_512": {},
+  "late_512": {},
+  "sparse_4096": {},
+  "chains": {},
+  "repeated": {},
+  "storage_guards": {},
+  "expressions": {},
+  "collections": {
+    "position.scan/0": 1,
+    "position.switch/0": 1
+  },
+  "changing": {
+    "position.scan/0": 1024,
+    "position.switch/0": 1024
+  },
+  "units": {},
+  "partial_guards": {},
+  "formula": {},
+  "branch": {},
+  "varying": {},
+  "lookup_64": {
+    "position.scan/0": 1,
+    "position.switch/0": 1
+  },
+  "lookup_1024": {
+    "position.scan/0": 1,
+    "position.switch/0": 1
+  },
+  "rotate": {
+    "position.build/0": 1,
+    "position.indexed/0": 1971,
+    "position.scan/0": 77,
+    "position.switch/0": 1
+  },
+  "shadow": {},
+  "swap": {
+    "position.scan/0": 16,
+    "position.switch/0": 16
+  },
+  "intrinsic_guards": {},
+  "intrinsic_shadow": {},
+  "tones": {},
+  "computed": {},
+  "ratios": {},
+  "tiny": {},
+  "first": {
+    "position.scan/0": 1024,
+    "position.switch/0": 1
+  },
+  "last": {
+    "position.build/0": 1,
+    "position.indexed/0": 1021,
+    "position.scan/0": 3,
+    "position.switch/0": 1
+  },
+  "changing_key": {
+    "position.build/0": 1,
+    "position.indexed/0": 947,
+    "position.scan/0": 77,
+    "position.switch/0": 1
+  },
+  "early": {
+    "position.scan/0": 1024,
+    "position.switch/0": 1
+  },
+  "mutating": {
+    "position.build/0": 16,
+    "position.indexed/0": 2016,
+    "position.scan/0": 64,
+    "position.switch/0": 16
+  }
+}

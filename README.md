@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 19 · How much work can a builtin call skip?
+
+Direct paths for numeric HSL, division and key positions helped Bulma execute **8.43% fewer instructions** than in experiment 18. Peak RSS fell from about **52.9 to 46.8 MiB**. With two compiles per process, Bulma measured **1.08–1.10×** by CPU time and Bootstrap was nearly unchanged.
+
+On a 1,024-entry map with changing keys, skipping the intermediate list in `list.index(map.keys($table), $key)` and building a position index on demand sped up full in-process compilation **27.91–27.98×**. A separate `map.get()` test measured **7.30–7.39×**. Neither framework used the new index.
+
+[Measurements and checks](results/intrinsic/README.md) · [Builtin paths](intrinsic/ops.rs) · [Position index](intrinsic/positions.rs)
 
 ## Experiment 18 · Which parts of a loop stay constant?
 
@@ -237,6 +245,7 @@ make test
 | `make test-storage test-storage-spec` | After [setup](results/storage/README.md#reproduce), check eight executables and compare UTF-8 SCSS entries from sass-spec. |
 | `make profile-storage`, `make bench-storage`, `make bench-storage-follow` | Count allocator traffic and measure AST and value representations. |
 | `make test-recipe`, `make test-partial-spec`, `make bench-partial`, `make bench-recipe` | Check both partial evaluation strategies and measure expression reuse and builtin specialization. |
+| `make test-positions`, `make test-intrinsic-spec`, `make bench-intrinsic`, `make bench-positions`, `make cpu-intrinsic` | Check builtin shortcuts and key positions, then measure compilation and process CPU time. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
