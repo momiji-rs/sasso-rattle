@@ -1,0 +1,10 @@
+@function property($name, $suffix) { @return "--item-#{$name}#{$suffix}"; }
+@mixin install($name, $value, $suffix: "") {
+  $key: property($name, $suffix);
+  #{$key}: #{$value};
+}
+.items {
+  @for $i from 1 through 5000 {
+    @include install($i, $i * 1px);
+  }
+}

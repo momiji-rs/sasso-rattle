@@ -1,0 +1,13 @@
+{
+  "rules": 1348,
+  "expanded": {
+    "css_bytes": 80150,
+    "skipped": 512,
+    "candidates": 1344
+  },
+  "-c": {
+    "css_bytes": 61336,
+    "skipped": 512,
+    "candidates": 1344
+  }
+}

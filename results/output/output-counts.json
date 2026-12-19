@@ -1,0 +1,524 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "skipped": 2036,
+      "includes": 0,
+      "declarations": 4200,
+      "runs": 2364,
+      "fallback": 0,
+      "candidates": 2544
+    },
+    "-c": {
+      "skipped": 2036,
+      "includes": 0,
+      "declarations": 4200,
+      "runs": 2364,
+      "fallback": 0,
+      "candidates": 2544
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "skipped": 1550,
+      "includes": 5616,
+      "declarations": 9785,
+      "runs": 4227,
+      "fallback": 0,
+      "candidates": 1950
+    },
+    "-c": {
+      "skipped": 1550,
+      "includes": 5616,
+      "declarations": 9785,
+      "runs": 4227,
+      "fallback": 0,
+      "candidates": 1950
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2146,
+      "runs": 2038,
+      "fallback": 0,
+      "candidates": 1
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2146,
+      "runs": 2038,
+      "fallback": 0,
+      "candidates": 1
+    }
+  },
+  "arithmetic": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "map_lookup": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "scope": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 3,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 3,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "large": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 12800,
+      "runs": 6000,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 12800,
+      "runs": 6000,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "each_map": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "extend_heavy": {
+    "expanded": {
+      "skipped": 79,
+      "includes": 0,
+      "declarations": 188,
+      "runs": 141,
+      "fallback": 0,
+      "candidates": 142
+    },
+    "-c": {
+      "skipped": 79,
+      "includes": 0,
+      "declarations": 188,
+      "runs": 141,
+      "fallback": 0,
+      "candidates": 142
+    }
+  },
+  "large_map_literal": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "legacy_deprecations": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 8400,
+      "runs": 1200,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 8400,
+      "runs": 1200,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "module_calls": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2240,
+      "runs": 320,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2240,
+      "runs": 320,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "selector_lists": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 486,
+      "runs": 366,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 486,
+      "runs": 366,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "user_functions": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1440,
+      "runs": 540,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1440,
+      "runs": 540,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "repeat": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "unique": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "guards": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 13,
+      "runs": 2,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 13,
+      "runs": 2,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "series": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 10,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 10,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "loop_guards": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 16,
+      "runs": 5,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 16,
+      "runs": 5,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "tokens": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "template_guards": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 18,
+      "runs": 4,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 18,
+      "runs": 4,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "declarations": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 0,
+      "runs": 0,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "series_long": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 10,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 10,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "changed": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 6,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 6,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "scalar": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 1,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "train": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 2,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "fn_guards": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 2,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 0,
+      "declarations": 10,
+      "runs": 2,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "batch": {
+    "expanded": {
+      "skipped": 0,
+      "includes": 5000,
+      "declarations": 5000,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    },
+    "-c": {
+      "skipped": 0,
+      "includes": 5000,
+      "declarations": 5000,
+      "runs": 1,
+      "fallback": 0,
+      "candidates": 0
+    }
+  },
+  "output_guards": {
+    "expanded": {
+      "skipped": 5,
+      "includes": 4,
+      "declarations": 18,
+      "runs": 9,
+      "fallback": 1,
+      "candidates": 8
+    },
+    "-c": {
+      "skipped": 5,
+      "includes": 4,
+      "declarations": 18,
+      "runs": 9,
+      "fallback": 1,
+      "candidates": 8
+    }
+  }
+}

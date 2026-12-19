@@ -117,3 +117,4 @@ include values/numeric.mk
 include values/remainder.mk
 include aot/targets.mk
 include functions/targets.mk
+include output/targets.mk

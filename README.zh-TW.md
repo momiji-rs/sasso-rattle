@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十五 · 哪些選擇器可以略過 `@extend`？
+
+先篩掉不含延伸目標的簡單選擇器，再對產生單一宣告的 mixin 做特化，Bootstrap 完整編譯少執行 **14.55%** 的使用者模式指令，Bulma 則少 **8.65%**。相較於實驗十四，Bootstrap 的程序記憶體峰值從 38.4 MiB 降至約 **28.2 MiB**。另外試做的宣告合併緩衝區，在多數案例上增加了指令數。
+
+每次開新程序、與原版 sasso 比較時，累積優化讓 Bootstrap 快 **1.45–1.52 倍**、Bulma 快 **2.26–2.40 倍**。Font Awesome 和大型生成案例沒有穩定加速。
+
+[分階段測量與輸出差異](results/output/README.md) · [選擇器篩選](output/selector.rs) · [Mixin 與宣告寫入](output/path.rs)
 
 ## 實驗十四 · 把整個 SassScript 函式編成原生程式碼
 
@@ -174,6 +182,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-aot` | 比較直譯、VM、重用指令與原生迴圈，另測每次開新程序的時間。 |
 | `make test-functions test-functions-units` | [安裝測試依賴](results/functions/README.md#reproduce)後，驗證整個函式的原生執行與一般求值。 |
 | `make bench-functions` | 比較預編譯函式、簡單引數捷徑與既有原生迴圈。 |
+| `make test-output test-output-units` | [安裝測試依賴](results/output/README.md#reproduce)後，比對六種輸出模式並執行單元測試。 |
+| `make profile-output`、`make bench-output` | 量測各階段成本，再個別比較選擇器篩選、mixin 特化及宣告合併。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

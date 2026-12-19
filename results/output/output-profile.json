@@ -1,0 +1,529 @@
+{
+  "cpu": 9,
+  "cases": {
+    "bootstrap": {
+      "css_bytes": 276926,
+      "counts": {
+        "decl.eval_custom_decl/0": 1171,
+        "decl.eval_decl/0": 4266,
+        "mixin._assert-ascending/2": 2,
+        "mixin._assert-starts-at-zero/2": 1,
+        "mixin._rfs-media-query-rule/0": 11,
+        "mixin._rfs-media-query/0": 11,
+        "mixin._rfs-rule/0": 11,
+        "mixin.border-bottom-radius/1": 8,
+        "mixin.border-bottom-start-radius/1": 12,
+        "mixin.border-end-radius/1": 5,
+        "mixin.border-radius/0": 1,
+        "mixin.border-radius/1": 54,
+        "mixin.border-radius/2": 3,
+        "mixin.border-start-radius/1": 5,
+        "mixin.border-top-end-radius/1": 12,
+        "mixin.border-top-radius/1": 11,
+        "mixin.box-shadow/1": 29,
+        "mixin.bsBanner/1": 1,
+        "mixin.btn-close-white/0": 2,
+        "mixin.button-outline-variant/1": 8,
+        "mixin.button-size/4": 2,
+        "mixin.button-variant/2": 6,
+        "mixin.button-variant/6": 2,
+        "mixin.caret-down/1": 1,
+        "mixin.caret-end/1": 1,
+        "mixin.caret-start/1": 1,
+        "mixin.caret-up/1": 1,
+        "mixin.caret/0": 1,
+        "mixin.caret/1": 3,
+        "mixin.carousel-dark/0": 2,
+        "mixin.clearfix/0": 2,
+        "mixin.color-mode/1": 4,
+        "mixin.color-mode/2": 3,
+        "mixin.deprecate/4": 2,
+        "mixin.font-size/1": 61,
+        "mixin.form-validation-state-selector/1": 14,
+        "mixin.form-validation-state/2": 2,
+        "mixin.generate-utility/2": 288,
+        "mixin.generate-utility/3": 1,
+        "mixin.gradient-bg/0": 2,
+        "mixin.gradient-bg/1": 11,
+        "mixin.gradient-striped/0": 1,
+        "mixin.img-fluid/0": 2,
+        "mixin.list-unstyled/0": 3,
+        "mixin.make-col-auto/0": 12,
+        "mixin.make-col-offset/2": 71,
+        "mixin.make-col-ready/0": 1,
+        "mixin.make-col/2": 72,
+        "mixin.make-container/0": 1,
+        "mixin.make-grid-columns/0": 1,
+        "mixin.make-row/0": 1,
+        "mixin.media-breakpoint-down/1": 18,
+        "mixin.media-breakpoint-up/1": 39,
+        "mixin.media-breakpoint-up/2": 11,
+        "mixin.overlay-backdrop/3": 2,
+        "mixin.pagination-size/4": 2,
+        "mixin.reset-text/0": 2,
+        "mixin.rfs/1": 61,
+        "mixin.rfs/2": 17,
+        "mixin.row-cols/1": 36,
+        "mixin.table-variant/2": 8,
+        "mixin.text-truncate/0": 1,
+        "mixin.transition/1": 36,
+        "mixin.visually-hidden/0": 1,
+        "rules.count/0": 2679
+      },
+      "samples_ns": [
+        {
+          "total": 82645472,
+          "args": 234579,
+          "frame": 1777905,
+          "selectors": 3338173,
+          "declarations": 8269132,
+          "value_write": 545632,
+          "extends": 25664910,
+          "emit": 6339103
+        },
+        {
+          "total": 100252091,
+          "args": 283541,
+          "frame": 3831091,
+          "selectors": 8569659,
+          "declarations": 9678722,
+          "value_write": 571974,
+          "extends": 23999724,
+          "emit": 3970065
+        },
+        {
+          "total": 105391281,
+          "args": 264631,
+          "frame": 4591868,
+          "selectors": 7917507,
+          "declarations": 14446018,
+          "value_write": 2652947,
+          "extends": 22533501,
+          "emit": 5271268
+        },
+        {
+          "total": 106801279,
+          "args": 260157,
+          "frame": 11048876,
+          "selectors": 3703144,
+          "declarations": 12587032,
+          "value_write": 597250,
+          "extends": 21024147,
+          "emit": 3201090
+        },
+        {
+          "total": 78221375,
+          "args": 278548,
+          "frame": 2161436,
+          "selectors": 4880557,
+          "declarations": 11613368,
+          "value_write": 533270,
+          "extends": 18112058,
+          "emit": 3082939
+        },
+        {
+          "total": 89425984,
+          "args": 256064,
+          "frame": 5464105,
+          "selectors": 3682464,
+          "declarations": 8147681,
+          "value_write": 1574520,
+          "extends": 20645685,
+          "emit": 6694339
+        },
+        {
+          "total": 66443811,
+          "args": 238577,
+          "frame": 1748078,
+          "selectors": 3534539,
+          "declarations": 7741329,
+          "value_write": 570909,
+          "extends": 17238629,
+          "emit": 3039286
+        }
+      ]
+    },
+    "bulma": {
+      "css_bytes": 763735,
+      "counts": {
+        "decl.eval_custom_decl/0": 506,
+        "decl.eval_decl/0": 9785,
+        "mixin.arrow/0": 1,
+        "mixin.between/2": 1,
+        "mixin.block/0": 1,
+        "mixin.breakpoint/1": 2,
+        "mixin.bulma-theme/1": 2,
+        "mixin.burger/1": 1,
+        "mixin.cell-properties/0": 1,
+        "mixin.cell-properties/1": 8,
+        "mixin.center/1": 1,
+        "mixin.clearfix/0": 1,
+        "mixin.container-from/2": 8,
+        "mixin.container-until/2": 2,
+        "mixin.control-large/0": 2,
+        "mixin.control-medium/0": 2,
+        "mixin.control-small/0": 2,
+        "mixin.control/0": 1,
+        "mixin.dark-theme/0": 2,
+        "mixin.delete/0": 2,
+        "mixin.desktop-only/0": 22,
+        "mixin.desktop/0": 27,
+        "mixin.fa/2": 1,
+        "mixin.fixed-grid-properties/0": 1,
+        "mixin.fixed-grid-properties/1": 5,
+        "mixin.from/1": 2,
+        "mixin.fullhd/0": 25,
+        "mixin.generate-basic-palette/3": 12,
+        "mixin.generate-color-palette/6": 21,
+        "mixin.generate-on-scheme-colors/3": 55,
+        "mixin.input/0": 1,
+        "mixin.light-theme/0": 3,
+        "mixin.loader/0": 1,
+        "mixin.ltr-position/2": 1,
+        "mixin.mobile/0": 40,
+        "mixin.navbar-fixed/0": 3,
+        "mixin.overflow-touch/0": 7,
+        "mixin.overlay/0": 17,
+        "mixin.placeholder/0": 3,
+        "mixin.register-base-color/2": 33,
+        "mixin.register-hsl/2": 38,
+        "mixin.register-rgb/2": 33,
+        "mixin.register-var/2": 2196,
+        "mixin.register-var/4": 3420,
+        "mixin.register-vars/1": 447,
+        "mixin.reset/0": 3,
+        "mixin.setup-theme/0": 3,
+        "mixin.system-theme/1": 2,
+        "mixin.tablet-only/0": 22,
+        "mixin.tablet/0": 36,
+        "mixin.touch/0": 23,
+        "mixin.typography-size/0": 1,
+        "mixin.typography-size/1": 6,
+        "mixin.unselectable/0": 1,
+        "mixin.until-fullhd/0": 1,
+        "mixin.until-widescreen/0": 1,
+        "mixin.until/1": 2,
+        "mixin.widescreen-only/0": 22,
+        "mixin.widescreen/0": 25,
+        "rules.count/0": 4454
+      },
+      "samples_ns": [
+        {
+          "total": 113924233,
+          "args": 4911038,
+          "frame": 2199325,
+          "selectors": 4993966,
+          "declarations": 9891739,
+          "value_write": 2027768,
+          "extends": 16102055,
+          "emit": 6985607
+        },
+        {
+          "total": 112349506,
+          "args": 4874678,
+          "frame": 2209210,
+          "selectors": 4987261,
+          "declarations": 6742757,
+          "value_write": 1008238,
+          "extends": 18305492,
+          "emit": 5195085
+        },
+        {
+          "total": 137680250,
+          "args": 9039916,
+          "frame": 2349933,
+          "selectors": 5167175,
+          "declarations": 7528667,
+          "value_write": 1678366,
+          "extends": 17127740,
+          "emit": 5036277
+        },
+        {
+          "total": 132418660,
+          "args": 7500731,
+          "frame": 2284001,
+          "selectors": 5192672,
+          "declarations": 6805200,
+          "value_write": 1028613,
+          "extends": 17710284,
+          "emit": 5615264
+        },
+        {
+          "total": 108313729,
+          "args": 5321565,
+          "frame": 2178461,
+          "selectors": 5320717,
+          "declarations": 7448252,
+          "value_write": 1363878,
+          "extends": 18153286,
+          "emit": 5045934
+        },
+        {
+          "total": 102611351,
+          "args": 4884799,
+          "frame": 2187324,
+          "selectors": 4887120,
+          "declarations": 6584603,
+          "value_write": 948798,
+          "extends": 15546321,
+          "emit": 4867620
+        },
+        {
+          "total": 122112087,
+          "args": 5148341,
+          "frame": 2289750,
+          "selectors": 6179015,
+          "declarations": 8113107,
+          "value_write": 982993,
+          "extends": 21384703,
+          "emit": 5146524
+        }
+      ]
+    },
+    "fontawesome": {
+      "css_bytes": 83676,
+      "counts": {
+        "decl.eval_custom_decl/0": 1,
+        "decl.eval_decl/0": 2146,
+        "mixin.fa-icon/0": 1,
+        "mixin.fa-size/1": 6,
+        "mixin.fa-sr-only-focusable/0": 1,
+        "mixin.fa-sr-only/0": 2,
+        "rules.count/0": 2040
+      },
+      "samples_ns": [
+        {
+          "total": 12054875,
+          "args": 821,
+          "frame": 9619,
+          "selectors": 1439989,
+          "declarations": 2639082,
+          "value_write": 260331,
+          "extends": 333226,
+          "emit": 592723
+        },
+        {
+          "total": 13595889,
+          "args": 1303,
+          "frame": 11575,
+          "selectors": 1195979,
+          "declarations": 2538551,
+          "value_write": 840844,
+          "extends": 308950,
+          "emit": 744638
+        },
+        {
+          "total": 10640920,
+          "args": 882,
+          "frame": 8647,
+          "selectors": 1126796,
+          "declarations": 1944913,
+          "value_write": 264890,
+          "extends": 333496,
+          "emit": 552307
+        },
+        {
+          "total": 9172763,
+          "args": 710,
+          "frame": 9236,
+          "selectors": 1135769,
+          "declarations": 1605753,
+          "value_write": 259369,
+          "extends": 323919,
+          "emit": 583355
+        },
+        {
+          "total": 10465381,
+          "args": 830,
+          "frame": 7716,
+          "selectors": 1105706,
+          "declarations": 1696416,
+          "value_write": 262969,
+          "extends": 304542,
+          "emit": 641344
+        },
+        {
+          "total": 11023959,
+          "args": 881,
+          "frame": 9437,
+          "selectors": 1123481,
+          "declarations": 2166017,
+          "value_write": 268790,
+          "extends": 366649,
+          "emit": 626626
+        },
+        {
+          "total": 11974985,
+          "args": 881,
+          "frame": 8545,
+          "selectors": 1109277,
+          "declarations": 1720729,
+          "value_write": 263265,
+          "extends": 297088,
+          "emit": 694504
+        }
+      ]
+    },
+    "large": {
+      "css_bytes": 521028,
+      "counts": {
+        "decl.eval_custom_decl/0": 400,
+        "decl.eval_decl/0": 12800,
+        "mixin.themed/2": 400,
+        "rules.count/0": 6000
+      },
+      "samples_ns": [
+        {
+          "total": 26284554,
+          "args": 39121,
+          "frame": 900828,
+          "selectors": 2923949,
+          "declarations": 7461785,
+          "value_write": 2417793,
+          "extends": 742104,
+          "emit": 3676904
+        },
+        {
+          "total": 26703912,
+          "args": 39455,
+          "frame": 118670,
+          "selectors": 5885247,
+          "declarations": 8440281,
+          "value_write": 2465655,
+          "extends": 745840,
+          "emit": 2814175
+        },
+        {
+          "total": 28442266,
+          "args": 42012,
+          "frame": 97644,
+          "selectors": 5707425,
+          "declarations": 10889151,
+          "value_write": 4040089,
+          "extends": 725202,
+          "emit": 2971068
+        },
+        {
+          "total": 27695874,
+          "args": 45068,
+          "frame": 92803,
+          "selectors": 3087641,
+          "declarations": 10094301,
+          "value_write": 4894650,
+          "extends": 1224770,
+          "emit": 2886370
+        },
+        {
+          "total": 25109137,
+          "args": 39296,
+          "frame": 93456,
+          "selectors": 3520448,
+          "declarations": 8574602,
+          "value_write": 2319501,
+          "extends": 743617,
+          "emit": 2908421
+        },
+        {
+          "total": 26726393,
+          "args": 40301,
+          "frame": 101761,
+          "selectors": 4647014,
+          "declarations": 9684459,
+          "value_write": 2554789,
+          "extends": 690055,
+          "emit": 2947254
+        },
+        {
+          "total": 28932676,
+          "args": 39357,
+          "frame": 95078,
+          "selectors": 4613036,
+          "declarations": 10404058,
+          "value_write": 2982016,
+          "extends": 772651,
+          "emit": 2920804
+        }
+      ]
+    },
+    "extend_heavy": {
+      "css_bytes": 13529,
+      "counts": {
+        "decl.eval_custom_decl/0": 1,
+        "decl.eval_decl/0": 188,
+        "rules.count/0": 178
+      },
+      "samples_ns": [
+        {
+          "total": 10690083,
+          "args": 0,
+          "frame": 0,
+          "selectors": 129274,
+          "declarations": 202070,
+          "value_write": 22567,
+          "extends": 9270036,
+          "emit": 263204
+        },
+        {
+          "total": 12317438,
+          "args": 0,
+          "frame": 0,
+          "selectors": 135746,
+          "declarations": 196805,
+          "value_write": 21488,
+          "extends": 10890279,
+          "emit": 258816
+        },
+        {
+          "total": 12321085,
+          "args": 0,
+          "frame": 0,
+          "selectors": 100967,
+          "declarations": 154397,
+          "value_write": 16715,
+          "extends": 11208025,
+          "emit": 266530
+        },
+        {
+          "total": 15611683,
+          "args": 0,
+          "frame": 0,
+          "selectors": 124583,
+          "declarations": 240860,
+          "value_write": 23177,
+          "extends": 14060180,
+          "emit": 296356
+        },
+        {
+          "total": 9801504,
+          "args": 0,
+          "frame": 0,
+          "selectors": 124901,
+          "declarations": 209534,
+          "value_write": 24824,
+          "extends": 8399461,
+          "emit": 335881
+        },
+        {
+          "total": 10158805,
+          "args": 0,
+          "frame": 0,
+          "selectors": 128299,
+          "declarations": 202650,
+          "value_write": 21564,
+          "extends": 8226196,
+          "emit": 265519
+        },
+        {
+          "total": 9439204,
+          "args": 0,
+          "frame": 0,
+          "selectors": 122404,
+          "declarations": 202908,
+          "value_write": 22794,
+          "extends": 8197513,
+          "emit": 277872
+        }
+      ]
+    }
+  }
+}

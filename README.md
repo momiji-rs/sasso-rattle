@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 15 · Which selectors can skip `@extend`?
+
+Filtering unrelated selectors and specializing a single-declaration mixin cut retired user instructions by **14.55% on Bootstrap** and **8.65% on Bulma** in the same executable. Bootstrap peak RSS fell from 38.4 MiB in experiment 14 to about **28.2 MiB**. A separate experiment with buffering adjacent declarations added instructions on most workloads.
+
+With one fresh process per compile, all previous optimizations plus the filter and mixin plan measured **1.45–1.52× on Bootstrap** and **2.26–2.40× on Bulma** against stock sasso. Font Awesome and the generated large input showed no reliable gain.
+
+[Phase timings and CSS checks](results/output/README.md) · [Selector filter](output/selector.rs) · [Mixins and declaration output](output/path.rs)
 
 ## Experiment 14 · How much does the rest of the function cost?
 
@@ -198,6 +206,8 @@ make test
 | `make bench-aot` | Compare tree evaluation, VM lowering, plan reuse and native loops, including fresh processes. |
 | `make test-functions test-functions-units` | After [setup](results/functions/README.md#reproduce), verify specialized functions and fallbacks. |
 | `make bench-functions` | Compare native functions and direct argument reads against the existing native loops. |
+| `make test-output test-output-units` | After [setup](results/output/README.md#reproduce), check all six output modes and run unit tests. |
+| `make profile-output`, `make bench-output` | Time individual stages and compare selector filtering, mixin plans and declaration buffering. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
