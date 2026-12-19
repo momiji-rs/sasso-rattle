@@ -107,3 +107,4 @@ parity-eval: evaluator
 
 include runtime/targets.mk
 include vm/targets.mk
+include builtins/targets.mk

@@ -1,0 +1,442 @@
+{
+  "bootstrap": {
+    "stock": {
+      "user.add/2": 16,
+      "user.add/3": 3,
+      "user.breakpoint-infix/2": 91,
+      "user.breakpoint-max/2": 18,
+      "user.breakpoint-min/2": 141,
+      "user.breakpoint-next/2": 18,
+      "user.color-contrast/1": 97,
+      "user.contrast-ratio/2": 149,
+      "user.divide/2": 1766,
+      "user.escape-svg/1": 27,
+      "user.luminance/1": 298,
+      "user.map-loop/3": 1,
+      "user.map-loop/4": 5,
+      "user.opaque/2": 157,
+      "user.rfs-fluid-value/1": 86,
+      "user.rfs-value/1": 80,
+      "user.shade-color/2": 84,
+      "user.shift-color/2": 8,
+      "user.str-replace/3": 319,
+      "user.subtract/2": 3,
+      "user.tint-color/2": 84,
+      "user.to-rgb/1": 61,
+      "user.valid-radius/1": 140
+    },
+    "direct": {},
+    "memo": {
+      "candidate.luminance/1": 298,
+      "candidate.to-rgb/1": 61
+    },
+    "both": {
+      "candidate.luminance/1": 298,
+      "candidate.to-rgb/1": 61
+    },
+    "hybrid": {
+      "candidate.luminance/1": 298,
+      "candidate.to-rgb/1": 61
+    }
+  },
+  "bulma": {
+    "stock": {
+      "color.adjust/3": 221,
+      "color.channel/3": 49360,
+      "list.append/2": 1674,
+      "list.index/2": 3605,
+      "list.length/1": 66,
+      "list.nth/2": 138,
+      "map.get/2": 33711,
+      "map.has-key/2": 9261,
+      "map.keys/1": 3477,
+      "map.merge/2": 30165,
+      "map.set/3": 1509,
+      "math.div/2": 71159,
+      "math.max/2": 210,
+      "math.min/2": 21,
+      "math.percentage/1": 182,
+      "math.round/1": 350,
+      "meta.type-of/1": 13460,
+      "string.length/1": 1674,
+      "string.slice/3": 5151,
+      "user.buildHslaString/2": 1159,
+      "user.buildVarName/3": 17474,
+      "user.bulmaColorBrightness/1": 55,
+      "user.bulmaColorLuminance/1": 10055,
+      "user.bulmaFindColorInvert/1": 1,
+      "user.bulmaStringToNumber/1": 1674,
+      "user.getVar/1": 2089,
+      "user.getVar/3": 9765,
+      "user.getVarWithBackup/2": 2,
+      "user.mergeColorMaps/2": 2,
+      "user.powerNumber/2": 24744
+    },
+    "direct": {
+      "color.channel/3": 49360,
+      "map.get/2": 33711,
+      "map.has-key/2": 9261,
+      "map.merge/2": 30165,
+      "math.div/2": 71159,
+      "meta.type-of/1": 13460
+    },
+    "memo": {
+      "candidate.bulmaColorBrightness/1": 55,
+      "candidate.bulmaColorLuminance/1": 10055,
+      "candidate.bulmaFindColorInvert/1": 1,
+      "eligible.bulmaColorLuminance/1": 10055,
+      "hit.bulmaColorLuminance/1": 9834
+    },
+    "both": {
+      "candidate.bulmaColorBrightness/1": 55,
+      "candidate.bulmaColorLuminance/1": 10055,
+      "candidate.bulmaFindColorInvert/1": 1,
+      "color.channel/3": 19858,
+      "eligible.bulmaColorLuminance/1": 10055,
+      "hit.bulmaColorLuminance/1": 9834,
+      "map.get/2": 4209,
+      "map.has-key/2": 9261,
+      "map.merge/2": 663,
+      "math.div/2": 12155,
+      "meta.type-of/1": 3626
+    },
+    "hybrid": {
+      "candidate.bulmaColorBrightness/1": 55,
+      "candidate.bulmaColorLuminance/1": 10055,
+      "candidate.bulmaFindColorInvert/1": 1,
+      "color.channel/3": 19858,
+      "eligible.bulmaColorLuminance/1": 10055,
+      "hit.bulmaColorLuminance/1": 9834,
+      "map.get/2": 4209,
+      "map.has-key/2": 9261,
+      "map.merge/2": 663,
+      "math.div/2": 12155,
+      "meta.type-of/1": 3626
+    }
+  },
+  "fontawesome": {
+    "stock": {
+      "user.fa-divide/2": 26,
+      "user.fa-divide/3": 90
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "arithmetic": {
+    "stock": {
+      "math.div/2": 1024,
+      "math.round/1": 1024
+    },
+    "direct": {
+      "math.div/2": 1024
+    },
+    "memo": {},
+    "both": {
+      "math.div/2": 1024
+    },
+    "hybrid": {
+      "math.div/2": 1024
+    }
+  },
+  "map_lookup": {
+    "stock": {
+      "map.get/3": 1025,
+      "map.set/4": 128
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "scope": {
+    "stock": {
+      "user.subtotal/2": 64
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "large": {
+    "stock": {
+      "math.div/2": 5600
+    },
+    "direct": {
+      "math.div/2": 5600
+    },
+    "memo": {},
+    "both": {
+      "math.div/2": 5600
+    },
+    "hybrid": {
+      "math.div/2": 5600
+    }
+  },
+  "each_map": {
+    "stock": {
+      "user.first-token-value/1": 24
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "extend_heavy": {
+    "stock": {},
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "large_map_literal": {
+    "stock": {
+      "list.length/1": 1,
+      "map.get/2": 1
+    },
+    "direct": {
+      "map.get/2": 1
+    },
+    "memo": {},
+    "both": {
+      "map.get/2": 1
+    },
+    "hybrid": {
+      "map.get/2": 1
+    }
+  },
+  "legacy_deprecations": {
+    "stock": {},
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "module_calls": {
+    "stock": {
+      "color.adjust/2": 320,
+      "color.mix/3": 320,
+      "color.scale/2": 320,
+      "list.length/1": 320,
+      "list.nth/2": 320,
+      "map.get/2": 640,
+      "map.keys/1": 320,
+      "math.div/2": 1280,
+      "math.percentage/1": 640,
+      "math.round/1": 320,
+      "meta.type-of/1": 320,
+      "string.to-upper-case/1": 320,
+      "string.unquote/1": 320
+    },
+    "direct": {
+      "map.get/2": 640,
+      "math.div/2": 1280,
+      "meta.type-of/1": 320
+    },
+    "memo": {},
+    "both": {
+      "map.get/2": 640,
+      "math.div/2": 1280,
+      "meta.type-of/1": 320
+    },
+    "hybrid": {
+      "map.get/2": 640,
+      "math.div/2": 1280,
+      "meta.type-of/1": 320
+    }
+  },
+  "selector_lists": {
+    "stock": {},
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "user_functions": {
+    "stock": {
+      "color.adjust/2": 180,
+      "map.get/2": 540,
+      "math.div/2": 1260,
+      "math.round/1": 180,
+      "string.unquote/1": 180,
+      "user.label/2": 180,
+      "user.rem/1": 900,
+      "user.rem/2": 180,
+      "user.step/1": 360,
+      "user.type-size/1": 180,
+      "user.z/2": 180
+    },
+    "direct": {
+      "map.get/2": 540,
+      "math.div/2": 1260
+    },
+    "memo": {},
+    "both": {
+      "map.get/2": 540,
+      "math.div/2": 1260
+    },
+    "hybrid": {
+      "map.get/2": 540,
+      "math.div/2": 1260
+    }
+  },
+  "repeat": {
+    "stock": {
+      "color.channel/3": 3072,
+      "math.div/2": 2048,
+      "math.floor/1": 1024,
+      "user.weighted/1": 1024
+    },
+    "direct": {
+      "color.channel/3": 3072,
+      "math.div/2": 2048
+    },
+    "memo": {
+      "candidate.weighted/1": 1024,
+      "eligible.weighted/1": 1024,
+      "hit.weighted/1": 1008
+    },
+    "both": {
+      "candidate.weighted/1": 1024,
+      "color.channel/3": 48,
+      "eligible.weighted/1": 1024,
+      "hit.weighted/1": 1008,
+      "math.div/2": 1040
+    },
+    "hybrid": {
+      "candidate.weighted/1": 1024,
+      "color.channel/3": 48,
+      "eligible.weighted/1": 1024,
+      "hit.weighted/1": 1008,
+      "math.div/2": 1040
+    }
+  },
+  "unique": {
+    "stock": {
+      "color.channel/3": 3072,
+      "math.div/2": 2048,
+      "math.floor/1": 1024,
+      "user.weighted/1": 1024
+    },
+    "direct": {
+      "color.channel/3": 3072,
+      "math.div/2": 2048
+    },
+    "memo": {
+      "candidate.weighted/1": 1024,
+      "eligible.weighted/1": 1024
+    },
+    "both": {
+      "candidate.weighted/1": 1024,
+      "color.channel/3": 3072,
+      "eligible.weighted/1": 1024,
+      "math.div/2": 2048
+    },
+    "hybrid": {
+      "candidate.weighted/1": 1024,
+      "color.channel/3": 3072,
+      "eligible.weighted/1": 1024,
+      "math.div/2": 2048
+    }
+  },
+  "guards": {
+    "stock": {
+      "color.channel/2": 5,
+      "color.channel/3": 7,
+      "map.get/2": 1,
+      "map.get/3": 1,
+      "map.has-key/2": 2,
+      "map.merge/2": 1,
+      "math.div/2": 3,
+      "meta.type-of/1": 1,
+      "user.bump/1": 2,
+      "user.extract/1": 3,
+      "user.helper/1": 4,
+      "user.opacity-value/1": 3,
+      "user.outer/1": 2,
+      "user.score/1": 4,
+      "user.split/1": 2
+    },
+    "direct": {
+      "color.channel/3": 7,
+      "map.get/2": 1,
+      "map.has-key/2": 2,
+      "map.merge/2": 1,
+      "math.div/2": 2,
+      "meta.type-of/1": 1
+    },
+    "memo": {
+      "candidate.bump/1": 2,
+      "candidate.extract/1": 3,
+      "candidate.opacity-value/1": 3,
+      "candidate.outer/1": 2,
+      "candidate.score/1": 4,
+      "eligible.extract/1": 3,
+      "eligible.opacity-value/1": 3,
+      "eligible.score/1": 2,
+      "hit.extract/1": 1,
+      "hit.opacity-value/1": 1,
+      "hit.score/1": 1
+    },
+    "both": {
+      "candidate.bump/1": 2,
+      "candidate.extract/1": 3,
+      "candidate.opacity-value/1": 3,
+      "candidate.outer/1": 2,
+      "candidate.score/1": 4,
+      "color.channel/3": 5,
+      "eligible.extract/1": 3,
+      "eligible.opacity-value/1": 3,
+      "eligible.score/1": 2,
+      "hit.extract/1": 1,
+      "hit.opacity-value/1": 1,
+      "hit.score/1": 1,
+      "map.get/2": 1,
+      "map.has-key/2": 2,
+      "map.merge/2": 1,
+      "math.div/2": 2,
+      "meta.type-of/1": 1
+    },
+    "hybrid": {
+      "candidate.bump/1": 2,
+      "candidate.extract/1": 3,
+      "candidate.opacity-value/1": 3,
+      "candidate.outer/1": 2,
+      "candidate.score/1": 4,
+      "color.channel/3": 5,
+      "eligible.extract/1": 3,
+      "eligible.opacity-value/1": 3,
+      "eligible.score/1": 2,
+      "hit.extract/1": 1,
+      "hit.opacity-value/1": 1,
+      "hit.score/1": 1,
+      "map.get/2": 1,
+      "map.has-key/2": 2,
+      "map.merge/2": 1,
+      "math.div/2": 2,
+      "meta.type-of/1": 1
+    }
+  },
+  "series": {
+    "stock": {
+      "user.series/2": 10
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  },
+  "loop_guards": {
+    "stock": {
+      "meta.variable-exists/1": 4,
+      "user.count-down/2": 7,
+      "user.total/1": 4,
+      "user.unrolled/1": 1
+    },
+    "direct": {},
+    "memo": {},
+    "both": {},
+    "hybrid": {}
+  }
+}

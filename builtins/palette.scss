@@ -1,0 +1,17 @@
+@use "sass:color";
+@use "sass:math";
+
+@function weighted($sample) {
+  $red: color.channel($sample, "red", $space: rgb);
+  $green: color.channel($sample, "green", $space: rgb);
+  $blue: color.channel($sample, "blue", $space: rgb);
+  @return math.div(3 * $red + 6 * $green + $blue, 10);
+}
+
+$sum: 0;
+@for $i from 0 to 1024 {
+  $code: $i % 16;
+  $sample: rgb($code % 256, math.floor(math.div($code, 256)), 31);
+  $sum: $sum + weighted($sample);
+}
+.palette { total: $sum; }

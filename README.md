@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 07 · Which calls can we skip?
+
+Bulma computed luminance 10,055 times for just 221 distinct color inputs. A bounded cache for eligible Sass functions reused **97.8%** of those results. Caching alone made full compilation 1.74–1.75× faster across two runs.
+
+Combining the cache, six specialized built-in calls and the previous loop VM cut retired instructions by **52.3% on Bulma** and **34.6% on Bootstrap**. Peak process memory dropped 30.1% on Bulma and rose 6.3% on Bootstrap. Font Awesome timings showed no consistent improvement. These Rust prototypes run on disposable copies of sasso.
+
+[Timings, memory and controls](results/builtins/README.md) · [Eligibility and cache](builtins/memo.rs) · [Direct dispatch](builtins/direct.rs)
 
 ## Experiment 06 · How much SassScript should run as bytecode?
 
@@ -118,6 +126,8 @@ make test
 | `make bench-frameworks` | Measure three [pinned npm projects](results/runtime/README.md#reproduce) with file imports. |
 | `make test-vm test-vm-units` | After [setup](results/vm/README.md#reproduce), check four variants against stock, Dart Sass and the upstream core tests. |
 | `make bench-vm` | Compare slots and two bytecode strategies. Set `VM_CONFIRM=1` to include the combined variant on the framework and series workloads. |
+| `make test-builtins test-builtins-units` | After [setup](results/builtins/README.md#reproduce), compare CSS and diagnostics and run upstream unit tests. |
+| `make bench-builtins` | Compare dispatch, within-compile caching and the combined compiler. Set `CALL_CONFIRM=1` for the shorter reverse-order run. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

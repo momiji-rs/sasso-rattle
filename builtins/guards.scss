@@ -1,0 +1,40 @@
+// A closure can see later helper definitions and new values of globals.
+@use "sass:color" as c;
+@use "sass:math" as m;
+@use "sass:map";
+@use "sass:meta";
+
+$offset: 1;
+$count: 0;
+@function helper($n) { @return $n + 1; }
+@function score($color) {
+  @return helper(c.channel($color, "red", $space: rgb));
+}
+@function outer($color) { @return $offset + c.channel($color, "red"); }
+@function bump($color) {
+  $count: $count + 1 !global;
+  @return $count;
+}
+@function split($color, $step: $offset) { @return $step; }
+@function opacity-value($color) { @return c.channel($color, "alpha"); }
+@function extract($color) { @return c.channel($color, "hue", $space: hsl); }
+
+.before {
+  cached: score(#142030) score(#142030);
+  called: bump(#142030) bump(#142030);
+  captures: outer(#142030) split(#142030);
+}
+$offset: 22;
+@function helper($n) { @return $n + 7; }
+.after {
+  changed: score(#142030) score(#142030);
+  captures: outer(#142030) split(#142030);
+  opacity: opacity-value(#fff) opacity-value(#fffa) opacity-value(#fff);
+  hue: extract(hsl(30, 20%, 55%)) extract(hsl(60, 20%, 55%)) extract(hsl(30, 20%, 55%));
+  nested: map.get((a: (b: 4)), a, b);
+  exists: map.has-key((a: null), a) map.has-key((a: null), b);
+  merged: map.get(map.merge((a: 5), (a: 9)), a);
+  typed: meta.type_of(2px);
+  ratio: m.div(2in, 96px) m.div(3px, 2);
+  keywords: m.div($number2: 3, $number1: 9);
+}

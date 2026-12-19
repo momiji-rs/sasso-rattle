@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗七 · 哪些函式呼叫能直接重用結果？
+
+Bulma 在一次編譯裡計算了 10,055 次亮度，只有 221 種顏色輸入。對符合條件的 Sass 函式加入有容量上限的快取後，**97.8% 的亮度計算可以重用**。單用快取，兩輪完整編譯的加速比分別是 1.74× 和 1.75×。
+
+結合快取、六種內建函式特化和上一輪的迴圈 VM 後，Bulma 和 Bootstrap 的 CPU 指令數分別減少 **52.3%** 和 **34.6%**。Bulma 的峰值記憶體減少 30.1%，Bootstrap 則增加 6.3%。Font Awesome 沒有穩定的時間改善。這些原型都以 Rust 實作，僅套用在實驗用的 sasso 副本。
+
+[完整量測、記憶體與對照組](results/builtins/README.md) · [快取條件與實作](builtins/memo.rs) · [內建函式特化](builtins/direct.rs)
 
 ## 實驗六 · 位元碼應該涵蓋多大的範圍？
 
@@ -94,6 +102,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-frameworks` | [安裝三套框架](results/runtime/README.md#reproduce)後，量測包含實際檔案載入的完整編譯。 |
 | `make test-vm test-vm-units` | [安裝測試依賴](results/vm/README.md#reproduce)後，比對四個版本、原版與 Dart Sass，並執行上游單元測試。 |
 | `make bench-vm` | 比較變數槽位和兩種位元碼策略。設定 `VM_CONFIRM=1` 會在三套框架與數值案例上加測組合版。 |
+| `make test-builtins test-builtins-units` | [安裝測試依賴](results/builtins/README.md#reproduce)後，比對 CSS 與診斷輸出，並執行上游單元測試。 |
+| `make bench-builtins` | 比較內建函式特化、單次編譯內的快取與整合版。設定 `CALL_CONFIRM=1` 會反轉版本順序並縮小測試集。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 
