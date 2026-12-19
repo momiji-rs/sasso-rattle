@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗結果](results/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md)
 
 用 Rattle 實作、證明並量測 [sasso](https://github.com/momiji-rs/sasso) 的部分演算法。目前可執行的實驗包含選擇器判斷、未加引號的 CSS 字串輸出、source map 的 Base64-VLQ 編碼，以及 Ryū 浮點數格式化。SCSS 仍由 Rust 版 sasso 編譯以收集輸入。此專案尚無獨立的 SCSS → CSS 編譯器。
+
+## 實驗二 · 小數捨入與單位輸出
+
+從 sasso 的 `Number::write_css` 擷取 30,272 筆有限數值，包含無單位及單一單位的輸入。在相同的小數子集上，Ryū 加上捨入和單位輸出後，Rattle 的 expanded 格式在 `large` 省下 7.8–7.9% 時間，在 `gate` 省下 15.7–17.1%。這些數字只涵蓋數字輸出。詳見[量測方式與原始數據](results/numbers/README.md)。
+
+[進位函式](rounding/src/lib.rt) 以小數點後的位元組為輸入。[AnTT 證明](rounding/proofs/Lib.antt) 涵蓋安全索引、終止，以及是否截斷、是否進位的決策。如果把「大於等於 5」改為「大於 5」，證明會在第 11 位為 5 時失敗。Ryū 本身、進位傳遞、刪除尾零和單位輸出仍由差異測試檢查。
+
+數字實驗新增 184,666 次逐筆比對，合計 474,241 次。展開模式另與原始編譯過程記錄的 bytes 核對。壓縮模式重播同一批數值，以 Rust 輸出為基準。
 
 ## 執行
 
@@ -28,16 +36,18 @@ make proof
 make mutation
 make layout
 make bench BENCH_ARGS="--cpu 4 --rounds 6"
+make bench-numbers BENCH_ARGS="--cpu 11 --rounds 6"
 ```
 
 | 指令 | 內容 |
 |---|---|
-| `make test` | 建置兩個執行檔，逐筆比對兩組真實語料與邊界輸入。預設目標。 |
-| `make proof` | 單獨檢查 selector 的合約、證明與型別，不需要先產生語料。 |
-| `make mutation` | 先確認證明成立，再於暫存副本讓程式漏記百分號，確認失敗原因是 `classify` 的證明目標未成立。 |
+| `make test` | 建置兩組實驗，逐筆比對兩組真實語料與邊界輸入。預設目標。 |
+| `make proof` | 單獨檢查選擇器和進位判斷的合約、證明與型別，不需要先產生語料。 |
+| `make mutation` | 先確認證明成立，再分別讓暫存副本漏記百分號和錯過半數進位，確認兩項證明皆失敗。 |
 | `make layout` | 列出 Rust 和 Rattle 的 AST 型別大小，單位為 bytes。 |
-| `make bench` | 先跑逐筆比對，再交錯計時，寫出 `build/results.json`。預設選第一個可用 CPU、四輪 ABBA。 |
-| `make clean` | 移除本專案的 build 目錄及兩份產生的原始碼，保留 Bazel 快取。 |
+| `make bench` | 實驗一先跑逐筆比對，再交錯計時，寫出 `build/results.json`。預設選第一個可用 CPU、四輪 ABBA。 |
+| `make bench-numbers` | 執行實驗二，將數字輸出耗時寫入 `build/numbers.json`。 |
+| `make clean` | 移除本專案的 build 目錄及三份產生的原始碼，保留 Bazel 快取。 |
 
 [本機測量紀錄](results/README.md) 收錄兩次實際執行的樣本與限制。
 

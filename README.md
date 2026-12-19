@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 Can [Rattle](https://github.com/anthropics/rattle) prove a Sass selector optimization correct? How fast is its generated code on real compiler inputs?
 
-This experiment records calls made by [sasso](https://github.com/momiji-rs/sasso), a Rust Sass compiler, and replays them through Rust and Rattle. It also includes an independently written Rattle selector scanner with a machine-checked contract. **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+This experiment records calls made by [sasso](https://github.com/momiji-rs/sasso), a Rust Sass compiler, and replays them through Rust and Rattle. It includes machine-checked contracts for a selector scanner and a decimal rounding decision. **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 02 · CSS numbers
+
+Does Ryū’s advantage survive Sass rounding and unit output? On the same fractional inputs, Rattle spent **7.8–7.9% less time** on the 400-component stylesheet and **15.7–17.1% less** on seven smaller workloads. This compares the expanded number writer, including the unit, in isolated replays.
+
+[Read the measurements](results/numbers/README.md) · [Rounding contract](rounding/src/lib.rt) · [AnTT proof](rounding/proofs/Lib.antt)
+
+The new proof covers the decision to keep, truncate or round up based on the eleventh fractional digit. Changing `>=` to `>` fails the proof for the digit `5`. The proof stops before carry propagation. The numeric suite checks 184,666 outputs across both Rattle builds, both CSS styles and the raw Ryū control.
 
 ## What the proof covers
 
@@ -28,7 +36,7 @@ Under [Rattle’s assumptions](https://github.com/anthropics/rattle/blob/3237c14
 
 ## What we measured
 
-Both runs passed **289,575 item comparisons** against Rust sasso, including boundary cases. The count includes testing both scanners on the same inputs. For timing, we replayed calls from a 400-component stylesheet (`large`) and seven single-file compiler workloads (`gate`).
+In **experiment 01**, both runs passed **289,575 item comparisons** against Rust sasso, including boundary cases. The count includes testing both scanners on the same inputs. For timing, we replayed calls from a 400-component stylesheet (`large`) and seven single-file compiler workloads (`gate`).
 
 Each cell shows the change in median elapsed time for Rattle relative to Rust across two runs. **Negative means less time.**
 
@@ -67,16 +75,17 @@ make test
 
 | Command | What it does |
 |---|---|
-| `make proof` | Check the selector proof without collecting traces. |
-| `make mutation` | Check the original proof, then require the deliberately broken copy to fail. |
-| `make test` | Build both binaries and compare length-prefixed outputs item by item. |
-| `make bench` | Run the checks first, then write timings to `build/results.json`. |
+| `make proof` | Check the selector and rounding proofs without collecting traces. |
+| `make mutation` | Check both original proofs, then require each deliberately broken copy to fail. |
+| `make test` | Run both experiments and check 474,241 length-prefixed outputs item by item. |
+| `make bench` | Check and time experiment 01, writing `build/results.json`. |
+| `make bench-numbers` | Check and time experiment 02, writing `build/numbers.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
 
 [The capture script](tools/prepare.py) reads a Git archive of [sasso 0.23.3](https://github.com/momiji-rs/sasso/commit/e7d331a41739d2db008e5f58fa3f92bb03ccae2a). It instruments a temporary copy and compiles the inputs with expanded CSS, source maps and sasso’s scoped allocator. Local edits in the sasso checkout stay untouched. Set `SASSO_DIR` to use another checkout containing the pinned commit.
 
-[The replay driver](replay/src/main.rs) uses uninstrumented functions. Rust uses `-O`, thin LTO and one codegen unit. Rattle uses O3 with proofs enabled. Each process warms up once and reuses its output buffer. [The benchmark](tools/run.py) alternates Rust, Rattle, Rattle, Rust on one CPU. The recorded runs used `make bench BENCH_ARGS="--cpu 4 --rounds 6"`, yielding 12 samples per implementation per row. The default chooses the first available CPU and runs four rounds.
+[The replay driver](replay/src/main.rs) uses uninstrumented functions. Rust uses `-O`, thin LTO and one codegen unit. Rattle uses O3 with proofs enabled. Each process warms up once and reuses its output buffer. [The benchmark](tools/run.py) alternates Rust, Rattle, Rattle, Rust on one CPU. The experiment 01 runs used `make bench BENCH_ARGS="--cpu 4 --rounds 6"`, yielding 12 samples per implementation per row. The default chooses the first available CPU and runs four rounds.
 
 ## License
 

@@ -1,4 +1,4 @@
-"""Check that a scanner which drops the percent flag fails its proof."""
+"""Require specific proof failures in disposable copies of both libraries."""
 from pathlib import Path
 import os
 import shutil
@@ -7,19 +7,26 @@ import tempfile
 
 from prepare import BUILD, ROOT
 
+
+def reject(crate, original, broken, diagnostic):
+    with tempfile.TemporaryDirectory(dir=BUILD) as tmp:
+        copy = Path(tmp) / crate
+        shutil.copytree(ROOT / crate, copy)
+        source = copy / "src/lib.rt"
+        code = source.read_text()
+        if code.count(original) != 1:
+            raise SystemExit(f"Update the {crate} mutation for this version.")
+        source.write_text(code.replace(original, broken))
+        target = f"//{copy.relative_to(ROOT)}:{crate}"
+        run = sp.run([os.environ.get("BAZEL", "bazel"), "build", target],
+                     cwd=ROOT, stdout=sp.PIPE, stderr=sp.STDOUT, text=True)
+        log = BUILD / f"{crate}-mutation.log"
+        log.write_text(run.stdout)
+        if not run.returncode or diagnostic not in run.stdout:
+            raise SystemExit(f"Expected a failed {crate} proof. See {log}.")
+        print(f"ok  {crate} rejected {original!r} -> {broken!r}")
+
+
 BUILD.mkdir(exist_ok=True)
-with tempfile.TemporaryDirectory(dir=BUILD) as tmp:
-    copy = Path(tmp) / "selector"
-    shutil.copytree(ROOT / "selector", copy)
-    source = copy / "src/lib.rt"
-    code = source.read_text()
-    if code.count("percent = true;") != 1:
-        raise SystemExit("Update the mutation for this version of classify.")
-    source.write_text(code.replace("percent = true;", "percent = false;"))
-    target = f"//{copy.relative_to(ROOT)}:selector"
-    run = sp.run([os.environ.get("BAZEL", "bazel"), "build", target],
-                 cwd=ROOT, stdout=sp.PIPE, stderr=sp.STDOUT, text=True)
-    (BUILD / "mutation.log").write_text(run.stdout)
-    if not run.returncode or "error: `classify` has goals" not in run.stdout:
-        raise SystemExit("Expected a failed classify proof. See build/mutation.log.")
-    print("ok  the proof rejected a scanner that ignores '%'")
+reject("selector", "percent = true;", "percent = false;", "error: `classify` has goals")
+reject("rounding", ">= b'5'", "> b'5'", "`way.element-fraction.value` = `53`")

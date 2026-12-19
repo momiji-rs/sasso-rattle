@@ -36,6 +36,25 @@ def extract(src):
     ]
     KERNELS.write_text("\n\n".join(parts) + "\n")
 
+    # Keep this binary separate so the first experiment's code layout is unchanged.
+    functions = ["push_num", "push_i64", "push_ecma_shortest", "expand_exponent",
+                 "round_decimal_in_place", "carry_one", "trim_fraction_in_place",
+                 "push_unit_escaped"]
+    numeric = [parts[0], parts[-1]]
+    for name in functions:
+        prefix = "pub(crate) " if name in ("push_num", "push_unit_escaped") else ""
+        body = function(value, name).replace("crate::ryu::", "ryu::")
+        if name == "round_decimal_in_place":
+            test = """if out.len() - dot - 1 > 10 {
+        let round_up = out.as_bytes()[dot + 11] >= b'5';"""
+            if body.count(test) != 1:
+                raise ValueError("rounding decision changed")
+            proved = "if let Some(round_up) = rounding::plan(&out.as_bytes()[dot + 1..]) {"
+            numeric.extend(['#[cfg(feature = "proved_rounding")]', body.replace(test, proved),
+                            '#[cfg(not(feature = "proved_rounding"))]'])
+        numeric.append(prefix + body)
+    (ROOT / "numbers/src/kernels.rs").write_text("\n\n".join(numeric) + "\n")
+
 
 def layout(src):
     """Compare the isolated types covered by sasso's AST size guards."""
@@ -81,15 +100,30 @@ def instrument(src):
         body = function(source, name)
         path.write_text(source.replace(body, body.replace("{", "{\n    " + hook, 1), 1))
 
+    # Observe the finite, simple-unit path of Number::write_css, after calc() exits.
+    path = src / "value.rs"
+    source = path.read_text()
+    site = "push_num(out, self.value, compressed);\n        push_unit_escaped(out, self.unit());"
+    if source.count(site) != 1:
+        raise ValueError("Number::write_css changed")
+    capture_number = r'''
+        let offset = out.len();
+        __SITE__
+        assert!(!compressed);
+        let unit = self.unit();
+        print!("n{} {}\n{}e{}\n{}", self.value.to_bits(), unit.len(), unit,
+               out.len() - offset, &out[offset..]);'''
+    path.write_text(source.replace(site, capture_number.replace("__SITE__", site)))
+
 
 def capture(driver, group, files):
     stream = io.BytesIO(b"".join(sp.check_output([driver, f]) for f in files))
-    data = {key: bytearray() for key in "suvr"}
+    data = {key: bytearray() for key in "suvrne"}
     while header := stream.readline():
         key = chr(header[0])
         data[key].extend(header[1:])
-        if key in "su":
-            size = int(header[1:])
+        if key in "sune":
+            size = int(header[1:].split()[-1])
             payload = stream.read(size)
             if len(payload) != size:
                 raise ValueError("truncated capture")

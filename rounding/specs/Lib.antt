@@ -1,0 +1,12 @@
+from RattleGenerated.Prelude use
+    Bool, List, None, Option, Some, leb, ℕ, ◌*◌, ◌-◌
+from native.List use get_elem?
+
+-- An ASCII digit is 48 + its value. Carry if twice the first discarded
+-- digit is at least ten. Natural subtraction saturates below ASCII zero.
+abbrev pub decision : Option ℕ → Option Bool
+decision None = None
+decision (Some byte) = Some (leb 10 (2 * (byte - 48)))
+
+abbrev pub plan : List ℕ → Option Bool
+plan fraction = decision (get_elem? fraction 10)

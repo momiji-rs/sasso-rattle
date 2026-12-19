@@ -1,0 +1,14 @@
+#![targets("x86_64-linux")]
+
+/// Inspect only the fraction (bytes after the decimal point).
+/// None keeps the fraction, Some(carry) discards places after the tenth.
+#[total]
+pub fn plan(fraction: &[u8]) -> Option<bool>
+    ensures { result ≡ specs.plan fraction.now }
+{
+    if fraction.len() <= 10 {
+        None
+    } else {
+        Some(fraction[10] >= b'5')
+    }
+}

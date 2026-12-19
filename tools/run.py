@@ -98,7 +98,14 @@ def check():
     print(f"Passed {total:,} item comparisons.")
 
 
-def benchmark(cpu, rounds):
+def original_cases():
+    for group in COUNTS:
+        for mode, name in NAMES.items():
+            base = "s" if mode == "p" else mode
+            yield group, name, BUILD / f"{group}.{base}", (RUST, base), (RATTLE, mode)
+
+
+def benchmark(cpu, rounds, cases, filename):
     os.sched_setaffinity(0, {cpu})
     compiler = ROOT.parent.parent / "rattle/rattle/build/rattle"
     result = {
@@ -115,33 +122,31 @@ def benchmark(cpu, rounds):
     }
     print(f"CPU {cpu}, {rounds} ABBA rounds. Median µs per replay, lower is better.")
     print("corpus  kernel                   Rust      Rattle     change")
-    for group in COUNTS:
-        for mode, name in NAMES.items():
-            base = "s" if mode == "p" else mode
-            path = BUILD / f"{group}.{base}"
-            variants = [(RUST, base), (RATTLE, mode)]
-            ref, a = invoke(RUST, base, path, 16)
-            out, b = invoke(RATTLE, mode, path, 16)
-            if not ref or ref != out:
-                raise SystemExit(f"{group}/{name}: warm-up mismatch")
-            n = max(10, min(250_000, round(50_000_000 / max(1, min(a, b)))))
-            samples = [[], []]
-            for i in [0, 1, 1, 0] * rounds:
-                output, elapsed = invoke(*variants[i], path, n)
-                if output != ref or elapsed <= 0:
-                    raise SystemExit(f"{group}/{name}: invalid timed replay")
-                samples[i].append(elapsed / 1000)
-            x, y = map(median, samples)
-            change = 100 * (y / x - 1)
-            print(f"{group:6}  {name:20} {x:9.3f}   {y:9.3f}   {change:+7.1f}%", flush=True)
-            result["measurements"].append({
-                "group": group, "kernel": name, "iterations": n,
-                "rust_us": samples[0], "rattle_us": samples[1], "change_pct": change,
-            })
-    (BUILD / "results.json").write_text(json.dumps(result, indent=2) + "\n")
+    for group, name, path, first, second in cases:
+        variants = (first, second)
+        expected = b"".join(records(invoke(*first, path, 0)[0]))
+        ref, a = invoke(*first, path, 16)
+        out, b = invoke(*second, path, 16)
+        if not ref or ref != out or ref != expected:
+            raise SystemExit(f"{group}/{name}: warm-up mismatch")
+        n = max(10, min(250_000, round(50_000_000 / max(1, min(a, b)))))
+        samples = [[], []]
+        for i in [0, 1, 1, 0] * rounds:
+            output, elapsed = invoke(*variants[i], path, n)
+            if output != ref or elapsed <= 0:
+                raise SystemExit(f"{group}/{name}: invalid timed replay")
+            samples[i].append(elapsed / 1000)
+        x, y = map(median, samples)
+        change = 100 * (y / x - 1)
+        print(f"{group:6}  {name:20} {x:9.3f}   {y:9.3f}   {change:+7.1f}%", flush=True)
+        result["measurements"].append({
+            "group": group, "kernel": name, "iterations": n,
+            "rust_us": samples[0], "rattle_us": samples[1], "change_pct": change,
+        })
+    (BUILD / filename).write_text(json.dumps(result, indent=2) + "\n")
 
 
-if __name__ == "__main__":
+def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bench", action="store_true")
     parser.add_argument("--cpu", type=int, default=min(os.sched_getaffinity(0)))
@@ -149,6 +154,11 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.rounds < 1 or args.cpu not in os.sched_getaffinity(0):
         parser.error("choose a positive round count and an available CPU")
+    return args
+
+
+if __name__ == "__main__":
+    args = arguments()
     check()
     if args.bench:
-        benchmark(args.cpu, args.rounds)
+        benchmark(args.cpu, args.rounds, original_cases(), "results.json")

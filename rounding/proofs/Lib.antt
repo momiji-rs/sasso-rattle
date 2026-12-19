@@ -1,0 +1,16 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+pub from Rattle.core.specs.Lemmas.Auto use auto as default_tactic
+
+from Rattle.rounding.crate.needs use plan-returns-goal
+from Rattle.rounding.specs use decision
+from native.List use get_elem?-eq-none
+from std.Logic use inl, inr
+from std.Path use ap, sym, ◌∙◌
+
+pub plan-returns {𝓁} : plan-returns-goal {𝓁}
+plan-returns known = elim known.if-len-le10.branch [
+  inl way ↦ way.value-is ∙ sym (ap decision (get_elem?-eq-none known.args.fraction.now {n = 10} omega))
+  | inr way ↦ way.value-is ∙ (grind_qf) ∙ sym (ap decision way.element-fraction.is)
+]

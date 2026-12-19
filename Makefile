@@ -3,25 +3,27 @@ export BAZEL ?= $(abspath ../../rattle/rattle/build/bazel)
 export RUSTC ?= rustc
 PYTHON ?= python3
 RUSTFLAGS := --edition=2021 -O -Cpanic=abort -Clto=thin -Ccodegen-units=1
-INPUTS := $(foreach group,large gate,$(addprefix build/$(group).,s u v r))
+INPUTS := $(foreach group,large gate,$(addprefix build/$(group).,s u v r n e))
+GENERATED := replay/src/kernels.rs layout/src/main.rs numbers/src/kernels.rs
 
-.PHONY: test bench build proof mutation prepare layout clean
+.PHONY: test bench build proof mutation prepare layout clean numbers bench-numbers
 
-test: build
+test: build numbers
 	$(PYTHON) tools/run.py
+	$(PYTHON) tools/dimensions.py
 
 bench: build
 	$(PYTHON) tools/run.py --bench $(BENCH_ARGS)
 
 proof:
-	$(BAZEL) build //selector
+	$(BAZEL) build //selector //rounding
 
 mutation: proof
 	$(PYTHON) tools/mutation.py
 
-prepare: $(INPUTS) build/sasso.commit replay/src/kernels.rs layout/src/main.rs
+prepare: $(INPUTS) build/sasso.commit $(GENERATED)
 
-$(INPUTS) build/sasso.commit replay/src/kernels.rs layout/src/main.rs &: tools/prepare.py tools/capture.rs
+$(INPUTS) build/sasso.commit $(GENERATED) &: tools/prepare.py tools/capture.rs
 	$(PYTHON) tools/prepare.py
 
 build: prepare build/rust
@@ -40,4 +42,13 @@ layout: prepare
 
 clean:
 	rm -rf build
-	rm -f replay/src/kernels.rs layout/src/main.rs
+	rm -f $(GENERATED)
+
+numbers: prepare build/numbers
+	$(BAZEL) build //numbers //numbers:numbers_proved
+
+build/numbers: numbers/src/main.rs numbers/src/kernels.rs rust-toolchain.toml Makefile
+	$(RUSTC) $(RUSTFLAGS) $< -o $@
+
+bench-numbers: numbers
+	$(PYTHON) tools/dimensions.py --bench $(BENCH_ARGS)
