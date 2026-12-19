@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十二 · 把 Sass 的值縮到 40 bytes，能省下多少成本？
+
+把 Rust 的 `Value` 從 64 縮到 40 bytes 後，Bulma 編譯時的記憶體峰值從實驗十一的 **72.1 MiB 降到 63.1 MiB**，使用者模式指令數減少 1.05%。直接計算簡單的無單位數值，又省下 2.53% 的指令。這個數值判斷也有成本，在完全沒命中的大型案例上慢了約 4.5%。
+
+兩輪獨立程序測量中，累積優化後的 Bulma 完整編譯比原版 sasso 快 **2.29–2.61 倍**。另在數值測試中發現 27 個與 Dart Sass 不同的餘數結果。獨立修正版通過該測試的全部 2,560 個運算，未納入效能計時。
+
+[完整量測與記憶體分析](results/values/README.md) · [各版本](values/targets.mk) · [數值運算](values/numeric.rs) · [餘數差異](results/values/value-matrix.json)
 
 ## 實驗十一 · 每次啟動新程序，完整編譯能快多少？
 
@@ -144,6 +152,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-modules` | 比較修改模組綁定、函式引數與建立快取的耗時。 |
 | `make test-templates test-templates-units` | [安裝測試依賴](results/templates/README.md#validation-and-reproduction)後，核對模板輸出、命中次數和單元測試。 |
 | `make bench-templates` | 量測記憶體內的完整編譯。另有[獨立程序量測](tools/template_process.py)。 |
+| `make test-values test-values-units test-value-matrix` | [安裝測試依賴](results/values/README.md#reproduce)後，核對值布局、單元測試及餘數修正。 |
+| `make bench-values` | 比較三種值布局和無單位數值捷徑的完整編譯成本。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

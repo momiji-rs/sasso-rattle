@@ -1,0 +1,57 @@
+@use "sass:meta";
+@use "sass:math";
+@use "sass:map";
+@use "sass:list";
+
+@function scaled($x) { @return $x * 2; }
+@function opts($args...) { @return meta.keywords($args); }
+@function forward-opts($args...) { @return opts($args...); }
+
+$calc: min(12px, 50%);
+$fn: meta.get-function("scaled");
+$settings: forward-opts($ink: #f38a23, $size: $calc);
+$base: 4;
+$div: -3;
+$hits: 0;
+
+@function bump() {
+  $hits: $hits + 1 !global;
+  @return 9;
+}
+
+@mixin shadow($base) {
+  margin: $base + 1px;
+  width: $base * 2;
+}
+
+.types {
+  a: 12px/24px;
+  b: 2/3;
+  c: meta.calc-name($calc);
+  d: meta.inspect(meta.calc-args($calc));
+  e: meta.call($fn, 7);
+  f: map.get($settings, ink);
+  g: map.get($settings, size);
+  h: calc(1px + var(--extra));
+  i: meta.inspect(list.nth((1px, blue, $fn), 3));
+  j: rgb(20 40 60 / 50%);
+  k: oklch(51% 0.18 193);
+  @include shadow(3px);
+}
+.leaves {
+  a: $base + 2;
+  b: $base - $div;
+  c: $base * $div;
+  d: $base % $div;
+  e: $base > $div;
+  f: $base <= $div;
+  g: $base >= 4;
+  h: $base < 20;
+  i: $base == 4;
+  j: false and bump();
+  k: $base + bump();
+  l: $hits;
+  m: 2cm + 3mm;
+  n: math.div(6, 2) + $base;
+  o: $base % 0;
+}

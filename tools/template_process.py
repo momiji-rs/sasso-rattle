@@ -17,15 +17,12 @@ def once(binary, path):
     return (time.perf_counter_ns() - start) / 1e6
 
 
-if __name__ == "__main__":
-    args = arguments()
+def measure_processes(args, paths, engines, prefix):
     os.sched_setaffinity(0, {args.cpu})
-    paths = fixtures()
     report = {"cpu": args.cpu, "rounds": args.rounds, "cases": {}}
     for name in ("bulma", "bootstrap", "fontawesome"):
         path = paths[name]
         reference = run(STOCK, path, "compile")[0]
-        engines = {"stock": STOCK, "hybrid": HYBRID, "plan": ENGINES["plan"], "combined": ENGINES["combined"]}
         rows = {label: {"ms": [], "peak_kib": []} for label in engines}
         for i in range(2 * args.rounds):
             for label in reversed(engines) if i % 2 else engines:
@@ -37,4 +34,9 @@ if __name__ == "__main__":
         for label, samples in rows.items():
             print(name, label, round(median(samples["ms"]), 2), "ms",
                   median(samples["peak_kib"]), "KiB", flush=True)
-    (BUILD / f"template-process-{args.cpu}.json").write_text(json.dumps(report, indent=2) + "\n")
+    (BUILD / f"{prefix}-process-{args.cpu}.json").write_text(json.dumps(report, indent=2) + "\n")
+
+if __name__ == "__main__":
+    args = arguments()
+    engines = {"stock": STOCK, "hybrid": HYBRID, "plan": ENGINES["plan"], "combined": ENGINES["combined"]}
+    measure_processes(args, fixtures(), engines, "template")

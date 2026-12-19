@@ -1,0 +1,16 @@
+@use "sass:meta";
+@use "sass:map";
+
+@function double($x) { @return 2 * $x; }
+@function select($args...) { @return map.get(meta.keywords($args), width); }
+@function forward-args($args...) { @return select($args...); }
+
+.test {
+  @for $i from 1 through 500 {
+    $fn: meta.get-function("double");
+    $n: meta.call($fn, $i);
+    $c: min(100%, $n * 1px);
+    width: forward-args($width: $c, $unused: $n);
+    aspect-ratio: 4/3;
+  }
+}

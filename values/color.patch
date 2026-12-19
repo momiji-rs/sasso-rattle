@@ -1,0 +1,372 @@
+--- a/ast_writer.rs
++++ b/ast_writer.rs
+@@ -25,5 +25,5 @@
+         }
+         // A colour keeps the spelling it was authored with (`#ABCDEF`, `red`).
+-        Expr::Color(c) => out.push_str(&Value::Color((**c).clone()).to_css(false)),
++        Expr::Color(c) => out.push_str(&Value::color((**c).clone()).to_css(false)),
+         Expr::QuotedString(pieces) => write_quoted(out, pieces),
+         Expr::Ident(pieces) => write_template(out, pieces),
+--- a/builtins/color/deprecate.rs
++++ b/builtins/color/deprecate.rs
+@@ -187,5 +187,5 @@
+         // getters ignore them.
+         let args = [
+-            Value::Color(Color::rgb(171.0, 205.0, 239.0, 1.0)),
++            Value::color(Color::rgb(171.0, 205.0, 239.0, 1.0)),
+             Value::Number(Number::with_unit(10.0, "%")),
+         ];
+@@ -237,5 +237,5 @@
+         assert!(suggestions("lighten", &[], &[]).is_none());
+         // A colour with no amount is the same shape: admitted, then declined.
+-        let color = [Value::Color(Color::rgb(1.0, 2.0, 3.0, 1.0))];
++        let color = [Value::color(Color::rgb(1.0, 2.0, 3.0, 1.0))];
+         assert!(suggestions("lighten", &color, &[]).is_none());
+         // A channel getter needs no arguments at all, so it never declines.
+--- a/builtins/color/legacy.rs
++++ b/builtins/color/legacy.rs
+@@ -35,5 +35,5 @@
+             }
+             let a = alpha_value(alpha, Some("alpha"), pos)?;
+-            return Ok(Value::Color(computed(c.r, c.g, c.b, a)));
++            return Ok(Value::color(computed(c.r, c.g, c.b, a)));
+         }
+         // The `$color` must be a real color. dart's legacy `rgb($color,
+@@ -90,5 +90,5 @@
+         c.repr = Some(rgb_repr(r, g, b, a).into());
+     }
+-    Ok(Value::Color(c))
++    Ok(Value::color(c))
+ }
+
+@@ -808,5 +808,5 @@
+         alpha: Some(a),
+     }));
+-    Ok(Value::Color(c))
++    Ok(Value::color(c))
+ }
+
+@@ -901,5 +901,5 @@
+         alpha: Some(a),
+     }));
+-    Ok(Value::Color(c))
++    Ok(Value::color(c))
+ }
+
+@@ -1067,5 +1067,5 @@
+             alpha: modern_alpha(alpha.as_ref()),
+         };
+-        return Ok(Value::Color(make_modern(mc)));
++        return Ok(Value::color(make_modern(mc)));
+     }
+     let h = hsl_hue(&comps[0], pos)?;
+@@ -1109,5 +1109,5 @@
+         alpha: Some(a),
+     }));
+-    Ok(Value::Color(out))
++    Ok(Value::color(out))
+ }
+
+@@ -1352,5 +1352,5 @@
+         alpha: modern_alpha(alpha.as_ref()),
+     };
+-    Ok(Value::Color(make_modern(mc)))
++    Ok(Value::color(make_modern(mc)))
+ }
+
+@@ -1541,5 +1541,5 @@
+         alpha: modern_alpha(alpha.as_ref()),
+     };
+-    Ok(Value::Color(make_modern(mc)))
++    Ok(Value::color(make_modern(mc)))
+ }
+
+@@ -1578,5 +1578,5 @@
+     if let Some(method) = arg(&params, pos_args, named, 3) {
+         let (space, hue_method) = validate_mix_method(method, pos)?;
+-        return Ok(Value::Color(interpolate_mix(&c1, &c2, weight, space, hue_method)));
++        return Ok(Value::color(interpolate_mix(&c1, &c2, weight, space, hue_method)));
+     }
+     for (i, c) in [&c1, &c2].iter().enumerate() {
+@@ -1610,5 +1610,5 @@
+     let b = c1.b * w1 + c2.b * w2;
+     let alpha = a1 * p + a2 * (1.0 - p);
+-    Ok(Value::Color(computed(r, g, b, alpha)))
++    Ok(Value::color(computed(r, g, b, alpha)))
+ }
+
+@@ -1754,5 +1754,5 @@
+     // dart shifts the hsl LIGHTNESS and returns the color in its own space,
+     // so an `hsl()` input stays `hsl` rather than collapsing to a hex.
+-    Ok(Value::Color(legacy_hsl_adjust(&c, |ch| {
++    Ok(Value::color(legacy_hsl_adjust(&c, |ch| {
+         ch[2] = (ch[2] + sign * amount).clamp(0.0, 100.0);
+     })))
+@@ -1966,4 +1966,4 @@
+         alpha: modern_alpha(channels.alpha.as_ref()),
+     };
+-    Ok(Some(Value::Color(make_modern(mc))))
+-}
++    Ok(Some(Value::color(make_modern(mc))))
++}
+--- a/builtins/color/modern.rs
++++ b/builtins/color/modern.rs
+@@ -77,8 +77,8 @@
+     let mc = legacy_to_modern(&c);
+     if mc.space == space {
+-        return Ok(Value::Color(c));
++        return Ok(Value::color(c));
+     }
+     let out = convert_to_space(&mc, space);
+-    Ok(Value::Color(make_modern_in(out, space)))
++    Ok(Value::color(make_modern_in(out, space)))
+ }
+
+@@ -257,5 +257,5 @@
+     // dart returns the color untouched when the target space is unbounded.
+     if channel_bounds(space).is_none() {
+-        return Ok(Value::Color(c));
++        return Ok(Value::color(c));
+     }
+     // dart ALWAYS round-trips: `toSpace(space)` (keeping missing channels) →
+@@ -272,5 +272,5 @@
+     };
+     let back = convert_modern_filled(&mapped, mc.space);
+-    Ok(Value::Color(make_modern_in(back, mc.space)))
++    Ok(Value::color(make_modern_in(back, mc.space)))
+ }
+
+@@ -365,5 +365,5 @@
+             make_modern(orig_work.clone())
+         };
+-        missing_channel_err(name, &Value::Color(color), pos)
++        missing_channel_err(name, &Value::color(color), pos)
+     };
+     let mut alpha_given = false;
+@@ -461,5 +461,5 @@
+     // Result leg: a legacy destination fills missing channels.
+     let back = convert_modern_filled(&work, dest);
+-    Ok(Value::Color(make_modern_in(back, dest)))
++    Ok(Value::color(make_modern_in(back, dest)))
+ }
+
+@@ -581,5 +581,5 @@
+                 make_modern(src.clone())
+             };
+-            return Err(missing_channel_err(name, &Value::Color(color), pos));
++            return Err(missing_channel_err(name, &Value::color(color), pos));
+         }
+     }
+--- a/builtins/color_ext.rs
++++ b/builtins/color_ext.rs
+@@ -463,5 +463,5 @@
+     require_legacy_color(&c, "adjust-hue", pos)?;
+     let degrees = angle_degrees(require(&params, pos_args, named, 1, pos)?, params[1], pos)?;
+-    Ok(Value::Color(rotate_hue(&c, degrees)))
++    Ok(Value::color(rotate_hue(&c, degrees)))
+ }
+
+@@ -597,5 +597,5 @@
+             };
+             // An explicit `$space` enables the powerless-channel missing check.
+-            return Ok(Value::Color(super::color::invert_in_space(
++            return Ok(Value::color(super::color::invert_in_space(
+                 &c,
+                 space,
+@@ -607,5 +607,5 @@
+         // Legacy color, no `$space`: invert in rgb (which still rejects a missing
+         // rgb channel, but has no powerless channels).
+-        Ok(Value::Color(super::color::invert_in_space(
++        Ok(Value::color(super::color::invert_in_space(
+             &c,
+             ColorSpace::Rgb,
+@@ -638,5 +638,5 @@
+         let is_legacy = c.modern.as_ref().map(|m| m.space.is_legacy()).unwrap_or(true);
+         if !is_legacy {
+-            return Ok(Value::Color(super::color::grayscale_modern(&c)));
++            return Ok(Value::color(super::color::grayscale_modern(&c)));
+         }
+         // Legacy grayscale is `change($saturation: 0)` in HSL: a same-space
+@@ -693,5 +693,5 @@
+     let amount = require(&params, pos_args, named, 1, pos)?;
+     let amount = bounded(amount, 0.0, 100.0, true, pos)?;
+-    Ok(Value::Color(legacy_hsl_adjust(&c, |ch| {
++    Ok(Value::color(legacy_hsl_adjust(&c, |ch| {
+         ch[1] = (ch[1] + sign * amount).clamp(0.0, 100.0);
+     })))
+@@ -769,5 +769,5 @@
+     let amount = require(&params, pos_args, named, 1, pos)?;
+     let amount = bounded(amount, 0.0, 1.0, false, pos)?;
+-    Ok(Value::Color(legacy_alpha_adjust(&c, |a| {
++    Ok(Value::color(legacy_alpha_adjust(&c, |a| {
+         clamp01(a + sign * amount)
+     })))
+@@ -1071,5 +1071,5 @@
+                 // common path — this shortcut must not read it as opaque.
+                 if out.alpha.is_none() {
+-                    return Err(missing_channel_err("alpha", &Value::Color(c.clone()), pos));
++                    return Err(missing_channel_err("alpha", &Value::color(c.clone()), pos));
+                 }
+                 let factor = scale_factor("alpha", v, pos)?;
+@@ -1078,5 +1078,5 @@
+             }
+             let space = out.space;
+-            return Ok(Value::Color(super::color::make_modern_in(out, space)));
++            return Ok(Value::color(super::color::make_modern_in(out, space)));
+         }
+     }
+@@ -1142,5 +1142,5 @@
+     fn col(s: &str) -> Value {
+         let digits = s.strip_prefix('#').unwrap_or(s);
+-        Value::Color(Color::from_hex(digits).expect("valid hex"))
++        Value::color(Color::from_hex(digits).expect("valid hex"))
+     }
+
+@@ -1188,5 +1188,5 @@
+     #[test]
+     fn alpha_shifts() {
+-        let rgba = Value::Color(Color::rgb(0.0, 51.0, 102.0, 0.7));
++        let rgba = Value::color(Color::rgb(0.0, 51.0, 102.0, 0.7));
+         assert_eq!(
+             css("opacify", &[rgba.clone(), n(0.2, "")]),
+--- a/builtins/meta.rs
++++ b/builtins/meta.rs
+@@ -481,5 +481,5 @@
+         assert_eq!(call("type-of", &[sq("hi")]).to_css(false), "string");
+         assert_eq!(
+-            call("type-of", &[Value::Color(Color::rgb(255.0, 0.0, 0.0, 1.0))]).to_css(false),
++            call("type-of", &[Value::color(Color::rgb(255.0, 0.0, 0.0, 1.0))]).to_css(false),
+             "color"
+         );
+@@ -542,8 +542,8 @@
+             modern: None,
+         };
+-        assert_eq!(call("inspect", &[Value::Color(red)]).to_css(false), "red");
++        assert_eq!(call("inspect", &[Value::color(red)]).to_css(false), "red");
+         // A computed color inspects as its css form.
+         assert_eq!(
+-            call("inspect", &[Value::Color(Color::rgb(255.0, 0.0, 0.0, 1.0))]).to_css(false),
++            call("inspect", &[Value::color(Color::rgb(255.0, 0.0, 0.0, 1.0))]).to_css(false),
+             "#ff0000"
+         );
+--- a/builtins/mod.rs
++++ b/builtins/mod.rs
+@@ -787,5 +787,5 @@
+ pub(super) fn as_color(v: &Value, pname: Option<&str>, pos: Pos) -> Result<Color, Error> {
+     match v {
+-        Value::Color(c) => Ok(c.clone()),
++        Value::Color(c) => Ok((**c).clone()),
+         other => Err(type_error(other, pname, "color", pos)),
+     }
+@@ -2264,5 +2264,5 @@
+             })
+         };
+-        let color = || Value::Color(Color::rgb(10.0, 20.0, 30.0, 1.0));
++        let color = || Value::color(Color::rgb(10.0, 20.0, 30.0, 1.0));
+         let list = || Value::List(List::new(vec![num(), num()], ListSep::Space, false));
+         let map = || Value::Map(Map::new(vec![(s("a"), num())]));
+--- a/eval/expr.rs
++++ b/eval/expr.rs
+@@ -213,5 +213,5 @@
+         match expr {
+             Expr::Number(v, unit) => Ok(Value::Number(Number::with_shared_unit(*v, unit))),
+-            Expr::Color(c) => Ok(Value::Color((**c).clone())),
++            Expr::Color(c) => Ok(Value::color((**c).clone())),
+             Expr::Bool(b) => Ok(Value::Bool(*b)),
+             Expr::Null => Ok(Value::Null),
+--- a/eval/memo.rs
++++ b/eval/memo.rs
+@@ -198,5 +198,5 @@
+     #[cfg(call_counts)]
+     crate::probe("eligible", &f.def.name, 1);
+-    Some((cache, Key::from(color)))
++    Some((cache, Key::from(color.as_ref())))
+ }
+
+--- a/eval/mod.rs
++++ b/eval/mod.rs
+@@ -10645,5 +10645,5 @@
+             Value::Number(Number::unitless(1.0)),
+             Value::Number(Number::with_unit(10.0, "%")),
+-            Value::Color(crate::value::Color::rgb(171.0, 205.0, 239.0, 1.0)),
++            Value::color(crate::value::Color::rgb(171.0, 205.0, 239.0, 1.0)),
+         ];
+         for v in &admitted {
+--- a/host_fn.rs
++++ b/host_fn.rs
+@@ -813,5 +813,5 @@
+                 // The legacy sRGB space: reconstruct a plain legacy color so it
+                 // serializes via the legacy (hex / rgb()) path, like dart-sass.
+-                Value::Color(Color::rgb(
++                Value::color(Color::rgb(
+                     channels[0].unwrap_or(0.0),
+                     channels[1].unwrap_or(0.0),
+@@ -825,5 +825,5 @@
+                     alpha,
+                 };
+-                Value::Color(make_modern_in(mc, space))
++                Value::color(make_modern_in(mc, space))
+             }
+         }
+@@ -1054,5 +1054,5 @@
+                 alpha: Some(1.0),
+             };
+-            serialize_one(&Value::Color(super::make_modern_in(mc, ColorSpace::Oklch)))
++            serialize_one(&Value::color(super::make_modern_in(mc, ColorSpace::Oklch)))
+         });
+         let o3 = Options::default().with_function("mkcolor()", mk);
+--- a/value.rs
++++ b/value.rs
+@@ -15,5 +15,5 @@
+     Number(Number),
+     /// An sRGB color with an alpha channel.
+-    Color(Color),
++    Color(Rc<Color>),
+     /// A quoted or unquoted string.
+     Str(SassStr),
+@@ -1300,4 +1300,8 @@
+
+ impl Value {
++    pub(crate) fn color(c: Color) -> Self {
++        Self::Color(Rc::new(c))
++    }
++
+     /// An entry as observed when a Sass map is treated as a list.
+     pub(crate) fn from_map_entry((key, value): &(Value, Value)) -> Self {
+@@ -4121,15 +4125,15 @@
+         // `purple` (128,0,128) equals an HSL color that resolves to channels
+         // a tiny epsilon away (127.999999999998607...).
+-        let purple = Value::Color(Color::rgb(128.0, 0.0, 128.0, 1.0));
+-        let computed = Value::Color(Color::rgb(127.999_999_999_998_6, 0.0, 127.999_999_999_998_6, 1.0));
++        let purple = Value::color(Color::rgb(128.0, 0.0, 128.0, 1.0));
++        let computed = Value::color(Color::rgb(127.999_999_999_998_6, 0.0, 127.999_999_999_998_6, 1.0));
+         assert!(purple.sass_eq(&computed));
+         // Genuinely different channels are not equal.
+-        assert!(!purple.sass_eq(&Value::Color(Color::rgb(255.0, 0.0, 0.0, 1.0))));
++        assert!(!purple.sass_eq(&Value::color(Color::rgb(255.0, 0.0, 0.0, 1.0))));
+         // A fractional channel is not equal to its rounded neighbour.
+-        let frac = Value::Color(Color::rgb(0.4, 0.0, 0.0, 1.0));
+-        assert!(!frac.sass_eq(&Value::Color(Color::rgb(0.0, 0.0, 0.0, 1.0))));
+-        assert!(frac.sass_eq(&Value::Color(Color::rgb(0.4, 0.0, 0.0, 1.0))));
++        let frac = Value::color(Color::rgb(0.4, 0.0, 0.0, 1.0));
++        assert!(!frac.sass_eq(&Value::color(Color::rgb(0.0, 0.0, 0.0, 1.0))));
++        assert!(frac.sass_eq(&Value::color(Color::rgb(0.4, 0.0, 0.0, 1.0))));
+         // Differing alpha is not equal.
+-        assert!(!purple.sass_eq(&Value::Color(Color::rgb(128.0, 0.0, 128.0, 0.5))));
++        assert!(!purple.sass_eq(&Value::color(Color::rgb(128.0, 0.0, 128.0, 0.5))));
+     }
+
+@@ -4266,5 +4270,5 @@
+         let values = vec![
+             Value::Number(Number::with_unit(12.5, "px")),
+-            Value::Color(Color::rgb(51.0, 102.0, 153.0, 1.0)),
++            Value::color(Color::rgb(51.0, 102.0, 153.0, 1.0)),
+             Value::Str(SassStr {
+                 text: "a b".into(),
+@@ -4278,5 +4282,5 @@
+                 vec![
+                     Value::Number(Number::with_unit(1.0, "px")),
+-                    Value::Color(Color::rgb(0.0, 0.0, 0.0, 0.5)),
++                    Value::color(Color::rgb(0.0, 0.0, 0.0, 0.5)),
+                 ],
+                 ListSep::Space,

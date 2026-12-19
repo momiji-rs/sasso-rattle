@@ -1,0 +1,36 @@
+{
+  "indirect": {
+    "clone.arglist": 1000,
+    "clone.calculation": 2500,
+    "clone.function": 1000,
+    "clone.number": 6500,
+    "clone.string": 3000,
+    "expression.arglist": 1000,
+    "expression.calculation": 2500,
+    "expression.function": 1000,
+    "expression.map": 500,
+    "expression.number": 8002,
+    "expression.string": 1000,
+    "numeric.unitless": 500
+  },
+  "value_guards": {
+    "clone.arglist": 2,
+    "clone.calculation": 7,
+    "clone.color": 4,
+    "clone.function": 4,
+    "clone.list": 2,
+    "clone.map": 2,
+    "clone.number": 40,
+    "clone.string": 6,
+    "expression.arglist": 2,
+    "expression.bool": 7,
+    "expression.calculation": 6,
+    "expression.color": 5,
+    "expression.function": 4,
+    "expression.list": 5,
+    "expression.map": 5,
+    "expression.number": 78,
+    "expression.string": 8,
+    "numeric.unitless": 11
+  }
+}

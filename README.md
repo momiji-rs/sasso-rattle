@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 12 · What does a 40-byte Sass value save?
+
+Reducing Rust’s `Value` from 64 to 40 bytes lowered peak RSS for Bulma from **72.1 to 63.1 MiB** versus experiment 11. The smaller layout saved 1.05% of user instructions. Direct evaluation of simple unitless arithmetic saved another 2.53%. The arithmetic check slowed one large input with no eligible expressions by about 4.5%.
+
+Across two fresh-process runs, the accumulated optimizations compiled Bulma **2.29–2.61× faster** than stock sasso. A separate numeric test found 27 modulo differences with Dart Sass. An untimed correction matched all 2,560 expressions in that test.
+
+[Timings and memory](results/values/README.md) · [Layouts](values/targets.mk) · [Arithmetic](values/numeric.rs) · [Modulo differences](results/values/value-matrix.json)
 
 ## Experiment 11 · How fast is a single compile in a fresh process?
 
@@ -168,6 +176,8 @@ make test
 | `make bench-modules` | Compare binding edits, new function arguments and initial session cost. |
 | `make test-templates test-templates-units` | After [setup](results/templates/README.md#validation-and-reproduction), check template evaluation, counters and compiler units. |
 | `make bench-templates` | Compare full compiles in memory. Use the [process harness](tools/template_process.py) for one compile per process. |
+| `make test-values test-values-units test-value-matrix` | After [setup](results/values/README.md#reproduce), check compact layouts, unit tests and the separate modulo correction. |
+| `make bench-values` | Compare full compilations across three layouts and the numeric optimization. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

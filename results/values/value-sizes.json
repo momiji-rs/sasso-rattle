@@ -1,0 +1,50 @@
+{
+  "base": {
+    "Value": 64,
+    "Number": 32,
+    "Color": 56,
+    "SassStr": 24,
+    "List": 48,
+    "Map": 8,
+    "CalcNode": 40,
+    "SassFunction": 48,
+    "(String, Value)": 88,
+    "(Value, Value)": 128
+  },
+  "wide": {
+    "Value": 56,
+    "Number": 32,
+    "Color": 56,
+    "SassStr": 24,
+    "List": 48,
+    "Map": 8,
+    "CalcNode": 40,
+    "SassFunction": 48,
+    "(String, Value)": 80,
+    "(Value, Value)": 112
+  },
+  "middle": {
+    "Value": 56,
+    "Number": 32,
+    "Color": 56,
+    "SassStr": 24,
+    "List": 48,
+    "Map": 8,
+    "CalcNode": 40,
+    "SassFunction": 48,
+    "(String, Value)": 80,
+    "(Value, Value)": 112
+  },
+  "small": {
+    "Value": 40,
+    "Number": 32,
+    "Color": 56,
+    "SassStr": 24,
+    "List": 32,
+    "Map": 8,
+    "CalcNode": 40,
+    "SassFunction": 48,
+    "(String, Value)": 64,
+    "(Value, Value)": 80
+  }
+}

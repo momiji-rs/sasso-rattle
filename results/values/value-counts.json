@@ -1,0 +1,239 @@
+{
+  "bootstrap": {
+    "clone.arglist": 270,
+    "clone.bool": 2365,
+    "clone.calculation": 69,
+    "clone.color": 5153,
+    "clone.function": 56,
+    "clone.list": 5390,
+    "clone.map": 21209,
+    "clone.null": 6386,
+    "clone.number": 84737,
+    "clone.string": 46305,
+    "expression.arglist": 270,
+    "expression.bool": 66721,
+    "expression.calculation": 188,
+    "expression.color": 5805,
+    "expression.function": 56,
+    "expression.list": 13969,
+    "expression.map": 23749,
+    "expression.null": 17184,
+    "expression.number": 155026,
+    "expression.string": 95055,
+    "numeric.unitless": 17159
+  },
+  "bulma": {
+    "clone.bool": 6106,
+    "clone.calculation": 207,
+    "clone.color": 31290,
+    "clone.list": 2442,
+    "clone.map": 20787,
+    "clone.null": 115,
+    "clone.number": 192179,
+    "clone.string": 228108,
+    "expression.bool": 109409,
+    "expression.calculation": 242,
+    "expression.color": 41113,
+    "expression.list": 9878,
+    "expression.map": 25939,
+    "expression.null": 295,
+    "expression.number": 299090,
+    "expression.string": 254287,
+    "numeric.unitless": 38479
+  },
+  "fontawesome": {
+    "clone.color": 2,
+    "clone.list": 1,
+    "clone.map": 2,
+    "clone.number": 1876,
+    "clone.string": 14440,
+    "expression.bool": 1033,
+    "expression.calculation": 1,
+    "expression.color": 4,
+    "expression.list": 9,
+    "expression.map": 5,
+    "expression.number": 4540,
+    "expression.string": 19698,
+    "numeric.unitless": 735
+  },
+  "arithmetic": {
+    "clone.number": 5163,
+    "expression.bool": 1024,
+    "expression.number": 21634,
+    "numeric.unitless": 1024
+  },
+  "map_lookup": {
+    "clone.map": 1538,
+    "clone.number": 4354,
+    "clone.string": 3584,
+    "expression.map": 1413,
+    "expression.number": 3216,
+    "expression.string": 2319
+  },
+  "scope": {
+    "clone.number": 10179,
+    "expression.bool": 1984,
+    "expression.number": 20424,
+    "numeric.unitless": 5952
+  },
+  "large": {
+    "clone.color": 3264,
+    "clone.list": 1,
+    "clone.map": 400,
+    "clone.number": 15264,
+    "clone.string": 5600,
+    "expression.color": 6000,
+    "expression.list": 5203,
+    "expression.map": 401,
+    "expression.number": 30804,
+    "expression.string": 7604
+  },
+  "each_map": {
+    "clone.map": 72,
+    "clone.number": 6986,
+    "clone.string": 2328,
+    "expression.bool": 3,
+    "expression.map": 73,
+    "expression.number": 7112,
+    "expression.string": 96,
+    "numeric.unitless": 2304
+  },
+  "extend_heavy": {
+    "clone.number": 144,
+    "expression.color": 126,
+    "expression.list": 84,
+    "expression.number": 254,
+    "expression.string": 102
+  },
+  "large_map_literal": {
+    "clone.map": 2,
+    "clone.number": 1,
+    "expression.bool": 3,
+    "expression.map": 3,
+    "expression.number": 2052,
+    "expression.string": 2049
+  },
+  "legacy_deprecations": {
+    "clone.color": 18096,
+    "clone.list": 1350,
+    "clone.number": 1256,
+    "expression.color": 25208,
+    "expression.list": 2552,
+    "expression.number": 20402
+  },
+  "module_calls": {
+    "clone.color": 1288,
+    "clone.list": 320,
+    "clone.map": 961,
+    "clone.number": 4168,
+    "clone.string": 3528,
+    "expression.color": 2568,
+    "expression.list": 641,
+    "expression.map": 963,
+    "expression.number": 11875,
+    "expression.string": 1928,
+    "numeric.unitless": 1280
+  },
+  "selector_lists": {
+    "expression.color": 120,
+    "expression.number": 366
+  },
+  "user_functions": {
+    "clone.color": 360,
+    "clone.map": 541,
+    "clone.number": 5586,
+    "clone.string": 1626,
+    "expression.bool": 180,
+    "expression.color": 720,
+    "expression.list": 360,
+    "expression.map": 543,
+    "expression.number": 14423,
+    "expression.string": 2350,
+    "numeric.unitless": 180
+  },
+  "repeat": {
+    "clone.color": 1072,
+    "clone.number": 7217,
+    "expression.color": 2096,
+    "expression.number": 14564,
+    "expression.string": 96,
+    "numeric.unitless": 2080
+  },
+  "unique": {
+    "clone.color": 4096,
+    "clone.number": 10241,
+    "expression.color": 5120,
+    "expression.number": 28676,
+    "expression.string": 6144,
+    "numeric.unitless": 4096
+  },
+  "guards": {
+    "clone.color": 9,
+    "clone.number": 37,
+    "clone.string": 2,
+    "expression.bool": 2,
+    "expression.color": 25,
+    "expression.list": 9,
+    "expression.map": 7,
+    "expression.null": 2,
+    "expression.number": 80,
+    "expression.string": 26,
+    "numeric.unitless": 5
+  },
+  "series": {
+    "clone.number": 30,
+    "expression.number": 82,
+    "numeric.unitless": 10
+  },
+  "loop_guards": {
+    "clone.number": 63166,
+    "expression.bool": 21096,
+    "expression.number": 168541,
+    "expression.string": 4,
+    "numeric.unitless": 63065
+  },
+  "tokens": {
+    "clone.number": 5000,
+    "clone.string": 5001,
+    "expression.null": 1,
+    "expression.number": 5002,
+    "expression.string": 15002
+  },
+  "template_guards": {
+    "clone.arglist": 1,
+    "clone.number": 8,
+    "clone.string": 34,
+    "expression.arglist": 1,
+    "expression.color": 1,
+    "expression.list": 3,
+    "expression.null": 1,
+    "expression.number": 18,
+    "expression.string": 83
+  },
+  "declarations": {
+    "clone.number": 4000,
+    "clone.string": 2000,
+    "expression.number": 4002,
+    "expression.string": 6001
+  },
+  "value_guards": {
+    "clone.arglist": 2,
+    "clone.calculation": 7,
+    "clone.color": 4,
+    "clone.function": 4,
+    "clone.list": 2,
+    "clone.map": 2,
+    "clone.number": 40,
+    "clone.string": 6,
+    "expression.arglist": 2,
+    "expression.bool": 7,
+    "expression.calculation": 6,
+    "expression.color": 5,
+    "expression.function": 4,
+    "expression.list": 5,
+    "expression.map": 5,
+    "expression.number": 78,
+    "expression.string": 8,
+    "numeric.unitless": 11
+  }
+}

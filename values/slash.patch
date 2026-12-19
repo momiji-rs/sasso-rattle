@@ -1,0 +1,160 @@
+--- a/builtins/color/legacy.rs
++++ b/builtins/color/legacy.rs
+@@ -154,5 +154,5 @@
+     // as a literal number, so `50%/2` is 25% of 255 — not the raw 25.
+     if let Value::Slash(num, _) = v {
+-        return channel(&Value::Number(num.clone()), pos);
++        return channel(&Value::Number((**num).clone()), pos);
+     }
+     channel(v, pos)
+@@ -610,5 +610,5 @@
+     let right = numeric_token(s[idx + 1..].trim())?;
+     let (a, b) = (channel_unit_number(&left)?, channel_unit_number(&right)?);
+-    Some(Value::Slash(a.div(b), s.to_string()))
++    Some(Value::Slash(Box::new(a.div(b)), s.to_string()))
+ }
+
+@@ -818,10 +818,13 @@
+         // A slash-division carries its quotient AND its unit, so `1turn/2` is
+         // half a turn — 180deg — not 0.5.
+-        Value::Number(num) | Value::Slash(num, _) => Ok(match num.unit() {
+-            "rad" => num.value.to_degrees(),
+-            "grad" => num.value * 360.0 / 400.0,
+-            "turn" => num.value * 360.0,
+-            _ => num.value,
+-        }),
++        v @ (Value::Number(_) | Value::Slash(..)) => {
++            let num = v.numeric_part();
++            Ok(match num.unit() {
++                "rad" => num.value.to_degrees(),
++                "grad" => num.value * 360.0 / 400.0,
++                "turn" => num.value * 360.0,
++                _ => num.value,
++            })
++        }
+         // No `$param:` prefix, because nothing is known to reach this arm:
+         // `validate_numeric` runs first and rejects a non-numeric channel with
+--- a/builtins/color/math.rs
++++ b/builtins/color/math.rs
+@@ -1047,5 +1047,6 @@
+         // reaches here as a `Slash` today — an argument's division has already
+         // evaluated — but the two must not diverge if one ever does.)
+-        Value::Number(n) | Value::Slash(n, _) => n,
++        Value::Number(n) => n,
++        Value::Slash(n, _) => n.as_ref(),
+         // A DEGENERATE `calc()` is a channel value; a folded numeric one —
+         // which only survives where the evaluator preserves calculations,
+--- a/builtins/color/mod.rs
++++ b/builtins/color/mod.rs
+@@ -215,5 +215,6 @@
+         // evaluated to a number — but the two must not diverge if one ever
+         // does.)
+-        Value::Number(num) | Value::Slash(num, _) => {
++        v @ (Value::Number(_) | Value::Slash(..)) => {
++            let num = v.numeric_part();
+             // A COMPOUND unit only reports its first numerator, so `%*px` is
+             // not the percentage it starts with.
+@@ -260,5 +261,6 @@
+ fn degenerate_value(v: &Value) -> Option<f64> {
+     match v {
+-        Value::Number(n) | Value::Slash(n, _) if !n.value.is_finite() => Some(n.value),
++        Value::Number(n) if !n.value.is_finite() => Some(n.value),
++        Value::Slash(n, _) if !n.value.is_finite() => Some(n.value),
+         Value::Calc(node) => match node {
+             CalcNode::Number(n) if !n.value.is_finite() => Some(n.value),
+@@ -276,5 +278,6 @@
+ fn channel_unit_number(v: &Value) -> Option<&Number> {
+     match v {
+-        Value::Number(n) | Value::Slash(n, _) | Value::Calc(CalcNode::Number(n)) => Some(n),
++        Value::Number(n) | Value::Calc(CalcNode::Number(n)) => Some(n),
++        Value::Slash(n, _) => Some(n.as_ref()),
+         _ => None,
+     }
+--- a/builtins/color/modern.rs
++++ b/builtins/color/modern.rs
+@@ -495,5 +495,6 @@
+                 // named `$alpha:` argument has already evaluated to a number,
+                 // so nothing reaches here as a `Slash` today.)
+-                Value::Number(n) | Value::Slash(n, _) => {
++                v @ (Value::Number(_) | Value::Slash(..)) => {
++                    let n = v.numeric_part();
+                     // A COMPOUND unit only reports its first numerator, so it
+                     // is not the percentage it starts with: `50%/2px` is a
+--- a/builtins/color_ext.rs
++++ b/builtins/color_ext.rs
+@@ -704,5 +704,6 @@
+ fn weight_unit(v: &Value) -> String {
+     match v {
+-        Value::Number(n) | Value::Slash(n, _) => n.unit_string(),
++        Value::Number(n) => n.unit_string(),
++        Value::Slash(n, _) => n.unit_string(),
+         _ => String::new(),
+     }
+--- a/eval/binop.rs
++++ b/eval/binop.rs
+@@ -29,5 +29,5 @@
+         if let (Value::Number(a), Value::Number(b)) = (l.clone().without_slash(), r.clone().without_slash()) {
+             let repr = format!("{}/{}", slash_repr(&l), slash_repr(&r));
+-            return Ok(Value::Slash(a.div(&b), repr));
++            return Ok(Value::Slash(Box::new(a.div(&b)), repr));
+         }
+     }
+--- a/eval/mod.rs
++++ b/eval/mod.rs
+@@ -10667,5 +10667,5 @@
+             Value::Bool(true),
+             Value::Null,
+-            Value::Slash(Number::unitless(1.0), "1/2".to_string()),
++            Value::Slash(Box::new(Number::unitless(1.0)), "1/2".to_string()),
+             Value::Calc(CalcNode::Str("var(--x)".to_string())),
+             Value::Function(SassFunction {
+--- a/value.rs
++++ b/value.rs
+@@ -33,5 +33,5 @@
+     /// `number`) when the value crosses a variable, function/mixin, or
+     /// arithmetic boundary — matching dart-sass.
+-    Slash(Number, String),
++    Slash(Box<Number>, String),
+     /// A `calc()` calculation that could not be reduced to a single number
+     /// (e.g. it contains `var()`, an interpolation, or incompatible units).
+@@ -1300,4 +1300,12 @@
+
+ impl Value {
++    pub(crate) fn numeric_part(&self) -> &Number {
++        match self {
++            Self::Number(n) => n,
++            Self::Slash(n, _) => n,
++            _ => unreachable!(),
++        }
++    }
++
+     pub(crate) fn color(c: Color) -> Self {
+         Self::Color(Rc::new(c))
+@@ -1492,5 +1500,5 @@
+     pub(crate) fn without_slash(self) -> Value {
+         match self {
+-            Value::Slash(n, _) => Value::Number(n),
++            Value::Slash(n, _) => Value::Number(*n),
+             other => other,
+         }
+@@ -1512,5 +1520,5 @@
+             let lhs: &Value = match self {
+                 Value::Slash(n, _) => {
+-                    unwrap_num = Value::Number(n.clone());
++                    unwrap_num = Value::Number((**n).clone());
+                     &unwrap_num
+                 }
+@@ -1520,5 +1528,5 @@
+             let rhs: &Value = match other {
+                 Value::Slash(n, _) => {
+-                    unwrap_num2 = Value::Number(n.clone());
++                    unwrap_num2 = Value::Number((**n).clone());
+                     &unwrap_num2
+                 }
+@@ -4297,5 +4305,5 @@
+             Value::Bool(false),
+             Value::Null,
+-            Value::Slash(Number::unitless(0.5), "1/2".to_string()),
++            Value::Slash(Box::new(Number::unitless(0.5)), "1/2".to_string()),
+             Value::Calc(CalcNode::Op {
+                 op: CalcOp::Sub,

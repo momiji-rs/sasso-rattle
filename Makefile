@@ -112,3 +112,6 @@ include incremental/targets.mk
 include rules/targets.mk
 include modules/targets.mk
 include templates/targets.mk
+include values/targets.mk
+include values/numeric.mk
+include values/remainder.mk

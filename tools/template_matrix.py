@@ -10,7 +10,7 @@ VALUES = ['"simple"', '"item text"', '""', '"月"', '"\\e000 a"', '"a\\a b"', "n
           "12.5px", "0.4", "-3%", "red", "#123456", "rgb(12 32 62 / 0.5)", "1px 2px", "(1, 2)", "[a, b]"]
 
 
-def exercise(folder):
+def exercise(folder, engines=None):
     path = folder / "matrix.scss"
     (folder / "_settings.scss").write_bytes((ROOT / "templates/_settings.scss").read_bytes())
     (folder / "_theme.scss").write_text('@forward "settings" as ui-*;')
@@ -36,7 +36,7 @@ def exercise(folder):
     for mode, oracle in zip(("compile", "compile-c"), styles, strict=True):
         expected, diagnostics = run(STOCK, path, mode)
         compare(path, "Dart Sass", oracle.encode(), expected)
-        for label, binary in {"hybrid": HYBRID, **ENGINES}.items():
+        for label, binary in (engines or {"hybrid": HYBRID, **ENGINES}).items():
             css, stderr = run(binary, path, mode)
             compare(path, label, expected, css)
             compare(path, label + " stderr", diagnostics, stderr)

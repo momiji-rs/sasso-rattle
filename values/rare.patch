@@ -1,0 +1,353 @@
+--- a/builtins/color/legacy.rs
++++ b/builtins/color/legacy.rs
+@@ -645,5 +645,5 @@
+     }
+     if let Some(inner) = degenerate_calc_str(s) {
+-        return Value::Calc(CalcNode::Str(inner));
++        return Value::calc(CalcNode::Str(inner));
+     }
+     Value::Str(crate::value::SassStr {
+@@ -859,5 +859,5 @@
+             return Value::Number(Number::unitless(c));
+         }
+-        if let CalcNode::Number(n) = node {
++        if let CalcNode::Number(n) = node.as_ref() {
+             if !n.value.is_finite() {
+                 return Value::Number(n.clone());
+--- a/builtins/color/mod.rs
++++ b/builtins/color/mod.rs
+@@ -263,5 +263,5 @@
+         Value::Number(n) if !n.value.is_finite() => Some(n.value),
+         Value::Slash(n, _) if !n.value.is_finite() => Some(n.value),
+-        Value::Calc(node) => match node {
++        Value::Calc(node) => match node.as_ref() {
+             CalcNode::Number(n) if !n.value.is_finite() => Some(n.value),
+             _ => degenerate_const(node),
+@@ -278,5 +278,9 @@
+ fn channel_unit_number(v: &Value) -> Option<&Number> {
+     match v {
+-        Value::Number(n) | Value::Calc(CalcNode::Number(n)) => Some(n),
++        Value::Number(n) => Some(n),
++        Value::Calc(node) => match node.as_ref() {
++            CalcNode::Number(n) => Some(n),
++            _ => None,
++        },
+         Value::Slash(n, _) => Some(n.as_ref()),
+         _ => None,
+--- a/builtins/math.rs
++++ b/builtins/math.rs
+@@ -263,7 +263,10 @@
+     match v {
+         Value::Number(n) => Ok(Some(n.clone())),
+-        Value::Calc(crate::value::CalcNode::Number(n)) => Ok(Some(n.clone())),
++        Value::Calc(node) => match node.as_ref() {
++            crate::value::CalcNode::Number(n) => Ok(Some(n.clone())),
++            _ => Ok(None),
++        },
+         Value::Str(s) if !s.quoted => Ok(const_number(&s.text)),
+-        Value::Calc(_) => Ok(None),
++
+         Value::Str(s) => Err(Error::at(
+             format!("Value \"{}\" can't be used in a calculation.", s.text),
+@@ -484,5 +487,5 @@
+     args.push(CalcNode::Number(number.clone()));
+     args.push(CalcNode::Number(step.clone()));
+-    Value::Calc(CalcNode::Func {
++    Value::calc(CalcNode::Func {
+         name: "round".to_string(),
+         args: args.into(),
+@@ -1237,5 +1240,5 @@
+         Value::Number(n)
+     } else {
+-        Value::Calc(crate::value::CalcNode::Number(n))
++        Value::calc(crate::value::CalcNode::Number(n))
+     }
+ }
+@@ -1282,5 +1285,5 @@
+ /// other operand is its verbatim serialization.
+ fn preserved_call(name: &str, args: &[Value]) -> Value {
+-    Value::Calc(CalcNode::Func {
++    Value::calc(CalcNode::Func {
+         name: name.to_string(),
+         args: args.iter().map(value_to_calc_node).collect(),
+@@ -1291,5 +1294,5 @@
+     match v {
+         Value::Number(n) => CalcNode::Number(n.clone()),
+-        Value::Calc(node) => node.clone(),
++        Value::Calc(node) => (**node).clone(),
+         other => CalcNode::Str(other.to_css(false)),
+     }
+--- a/builtins/meta.rs
++++ b/builtins/meta.rs
+@@ -72,5 +72,5 @@
+     match v {
+         Value::Calc(node) => {
+-            let name = match node {
++            let name = match node.as_ref() {
+                 CalcNode::Func { name, .. } => name.as_str(),
+                 _ => "calc",
+@@ -97,14 +97,11 @@
+         // A function calculation (`min`/`clamp`/…) exposes its own arguments; a
+         // bare `calc()` has a single argument, its expression.
+-        Value::Calc(CalcNode::Func { args, .. }) => Ok(Value::List(List::new(
+-            args.iter().map(calc_node_to_value).collect::<Vec<Value>>(),
+-            ListSep::Comma,
+-            false,
+-        ))),
+-        Value::Calc(node) => Ok(Value::List(List::new(
+-            vec![calc_node_to_value(node)],
+-            ListSep::Comma,
+-            false,
+-        ))),
++        Value::Calc(node) => {
++            let items = match node.as_ref() {
++                CalcNode::Func { args, .. } => args.iter().map(calc_node_to_value).collect::<Vec<_>>(),
++                other => vec![calc_node_to_value(other)],
++            };
++            Ok(Value::List(List::new(items, ListSep::Comma, false)))
++        }
+         other => Err(Error::at(
+             format!("$calc: {} is not a calculation.", other.to_inspect_message()),
+@@ -124,5 +121,5 @@
+             quoted: false,
+         }),
+-        CalcNode::Func { .. } => Value::Calc(node.clone()),
++        CalcNode::Func { .. } => Value::calc(node.clone()),
+         CalcNode::Op { .. } => Value::Str(SassStr {
+             text: node.to_calc_css(false).into(),
+--- a/eval/calc.rs
++++ b/eval/calc.rs
+@@ -116,5 +116,5 @@
+                     CalcNode::Number(ref num) => Value::Number(num.clone()),
+                     // Unreachable: guarded by the `all` check above.
+-                    other => Value::Calc(other),
++                    other => Value::calc(other),
+                 })
+                 .collect();
+--- a/eval/control_flow.rs
++++ b/eval/control_flow.rs
+@@ -233,5 +233,5 @@
+                         // captured keyword arguments as named arguments.
+                         if let Some(kw) = l.keywords.take() {
+-                            for (k, val) in kw {
++                            for (k, val) in *kw {
+                                 if let Value::Str(s) = k {
+                                     push_named(
+@@ -389,5 +389,5 @@
+                         sep: rest_sep,
+                         bracketed: false,
+-                        keywords: Some(kw),
++                        keywords: Some(Box::new(kw)),
+                     }),
+                 );
+@@ -1122,5 +1122,5 @@
+                 match self.eval_expr(&a.value)? {
+                     Value::List(l) => {
+-                        if let Some(kw) = &l.keywords {
++                        if let Some(kw) = l.keywords.as_deref() {
+                             for (k, v) in kw {
+                                 if let Value::Str(s) = k {
+--- a/eval/expr.rs
++++ b/eval/expr.rs
+@@ -427,5 +427,5 @@
+                 // around a single number), matching dart-sass `simplify: false`.
+                 if self.in_supports_declaration {
+-                    return Ok(Value::Calc(node));
++                    return Ok(Value::calc(node));
+                 }
+                 // A calculation that reduces to a single finite number unwraps
+@@ -452,5 +452,5 @@
+                         quoted: false,
+                     })),
+-                    _ => Ok(Value::Calc(node)),
++                    _ => Ok(Value::calc(node)),
+                 }
+             }
+@@ -708,5 +708,5 @@
+                             // A preserved round is a first-class Calculation
+                             // (`meta.calc-name`/`calc-args` see it).
+-                            return Ok(Value::Calc(CalcNode::Func {
++                            return Ok(Value::calc(CalcNode::Func {
+                                 name: "round".to_string(),
+                                 args: nodes.into(),
+@@ -737,5 +737,5 @@
+                             // A preserved min/max is a first-class Calculation
+                             // (`meta.calc-name`/`calc-args` see it).
+-                            return Ok(Value::Calc(CalcNode::Func {
++                            return Ok(Value::calc(CalcNode::Func {
+                                 name: name.to_ascii_lowercase(),
+                                 args: nodes.into(),
+--- a/eval/meta.rs
++++ b/eval/meta.rs
+@@ -325,5 +325,5 @@
+         match v {
+             Value::List(l) if l.keywords.is_some() => {
+-                Ok(Value::Map(Map::new(l.keywords.clone().unwrap_or_default())))
++                Ok(Value::Map(Map::new(l.keywords.as_deref().cloned().unwrap_or_default())))
+             }
+             other => Err(Error::at(
+@@ -402,5 +402,5 @@
+         }
+         if css {
+-            return Ok(Value::Function(SassFunction {
++            return Ok(Value::function(SassFunction {
+                 name,
+                 css: true,
+@@ -410,5 +410,5 @@
+         }
+         match self.resolve_function_name(&name, pos)? {
+-            Some(f) => Ok(Value::Function(f)),
++            Some(f) => Ok(Value::function(f)),
+             None => Err(Error::at(
+                 format!("Function not found: {}", crate::value::serialize_quoted(&name)),
+@@ -586,5 +586,5 @@
+             }
+             if let Some(f) = module.function(name) {
+-                return Ok(Value::Function(SassFunction {
++                return Ok(Value::function(SassFunction {
+                     name: name.to_string(),
+                     css: false,
+@@ -600,5 +600,5 @@
+             if let Some((owner, bare)) = resolve_forwarded_builtin(module, name) {
+                 if let Some(owner) = crate::value::BuiltinModule::from_name(&owner) {
+-                    return Ok(Value::Function(SassFunction {
++                    return Ok(Value::function(SassFunction {
+                         name: bare,
+                         css: false,
+@@ -620,5 +620,5 @@
+                 // dart neither prints nor compares them as the same function).
+                 let module = crate::value::BuiltinModule::from_name(builtin);
+-                return Ok(Value::Function(SassFunction {
++                return Ok(Value::function(SassFunction {
+                     name: name.replace('_', "-"),
+                     css: false,
+@@ -1011,5 +1011,5 @@
+                         });
+                         let val = match kind {
+-                            MemberKind::Function => Value::Function(SassFunction {
++                            MemberKind::Function => Value::function(SassFunction {
+                                 name: name.to_string(),
+                                 css: false,
+@@ -1061,5 +1061,5 @@
+                 let val = match kind {
+                     MemberKind::Variable => module.var(&name).unwrap_or(Value::Null),
+-                    MemberKind::Function => Value::Function(SassFunction {
++                    MemberKind::Function => Value::function(SassFunction {
+                         name: name.clone(),
+                         css: false,
+--- a/eval/mod.rs
++++ b/eval/mod.rs
+@@ -4966,5 +4966,5 @@
+     match v.without_slash() {
+         Value::Number(n) => CalcNode::Number(n),
+-        Value::Calc(node) => node,
++        Value::Calc(node) => *node,
+         other => CalcNode::Str(other.to_css(false)),
+     }
+@@ -10668,6 +10668,6 @@
+             Value::Null,
+             Value::Slash(Box::new(Number::unitless(1.0)), "1/2".to_string()),
+-            Value::Calc(CalcNode::Str("var(--x)".to_string())),
+-            Value::Function(SassFunction {
++            Value::calc(CalcNode::Str("var(--x)".to_string())),
++            Value::function(SassFunction {
+                 name: "f".to_string(),
+                 css: false,
+--- a/host_fn.rs
++++ b/host_fn.rs
+@@ -203,5 +203,5 @@
+             sep: rest_sep,
+             bracketed: false,
+-            keywords: Some(kw),
++            keywords: Some(Box::new(kw)),
+         }));
+     } else if pos_iter.next().is_some() {
+@@ -527,5 +527,5 @@
+                 serialize_value(out, it)?;
+             }
+-            match &l.keywords {
++            match l.keywords.as_deref() {
+                 Some(kw) => {
+                     out.push(1);
+@@ -790,5 +790,5 @@
+                 sep,
+                 bracketed,
+-                keywords,
++                keywords: keywords.map(Box::new),
+             })
+         }
+@@ -828,5 +828,5 @@
+             }
+         }
+-        TAG_CALC => Value::Calc(read_calc_node(r)?),
++        TAG_CALC => Value::calc(read_calc_node(r)?),
+         // Opaque handles: look the original Value back up in the per-dispatch table.
+         TAG_FUNCTION | TAG_MIXIN => get_handle(r.u32()?)?,
+--- a/value.rs
++++ b/value.rs
+@@ -37,9 +37,9 @@
+     /// (e.g. it contains `var()`, an interpolation, or incompatible units).
+     /// Stored as its simplified operand tree for canonical serialization.
+-    Calc(CalcNode),
++    Calc(Box<CalcNode>),
+     /// A first-class function reference (`meta.get-function(...)`), invoked via
+     /// `meta.call`. Not a valid CSS value; `inspect` renders it as
+     /// `get-function("name")`.
+-    Function(SassFunction),
++    Function(Box<SassFunction>),
+     /// A first-class mixin reference (`meta.get-mixin(...)`), invoked via
+     /// `@include meta.apply(...)`. Not a valid CSS value; `inspect` renders it
+@@ -932,5 +932,5 @@
+     /// reads and a `$args...` splat forwards as named arguments. `None` for an
+     /// ordinary list. The positional arguments are the list's `items`.
+-    pub keywords: Option<Vec<(Value, Value)>>,
++    pub keywords: Option<Box<Vec<(Value, Value)>>>,
+ }
+
+@@ -1300,4 +1300,12 @@
+
+ impl Value {
++    pub(crate) fn function(f: SassFunction) -> Self {
++        Self::Function(Box::new(f))
++    }
++
++    pub(crate) fn calc(c: CalcNode) -> Self {
++        Self::Calc(Box::new(c))
++    }
++
+     pub(crate) fn numeric_part(&self) -> &Number {
+         match self {
+@@ -3838,5 +3846,5 @@
+             }),
+         };
+-        assert_eq!(Value::Calc(node).to_css(false), "calc(1px + 2% * var(--c))");
++        assert_eq!(Value::calc(node).to_css(false), "calc(1px + 2% * var(--c))");
+     }
+
+@@ -3853,5 +3861,5 @@
+             }),
+         };
+-        assert_eq!(Value::Calc(node).to_css(false), "calc(1px - (2% + var(--c)))");
++        assert_eq!(Value::calc(node).to_css(false), "calc(1px - (2% + var(--c)))");
+         // `1% + -1px` serializes as `1% - 1px`.
+         let flip = CalcNode::Op {
+@@ -3860,5 +3868,5 @@
+             right: Rc::new(num(-1.0, "px")),
+         };
+-        assert_eq!(Value::Calc(flip).to_css(false), "calc(1% - 1px)");
++        assert_eq!(Value::calc(flip).to_css(false), "calc(1% - 1px)");
+     }
+
+@@ -4306,10 +4314,10 @@
+             Value::Null,
+             Value::Slash(Box::new(Number::unitless(0.5)), "1/2".to_string()),
+-            Value::Calc(CalcNode::Op {
++            Value::calc(CalcNode::Op {
+                 op: CalcOp::Sub,
+                 left: Rc::new(CalcNode::Number(Number::with_unit(100.0, "%"))),
+                 right: Rc::new(CalcNode::Number(Number::with_unit(16.0, "px"))),
+             }),
+-            Value::Function(SassFunction {
++            Value::function(SassFunction {
+                 name: "f".to_string(),
+                 css: false,
