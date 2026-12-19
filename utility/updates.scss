@@ -1,0 +1,15 @@
+@mixin updates($mark, $opts) {
+  @each $n in 1 2 3 4 {
+    $kind: map-get($opts, kind);
+    $mark: if($kind == "" and str-slice($mark, 1, 1) == "-", str-slice($mark, 2), $mark);
+    $key: $n;
+    @if map-get($opts, enabled) { $key: $n * 10; @warn "branch #{$n}"; }
+    $label: map-get($opts, label);
+    row: $mark $key $label;
+    $label: overwritten;
+    @if $n == 2 { $mark: "--reset"; }
+  }
+}
+.changing { @include updates("---start", (kind: "", label: first)); }
+.stable { @include updates("start", (kind: "", label: second)); }
+.taken { @include updates("start", (kind: "", label: third, enabled: true)); }

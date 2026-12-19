@@ -1,0 +1,17 @@
+$total: 0;
+@function str-slice($s, $i) {
+  $total: $total + 1 !global;
+  @return $s;
+}
+$x: (label: "x", value: 42);
+.test {
+  $s: "source";
+  @each $n in 1 2 3 {
+    $label: map-get($x, label);
+    $s: str-slice($s, 2);
+    $key: $n;
+    @if map-get($x, disabled) { $key: null; }
+    $value: map-get($x, value);
+    row: $total $s $value;
+  }
+}

@@ -1,0 +1,13 @@
+$config: (label: size, unit: rem);
+.rows {
+  $mark: "test";
+  @each $n in 1 2 3 {
+    $label: map-get($config, label);
+    $mark: if($label == "", "empty", $mark);
+    $key: $n;
+    @if map-get($config, dark) { $key: -$key; }
+    $unit: map-get($config, unit);
+    @if $key == 3 { row: $undefined; }
+    row: $label $mark $key $unit;
+  }
+}

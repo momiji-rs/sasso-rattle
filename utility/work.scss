@@ -1,0 +1,26 @@
+$config: (label: size, dark: false, type: length, unit: rem, rtl: false);
+$changes: 0;
+@function step($n) {
+  $changes: $changes + 1 !global;
+  @if $n == FLIP {
+    $config: (label: height, dark: true, type: num, unit: px, rtl: true) !global;
+  }
+  @return $n;
+}
+
+@mixin rows($mark: "-md") {
+  @each $n in ITEMS {
+    $label: map-get($config, label);
+    $mark: if($label == "" and str-slice($mark, 1, 1) == "-", str-slice($mark, 2), $mark);
+    $key: step($n);
+    @if map-get($config, dark) { $key: -$key; }
+    $type: map-get($config, type);
+    $unit: map-get($config, unit);
+    $rtl: map-get($config, rtl);
+    row: $label $mark $key $type $unit $rtl;
+    $type: stale;
+    $label: stale;
+  }
+  calls: $changes;
+}
+.rows { @include rows; }
