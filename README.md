@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 21 · Can runtime work alone deliver 10×?
+
+Full expanded compilation in experiment 20 was **1.89–1.93× faster on Bootstrap** and **3.04–3.31× faster on Bulma** by elapsed time against stock sasso. Font Awesome had mixed results. The synthetic outer-write loop was the only case near 10× by CPU cycles.
+
+Expression evaluation still accounts for 32% of Bootstrap and 27% of Bulma user cycles. Even a hypothetical 10× speedup across the evaluator and selectors would put Bootstrap at **7.83–8.17×** stock by cycles. The same model puts Bulma at **11.87–13.09×**.
+
+[Measurements and limits](results/audit/README.md) · [Offline interactive model](results/audit/model.html) · [Stack sampler](tools/audit_stacks.py)
 
 ## Experiment 20 · How far does a variable read have to search?
 
@@ -255,6 +263,7 @@ make test
 | `make test-recipe`, `make test-partial-spec`, `make bench-partial`, `make bench-recipe` | Check both partial evaluation strategies and measure expression reuse and builtin specialization. |
 | `make test-positions`, `make test-intrinsic-spec`, `make bench-intrinsic`, `make bench-positions`, `make cpu-intrinsic` | Check builtin shortcuts and key positions, then measure compilation and process CPU time. |
 | `make test-directory`, `make test-bindings-spec`, `make bench-bindings`, `make bench-directory`, `make bench-binding-depth` | Compare variable lookup strategies and measure the effect of scope depth. |
+| `make test-audit`, `python3 tools/audit_model.py --source results/audit --check` | Verify the profiling builds and replay the published speedup model. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

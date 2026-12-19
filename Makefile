@@ -123,3 +123,4 @@ include storage/targets.mk
 include partial/targets.mk
 include intrinsic/targets.mk
 include bindings/targets.mk
+include audit/targets.mk

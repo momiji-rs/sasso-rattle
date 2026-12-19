@@ -1,0 +1,3332 @@
+{
+  "inputs": [
+    "bootstrap",
+    "bulma",
+    "fontawesome",
+    "arithmetic",
+    "map_lookup",
+    "scope",
+    "large",
+    "each_map",
+    "extend_heavy",
+    "large_map_literal",
+    "legacy_deprecations",
+    "module_calls",
+    "selector_lists",
+    "user_functions",
+    "repeat",
+    "unique",
+    "guards",
+    "series",
+    "loop_guards",
+    "tokens",
+    "template_guards",
+    "declarations",
+    "series_long",
+    "changed",
+    "scalar",
+    "train",
+    "fn_guards",
+    "batch",
+    "output_guards",
+    "extend_guards",
+    "matrix",
+    "sparse_64",
+    "sparse_256",
+    "sparse_512",
+    "late_512",
+    "sparse_4096",
+    "chains",
+    "repeated",
+    "storage_guards",
+    "expressions",
+    "collections",
+    "changing",
+    "units",
+    "partial_guards",
+    "formula",
+    "branch",
+    "varying",
+    "lookup_64",
+    "lookup_1024",
+    "rotate",
+    "shadow",
+    "swap",
+    "intrinsic_guards",
+    "intrinsic_shadow",
+    "tones",
+    "computed",
+    "ratios",
+    "tiny",
+    "first",
+    "last",
+    "changing_key",
+    "early",
+    "mutating",
+    "binding_guards",
+    "shallow",
+    "depth8",
+    "depth64",
+    "churn",
+    "collision",
+    "width32",
+    "width33",
+    "outer_write",
+    "width64",
+    "width65"
+  ],
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 547687,
+            "bytes": 35626269,
+            "realloc": 61310,
+            "copy_bytes": 1854477
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 279038,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 44120,
+              "bytes": 2596954,
+              "realloc": 2567,
+              "copy_bytes": 258712
+            },
+            "emit": {
+              "alloc": 10835,
+              "bytes": 1013197,
+              "realloc": 5078,
+              "copy_bytes": 440893
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 21066,
+              "bytes": 3230268,
+              "realloc": 5231,
+              "copy_bytes": 294626
+            },
+            "rules": {
+              "alloc": 25857,
+              "bytes": 3076863,
+              "realloc": 4084,
+              "copy_bytes": 582301
+            },
+            "declarations": {
+              "alloc": 10942,
+              "bytes": 234830,
+              "realloc": 1954,
+              "copy_bytes": 1017
+            },
+            "extend": {
+              "alloc": 312319,
+              "bytes": 16776059,
+              "realloc": 36511,
+              "copy_bytes": 254047
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 32793,
+              "bytes": 2874621,
+              "realloc": 1798,
+              "copy_bytes": 9369
+            },
+            "builtins": {
+              "alloc": 27996,
+              "bytes": 1474957,
+              "realloc": 3985,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 3,
+              "bytes": 1744,
+              "realloc": 3,
+              "copy_bytes": 872
+            },
+            "function_body": {
+              "alloc": 14058,
+              "bytes": 142868,
+              "realloc": 9,
+              "copy_bytes": 288
+            },
+            "mixins": {
+              "alloc": 866,
+              "bytes": 40399,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 35520,
+              "bytes": 3767622,
+              "realloc": 85,
+              "copy_bytes": 10496
+            },
+            "bindings": {
+              "alloc": 11290,
+              "bytes": 116849,
+              "realloc": 5,
+              "copy_bytes": 1856
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 87,
+            "emit": 1,
+            "validate_declarations": 87,
+            "eval_sheet": 1,
+            "exec": 13490,
+            "eval_style_rule": 2679,
+            "eval_decl": 4266,
+            "eval_custom_decl": 1171,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 1056609,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 34831,
+            "call_module": 0,
+            "call_function": 3652,
+            "run_fn_body": 61032,
+            "exec_include": 996,
+            "run_mixin": 996,
+            "eval_call_args_inner": 39592,
+            "bind_evaled_into_scope": 4704,
+            "enter_callable": 4704,
+            "leave_callable": 4704
+          },
+          "bare_calls": 53759,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 262030,
+            "bytes": 18668518,
+            "realloc": 34846,
+            "copy_bytes": 1752377
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 279038,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 44120,
+              "bytes": 2621130,
+              "realloc": 2567,
+              "copy_bytes": 258712
+            },
+            "emit": {
+              "alloc": 4325,
+              "bytes": 925526,
+              "realloc": 2626,
+              "copy_bytes": 437763
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 21069,
+              "bytes": 3139604,
+              "realloc": 5234,
+              "copy_bytes": 296098
+            },
+            "rules": {
+              "alloc": 25857,
+              "bytes": 3076863,
+              "realloc": 4084,
+              "copy_bytes": 582301
+            },
+            "declarations": {
+              "alloc": 10947,
+              "bytes": 234981,
+              "realloc": 1954,
+              "copy_bytes": 1062
+            },
+            "extend": {
+              "alloc": 84135,
+              "bytes": 4557474,
+              "realloc": 12444,
+              "copy_bytes": 147415
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 34247,
+              "bytes": 1872295,
+              "realloc": 1798,
+              "copy_bytes": 8498
+            },
+            "builtins": {
+              "alloc": 16156,
+              "bytes": 1098992,
+              "realloc": 3985,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 119,
+              "bytes": 13376,
+              "realloc": 26,
+              "copy_bytes": 3368
+            },
+            "function_body": {
+              "alloc": 3711,
+              "bytes": 39681,
+              "realloc": 37,
+              "copy_bytes": 8128
+            },
+            "mixins": {
+              "alloc": 866,
+              "bytes": 40399,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "bindings": {
+              "alloc": 6245,
+              "bytes": 73129,
+              "realloc": 6,
+              "copy_bytes": 2400
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 87,
+            "emit": 1,
+            "validate_declarations": 87,
+            "eval_sheet": 1,
+            "exec": 13490,
+            "eval_style_rule": 2679,
+            "eval_decl": 4266,
+            "eval_custom_decl": 1171,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 245530,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 9746,
+            "call_module": 0,
+            "call_function": 3652,
+            "run_fn_body": 12963,
+            "exec_include": 996,
+            "run_mixin": 996,
+            "eval_call_args_inner": 13156,
+            "bind_evaled_into_scope": 2997,
+            "enter_callable": 2997,
+            "leave_callable": 2997
+          },
+          "bare_calls": 46170,
+          "qualified_calls": 0
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 549439,
+            "bytes": 35537254,
+            "realloc": 62406,
+            "copy_bytes": 1804227
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 235598,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 44120,
+              "bytes": 2596954,
+              "realloc": 2567,
+              "copy_bytes": 258712
+            },
+            "emit": {
+              "alloc": 12292,
+              "bytes": 964854,
+              "realloc": 6152,
+              "copy_bytes": 390643
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 21066,
+              "bytes": 3230248,
+              "realloc": 5231,
+              "copy_bytes": 294626
+            },
+            "rules": {
+              "alloc": 25857,
+              "bytes": 3076863,
+              "realloc": 4084,
+              "copy_bytes": 582301
+            },
+            "declarations": {
+              "alloc": 11237,
+              "bytes": 237618,
+              "realloc": 1976,
+              "copy_bytes": 1017
+            },
+            "extend": {
+              "alloc": 312319,
+              "bytes": 16776059,
+              "realloc": 36511,
+              "copy_bytes": 254047
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 32793,
+              "bytes": 2874621,
+              "realloc": 1798,
+              "copy_bytes": 9369
+            },
+            "builtins": {
+              "alloc": 27996,
+              "bytes": 1474957,
+              "realloc": 3985,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 3,
+              "bytes": 1744,
+              "realloc": 3,
+              "copy_bytes": 872
+            },
+            "function_body": {
+              "alloc": 14058,
+              "bytes": 142868,
+              "realloc": 9,
+              "copy_bytes": 288
+            },
+            "mixins": {
+              "alloc": 866,
+              "bytes": 40399,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 35520,
+              "bytes": 3767622,
+              "realloc": 85,
+              "copy_bytes": 10496
+            },
+            "bindings": {
+              "alloc": 11290,
+              "bytes": 116849,
+              "realloc": 5,
+              "copy_bytes": 1856
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 87,
+            "emit": 1,
+            "validate_declarations": 87,
+            "eval_sheet": 1,
+            "exec": 13490,
+            "eval_style_rule": 2679,
+            "eval_decl": 4266,
+            "eval_custom_decl": 1171,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 1056609,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 34831,
+            "call_module": 0,
+            "call_function": 3652,
+            "run_fn_body": 61032,
+            "exec_include": 996,
+            "run_mixin": 996,
+            "eval_call_args_inner": 39592,
+            "bind_evaled_into_scope": 4704,
+            "enter_callable": 4704,
+            "leave_callable": 4704
+          },
+          "bare_calls": 53759,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 263782,
+            "bytes": 18579503,
+            "realloc": 35942,
+            "copy_bytes": 1702127
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 235598,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 44120,
+              "bytes": 2621130,
+              "realloc": 2567,
+              "copy_bytes": 258712
+            },
+            "emit": {
+              "alloc": 5782,
+              "bytes": 877183,
+              "realloc": 3700,
+              "copy_bytes": 387513
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 21069,
+              "bytes": 3139584,
+              "realloc": 5234,
+              "copy_bytes": 296098
+            },
+            "rules": {
+              "alloc": 25857,
+              "bytes": 3076863,
+              "realloc": 4084,
+              "copy_bytes": 582301
+            },
+            "declarations": {
+              "alloc": 11242,
+              "bytes": 237769,
+              "realloc": 1976,
+              "copy_bytes": 1062
+            },
+            "extend": {
+              "alloc": 84135,
+              "bytes": 4557474,
+              "realloc": 12444,
+              "copy_bytes": 147415
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 34247,
+              "bytes": 1872295,
+              "realloc": 1798,
+              "copy_bytes": 8498
+            },
+            "builtins": {
+              "alloc": 16156,
+              "bytes": 1098992,
+              "realloc": 3985,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 119,
+              "bytes": 13376,
+              "realloc": 26,
+              "copy_bytes": 3368
+            },
+            "function_body": {
+              "alloc": 3711,
+              "bytes": 39681,
+              "realloc": 37,
+              "copy_bytes": 8128
+            },
+            "mixins": {
+              "alloc": 866,
+              "bytes": 40399,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "bindings": {
+              "alloc": 6245,
+              "bytes": 73129,
+              "realloc": 6,
+              "copy_bytes": 2400
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 87,
+            "emit": 1,
+            "validate_declarations": 87,
+            "eval_sheet": 1,
+            "exec": 13490,
+            "eval_style_rule": 2679,
+            "eval_decl": 4266,
+            "eval_custom_decl": 1171,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 245530,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 9746,
+            "call_module": 0,
+            "call_function": 3652,
+            "run_fn_body": 12963,
+            "exec_include": 996,
+            "run_mixin": 996,
+            "eval_call_args_inner": 13156,
+            "bind_evaled_into_scope": 2997,
+            "enter_callable": 2997,
+            "leave_callable": 2997
+          },
+          "bare_calls": 46170,
+          "qualified_calls": 0
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 1620519,
+            "bytes": 104018401,
+            "realloc": 107606,
+            "copy_bytes": 4266580
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 765074,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 49387,
+              "bytes": 2772951,
+              "realloc": 1345,
+              "copy_bytes": 266816
+            },
+            "emit": {
+              "alloc": 13167,
+              "bytes": 2079082,
+              "realloc": 8314,
+              "copy_bytes": 965601
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 30413,
+              "bytes": 4100101,
+              "realloc": 3601,
+              "copy_bytes": 577453
+            },
+            "rules": {
+              "alloc": 42346,
+              "bytes": 5203807,
+              "realloc": 3706,
+              "copy_bytes": 818063
+            },
+            "declarations": {
+              "alloc": 23252,
+              "bytes": 673029,
+              "realloc": 5920,
+              "copy_bytes": 3084
+            },
+            "extend": {
+              "alloc": 372737,
+              "bytes": 18517384,
+              "realloc": 45352,
+              "copy_bytes": 567896
+            },
+            "modules": {
+              "alloc": 43992,
+              "bytes": 5272950,
+              "realloc": 4555,
+              "copy_bytes": 202015
+            },
+            "expressions": {
+              "alloc": 259565,
+              "bytes": 20927196,
+              "realloc": 2087,
+              "copy_bytes": 50996
+            },
+            "builtins": {
+              "alloc": 434006,
+              "bytes": 36314061,
+              "realloc": 28028,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 3,
+              "bytes": 1736,
+              "realloc": 2,
+              "copy_bytes": 864
+            },
+            "function_body": {
+              "alloc": 139327,
+              "bytes": 1417624,
+              "realloc": 1,
+              "copy_bytes": 32
+            },
+            "mixins": {
+              "alloc": 1484,
+              "bytes": 65619,
+              "realloc": 1,
+              "copy_bytes": 352
+            },
+            "arguments": {
+              "alloc": 33585,
+              "bytes": 5011270,
+              "realloc": 4693,
+              "copy_bytes": 812928
+            },
+            "bindings": {
+              "alloc": 177233,
+              "bytes": 896517,
+              "realloc": 1,
+              "copy_bytes": 480
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 73,
+            "emit": 1,
+            "validate_declarations": 73,
+            "eval_sheet": 1,
+            "exec": 50519,
+            "eval_style_rule": 4454,
+            "eval_decl": 9785,
+            "eval_custom_decl": 506,
+            "apply_extends": 1,
+            "load_module": 271,
+            "eval_expr_inner": 2166727,
+            "eval_builtin_module_call": 225394,
+            "call_dispatched": 23142,
+            "call_module": 225394,
+            "call_function": 67020,
+            "run_fn_body": 209718,
+            "exec_include": 6602,
+            "run_mixin": 6602,
+            "eval_call_args_inner": 96985,
+            "bind_evaled_into_scope": 73622,
+            "enter_callable": 73622,
+            "leave_callable": 73622
+          },
+          "bare_calls": 75101,
+          "qualified_calls": 243854
+        },
+        "current": {
+          "total": {
+            "alloc": 595580,
+            "bytes": 41986479,
+            "realloc": 42577,
+            "copy_bytes": 3515753
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 765074,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 49387,
+              "bytes": 2804535,
+              "realloc": 1345,
+              "copy_bytes": 266816
+            },
+            "emit": {
+              "alloc": 5220,
+              "bytes": 1957147,
+              "realloc": 3444,
+              "copy_bytes": 951252
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 22995,
+              "bytes": 2616085,
+              "realloc": 3403,
+              "copy_bytes": 193133
+            },
+            "rules": {
+              "alloc": 42346,
+              "bytes": 5203807,
+              "realloc": 3706,
+              "copy_bytes": 818063
+            },
+            "declarations": {
+              "alloc": 6398,
+              "bytes": 214602,
+              "realloc": 300,
+              "copy_bytes": 2748
+            },
+            "extend": {
+              "alloc": 206732,
+              "bytes": 9972523,
+              "realloc": 17282,
+              "copy_bytes": 431770
+            },
+            "modules": {
+              "alloc": 43992,
+              "bytes": 5219574,
+              "realloc": 4555,
+              "copy_bytes": 202015
+            },
+            "expressions": {
+              "alloc": 79535,
+              "bytes": 3716043,
+              "realloc": 1457,
+              "copy_bytes": 50996
+            },
+            "builtins": {
+              "alloc": 37280,
+              "bytes": 3240098,
+              "realloc": 4321,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 23780,
+              "bytes": 1144527,
+              "realloc": 49,
+              "copy_bytes": 432
+            },
+            "function_body": {
+              "alloc": 13894,
+              "bytes": 131758,
+              "realloc": 4,
+              "copy_bytes": 1024
+            },
+            "mixins": {
+              "alloc": 37064,
+              "bytes": 3389253,
+              "realloc": 395,
+              "copy_bytes": 392112
+            },
+            "arguments": {
+              "alloc": 19483,
+              "bytes": 1576710,
+              "realloc": 2313,
+              "copy_bytes": 204400
+            },
+            "bindings": {
+              "alloc": 7452,
+              "bytes": 34743,
+              "realloc": 3,
+              "copy_bytes": 992
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 73,
+            "emit": 1,
+            "validate_declarations": 73,
+            "eval_sheet": 1,
+            "exec": 44903,
+            "eval_style_rule": 4454,
+            "eval_decl": 4169,
+            "eval_custom_decl": 506,
+            "apply_extends": 1,
+            "load_module": 271,
+            "eval_expr_inner": 407229,
+            "eval_builtin_module_call": 12319,
+            "call_dispatched": 1562,
+            "call_module": 11324,
+            "call_function": 25343,
+            "run_fn_body": 12576,
+            "exec_include": 6602,
+            "run_mixin": 6602,
+            "eval_call_args_inner": 33215,
+            "bind_evaled_into_scope": 4100,
+            "enter_callable": 4100,
+            "leave_callable": 4100
+          },
+          "bare_calls": 21570,
+          "qualified_calls": 83033
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 1622119,
+            "bytes": 103504178,
+            "realloc": 108721,
+            "copy_bytes": 4020782
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 691951,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 49387,
+              "bytes": 2772951,
+              "realloc": 1345,
+              "copy_bytes": 266816
+            },
+            "emit": {
+              "alloc": 14645,
+              "bytes": 1637453,
+              "realloc": 9407,
+              "copy_bytes": 719803
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 30413,
+              "bytes": 4099787,
+              "realloc": 3601,
+              "copy_bytes": 577453
+            },
+            "rules": {
+              "alloc": 42346,
+              "bytes": 5203804,
+              "realloc": 3706,
+              "copy_bytes": 818063
+            },
+            "declarations": {
+              "alloc": 23374,
+              "bytes": 674617,
+              "realloc": 5942,
+              "copy_bytes": 3084
+            },
+            "extend": {
+              "alloc": 372737,
+              "bytes": 18517384,
+              "realloc": 45352,
+              "copy_bytes": 567896
+            },
+            "modules": {
+              "alloc": 43992,
+              "bytes": 5272208,
+              "realloc": 4555,
+              "copy_bytes": 202015
+            },
+            "expressions": {
+              "alloc": 259565,
+              "bytes": 20927196,
+              "realloc": 2087,
+              "copy_bytes": 50996
+            },
+            "builtins": {
+              "alloc": 434006,
+              "bytes": 36314061,
+              "realloc": 28028,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 3,
+              "bytes": 1736,
+              "realloc": 2,
+              "copy_bytes": 864
+            },
+            "function_body": {
+              "alloc": 139327,
+              "bytes": 1417624,
+              "realloc": 1,
+              "copy_bytes": 32
+            },
+            "mixins": {
+              "alloc": 1484,
+              "bytes": 65619,
+              "realloc": 1,
+              "copy_bytes": 352
+            },
+            "arguments": {
+              "alloc": 33585,
+              "bytes": 5011270,
+              "realloc": 4693,
+              "copy_bytes": 812928
+            },
+            "bindings": {
+              "alloc": 177233,
+              "bytes": 896517,
+              "realloc": 1,
+              "copy_bytes": 480
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 73,
+            "emit": 1,
+            "validate_declarations": 73,
+            "eval_sheet": 1,
+            "exec": 50519,
+            "eval_style_rule": 4454,
+            "eval_decl": 9785,
+            "eval_custom_decl": 506,
+            "apply_extends": 1,
+            "load_module": 271,
+            "eval_expr_inner": 2166727,
+            "eval_builtin_module_call": 225394,
+            "call_dispatched": 23142,
+            "call_module": 225394,
+            "call_function": 67020,
+            "run_fn_body": 209718,
+            "exec_include": 6602,
+            "run_mixin": 6602,
+            "eval_call_args_inner": 96985,
+            "bind_evaled_into_scope": 73622,
+            "enter_callable": 73622,
+            "leave_callable": 73622
+          },
+          "bare_calls": 75101,
+          "qualified_calls": 243854
+        },
+        "current": {
+          "total": {
+            "alloc": 597181,
+            "bytes": 41472332,
+            "realloc": 43692,
+            "copy_bytes": 3269993
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 691951,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 49387,
+              "bytes": 2804535,
+              "realloc": 1345,
+              "copy_bytes": 266816
+            },
+            "emit": {
+              "alloc": 6699,
+              "bytes": 1515594,
+              "realloc": 4537,
+              "copy_bytes": 705492
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 22995,
+              "bytes": 2615771,
+              "realloc": 3403,
+              "copy_bytes": 193133
+            },
+            "rules": {
+              "alloc": 42346,
+              "bytes": 5203804,
+              "realloc": 3706,
+              "copy_bytes": 818063
+            },
+            "declarations": {
+              "alloc": 6520,
+              "bytes": 216190,
+              "realloc": 322,
+              "copy_bytes": 2748
+            },
+            "extend": {
+              "alloc": 206732,
+              "bytes": 9972523,
+              "realloc": 17282,
+              "copy_bytes": 431770
+            },
+            "modules": {
+              "alloc": 43992,
+              "bytes": 5218832,
+              "realloc": 4555,
+              "copy_bytes": 202015
+            },
+            "expressions": {
+              "alloc": 79535,
+              "bytes": 3716043,
+              "realloc": 1457,
+              "copy_bytes": 50996
+            },
+            "builtins": {
+              "alloc": 37280,
+              "bytes": 3240098,
+              "realloc": 4321,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 23780,
+              "bytes": 1144527,
+              "realloc": 49,
+              "copy_bytes": 432
+            },
+            "function_body": {
+              "alloc": 13894,
+              "bytes": 131758,
+              "realloc": 4,
+              "copy_bytes": 1024
+            },
+            "mixins": {
+              "alloc": 37064,
+              "bytes": 3389253,
+              "realloc": 395,
+              "copy_bytes": 392112
+            },
+            "arguments": {
+              "alloc": 19483,
+              "bytes": 1576710,
+              "realloc": 2313,
+              "copy_bytes": 204400
+            },
+            "bindings": {
+              "alloc": 7452,
+              "bytes": 34743,
+              "realloc": 3,
+              "copy_bytes": 992
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 73,
+            "emit": 1,
+            "validate_declarations": 73,
+            "eval_sheet": 1,
+            "exec": 44903,
+            "eval_style_rule": 4454,
+            "eval_decl": 4169,
+            "eval_custom_decl": 506,
+            "apply_extends": 1,
+            "load_module": 271,
+            "eval_expr_inner": 407229,
+            "eval_builtin_module_call": 12319,
+            "call_dispatched": 1562,
+            "call_module": 11324,
+            "call_function": 25343,
+            "run_fn_body": 12576,
+            "exec_include": 6602,
+            "run_mixin": 6602,
+            "eval_call_args_inner": 33215,
+            "bind_evaled_into_scope": 4100,
+            "enter_callable": 4100,
+            "leave_callable": 4100
+          },
+          "bare_calls": 21570,
+          "qualified_calls": 83033
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 61054,
+            "bytes": 7238964,
+            "realloc": 1502,
+            "copy_bytes": 876860
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 85510,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 17796,
+              "bytes": 2103418,
+              "realloc": 162,
+              "copy_bytes": 466768
+            },
+            "emit": {
+              "alloc": 5,
+              "bytes": 18640,
+              "realloc": 13,
+              "copy_bytes": 9224
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 5895,
+              "bytes": 1964304,
+              "realloc": 563,
+              "copy_bytes": 24264
+            },
+            "rules": {
+              "alloc": 15069,
+              "bytes": 2070422,
+              "realloc": 529,
+              "copy_bytes": 373489
+            },
+            "declarations": {
+              "alloc": 9899,
+              "bytes": 126219,
+              "realloc": 2,
+              "copy_bytes": 135
+            },
+            "extend": {
+              "alloc": 58,
+              "bytes": 6791,
+              "realloc": 4,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 4354,
+              "bytes": 605001,
+              "realloc": 22,
+              "copy_bytes": 316
+            },
+            "builtins": {
+              "alloc": 4830,
+              "bytes": 74961,
+              "realloc": 198,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 4,
+              "bytes": 1752,
+              "realloc": 3,
+              "copy_bytes": 872
+            },
+            "function_body": {
+              "alloc": 378,
+              "bytes": 13708,
+              "realloc": 2,
+              "copy_bytes": 160
+            },
+            "mixins": {
+              "alloc": 1,
+              "bytes": 352,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 154432,
+              "realloc": 1,
+              "copy_bytes": 128
+            },
+            "bindings": {
+              "alloc": 432,
+              "bytes": 13454,
+              "realloc": 3,
+              "copy_bytes": 1504
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 14,
+            "emit": 1,
+            "validate_declarations": 14,
+            "eval_sheet": 1,
+            "exec": 4050,
+            "eval_style_rule": 2040,
+            "eval_decl": 2146,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 29067,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 2309,
+            "call_module": 0,
+            "call_function": 116,
+            "run_fn_body": 596,
+            "exec_include": 10,
+            "run_mixin": 10,
+            "eval_call_args_inner": 2435,
+            "bind_evaled_into_scope": 126,
+            "enter_callable": 126,
+            "leave_callable": 126
+          },
+          "bare_calls": 2541,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 61193,
+            "bytes": 6870820,
+            "realloc": 1527,
+            "copy_bytes": 881148
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 85510,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 17796,
+              "bytes": 2105530,
+              "realloc": 162,
+              "copy_bytes": 466768
+            },
+            "emit": {
+              "alloc": 5,
+              "bytes": 18640,
+              "realloc": 13,
+              "copy_bytes": 9224
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 5895,
+              "bytes": 1768432,
+              "realloc": 563,
+              "copy_bytes": 24264
+            },
+            "rules": {
+              "alloc": 15070,
+              "bytes": 2070550,
+              "realloc": 530,
+              "copy_bytes": 373553
+            },
+            "declarations": {
+              "alloc": 9899,
+              "bytes": 126219,
+              "realloc": 2,
+              "copy_bytes": 135
+            },
+            "extend": {
+              "alloc": 58,
+              "bytes": 6791,
+              "realloc": 4,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 4357,
+              "bytes": 484465,
+              "realloc": 22,
+              "copy_bytes": 316
+            },
+            "builtins": {
+              "alloc": 4830,
+              "bytes": 74961,
+              "realloc": 198,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 17,
+              "bytes": 3464,
+              "realloc": 12,
+              "copy_bytes": 1528
+            },
+            "function_body": {
+              "alloc": 500,
+              "bytes": 17428,
+              "realloc": 17,
+              "copy_bytes": 3712
+            },
+            "mixins": {
+              "alloc": 1,
+              "bytes": 352,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "bindings": {
+              "alloc": 432,
+              "bytes": 11958,
+              "realloc": 3,
+              "copy_bytes": 1568
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 14,
+            "emit": 1,
+            "validate_declarations": 14,
+            "eval_sheet": 1,
+            "exec": 4050,
+            "eval_style_rule": 2040,
+            "eval_decl": 2146,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 23820,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 2309,
+            "call_module": 0,
+            "call_function": 116,
+            "run_fn_body": 214,
+            "exec_include": 10,
+            "run_mixin": 10,
+            "eval_call_args_inner": 2435,
+            "bind_evaled_into_scope": 126,
+            "enter_callable": 126,
+            "leave_callable": 126
+          },
+          "bare_calls": 2541,
+          "qualified_calls": 0
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 57246,
+            "bytes": 7151594,
+            "realloc": 1508,
+            "copy_bytes": 869364
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 62575,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 17796,
+              "bytes": 2103418,
+              "realloc": 162,
+              "copy_bytes": 466768
+            },
+            "emit": {
+              "alloc": 19,
+              "bytes": 3906,
+              "realloc": 19,
+              "copy_bytes": 1728
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 5895,
+              "bytes": 1964304,
+              "realloc": 563,
+              "copy_bytes": 24264
+            },
+            "rules": {
+              "alloc": 15069,
+              "bytes": 2070422,
+              "realloc": 529,
+              "copy_bytes": 373489
+            },
+            "declarations": {
+              "alloc": 6077,
+              "bytes": 76518,
+              "realloc": 2,
+              "copy_bytes": 135
+            },
+            "extend": {
+              "alloc": 58,
+              "bytes": 6791,
+              "realloc": 4,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 4354,
+              "bytes": 605001,
+              "realloc": 22,
+              "copy_bytes": 316
+            },
+            "builtins": {
+              "alloc": 4830,
+              "bytes": 74961,
+              "realloc": 198,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 4,
+              "bytes": 1752,
+              "realloc": 3,
+              "copy_bytes": 872
+            },
+            "function_body": {
+              "alloc": 378,
+              "bytes": 13708,
+              "realloc": 2,
+              "copy_bytes": 160
+            },
+            "mixins": {
+              "alloc": 1,
+              "bytes": 352,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 154432,
+              "realloc": 1,
+              "copy_bytes": 128
+            },
+            "bindings": {
+              "alloc": 432,
+              "bytes": 13454,
+              "realloc": 3,
+              "copy_bytes": 1504
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 14,
+            "emit": 1,
+            "validate_declarations": 14,
+            "eval_sheet": 1,
+            "exec": 4050,
+            "eval_style_rule": 2040,
+            "eval_decl": 2146,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 29067,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 2309,
+            "call_module": 0,
+            "call_function": 116,
+            "run_fn_body": 596,
+            "exec_include": 10,
+            "run_mixin": 10,
+            "eval_call_args_inner": 2435,
+            "bind_evaled_into_scope": 126,
+            "enter_callable": 126,
+            "leave_callable": 126
+          },
+          "bare_calls": 2541,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 57385,
+            "bytes": 6783450,
+            "realloc": 1533,
+            "copy_bytes": 873652
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 62575,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 17796,
+              "bytes": 2105530,
+              "realloc": 162,
+              "copy_bytes": 466768
+            },
+            "emit": {
+              "alloc": 19,
+              "bytes": 3906,
+              "realloc": 19,
+              "copy_bytes": 1728
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 5895,
+              "bytes": 1768432,
+              "realloc": 563,
+              "copy_bytes": 24264
+            },
+            "rules": {
+              "alloc": 15070,
+              "bytes": 2070550,
+              "realloc": 530,
+              "copy_bytes": 373553
+            },
+            "declarations": {
+              "alloc": 6077,
+              "bytes": 76518,
+              "realloc": 2,
+              "copy_bytes": 135
+            },
+            "extend": {
+              "alloc": 58,
+              "bytes": 6791,
+              "realloc": 4,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 4357,
+              "bytes": 484465,
+              "realloc": 22,
+              "copy_bytes": 316
+            },
+            "builtins": {
+              "alloc": 4830,
+              "bytes": 74961,
+              "realloc": 198,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 17,
+              "bytes": 3464,
+              "realloc": 12,
+              "copy_bytes": 1528
+            },
+            "function_body": {
+              "alloc": 500,
+              "bytes": 17428,
+              "realloc": 17,
+              "copy_bytes": 3712
+            },
+            "mixins": {
+              "alloc": 1,
+              "bytes": 352,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "bindings": {
+              "alloc": 432,
+              "bytes": 11958,
+              "realloc": 3,
+              "copy_bytes": 1568
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 14,
+            "emit": 1,
+            "validate_declarations": 14,
+            "eval_sheet": 1,
+            "exec": 4050,
+            "eval_style_rule": 2040,
+            "eval_decl": 2146,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 23820,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 2309,
+            "call_module": 0,
+            "call_function": 116,
+            "run_fn_body": 214,
+            "exec_include": 10,
+            "run_mixin": 10,
+            "eval_call_args_inner": 2435,
+            "bind_evaled_into_scope": 126,
+            "enter_callable": 126,
+            "leave_callable": 126
+          },
+          "bare_calls": 2541,
+          "qualified_calls": 0
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 73370,
+            "bytes": 10746762,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 531397,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 2414,
+              "bytes": 148048,
+              "realloc": 14,
+              "copy_bytes": 17256
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 16,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 7630,
+              "bytes": 2130962,
+              "realloc": 405,
+              "copy_bytes": 57
+            },
+            "rules": {
+              "alloc": 30423,
+              "bytes": 5630174,
+              "realloc": 816,
+              "copy_bytes": 1001280
+            },
+            "declarations": {
+              "alloc": 13201,
+              "bytes": 198398,
+              "realloc": 3,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 11669,
+              "bytes": 1559075,
+              "realloc": 487,
+              "copy_bytes": 3304
+            },
+            "builtins": {
+              "alloc": 2400,
+              "bytes": 57600,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 486528,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 807,
+              "bytes": 4212,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 10801,
+            "eval_style_rule": 6000,
+            "eval_decl": 12800,
+            "eval_custom_decl": 400,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 50012,
+            "eval_builtin_module_call": 5600,
+            "call_dispatched": 4800,
+            "call_module": 5600,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 400,
+            "run_mixin": 400,
+            "eval_call_args_inner": 5200,
+            "bind_evaled_into_scope": 400,
+            "enter_callable": 400,
+            "leave_callable": 400
+          },
+          "bare_calls": 4800,
+          "qualified_calls": 5600
+        },
+        "current": {
+          "total": {
+            "alloc": 76574,
+            "bytes": 10292314,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 531397,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 2414,
+              "bytes": 148208,
+              "realloc": 14,
+              "copy_bytes": 17256
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 16,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 7630,
+              "bytes": 2130582,
+              "realloc": 405,
+              "copy_bytes": 57
+            },
+            "rules": {
+              "alloc": 30423,
+              "bytes": 5630174,
+              "realloc": 816,
+              "copy_bytes": 1001280
+            },
+            "declarations": {
+              "alloc": 13201,
+              "bytes": 198398,
+              "realloc": 3,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 12473,
+              "bytes": 1114611,
+              "realloc": 487,
+              "copy_bytes": 3304
+            },
+            "builtins": {
+              "alloc": 4800,
+              "bytes": 230400,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 807,
+              "bytes": 4096,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 10801,
+            "eval_style_rule": 6000,
+            "eval_decl": 12800,
+            "eval_custom_decl": 400,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 38812,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 4800,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 400,
+            "run_mixin": 400,
+            "eval_call_args_inner": 5200,
+            "bind_evaled_into_scope": 400,
+            "enter_callable": 400,
+            "leave_callable": 400
+          },
+          "bare_calls": 4800,
+          "qualified_calls": 5600
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 83270,
+            "bytes": 10804864,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 441099,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 2414,
+              "bytes": 148048,
+              "realloc": 14,
+              "copy_bytes": 17256
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 16,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 7630,
+              "bytes": 2130962,
+              "realloc": 405,
+              "copy_bytes": 57
+            },
+            "rules": {
+              "alloc": 30423,
+              "bytes": 5630174,
+              "realloc": 816,
+              "copy_bytes": 1001280
+            },
+            "declarations": {
+              "alloc": 23101,
+              "bytes": 346798,
+              "realloc": 4378,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 11669,
+              "bytes": 1559075,
+              "realloc": 487,
+              "copy_bytes": 3304
+            },
+            "builtins": {
+              "alloc": 2400,
+              "bytes": 57600,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 486528,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 807,
+              "bytes": 4212,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 10801,
+            "eval_style_rule": 6000,
+            "eval_decl": 12800,
+            "eval_custom_decl": 400,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 50012,
+            "eval_builtin_module_call": 5600,
+            "call_dispatched": 4800,
+            "call_module": 5600,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 400,
+            "run_mixin": 400,
+            "eval_call_args_inner": 5200,
+            "bind_evaled_into_scope": 400,
+            "enter_callable": 400,
+            "leave_callable": 400
+          },
+          "bare_calls": 4800,
+          "qualified_calls": 5600
+        },
+        "current": {
+          "total": {
+            "alloc": 86474,
+            "bytes": 10350416,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 441099,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 2414,
+              "bytes": 148208,
+              "realloc": 14,
+              "copy_bytes": 17256
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 16,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 7630,
+              "bytes": 2130582,
+              "realloc": 405,
+              "copy_bytes": 57
+            },
+            "rules": {
+              "alloc": 30423,
+              "bytes": 5630174,
+              "realloc": 816,
+              "copy_bytes": 1001280
+            },
+            "declarations": {
+              "alloc": 23101,
+              "bytes": 346798,
+              "realloc": 4378,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 12473,
+              "bytes": 1114611,
+              "realloc": 487,
+              "copy_bytes": 3304
+            },
+            "builtins": {
+              "alloc": 4800,
+              "bytes": 230400,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 807,
+              "bytes": 4096,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 10801,
+            "eval_style_rule": 6000,
+            "eval_decl": 12800,
+            "eval_custom_decl": 400,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 38812,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 4800,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 400,
+            "run_mixin": 400,
+            "eval_call_args_inner": 5200,
+            "bind_evaled_into_scope": 400,
+            "enter_callable": 400,
+            "leave_callable": 400
+          },
+          "bare_calls": 4800,
+          "qualified_calls": 5600
+        }
+      }
+    },
+    "extend_heavy": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 195158,
+            "bytes": 11228941,
+            "realloc": 10245,
+            "copy_bytes": 866043
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 25296,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 1900,
+              "bytes": 124311,
+              "realloc": 66,
+              "copy_bytes": 10008
+            },
+            "emit": {
+              "alloc": 1700,
+              "bytes": 57514,
+              "realloc": 961,
+              "copy_bytes": 18228
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 1326,
+              "bytes": 235201,
+              "realloc": 238,
+              "copy_bytes": 60480
+            },
+            "rules": {
+              "alloc": 1119,
+              "bytes": 176868,
+              "realloc": 50,
+              "copy_bytes": 38041
+            },
+            "declarations": {
+              "alloc": 228,
+              "bytes": 2800,
+              "realloc": 8,
+              "copy_bytes": 30
+            },
+            "extend": {
+              "alloc": 188330,
+              "bytes": 10531943,
+              "realloc": 8910,
+              "copy_bytes": 739256
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 261,
+              "bytes": 56028,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 234,
+              "bytes": 10660,
+              "realloc": 12,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 38,
+              "bytes": 8320,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 183,
+            "eval_style_rule": 178,
+            "eval_decl": 188,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 566,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 38,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 38,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "bare_calls": 38,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 188071,
+            "bytes": 10744365,
+            "realloc": 9281,
+            "copy_bytes": 861835
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 25296,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 1900,
+              "bytes": 124919,
+              "realloc": 66,
+              "copy_bytes": 10008
+            },
+            "emit": {
+              "alloc": 1463,
+              "bytes": 54782,
+              "realloc": 882,
+              "copy_bytes": 18228
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 1326,
+              "bytes": 235201,
+              "realloc": 238,
+              "copy_bytes": 60480
+            },
+            "rules": {
+              "alloc": 1119,
+              "bytes": 176868,
+              "realloc": 50,
+              "copy_bytes": 38041
+            },
+            "declarations": {
+              "alloc": 228,
+              "bytes": 2800,
+              "realloc": 8,
+              "copy_bytes": 30
+            },
+            "extend": {
+              "alloc": 181360,
+              "bytes": 10058323,
+              "realloc": 8025,
+              "copy_bytes": 735048
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 375,
+              "bytes": 53052,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 240,
+              "bytes": 7924,
+              "realloc": 12,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 38,
+              "bytes": 5200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 183,
+            "eval_style_rule": 178,
+            "eval_decl": 188,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 566,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 32,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 38,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "bare_calls": 38,
+          "qualified_calls": 0
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 195300,
+            "bytes": 11229048,
+            "realloc": 10262,
+            "copy_bytes": 866043
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 23392,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 1900,
+              "bytes": 124311,
+              "realloc": 66,
+              "copy_bytes": 10008
+            },
+            "emit": {
+              "alloc": 1728,
+              "bytes": 58270,
+              "realloc": 973,
+              "copy_bytes": 18228
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 1326,
+              "bytes": 235201,
+              "realloc": 238,
+              "copy_bytes": 60480
+            },
+            "rules": {
+              "alloc": 1119,
+              "bytes": 176868,
+              "realloc": 50,
+              "copy_bytes": 38041
+            },
+            "declarations": {
+              "alloc": 342,
+              "bytes": 4055,
+              "realloc": 13,
+              "copy_bytes": 30
+            },
+            "extend": {
+              "alloc": 188330,
+              "bytes": 10531943,
+              "realloc": 8910,
+              "copy_bytes": 739256
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 261,
+              "bytes": 56028,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 234,
+              "bytes": 10660,
+              "realloc": 12,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 38,
+              "bytes": 8320,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 183,
+            "eval_style_rule": 178,
+            "eval_decl": 188,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 566,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 38,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 38,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "bare_calls": 38,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 188213,
+            "bytes": 10744472,
+            "realloc": 9298,
+            "copy_bytes": 861835
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 23392,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 1900,
+              "bytes": 124919,
+              "realloc": 66,
+              "copy_bytes": 10008
+            },
+            "emit": {
+              "alloc": 1491,
+              "bytes": 55538,
+              "realloc": 894,
+              "copy_bytes": 18228
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 1326,
+              "bytes": 235201,
+              "realloc": 238,
+              "copy_bytes": 60480
+            },
+            "rules": {
+              "alloc": 1119,
+              "bytes": 176868,
+              "realloc": 50,
+              "copy_bytes": 38041
+            },
+            "declarations": {
+              "alloc": 342,
+              "bytes": 4055,
+              "realloc": 13,
+              "copy_bytes": 30
+            },
+            "extend": {
+              "alloc": 181360,
+              "bytes": 10058323,
+              "realloc": 8025,
+              "copy_bytes": 735048
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 375,
+              "bytes": 53052,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 240,
+              "bytes": 7924,
+              "realloc": 12,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 38,
+              "bytes": 5200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 183,
+            "eval_style_rule": 178,
+            "eval_decl": 188,
+            "eval_custom_decl": 1,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 566,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 32,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 38,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "bare_calls": 38,
+          "qualified_calls": 0
+        }
+      }
+    },
+    "outer_write": {
+      "expanded": {
+        "stock": {
+          "total": {
+            "alloc": 722,
+            "bytes": 97373,
+            "realloc": 105,
+            "copy_bytes": 13056
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 2869,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 443,
+              "bytes": 55292,
+              "realloc": 72,
+              "copy_bytes": 9928
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 2,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 237,
+              "bytes": 36903,
+              "realloc": 31,
+              "copy_bytes": 3128
+            },
+            "rules": {
+              "alloc": 9,
+              "bytes": 1288,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "declarations": {
+              "alloc": 2,
+              "bytes": 13,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 6,
+              "bytes": 640,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 2115,
+            "eval_style_rule": 1,
+            "eval_decl": 1,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 22664,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 1,
+            "run_mixin": 1,
+            "eval_call_args_inner": 1,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 1,
+            "leave_callable": 1
+          },
+          "bare_calls": 0,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 722,
+            "bytes": 89565,
+            "realloc": 106,
+            "copy_bytes": 13312
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 2869,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 443,
+              "bytes": 55292,
+              "realloc": 72,
+              "copy_bytes": 9928
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 2,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 237,
+              "bytes": 29095,
+              "realloc": 32,
+              "copy_bytes": 3384
+            },
+            "rules": {
+              "alloc": 9,
+              "bytes": 1288,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "declarations": {
+              "alloc": 2,
+              "bytes": 13,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 6,
+              "bytes": 640,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 2115,
+            "eval_style_rule": 1,
+            "eval_decl": 1,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 14472,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 1,
+            "run_mixin": 1,
+            "eval_call_args_inner": 1,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 1,
+            "leave_callable": 1
+          },
+          "bare_calls": 0,
+          "qualified_calls": 0
+        }
+      },
+      "compressed": {
+        "stock": {
+          "total": {
+            "alloc": 722,
+            "bytes": 97366,
+            "realloc": 105,
+            "copy_bytes": 13056
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 2862,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 443,
+              "bytes": 55292,
+              "realloc": 72,
+              "copy_bytes": 9928
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 2,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 237,
+              "bytes": 36903,
+              "realloc": 31,
+              "copy_bytes": 3128
+            },
+            "rules": {
+              "alloc": 9,
+              "bytes": 1288,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "declarations": {
+              "alloc": 2,
+              "bytes": 13,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 6,
+              "bytes": 640,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 2115,
+            "eval_style_rule": 1,
+            "eval_decl": 1,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 22664,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 1,
+            "run_mixin": 1,
+            "eval_call_args_inner": 1,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 1,
+            "leave_callable": 1
+          },
+          "bare_calls": 0,
+          "qualified_calls": 0
+        },
+        "current": {
+          "total": {
+            "alloc": 722,
+            "bytes": 89558,
+            "realloc": 106,
+            "copy_bytes": 13312
+          },
+          "by_phase": {
+            "pipeline": {
+              "alloc": 22,
+              "bytes": 2862,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse": {
+              "alloc": 443,
+              "bytes": 55292,
+              "realloc": 72,
+              "copy_bytes": 9928
+            },
+            "emit": {
+              "alloc": 1,
+              "bytes": 8,
+              "realloc": 2,
+              "copy_bytes": 0
+            },
+            "validate": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "statements": {
+              "alloc": 237,
+              "bytes": 29095,
+              "realloc": 32,
+              "copy_bytes": 3384
+            },
+            "rules": {
+              "alloc": 9,
+              "bytes": 1288,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "declarations": {
+              "alloc": 2,
+              "bytes": 13,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "modules": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "expressions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "builtins": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "functions": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "function_body": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "mixins": {
+              "alloc": 2,
+              "bytes": 360,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "arguments": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "bindings": {
+              "alloc": 6,
+              "bytes": 640,
+              "realloc": 0,
+              "copy_bytes": 0
+            }
+          },
+          "calls": {
+            "compile": 1,
+            "compile_inner": 1,
+            "parse_inner": 1,
+            "emit": 1,
+            "validate_declarations": 1,
+            "eval_sheet": 1,
+            "exec": 2115,
+            "eval_style_rule": 1,
+            "eval_decl": 1,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 14472,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 1,
+            "run_mixin": 1,
+            "eval_call_args_inner": 1,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 1,
+            "leave_callable": 1
+          },
+          "bare_calls": 0,
+          "qualified_calls": 0
+        }
+      }
+    }
+  }
+}
