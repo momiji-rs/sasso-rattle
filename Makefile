@@ -140,3 +140,4 @@ include shades/targets.mk
 include contrast/targets.mk
 include scan/targets.mk
 include tailguard/targets.mk
+include profile38/targets.mk

@@ -29,8 +29,9 @@ def leaf_name(symbol):
     return symbol[:180]
 
 
-def summarize(trace, contexts=False, markers=()):
+def summarize(trace, contexts=False, markers=(), split=None):
     marked = Counter()
+    sections = Counter()
     labels = {f"framework::eval::control_flow::mark_{m}": m for m in markers}
     callers = {name: Counter() for name in ("call_function", "run_mixin", "outside")}
     owners = Counter()
@@ -49,6 +50,11 @@ def summarize(trace, contexts=False, markers=()):
         call_tree += "call_function" in marks or "run_mixin" in marks
         owner = METHODS[marks[0]]
         owners[owner] += 1
+        if split and owner == split[0]:
+            # Classify only within the requested phase. Shared helpers such
+            # as parse_list also run during ordinary selector evaluation.
+            sections[next((s.rsplit("::", 1)[-1] for s in frames
+                           if s.rsplit("::", 1)[-1] in split[1]), "other")] += 1
         if markers:
             marked[next((labels[s.split("::<", 1)[0]] for s in frames
                          if s.split("::<", 1)[0] in labels), "other")] += 1
@@ -68,12 +74,14 @@ def summarize(trace, contexts=False, markers=()):
                 leaf={k: dict(hot[k].most_common(8)) for k in GROUPS})
     if contexts:
         result["contexts"] = {label: {k: c[k] for k in GROUPS} for label, c in callers.items()}
+    if split:
+        result["sections"] = dict(sections)
     if markers:
         result["marked"] = dict(marked)
     return result
 
 
-def sample(binary, mode, path, n, css, event="cycles:u", contexts=False, markers=()):
+def sample(binary, mode, path, n, css, event="cycles:u", contexts=False, markers=(), split=None):
     with TemporaryDirectory(dir=BUILD) as tmp:
         data = Path(tmp) / "samples"
         p = sp.run(["perf", "record", "-q", "-e", event, "-c", str(PERIOD),
@@ -83,7 +91,7 @@ def sample(binary, mode, path, n, css, event="cycles:u", contexts=False, markers
             raise RuntimeError(p.stderr[-1500:])
         compare(path, "perf record", css, p.stdout)
         trace = sp.check_output(["perf", "script", "-i", data, "-F", "ip,sym", "--no-inline"], text=True)
-    return dict(iterations=n, **summarize(trace, contexts, markers))
+    return dict(iterations=n, **summarize(trace, contexts, markers, split))
 
 
 def measure(args):

@@ -9,10 +9,10 @@ from hotspots_report import EVAL, GROUPS, METRICS, ROOT, VERSIONS, compare, read
 PUBLISHED = ROOT / "results/profile32"
 
 
-def owners(folder):
-    old = read(ROOT / "results/hotspots/hotspots-traffic.json")["cases"]
-    traffic = read(folder / "profile32-traffic.json")
-    counts = read(folder / "profile32-owners.json")
+def owners(folder, label="profile32", previous="hotspots"):
+    old = read(ROOT / "results" / previous / f"{previous}-traffic.json")["cases"]
+    traffic = read(folder / f"{label}-traffic.json")
+    counts = read(folder / f"{label}-owners.json")
     assert set(counts) == set(traffic["cases"]) == set(old)
     ranks = {}
     reproduced = 0
@@ -37,7 +37,7 @@ def owners(folder):
                 ranks[name][version] = sorted(ordered, key=lambda x: -x["visits"])
         print(name, [(r["name"], r["visits"]) for r in ranks[name]["after"][:5]])
     print(len(traffic["inputs"]), "inputs,", reproduced, "counter records reproduced")
-    if folder.resolve() == PUBLISHED.resolve():
+    if folder.resolve() == (ROOT / "results" / label).resolve():
         assert reproduced == len(old) * 2
     return ranks
 
@@ -57,16 +57,15 @@ def focus(summary, name, metric):
     return {summary["names"][k]: n / s["rooted"] for k, n in s["marked"].items() if k != "other"}
 
 
-def render(folder):
-    ranks = owners(folder)
+def profiles(folder, ranks, label, inspect):
     output = {}
     orders = []
     builds = set()
-    for path in sorted(folder.glob("profile32-time-*.json"), reverse=True):
+    for path in sorted(folder.glob(f"{label}-time-*.json"), reverse=True):
         t = read(path)
         cpu = t["cpu"]
-        p = read(folder / f"profile32-stacks-{cpu}.json")
-        f = read(folder / f"profile32-focus-{cpu}.json")
+        p = read(folder / f"{label}-stacks-{cpu}.json")
+        f = read(folder / f"{label}-focus-{cpu}.json")
         assert cpu == p["cpu"] == f["cpu"] and p["period"] == f["period"] == 180001
         assert set(f["cases"]) == {"bootstrap", "bulma"}
         assert set(t["cases"]) == set(p["cases"]) == set(ranks)
@@ -96,8 +95,14 @@ def render(folder):
                 print(cpu, name, metric, "stock %.3f  prev %.3f  evaluator10 %.3f  expr-free %.3f" %
                       (speed, prev["total"]/now["total"], speed/(1-.9*work), speed/(1-now["shares"]["Expressions"])))
                 print("  ", " ".join(f"{now['shares'][k]*100:.2f}" for k in GROUPS))
-                row["markers"] = focus(f, name, metric)
+                row["markers"] = inspect(f, name, metric)
     assert len(builds) == 1 and len(orders) == 2 and orders[0] == orders[1][::-1]
+    return output
+
+
+def render(folder):
+    ranks = owners(folder)
+    output = profiles(folder, ranks, "profile32", focus)
     payload = json.dumps(dict(cases=output, evaluator=EVAL, ranks=ranks), allow_nan=False).replace("<", r"\u003c")
     html = (ROOT / "hotspots/model.html").read_text()
     html = html.replace("EXPERIMENT 27", "EXPERIMENT 32").replace("experiment 26", "experiment 30")

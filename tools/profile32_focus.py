@@ -17,19 +17,19 @@ NAMES = {"utility": "generate-utility", "palette": "generate-color-palette",
          "divide": "divide", "luminance": "luminance", "color": "bulmaColorLuminance"}
 
 
-def instrument():
-    dest = BUILD / "profile32-marked-src"
-    shutil.copytree(BUILD / "audit-pathmemo-stack-src", dest, dirs_exist_ok=True)
+def instrument(source="pathmemo", dest=BUILD / "profile32-marked-src", names=NAMES,
+               functions=("divide", "luminance", "color"), mixins=("utility", "palette")):
+    shutil.copytree(BUILD / f"audit-{source}-stack-src", dest, dirs_exist_ok=True)
     file = "eval/control_flow.rs"
     for kind, target, labels in (
-        ("func", "self.run_fn_body(&func.def.body)", ("divide", "luminance", "color")),
-        ("mixin", "self.exec(&mixin.def.body, parents, sink)", ("utility", "palette")),
+        ("func", "self.run_fn_body(&func.def.body)", functions),
+        ("mixin", "self.exec(&mixin.def.body, parents, sink)", mixins),
     ):
-        arms = "".join(f'    "{NAMES[label]}" => mark_{label}(|| {target}),\n' for label in labels)
+        arms = "".join(f'    "{names[label]}" => mark_{label}(|| {target}),\n' for label in labels)
         replace(dest, file, "let r = " + target + ";",
                 f"let r = match {kind}.def.name.as_str() {{\n{arms}    _ => {target},\n}};")
     with (dest / file).open("a") as f:
-        for i, label in enumerate(NAMES):
+        for i, label in enumerate(names):
             # Distinct post-call barriers prevent folding and tail calls.
             f.write(f"""
 #[inline(never)]

@@ -1,0 +1,82 @@
+<style>
+.breakdown {margin:20px 0}
+.breakdown h2 {font-size:20px;margin:15px 16px 6px;letter-spacing:-.02em}
+.breakdown td,.breakdown th {width:auto;display:table-cell}
+.breakdown td:nth-child(3) {font-weight:400;color:inherit}
+.breakdown tbody td:last-child {font-weight:700;color:var(--teal)}
+.breakdown th:first-child {overflow-wrap:anywhere}
+.breakdown .bar {display:flex;background:#e3ebf2;border-radius:4px;margin-top:5px;height:5px}
+.bar span {background:var(--teal);border-radius:4px}
+.breakdown p:last-child {margin-top:14px}
+.breakdown [data-note] {background:#eff8f6;padding:12px 15px;margin:0;color:#16584f}
+@media(max-width:740px){
+.breakdown table {table-layout:fixed}
+.breakdown th:first-child {width:37%}
+.breakdown .previous,.breakdown .size {display:none}
+.breakdown td,.breakdown th {font-size:12px;overflow-wrap:anywhere}
+}
+</style>
+<script>
+{
+  const ranks=JSON.parse(el("profiles").textContent).ranks;
+  const box=document.createElement("div");
+  box.innerHTML=`
+    <article class="breakdown" id="extension">
+      <h2>Inside @extend</h2>
+      <p id="extCaption"></p>
+      <table><thead><tr><th scope="col">Work</th><th scope="col">Of @extend</th>
+        <th scope="col">Of compile</th><th scope="col">Allocations</th><th class="size" scope="col">Requested KiB</th>
+      </tr></thead><tbody id="steps"></tbody></table>
+      <p data-note id="saving"></p>
+    </article>
+    <article class="breakdown">
+      <h2>Which Sass calls account for the work?</h2>
+      <p id="context"></p>
+      <table><thead><tr><th scope="col">Sass context</th><th class="previous" scope="col">Exp. 30 visits</th>
+        <th scope="col">Exp. 37 visits</th><th scope="col">From arguments</th>
+        <th class="previous" scope="col">Exp. 30 body</th><th scope="col">Exp. 37 body</th>
+      </tr></thead><tbody id="owners"></tbody></table>
+      <p>Visits count expressions in the nearest active call. Body shares include descendants up to the next marked body. A dash means no recorded sample. Body and phase shares overlap.</p>
+    </article>`;
+  document.querySelector("main").append(box);
+  const number=n=>n.toLocaleString("en-US");
+  function add(table, label, values) {
+    const row=table.insertRow(), head=document.createElement("th");
+    head.scope="row";head.textContent=label;row.append(head);
+    values.forEach((v,i)=>{
+      const cell=row.insertCell();
+      cell.className=table.id==="owners" && (i===0||i===3)?"previous":table.id==="steps"&&i===3?"size":"";
+      cell.textContent=v;
+    });
+    return row;
+  }
+  function details(){
+    const {after,markers,sections}=record(), unit=metric.value==="cycles"?"cycles":"instructions";
+    const items=Object.entries(sections||{}).sort((a,b)=>b[1].share-a[1].share);
+    el("extension").hidden=!items.length;
+    el("steps").replaceChildren();
+    if(items.length){
+      el("extCaption").textContent="Experiment 37 · Separate "+unit+" samples and allocation counts for expanded CSS. The two percentage columns use different denominators.";
+      for(const [name,d] of items){
+        const row=add(el("steps"),name,[percent(d.share),percent(d.full),number(d.alloc),number(Math.round(d.size/1024))]);
+        const bar=document.createElement("div"), fill=document.createElement("span");
+        bar.className="bar"; fill.style.width=percent(d.share); bar.append(fill); row.cells[1].append(bar);
+      }
+      const [top,d]=items[0];
+      el("saving").textContent="Halving the "+unit+" for “"+top+"” alone would save "+percent(d.full/2)+" of the full compile if all other costs stayed fixed.";
+    }
+    const data=ranks[sheet.value], before=new Map(data.before.map(r=>[r.name,r.visits]));
+    const c=after.expr_context;
+    el("context").textContent="Experiment 37 · Mixins account for "+percent(c.run_mixin)+" of expression "+unit+", functions for "+percent(c.call_function)+" and other contexts for "+percent(c.outside)+". Body shares use total compile "+unit+".";
+    el("owners").replaceChildren();
+    for(const item of data.after.filter(r=>r.visits).slice(0,12)){
+      const key=item.name.substring(item.name.indexOf(":")+1);
+      const share=v=>markers[v]&&Object.hasOwn(markers[v],key)?percent(markers[v][key]):"—";
+      const label=item.name.replace(/^mixin:/,"@mixin ").replace(/^fn:/,"@function ").replace(/^outside$/,"Outside calls");
+      add(el("owners"),label,[number(before.get(item.name)??0), number(item.visits),number(item.args),share("before"),share("after")]);
+    }
+  }
+  for(const menu of [sheet,cpu,metric])menu.addEventListener("change",details);
+  details();
+}
+</script>

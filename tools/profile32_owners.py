@@ -31,10 +31,10 @@ def instrument(source):
                 f'let owner = crate::owner::Frame::enter("{label}", &callable.def.name); owner.body(); ' + anchor)
 
 
-def observe(version, path, suffix):
-    binary, mode = VERSIONS[version]
+def observe(version, path, suffix, versions=VERSIONS, sources=SOURCES):
+    binary, mode = versions[version]
     css, log = run(binary, path, mode + suffix)
-    output, raw = run(BUILD / f"profile32-{SOURCES[version]}-owners", path, mode + suffix)
+    output, raw = run(BUILD / f"profile32-{sources[version]}-owners", path, mode + suffix)
     compare(path, "observer CSS", css, output)
     compare(path, "observer stderr", log, b"".join(
         s for s in raw.splitlines(keepends=True) if not s.startswith(b"probe ")))
