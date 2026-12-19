@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗六 · 位元碼應該涵蓋多大的範圍？
+
+把整段純數值 `@while` 迴圈編成暫存器指令後，Bootstrap 5.3.8 兩輪完整編譯的加速比為 **1.39–1.42×**，第一輪從 44.87 ms 降到 32.25 ms。Bulma 沒有符合條件的迴圈，Font Awesome 雖然命中 113 次，總共只執行 2,900 條虛擬機指令。
+
+這輪固定使用 Rust。Bootstrap 與 Bulma 的變數讀取有九成以上命中局部槽位。搭配逐式位元碼後，雖然能處理 Bootstrap 約 67% 的運算節點，完整編譯卻比原版多花 4% 時間。整段迴圈版本能把中間數值留在暫存器，省去每次反覆查找變數與建立 Sass 值的成本。
+
+[完整量測、限制與重現方式](results/vm/README.md) · [變數槽位](vm/slots.rs) · [運算式位元碼](vm/tape.rs) · [迴圈虛擬機](vm/registers.rs)
 
 ## 實驗五 · 哪些工作能快十倍？
 
@@ -84,6 +92,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-runtime test-runtime-units` | 另外驗證實驗五的三個原型與上游單元測試，需要 GNU patch。 |
 | `make bench-runtime` | 量測實驗五的重複工作與對照組，寫入 `build/runtime.json`。 |
 | `make bench-frameworks` | [安裝三套框架](results/runtime/README.md#reproduce)後，量測包含實際檔案載入的完整編譯。 |
+| `make test-vm test-vm-units` | [安裝測試依賴](results/vm/README.md#reproduce)後，比對四個版本、原版與 Dart Sass，並執行上游單元測試。 |
+| `make bench-vm` | 比較變數槽位和兩種位元碼策略。設定 `VM_CONFIRM=1` 會在三套框架與數值案例上加測組合版。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

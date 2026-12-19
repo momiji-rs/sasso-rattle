@@ -1,0 +1,61 @@
+// The same content site resolves a captured binding across repeated includes.
+@use "sass:meta";
+
+$base: 30;
+@mixin each-value {
+  @for $i from 1 through 4 {
+    $base: 99;
+    @content($i);
+  }
+}
+
+@function total($base) {
+  $sum: 0;
+  @for $i from 1 through 5 {
+    $p: 1;
+    $q: 2;
+    $r: 3;
+    $s: 4;
+    $t: 5;
+    $u: 6;
+    $v: 7;
+    $w: 8;
+    $sum: $sum + ($base + $i) * $w;
+    @if false and $missing { @return 0; }
+    @if true or $missing { $sum: $sum + 1; }
+  }
+  @return $sum;
+}
+
+@include each-value using ($x) {
+  .v-#{$x} {
+    value: ($base + $x) * 2px;
+    sum: total($x);
+    has-x: meta.variable-exists("x");
+  }
+}
+
+// The same loop handles units, a zero-trip entry, and a fuel bailout.
+@function count-down($n, $acc) {
+  @while $n > 0 {
+    $acc: $acc + 1;
+    $n: $n - 1;
+  }
+  @return $acc;
+}
+
+@function unrolled($n) {
+  $result: 1;
+  @while $n > 0 {
+    $result: count-down($n, $result);
+    $n: $n - 1;
+  }
+  @return $result;
+}
+
+.guard {
+  empty: count-down(0, 12);
+  units: count-down(5, 6px);
+  restart: count-down(21000, 4);
+  call: unrolled(4);
+}

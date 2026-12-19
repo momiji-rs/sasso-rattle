@@ -1,0 +1,242 @@
+{
+  "bootstrap": {
+    "reads": 423259,
+    "hint_hits": 387824,
+    "local_scans": 645,
+    "ast_calls": 573227,
+    "program_runs": 228049,
+    "opcodes": 711431,
+    "loops": {
+      "attempts": 1915,
+      "lowered": 1235,
+      "completed": 1235,
+      "steps": 467303
+    },
+    "total_nodes": 1056609
+  },
+  "bulma": {
+    "reads": 802121,
+    "hint_hits": 725304,
+    "local_scans": 709,
+    "ast_calls": 1826883,
+    "program_runs": 169504,
+    "opcodes": 509348,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 2166727
+  },
+  "fontawesome": {
+    "reads": 14521,
+    "hint_hits": 7882,
+    "local_scans": 30,
+    "ast_calls": 23986,
+    "program_runs": 2368,
+    "opcodes": 7449,
+    "loops": {
+      "attempts": 116,
+      "lowered": 113,
+      "completed": 113,
+      "steps": 2900
+    },
+    "total_nodes": 29067
+  },
+  "arithmetic": {
+    "reads": 5163,
+    "hint_hits": 4092,
+    "local_scans": 4,
+    "ast_calls": 11323,
+    "program_runs": 3110,
+    "opcodes": 14445,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 22658
+  },
+  "map_lookup": {
+    "reads": 3459,
+    "hint_hits": 2173,
+    "local_scans": 3,
+    "ast_calls": 6948,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 6948
+  },
+  "scope": {
+    "reads": 10179,
+    "hint_hits": 8119,
+    "local_scans": 9,
+    "ast_calls": 6546,
+    "program_runs": 5948,
+    "opcodes": 21810,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 22408
+  },
+  "large": {
+    "reads": 20401,
+    "hint_hits": 19980,
+    "local_scans": 20,
+    "ast_calls": 50012,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 50012
+  },
+  "each_map": {
+    "reads": 4730,
+    "hint_hits": 2349,
+    "local_scans": 3,
+    "ast_calls": 2678,
+    "program_runs": 2303,
+    "opcodes": 6909,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 7284
+  },
+  "extend_heavy": {
+    "reads": 0,
+    "hint_hits": 0,
+    "local_scans": 0,
+    "ast_calls": 566,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 566
+  },
+  "large_map_literal": {
+    "reads": 2,
+    "hint_hits": 0,
+    "local_scans": 0,
+    "ast_calls": 4107,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 4107
+  },
+  "legacy_deprecations": {
+    "reads": 19350,
+    "hint_hits": 17985,
+    "local_scans": 15,
+    "ast_calls": 48162,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 48162
+  },
+  "module_calls": {
+    "reads": 6729,
+    "hint_hits": 4466,
+    "local_scans": 14,
+    "ast_calls": 14147,
+    "program_runs": 1595,
+    "opcodes": 5423,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 17975
+  },
+  "selector_lists": {
+    "reads": 0,
+    "hint_hits": 0,
+    "local_scans": 0,
+    "ast_calls": 486,
+    "program_runs": 0,
+    "opcodes": 0,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 486
+  },
+  "user_functions": {
+    "reads": 7561,
+    "hint_hits": 6096,
+    "local_scans": 24,
+    "ast_calls": 16430,
+    "program_runs": 1073,
+    "opcodes": 3219,
+    "loops": {
+      "attempts": 0,
+      "lowered": 0,
+      "completed": 0,
+      "steps": 0
+    },
+    "total_nodes": 18576
+  },
+  "series": {
+    "reads": 37340,
+    "hint_hits": 37327,
+    "local_scans": 13,
+    "ast_calls": 27152,
+    "program_runs": 24511,
+    "opcodes": 86331,
+    "loops": {
+      "attempts": 10,
+      "lowered": 10,
+      "completed": 10,
+      "steps": 66760
+    },
+    "total_nodes": 88972
+  },
+  "guards": {
+    "reads": 63201,
+    "hint_hits": 63140,
+    "local_scans": 17,
+    "ast_calls": 63448,
+    "program_runs": 63097,
+    "opcodes": 189395,
+    "loops": {
+      "attempts": 8,
+      "lowered": 6,
+      "completed": 5,
+      "steps": 80
+    },
+    "total_nodes": 189746
+  }
+}

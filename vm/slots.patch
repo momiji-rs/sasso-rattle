@@ -1,0 +1,146 @@
+--- a/ast.rs
++++ b/ast.rs
+@@ -825,5 +825,5 @@
+     Null,
+     /// `$name` variable reference.
+-    Var { name: Box<str>, pos: Pos },
++    Var { name: Box<str>, pos: Pos, hint: std::cell::Cell<u8> },
+     /// `ns.$name` — a module variable reference (e.g. `math.$pi`). Resolved by
+     /// the evaluator against the used module bound to `module`.
+--- a/eval/expr.rs
++++ b/eval/expr.rs
+@@ -220,5 +220,5 @@
+             // (dart-sass `withoutSlash`): `$x: 1/2; a {b: $x}` is `0.5`.
+             // Slashes nested inside a stored list are preserved.
+-            Expr::Var { name, pos } => match self.lookup(name) {
++            Expr::Var { name, pos, hint } => match self.lookup_hint(name, hint) {
+                 // `lookup` already returns an owned clone out of the scope;
+                 // `without_slash` consumes it, so a second clone is wasted.
+--- a/eval/meta.rs
++++ b/eval/meta.rs
+@@ -1040,5 +1040,5 @@
+         };
+         let mut names: Vec<String> = match kind {
+-            MemberKind::Variable => module.vars.borrow().keys().cloned().collect(),
++            MemberKind::Variable => module.vars.borrow().global().keys().cloned().collect(),
+             MemberKind::Function => module.functions.borrow().keys().cloned().collect(),
+             MemberKind::Mixin => module.mixins.borrow().keys().cloned().collect(),
+@@ -1101,5 +1101,5 @@
+         let found = scopes
+             .iter()
+-            .any(|s| s.borrow().keys().any(|k| normalize_arg_name(k) == key));
++            .any(|s| s.borrow().iter().any(|(k, _)| normalize_arg_name(k) == key));
+         if found {
+             return Ok(Value::Bool(true));
+--- a/eval/mod.rs
++++ b/eval/mod.rs
+@@ -39,4 +39,5 @@
+ mod plain_css;
+ mod scope;
++mod slots;
+
+ use binop::*;
+@@ -110,8 +111,8 @@
+ /// chain and callable closures (dart's Environment maps), so a scope is a
+ /// shared, interior-mutable map.
+-pub(crate) type Scope = std::rc::Rc<std::cell::RefCell<HashMap<String, Value>>>;
++pub(crate) type Scope = std::rc::Rc<std::cell::RefCell<slots::Frame>>;
+
+ fn new_scope() -> Scope {
+-    std::rc::Rc::new(std::cell::RefCell::new(HashMap::default()))
++    Rc::new(RefCell::new(slots::Frame::Table(HashMap::default())))
+ }
+
+@@ -1602,5 +1603,5 @@
+     /// Every public variable has an entry in the module's global table,
+     /// including a forwarded name whose live value resides in another module.
+-    fn local_var<'a>(&self, vars: &'a HashMap<String, Value>, name: &str) -> Option<&'a Value> {
++    fn local_var<'a>(&self, vars: &'a slots::Frame, name: &str) -> Option<&'a Value> {
+         if let Some(v) = vars.get(name) {
+             return Some(v);
+@@ -1638,6 +1639,6 @@
+     /// holder, and this module is one. So it only ever grows, and the same
+     /// count means the same keys.
+-    fn vars_canonical(&self, vars: &HashMap<String, Value>) -> bool {
+-        keys_canonical(&self.vars_canon, vars)
++    fn vars_canonical(&self, vars: &slots::Frame) -> bool {
++        keys_canonical(&self.vars_canon, vars.global())
+     }
+     /// The defining module (and original variable name) of a forwarded
+@@ -4471,5 +4472,5 @@
+                                     let mut g = g.borrow_mut();
+                                     for name in slots {
+-                                        g.entry(name).or_insert(Value::Null);
++                                        g.global_mut().entry(name).or_insert(Value::Null);
+                                     }
+                                 }
+--- a/eval/modules.rs
++++ b/eval/modules.rs
+@@ -798,5 +798,5 @@
+             // already defines at the top level is a conflict.
+             if let Some(g) = self.scopes.first() {
+-                for name in module.vars.borrow().keys() {
++                for name in module.vars.borrow().global().keys() {
+                     if !is_private_member(name) && g.borrow().contains_key(name) {
+                         return Err(Error::at(
+@@ -1597,5 +1597,5 @@
+                 let mut g = g.borrow_mut();
+                 for name in slots {
+-                    g.entry(name).or_insert(Value::Null);
++                    g.global_mut().entry(name).or_insert(Value::Null);
+                 }
+             }
+@@ -1682,5 +1682,5 @@
+         // reads/writes/calls route to the defining module.
+         let write_origins_canonical = forwarded.vars.keys().all(|k| !k.contains('_'));
+-        let share_origins = vars_scope.borrow().is_empty() && write_origins_canonical;
++        let share_origins = vars_scope.borrow().global().is_empty() && write_origins_canonical;
+         let mut var_origins = HashMap::default();
+         let var_write_origins = if share_origins {
+@@ -1703,5 +1703,6 @@
+         let mut mixin_origins: HashMap<String, Rc<Module>> = HashMap::default();
+         {
+-            let mut vars = vars_scope.borrow_mut();
++            let mut frame = vars_scope.borrow_mut();
++            let vars = frame.global_mut();
+             // Module reads follow a variable's live origin. Only a lexical
+             // closure sharing the global frame can also read the snapshot.
+--- a/eval/scope.rs
++++ b/eval/scope.rs
+@@ -199,5 +199,5 @@
+         // one: a sheet's blocks come and go in strict LIFO order, and a scope
+         // nothing captured is indistinguishable from a fresh one once cleared.
+-        let scope = self.scope_pool.pop().unwrap_or_else(new_scope);
++        let scope = self.scope_pool.pop().unwrap_or_else(slots::local);
+         self.scopes.push(scope);
+         if self.options.source_map {
+@@ -214,5 +214,5 @@
+     pub(super) fn pop_scope(&mut self) {
+         if let Some(scope) = self.scopes.pop() {
+-            recycle_scope(&mut self.scope_pool, scope);
++            slots::recycle(&mut self.scope_pool, scope);
+         }
+         if let Some(frame) = self.var_spans.pop() {
+@@ -484,5 +484,5 @@
+             return Err(error("Undefined variable."));
+         }
+-        rebind(&mut target.vars.borrow_mut(), name, val);
++        target.vars.borrow_mut().bind(name, val);
+         if self.options.source_map {
+             rebind(&mut target.var_spans.borrow_mut(), name, span);
+@@ -498,5 +498,5 @@
+     pub(super) fn set_local(&mut self, name: &str, val: Value, span: VarSpan) {
+         if let Some(sc) = self.scopes.last_mut() {
+-            rebind(&mut sc.borrow_mut(), name, val);
++            sc.borrow_mut().bind(name, val);
+         }
+         if let Some(frame) = self.var_spans.last_mut() {
+--- a/parser/value.rs
++++ b/parser/value.rs
+@@ -726,5 +726,5 @@
+                 self.sc.bump();
+                 let name = self.read_variable_name_boxed()?;
+-                Ok(Expr::Var { name, pos })
++                Ok(Expr::Var { name, pos, hint: std::cell::Cell::new(u8::MAX) })
+             }
+             Some('#') if self.sc.peek_at(1) == Some('{') => {

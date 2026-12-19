@@ -1,0 +1,20 @@
+// A fixed amount of numeric work per row, with a nested loop and a temporary.
+@function series($n, $factor) {
+  $sum: 0;
+  @while $n > 0 {
+    $i: 5;
+    @while $i > 0 {
+      $sum: $sum + $factor * $i;
+      $i: $i - 1;
+    }
+    @if $n < 10 and $sum > 100 {
+      $sum: $sum - 1;
+    }
+    $n: $n - 1;
+  }
+  @return $sum;
+}
+
+@for $i from 1 through 10 {
+  .series-#{$i} { value: series(128, $i * .25); }
+}

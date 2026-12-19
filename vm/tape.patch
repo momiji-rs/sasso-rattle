@@ -1,0 +1,122 @@
+--- a/ast.rs
++++ b/ast.rs
+@@ -836,5 +836,5 @@
+     Binary {
+         op: BinOp,
+-        lhs: Box<Expr>,
++        lhs: Box<crate::eval::tape::Left>,
+         rhs: Box<Expr>,
+         pos: Pos,
+--- a/ast_writer.rs
++++ b/ast_writer.rs
+@@ -573,5 +573,9 @@
+         | Expr::Parent => {}
+         Expr::QuotedString(pieces) | Expr::Ident(pieces) => walk_template(pieces, out),
+-        Expr::Binary { lhs, rhs, .. } | Expr::Div { lhs, rhs, .. } => {
++        Expr::Binary { lhs, rhs, .. } => {
++            walk_expr(lhs, out);
++            walk_expr(rhs, out);
++        }
++        Expr::Div { lhs, rhs, .. } => {
+             walk_expr(lhs, out);
+             walk_expr(rhs, out);
+--- a/eval/expr.rs
++++ b/eval/expr.rs
+@@ -371,4 +371,7 @@
+             }
+             Expr::Binary { op, lhs, rhs, pos } => {
++                if let Some(program) = lhs.program(expr) {
++                    return program.run(self);
++                }
+                 // `and`/`or` short-circuit and yield a value, so the
+                 // right operand is only evaluated when needed.
+--- a/eval/mod.rs
++++ b/eval/mod.rs
+@@ -40,4 +40,5 @@
+ mod scope;
+ mod slots;
++pub(crate) mod tape;
+
+ use binop::*;
+@@ -10069,5 +10070,6 @@
+             Expr::Ident(t) | Expr::QuotedString(t) => tpl(t),
+             Expr::Paren(inner) | Expr::Unary { operand: inner, .. } => expr(inner),
+-            Expr::Binary { lhs, rhs, .. } | Expr::Div { lhs, rhs, .. } => expr(lhs) || expr(rhs),
++            Expr::Binary { lhs, rhs, .. } => expr(lhs) || expr(rhs),
++            Expr::Div { lhs, rhs, .. } => expr(lhs) || expr(rhs),
+             Expr::List { items, .. } => items.iter().any(expr),
+             _ => false,
+--- a/parser/at_rules.rs
++++ b/parser/at_rules.rs
+@@ -2078,5 +2078,5 @@
+                 lhs = Expr::Binary {
+                     op: BinOp::Or,
+-                    lhs: Box::new(lhs),
++                    lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                     rhs: Box::new(rhs),
+                     pos,
+@@ -2104,5 +2104,5 @@
+                 lhs = Expr::Binary {
+                     op: BinOp::And,
+-                    lhs: Box::new(lhs),
++                    lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                     rhs: Box::new(rhs),
+                     pos,
+--- a/parser/value.rs
++++ b/parser/value.rs
+@@ -264,5 +264,5 @@
+             lhs = Expr::Binary {
+                 op: BinOp::Or,
+-                lhs: Box::new(lhs),
++                lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                 rhs: Box::new(rhs),
+                 pos,
+@@ -282,5 +282,5 @@
+             lhs = Expr::Binary {
+                 op: BinOp::And,
+-                lhs: Box::new(lhs),
++                lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                 rhs: Box::new(rhs),
+                 pos,
+@@ -320,5 +320,5 @@
+             lhs = Expr::Binary {
+                 op,
+-                lhs: Box::new(lhs),
++                lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                 rhs: Box::new(rhs),
+                 pos,
+@@ -370,5 +370,5 @@
+             lhs = Expr::Binary {
+                 op,
+-                lhs: Box::new(lhs),
++                lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                 rhs: Box::new(rhs),
+                 pos,
+@@ -489,5 +489,5 @@
+                         lhs = Expr::Binary {
+                             op,
+-                            lhs: Box::new(lhs),
++                            lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                             rhs: Box::new(rhs),
+                             pos,
+@@ -581,5 +581,5 @@
+                     lhs = Expr::Binary {
+                         op,
+-                        lhs: Box::new(lhs),
++                        lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                         rhs: Box::new(rhs),
+                         pos,
+@@ -944,5 +944,5 @@
+             return Ok(Expr::Binary {
+                 op: BinOp::Sub,
+-                lhs: Box::new(token),
++                lhs: Box::new(crate::eval::tape::Left::new(token)),
+                 rhs: Box::new(rhs),
+                 pos,
+@@ -2515,5 +2515,5 @@
+                 lhs = Expr::Binary {
+                     op: BinOp::SingleEq,
+-                    lhs: Box::new(lhs),
++                    lhs: Box::new(crate::eval::tape::Left::new(lhs)),
+                     rhs: Box::new(rhs),
+                     pos,
