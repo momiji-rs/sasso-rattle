@@ -24,9 +24,9 @@ STEPS = sum(FILES.values(), ())
 BASE = len(GROUPS) + 1
 
 
-def instrument(kind):
-    dest = BUILD / f"profile46-extend-{kind}-src"
-    shutil.copytree(BUILD / f"audit-prune-{kind}-src", dest, dirs_exist_ok=True)
+def instrument(kind, source="prune", label="profile46"):
+    dest = BUILD / f"{label}-extend-{kind}-src"
+    shutil.copytree(BUILD / f"audit-{source}-{kind}-src", dest, dirs_exist_ok=True)
     meter = kind == "meter"
     if meter:
         replace(dest, "framework.rs", f"const GROUPS:usize={BASE}; const METHODS:usize={len(METHODS)};",

@@ -1,0 +1,17 @@
+@use "sass:selector";
+
+.checks {
+  child: selector.is-superselector(":is(.a > .b)", ".a > .b");
+  descendant: selector.is-superselector(":where(.a .b)", ".a > .b");
+  adjacent: selector.is-superselector(".a + .b", ".a + .x + .b");
+  sibling: selector.is-superselector(".a ~ .b", ".a + .x ~ .b");
+  gap: selector.is-superselector(".a ~ .b", ".a .x ~ .b");
+  nested: selector.is-superselector(":is(:where(.a .b))", ".a > .b");
+  intermediate: selector.is-superselector(".a :is(.x > .b)", ".a .x > .b");
+  same: selector.is-superselector(":is(.a, .b)", ":is(.b)");
+  relational: selector.is-superselector(":has(> .a)", ":has(> .a.b)");
+  negated: selector.is-superselector(":not(.a)", ":not(.a, .b)");
+}
+
+.a > .b, .a ~ .b { color: red; }
+.a + .x ~ .new { @extend .b; }

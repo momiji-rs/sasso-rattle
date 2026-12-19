@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selector comparisons · Sasso experiment 47</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f4f5;color:#173044;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:32px 3vw}
+small{font-weight:700;letter-spacing:.1em;color:#056654}
+h1{font-size:clamp(25px,4vw,38px);margin:6px 0;line-height:1.2;letter-spacing:-.035em}
+p{font-size:14px;color:#455d6c;margin:10px 0}
+header,nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:18px}
+select{background:white;border:1px solid #b5c8cd;border-radius:6px;padding:9px;color:inherit;font:inherit}
+article{background:white;border:1px solid #cedde1;border-radius:12px;overflow:hidden}
+table{width:100%;table-layout:fixed;border-collapse:collapse}
+th,td{text-align:left;padding:12px 18px;border-bottom:1px solid #dce6e9}
+th{font-size:15px;font-weight:600}
+tr:last-child td,tr:last-child th{border:0}
+thead{color:white;background:#15364b}
+td{font-variant-numeric:tabular-nums;font-size:15px;font-weight:650}
+span{display:inline-block;margin-left:10px;color:#516477;font-size:12px;font-weight:400}
+.bar{height:7px;background:#e7eef1;margin-top:5px;border-radius:3px;overflow:hidden}
+i{display:block;height:100%;background:#5775ad}
+td:last-child i{background:#007b68}
+td.loss{color:#9a3e16}
+.loss i,td.loss:last-child i{background:#bf5b2c}
+@media(max-width:620px){
+main{padding:18px 10px}th,td{padding:10px 7px;font-size:13px;overflow-wrap:anywhere}
+span{display:block;margin:0}nav{gap:8px}select{font-size:14px}
+}
+</style>
+<main>
+<small>SASSO-RATTLE / EXPERIMENT 47</small>
+<header>
+<h1>Borrowing selectors</h1>
+<nav><select id="batch" aria-label="Batch length"><option value="short">All workloads</option>
+<option value="long">Long batches</option></select><select id="metric" aria-label="Metric">
+<option value="instructions">User instructions</option><option value="cycles">User cycles</option>
+<option value="us">Elapsed time</option><option value="alloc">Allocation requests</option>
+<option value="bytes">Requested bytes</option></select>
+<select id="cpu" aria-label="Logical CPU"></select></nav>
+</header>
+<p>Both columns show savings over experiment 45 for a complete compile. The second version also borrows pseudo names. Orange bars show increases in cost.</p>
+<article><table>
+<thead><tr><th>Workload</th><th>Borrowed components</th><th>Components + names</th></tr></thead>
+<tbody id="results"></tbody>
+</table></article>
+<p id="note" aria-live="polite"></p>
+<p>Each metric uses one scale across both columns. The shared host was busy during these measurements. Switch CPU to check whether a trend repeated with reversed workload order.</p>
+</main>
+<script>
+"use strict";
+const {short,long,passes}=__RESULTS__;
+const batch=document.querySelector("#batch");
+const cpu=document.querySelector("#cpu"),metric=document.querySelector("#metric");
+const labels={bootstrap:"Bootstrap",bulma:"Bulma",extend_heavy:"Heavy @extend",weave:"Ancestor weaving",
+prune_product:"Three axes",matrix:"Selector matrix",large:"Large stylesheet",fontawesome:"Font Awesome",
+"bootstrap-c":"Bootstrap · compressed","bulma-c":"Bulma · compressed"};
+for(const id of Object.keys(short.bootstrap).sort((a,b)=>b-a))cpu.add(new Option("CPU "+id,id));
+function draw(){
+  const rows=batch.value==="long"?long:short;
+  const event=metric.value,body=document.querySelector("tbody");
+  body.replaceChildren();
+  cpu.disabled=event==="alloc"||event==="bytes";
+  const scale=Math.max(.0001,...Object.values(rows).flatMap(r=>Object.values(r[cpu.value]).map(v=>Math.abs(v[event]))));
+  for(const [key,byCpu] of Object.entries(rows)){
+    const row=body.insertRow(),name=document.createElement("th");
+    name.scope="row";name.textContent=labels[key];row.append(name);
+    for(const rec of Object.values(byCpu[cpu.value])){
+      const v=rec[event],cell=row.insertCell();
+      cell.textContent=Math.abs(v)<0.00005?"≈ 0%":(100*v).toFixed(2)+"%";
+      if(v<-.00005)cell.className="loss";
+      if(!cpu.disabled){
+        const wins=document.createElement("span");
+        wins.textContent=rec[event+"_wins"]+"/"+passes+" wins";
+        cell.append(wins);
+      }
+      const bar=document.createElement("div"),fill=document.createElement("i");
+      bar.className="bar";fill.style.width=(100*Math.abs(v)/scale)+"%";bar.append(fill);cell.append(bar);
+    }
+  }
+  document.querySelector("#note").textContent=cpu.disabled?
+    "Allocation counters come from a separate run. Requested bytes count allocation volume. Peak memory is a separate measurement.":
+    "Each percentage is the median saving across paired runs. A win means the candidate used less of the selected metric than experiment 45.";
+}
+batch.onchange=cpu.onchange=metric.onchange=draw;
+draw();
+</script>
+</html>
