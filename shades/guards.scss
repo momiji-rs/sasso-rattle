@@ -1,0 +1,33 @@
+@use "sass:color";
+@use "sass:meta";
+
+@function read-channel($c) {
+  @return color.channel($c, "lightness", $space: hsl);
+}
+@function score($c) { @return read-channel($c); }
+
+$shared: hsl(37deg, 60%, 40%);
+.test {
+  // Repeated identity with an alias and a named argument.
+  $other: $shared;
+  a: score($shared) score($other) score($shared) score($c: $other);
+  @each $h in 37deg 37 37deg 37 37.00000000001deg {
+    @each $s in 50% 60% 50% {
+      @each $l in 40% 99% 40% {
+        $c: hsl($h, $s, $l);
+        color: $c;
+        result: score($c);
+        light: color.channel($c, "lightness", $space: hsl) > color.channel($shared, "lightness", $space: hsl);
+        sat: color.channel($c, "saturation", $space: hsl) > color.channel($shared, "saturation", $space: hsl);
+        red: color.channel($c, "red", $space: rgb) > color.channel($shared, "red", $space: rgb);
+      }
+    }
+  }
+  // Authored representation and fallbacks outside the numeric intrinsic.
+  list: meta.inspect((hsl(0, 100%, 50%), hsl(0, 200%, 50%), hsl(0, 100%, 50%)));
+  other: hsl(0.5turn, 90%, 40%) hsl(120deg 30% 80% / 0.5) hsl(var(--h), 50%, 10%);
+  @for $i from 1 through 2 { @warn "here"; }
+}
+
+@function read-channel($c) { @return 42%; }
+.changed { result: score($shared) score($shared); }

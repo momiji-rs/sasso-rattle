@@ -1,0 +1,15 @@
+@use "sass:color";
+@function lightness($c) {
+  @return color.channel($c, "lightness", $space: hsl);
+}
+$base: hsl(0deg, 55%, 45%);
+.test {
+  @for $i from 0 through 1023 {
+    $h: ($i % PERIOD) * 1deg;
+    $s: 55%;
+    $l: 50%;
+    $c: hsl($h, $s, $l);
+    $lighter: color.channel($c, "lightness", $space: hsl) > color.channel($base, "lightness", $space: hsl);
+    shade: $c lightness($c) $lighter;
+  }
+}

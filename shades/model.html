@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSL cache replay · sasso-rattle</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#192e31;font:16px/1.55 system-ui,sans-serif}
+main{max-width:920px;padding:4vh 5vw;margin:auto}header,section,.stats{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{font:700 13px monospace;letter-spacing:.06em;color:#216958;border-bottom:1px solid #ced9d5;padding-bottom:14px}
+h1{font:600 clamp(28px,4vw,42px)/1.15 system-ui;letter-spacing:-.035em;margin:.7em 0 .3em}
+p{margin:.6em 0 1.25em}section{padding:18px;background:white;border:1px solid #d3dcd6;border-radius:12px}
+label{flex:auto;font-size:14px;font-weight:600}select,input{display:block;width:100%;accent-color:#176859;font:inherit;min-height:36px;margin:6px 0 0}
+select{padding:6px;border:1px solid #b7cac3;border-radius:5px;color:inherit;background:white}
+output{font:700 1.1em monospace}.stats{margin:20px 0;align-items:start}.stats div{flex:1;min-width:130px;border-top:3px solid;padding-top:6px}
+.stats strong{font-size:1.5em;display:block}.stats small{color:#3b5052;font-variant-numeric:tabular-nums}
+.clear{color:#006d59}.lru{color:#ad4700}.fixed{color:#4a54ac}
+svg{width:100%;display:block;overflow:visible}text{fill:#395458;font:14px system-ui}.line{stroke-width:2.5;fill:none}
+footer{border-top:1px solid #cdd8d5;margin-top:12px;padding-top:12px;font-size:14px}button{font:inherit;background:#17594c;color:white;padding:9px 14px;border:none;border-radius:6px;cursor:pointer}
+</style>
+<main>
+<header><span>SASSO-RATTLE</span><span>EXPERIMENT 34</span></header>
+<h1>How many colors should we keep?</h1>
+<p>Replay numeric HSL calls in their recorded order. Change the cache size to compare how often each policy reuses an existing color.</p>
+<section>
+<label>Workload<select id="work">
+<option value="bulma">Bulma 1.0.4</option>
+<option value="shades_same">One repeated input</option>
+<option value="shades_rotate">21 inputs</option>
+<option value="shades_full">64 inputs</option>
+<option value="shades_limit">65 inputs</option>
+<option value="shades_unique">1,024 distinct inputs</option>
+</select></label>
+<label>Capacity · <output id="capacity" for="size">64</output> entries<input type="range" id="size" min="1" max="256" value="64"></label>
+<button id="reset">Reset</button>
+</section>
+<p id="calls"></p>
+<div class="stats" aria-live="polite">
+<div class="clear">Clear on overflow<strong id="clear"></strong><small id="clearHits"></small></div>
+<div class="lru">Least recently used<strong id="lru"></strong><small id="lruHits"></small></div>
+<div class="fixed">Keep first entries<strong id="fixed"></strong><small id="fixedHits"></small></div>
+</div>
+<svg viewBox="0 0 752 290" role="img" aria-label="Color reuse rate by capacity. The vertical guide marks the selected capacity."></svg>
+<footer>The Rust prototype clears all entries on the first miss after the table fills. LRU evicts only the least recently used color. Keeping the first entries stops new insertions once full. All policies use exact input bits and the hue unit. The chart simulates hits only. It cannot predict compilation time or allocation cost.</footer>
+</main>
+<script>
+const traces=__DATA__;
+const el=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US');
+const x=n=>52+660*(n-1)/255, colors={fixed:'#4a54ac',lru:'#ad4700',clear:'#006d59'};
+function show(){
+  const {total,unique,curves}=traces[el('work').value], limit=Number(el('size').value);
+  const y=n=>230-210*n/total;
+  el('capacity').value=limit;
+  el('calls').textContent=fmt(total)+' calls · '+fmt(unique)+' distinct inputs · '+fmt(total-unique)+' possible reuses with unlimited space';
+  let graph='';
+  for(const pct of [0,25,50,75,100]){
+    const top=y(pct/100*total);
+    graph+='<path stroke="#cad6d3" d="M52 '+top+'H712"/><text x="45" text-anchor="end" y="'+(top+5)+'">'+pct+'%</text>';
+  }
+  for(const n of [1,32,64,96,128,160,192,224,256])
+    graph+='<text x="'+x(n)+'" y="255" text-anchor="middle">'+n+'</text>';
+  graph+='<text x="382" y="283" text-anchor="middle">Cache capacity (entries)</text><path stroke="#243c40" stroke-dasharray="4 4" d="M'+x(limit)+' 10V235"/>';
+  for(const key of Object.keys(colors)){
+    const values=curves[key],hits=values[limit-1];
+    el(key).textContent=(hits*100/total).toFixed(2)+'%';
+    el(key+'Hits').textContent=fmt(hits)+' hits · '+fmt(total-hits)+' misses';
+    const points=values.map((n,i)=>x(i+1)+','+y(n)).join(' ');
+    graph+='<polyline class="line" stroke="'+colors[key]+'" points="'+points+'"/><circle cx="'+x(limit)+'" cy="'+y(hits)+'" r="5" fill="'+colors[key]+'" stroke="white"/>';
+  }
+  document.querySelector('svg').innerHTML=graph;
+}
+el('reset').onclick=()=>{el('work').value='bulma';el('size').value=64;show()};
+el('size').oninput=el('work').onchange=show;
+show();
+</script>
+</html>

@@ -1,0 +1,7 @@
+@use "sass:color";
+@function component($c) { @return color.channel($c, "lightness", $space: hsl); }
+@function score($c) { @return component($c); }
+$shared: hsl(20deg, 10%, 50%);
+.first { before: score($shared) score($shared) score($shared); }
+@function component($c) { @error "changed helper"; }
+.second { after: score($shared); }

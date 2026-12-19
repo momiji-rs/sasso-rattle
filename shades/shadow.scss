@@ -1,0 +1,13 @@
+$calls: 0;
+@function hsl($h, $s, $l) {
+  $calls: $calls + 1 !global;
+  @return $calls;
+}
+.test {
+  @for $i from 1 through 4 {
+    $h: 55deg;
+    $s: 60%;
+    $l: 30%;
+    item: hsl($h, $s, $l);
+  }
+}
