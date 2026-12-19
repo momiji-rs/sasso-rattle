@@ -17,8 +17,8 @@ COUNT = 10_000
 
 
 @contextmanager
-def watch(path, suffix):
-    with sp.Popen([BIN, "watch" + suffix, path, "0"], stdin=sp.PIPE, stdout=sp.PIPE) as p:
+def watch(path, suffix, binary=BIN):
+    with sp.Popen([binary, "watch" + suffix, path, "0"], stdin=sp.PIPE, stdout=sp.PIPE) as p:
         def update(source, expected):
             p.stdin.write(os.fsencode(source) + b"\n")
             p.stdin.flush()
@@ -100,13 +100,13 @@ def verify(files):
         (BUILD / f"rules-checks{suffix}.json").write_text(json.dumps(checks, indent=2) + "\n")
 
 
-def guards(root, suffix):
+def guards(root, suffix, binary=BIN, rebind=False):
     entry = root / "app.scss"
     library = root / "_theme.scss"
     library.write_text("$blue: red; @function powerNumber($n,$x) { @return $n * $x; } .lib { width: 4px; }")
     base = '@use "theme" as vendor;\n' + APP
     rewired = base.replace("step($n) + 1px", "$n * 4px")
-    with watch(entry, suffix) as (update, _):
+    with watch(entry, suffix, binary) as (update, _):
         def step(source, expected):
             entry.write_text(source)
             compare(entry, "guard", run(REFERENCE, entry, "compile" + suffix)[0], update(entry, expected))
@@ -129,7 +129,7 @@ def guards(root, suffix):
         # shadows an application variable.
         header = '@use "theme" as vendor;\n'
         defs = "".join(f"$x{i}: {i}px;\n" for i in range(128))
-        step(header + defs + ".a { width: $x127; }", (1, 1, 0))
+        step(header + defs + ".a { width: $x127; }", (int(not rebind), 1, 0))
         step(header + defs.replace("127px", "200px") + ".a { width: $x127; }", (0, 1, 0))
         step(header + defs + "$overflow: 1;\n.a { width: $x127; }", (0, 0, 1))
         shadow = header + "$n: 1px;\n@function f($n) { @return $n; }\n.a { width: f(2px); }"
@@ -154,7 +154,7 @@ def guards(root, suffix):
                 update(entry, (0, 0, 1))
 
 
-def transitive(root, suffix):
+def transitive(root, suffix, binary=BIN):
     vendor = root / "vendor"
     shutil.copytree(MODULES / "bulma/sass", vendor)
     entry = root / "app.scss"
@@ -162,7 +162,7 @@ def transitive(root, suffix):
     target, old, new = CHANGES["bulma"]
     colors = vendor / target
     functions = vendor / "utilities/functions.scss"
-    with watch(entry, suffix) as (update, _):
+    with watch(entry, suffix, binary) as (update, _):
         def step(n, rebuild=1):
             css = update(entry, (rebuild, n, 0))
             compare(entry, "transitive", run(REFERENCE, entry, "compile" + suffix)[0], css)
@@ -187,11 +187,11 @@ def transitive(root, suffix):
             assert step(count) == base
 
 
-def invalidation():
+def invalidation(binary=BIN, rebind=False):
     for suffix in ("", "-c"):
         with tempfile.TemporaryDirectory(dir=BUILD) as tmp:
-            guards(Path(tmp), suffix)
-            transitive(Path(tmp), suffix)
+            guards(Path(tmp), suffix, binary, rebind)
+            transitive(Path(tmp), suffix, binary)
     print("Verified rewiring, bypasses and Bulma partial changes in both styles.", flush=True)
 
 

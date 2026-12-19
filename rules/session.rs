@@ -4,6 +4,8 @@ use crate::value::{Number, SassStr, Value};
 struct Library {
     source: String,
     trace: Trace,
+    #[cfg(export_snapshot)]
+    exports: Exports,
     prefix: String,
     bindings: Vec<Value>,
 }
@@ -23,7 +25,7 @@ struct State {
 // Rebuild every reference-counted field on the current allocator. With
 // allocation paused this detaches scalars from the compile arena. On entry
 // the same copy keeps captured arena cycles from retaining System values.
-fn freeze(v: Value) -> Option<Value> {
+pub(crate) fn freeze(v: Value) -> Option<Value> {
     Some(match v {
         Value::Number(n) if !n.has_complex_units() => {
             Value::Number(Number::with_unit(n.value, n.unit()))
@@ -96,7 +98,7 @@ impl<'a> Session<'a> {
         source: &str,
         fs: &dyn Importer,
         seed: Option<(&Plan, &[Value])>,
-        collect: impl FnOnce(&eval::Evaluator<'_>, &[eval::OutNode]) -> Option<T>,
+        collect: impl FnOnce(&mut eval::Evaluator<'_>, &[eval::OutNode]) -> Option<T>,
     ) -> Option<T> {
         let _arena = arena::Scope::enter();
         let _canon = importer::enter_compile_cache_scope();
@@ -126,7 +128,7 @@ impl<'a> Session<'a> {
         }
         let mut out = Vec::new();
         ev.eval_sheet(&sheet, &mut out).ok()?;
-        collect(&ev, &out)
+        collect(&mut ev, &out)
     }
 
     fn load(&self, source: String, plan: &Plan) -> Option<Library> {
@@ -139,6 +141,8 @@ impl<'a> Session<'a> {
         // including module blank lines, semicolons and charset output.
         let marker = ".probe { z-index: 1; }";
         let suffix = full(self.path, self.style, marker).ok()?;
+        #[cfg(export_snapshot)]
+        let mut exports = Exports::default();
         let (prefix, bindings) =
             self.evaluate(&format!("{source}{marker}"), &recorder, None, |ev, out| {
                 if VOLATILE.with(Cell::get) {
@@ -151,11 +155,17 @@ impl<'a> Session<'a> {
                     .iter()
                     .map(|d| freeze(ev.lookup(&d.name)?))
                     .collect::<Option<Vec<_>>>()?;
+                #[cfg(export_snapshot)]
+                {
+                    exports = ev.capture_exports(&plan.module);
+                }
                 Some((prefix, bindings))
             })?;
         Some(Library {
             source,
             trace: recorder.trace.into_inner(),
+            #[cfg(export_snapshot)]
+            exports,
             prefix,
             bindings,
         })
@@ -188,20 +198,36 @@ impl<'a> Session<'a> {
             .is_some_and(|prev| prev.plan.same_layout(&plan));
         let mut dirty = 0;
         let mut fresh = None;
-        if !old
-            .as_ref()
-            .is_some_and(|s| s.library.source == input && s.library.trace.unchanged())
-        {
-            stats.modules = 1;
-            let lib = self.load(input, &plan)?;
-            if let Some(prev) = old.as_ref().filter(|_| compatible) {
-                for (i, (a, b)) in prev.library.bindings.iter().zip(&lib.bindings).enumerate() {
-                    if !same(a, b) {
-                        dirty |= 1 << i;
-                    }
+        let mut rebound: Option<Vec<Value>> = None;
+        if let Some(prev) = &old {
+            let lib = &prev.library;
+            if lib.source == input && lib.trace.unchanged() {
+                // Keep the current bindings, including unsupported functions.
+            } else {
+                #[cfg(export_snapshot)]
+                if lib.source != input
+                    && lib.source.lines().next() == Some(header)
+                    && lib.trace.unchanged()
+                {
+                    rebound = lib.exports.bind(self, prev, &plan);
+                }
+                if rebound.is_none() {
+                    fresh = Some(self.load(input.clone(), &plan)?);
                 }
             }
-            fresh = Some(lib);
+        } else {
+            fresh = Some(self.load(input.clone(), &plan)?);
+        }
+        stats.modules = usize::from(fresh.is_some());
+        let changed = rebound
+            .as_ref()
+            .or_else(|| fresh.as_ref().map(|lib| &lib.bindings));
+        if let (Some(next), Some(prev)) = (changed, old.as_ref().filter(|_| compatible)) {
+            for (i, (a, b)) in prev.library.bindings.iter().zip(next).enumerate() {
+                if !same(a, b) {
+                    dirty |= 1 << i;
+                }
+            }
         }
         if let Some(prev) = old.as_ref().filter(|_| compatible) {
             for (i, d) in plan.defs.iter().enumerate().skip(plan.exports) {
@@ -210,10 +236,14 @@ impl<'a> Session<'a> {
                 }
             }
         }
-        let (library, mut rows) = match old {
+        let (mut library, mut rows) = match old {
             Some(s) => (fresh.unwrap_or(s.library), s.rows),
             None => (fresh?, Vec::new()),
         };
+        if let Some(bindings) = rebound.take() {
+            library.bindings = bindings;
+            library.source = input;
+        }
         if !compatible {
             rows.clear();
         }

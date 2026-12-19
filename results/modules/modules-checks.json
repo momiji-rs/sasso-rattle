@@ -1,0 +1,44 @@
+{
+  "binding": {
+    "rules": 100,
+    "rules-fast_rebuilds": 1,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 1042123,
+    "compressed_bytes": 878000
+  },
+  "unused": {
+    "rules": 100,
+    "rules-fast_rebuilds": 1,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 1042023,
+    "compressed_bytes": 877900
+  },
+  "argument": {
+    "rules": 10000,
+    "rules-fast_rebuilds": 1,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 1046291,
+    "compressed_bytes": 882168
+  },
+  "local": {
+    "rules": 100,
+    "rules-fast_rebuilds": 0,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 1042123,
+    "compressed_bytes": 878000
+  },
+  "small-call": {
+    "rules": 100,
+    "rules-fast_rebuilds": 1,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 1042223,
+    "compressed_bytes": 878100
+  },
+  "bootstrap": {
+    "rules": 100,
+    "rules-fast_rebuilds": 1,
+    "modules-fast_rebuilds": 0,
+    "expanded_bytes": 554113,
+    "compressed_bytes": 419874
+  }
+}

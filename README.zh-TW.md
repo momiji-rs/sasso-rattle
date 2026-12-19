@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十 · 換一個模組變數，需要重算整個框架嗎？
+
+在 10,000 條產生的應用規則中，修改 100 條規則讀取的 Bulma 顏色綁定，耗時從 **73.99–77.46 ms 降到 1.11–1.30 ms**，比實驗九已建立快取的編譯程序快 **59–67 倍**。Bootstrap 換色快 37–43 倍。修改影響全部規則的函式引數則快 6.3–6.8 倍。
+
+這個 Rust 原型保存模組公開的純量值，也能用新引數重新執行符合條件的函式。框架檔案改動時仍會重建整個模組。首次編譯與單純修改本地變數都沒有穩定加速。
+
+[量測與限制](results/modules/README.md) · [擷取模組成員](modules/exports.rs) · [更新綁定](modules/snapshot.rs) · [驗證](tools/module_bench.py)
 
 ## 實驗九 · 改一個變數，需要重算幾條規則？
 
@@ -124,6 +132,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-edits` | 比較建立快取、重編譯與擴展函式快取的耗時。不同樣式規模的量測指令見實驗報告。 |
 | `make test-rules test-rules-units` | [安裝測試依賴](results/rules/README.md#reproduce)後，核對輸出、受影響的規則數與上游單元測試。 |
 | `make bench-rules` | 量測修改不同範圍、重建框架和第一次建立快取的成本。 |
+| `make test-modules test-modules-units` | [安裝測試依賴](results/modules/README.md#reproduce)後，驗證模組成員、快取失效與上游單元測試。 |
+| `make bench-modules` | 比較修改模組綁定、函式引數與建立快取的耗時。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

@@ -5,7 +5,7 @@ use crate::ast::{Expr, Stmt, VarDecl};
 
 type Mask = u128;
 
-fn ident(s: &str) -> bool {
+pub(crate) fn ident(s: &str) -> bool {
     !s.is_empty() && s.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'-')
 }
 

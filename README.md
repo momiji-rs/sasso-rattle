@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 10 · Can we change module bindings without reloading the framework?
+
+Changing a Bulma color binding used by 100 of 10,000 generated rules fell from **73.99–77.46 ms to 1.11–1.30 ms** across two runs. That is **59–67× faster** than the warm session from experiment 09. Changing a Bootstrap color binding was 37–43× faster. A function argument affecting all 10,000 rules improved 6.3–6.8×.
+
+The Rust session stores public scalar values and replays eligible functions on fresh arguments. A change to the framework files still rebuilds the library. Initial builds and ordinary local edits showed no consistent speedup.
+
+[Measurements and limits](results/modules/README.md) · [Export capture](modules/exports.rs) · [Rebinding](modules/snapshot.rs) · [Checks](tools/module_bench.py)
 
 ## Experiment 09 · How many rules does one edit invalidate?
 
@@ -148,6 +156,8 @@ make test
 | `make bench-edits` | Measure first builds, changed applications and scalar memoization. See the report for the rule-count sweep. |
 | `make test-rules test-rules-units` | After [setup](results/rules/README.md#reproduce), check CSS, invalidation counts and compiler units. |
 | `make bench-rules` | Measure sparse and broad edits, module reloads and the first build. |
+| `make test-modules test-modules-units` | After [setup](results/modules/README.md#reproduce), check module exports, dependency invalidation and compiler units. |
+| `make bench-modules` | Compare binding edits, new function arguments and initial session cost. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
