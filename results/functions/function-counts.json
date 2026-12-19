@@ -1,0 +1,451 @@
+{
+  "bootstrap": {
+    "base": {
+      "body.add/2": 16,
+      "body.add/3": 3,
+      "body.breakpoint-infix/2": 91,
+      "body.breakpoint-max/2": 18,
+      "body.breakpoint-min/2": 141,
+      "body.breakpoint-next/2": 18,
+      "body.color-contrast/1": 97,
+      "body.contrast-ratio/2": 149,
+      "body.divide/2": 1766,
+      "body.escape-svg/1": 27,
+      "body.luminance/1": 298,
+      "body.map-loop/3": 1,
+      "body.map-loop/4": 5,
+      "body.opaque/2": 157,
+      "body.rfs-fluid-value/1": 86,
+      "body.rfs-value/1": 80,
+      "body.shade-color/2": 84,
+      "body.shift-color/2": 8,
+      "body.str-replace/3": 319,
+      "body.subtract/2": 3,
+      "body.tint-color/2": 84,
+      "body.to-rgb/1": 61,
+      "body.valid-radius/1": 140
+    },
+    "call": {
+      "body.add/2": 16,
+      "body.add/3": 3,
+      "body.breakpoint-infix/2": 91,
+      "body.breakpoint-max/2": 18,
+      "body.breakpoint-min/2": 141,
+      "body.breakpoint-next/2": 18,
+      "body.color-contrast/1": 97,
+      "body.contrast-ratio/2": 149,
+      "body.divide/2": 1766,
+      "body.escape-svg/1": 27,
+      "body.luminance/1": 298,
+      "body.map-loop/3": 1,
+      "body.map-loop/4": 5,
+      "body.opaque/2": 157,
+      "body.rfs-fluid-value/1": 86,
+      "body.rfs-value/1": 80,
+      "body.shade-color/2": 84,
+      "body.shift-color/2": 8,
+      "body.str-replace/3": 319,
+      "body.subtract/2": 3,
+      "body.tint-color/2": 84,
+      "body.to-rgb/1": 61,
+      "body.valid-radius/1": 140,
+      "call.divide/2": 1707,
+      "fallback.divide/2": 59
+    },
+    "leaf": {
+      "body.add/2": 16,
+      "body.add/3": 3,
+      "body.breakpoint-infix/2": 91,
+      "body.breakpoint-max/2": 18,
+      "body.breakpoint-min/2": 141,
+      "body.breakpoint-next/2": 18,
+      "body.color-contrast/1": 97,
+      "body.contrast-ratio/2": 149,
+      "body.divide/2": 415,
+      "body.escape-svg/1": 27,
+      "body.luminance/1": 298,
+      "body.map-loop/3": 1,
+      "body.map-loop/4": 5,
+      "body.opaque/2": 157,
+      "body.rfs-fluid-value/1": 86,
+      "body.rfs-value/1": 80,
+      "body.shade-color/2": 84,
+      "body.shift-color/2": 8,
+      "body.str-replace/3": 319,
+      "body.subtract/2": 3,
+      "body.tint-color/2": 84,
+      "body.to-rgb/1": 61,
+      "body.valid-radius/1": 140,
+      "call.divide/2": 356,
+      "fallback.divide/2": 59,
+      "leaf.divide/2": 1351
+    }
+  },
+  "bulma": {
+    "base": {
+      "body.buildHslaString/2": 1159,
+      "body.bulmaColorBrightness/1": 55,
+      "body.bulmaColorLuminance/1": 221,
+      "body.bulmaFindColorInvert/1": 1,
+      "body.bulmaStringToNumber/1": 1674,
+      "body.getVarWithBackup/2": 2,
+      "body.mergeColorMaps/2": 2,
+      "body.powerNumber/2": 537
+    },
+    "call": {
+      "body.buildHslaString/2": 1159,
+      "body.bulmaColorBrightness/1": 55,
+      "body.bulmaColorLuminance/1": 221,
+      "body.bulmaFindColorInvert/1": 1,
+      "body.bulmaStringToNumber/1": 1674,
+      "body.getVarWithBackup/2": 2,
+      "body.mergeColorMaps/2": 2,
+      "body.powerNumber/2": 537,
+      "call.powerNumber/2": 537
+    },
+    "leaf": {
+      "body.buildHslaString/2": 1159,
+      "body.bulmaColorBrightness/1": 55,
+      "body.bulmaColorLuminance/1": 221,
+      "body.bulmaFindColorInvert/1": 1,
+      "body.bulmaStringToNumber/1": 1674,
+      "body.getVarWithBackup/2": 2,
+      "body.mergeColorMaps/2": 2,
+      "leaf.powerNumber/2": 537
+    }
+  },
+  "fontawesome": {
+    "base": {
+      "body.fa-divide/2": 26,
+      "body.fa-divide/3": 90
+    },
+    "call": {
+      "body.fa-divide/2": 26,
+      "body.fa-divide/3": 90
+    },
+    "leaf": {
+      "body.fa-divide/2": 26,
+      "body.fa-divide/3": 90
+    }
+  },
+  "arithmetic": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "map_lookup": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "scope": {
+    "base": {
+      "body.subtotal/2": 64
+    },
+    "call": {
+      "body.subtotal/2": 64
+    },
+    "leaf": {
+      "body.subtotal/2": 64
+    }
+  },
+  "large": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "each_map": {
+    "base": {
+      "body.first-token-value/1": 24
+    },
+    "call": {
+      "body.first-token-value/1": 24
+    },
+    "leaf": {
+      "body.first-token-value/1": 24
+    }
+  },
+  "extend_heavy": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "large_map_literal": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "legacy_deprecations": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "module_calls": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "selector_lists": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "user_functions": {
+    "base": {
+      "body.label/2": 180,
+      "body.rem/1": 1080,
+      "body.step/1": 360,
+      "body.type-size/1": 180,
+      "body.z/1": 180
+    },
+    "call": {
+      "body.label/2": 180,
+      "body.rem/1": 1080,
+      "body.step/1": 360,
+      "body.type-size/1": 180,
+      "body.z/1": 180
+    },
+    "leaf": {
+      "body.label/2": 180,
+      "body.rem/1": 1080,
+      "body.step/1": 360,
+      "body.type-size/1": 180,
+      "body.z/1": 180
+    }
+  },
+  "repeat": {
+    "base": {
+      "body.weighted/1": 16
+    },
+    "call": {
+      "body.weighted/1": 16,
+      "call.weighted/1": 16
+    },
+    "leaf": {
+      "body.weighted/1": 16,
+      "call.weighted/1": 16
+    }
+  },
+  "unique": {
+    "base": {
+      "body.weighted/1": 1024
+    },
+    "call": {
+      "body.weighted/1": 1024,
+      "call.weighted/1": 1024
+    },
+    "leaf": {
+      "body.weighted/1": 1024,
+      "call.weighted/1": 1024
+    }
+  },
+  "guards": {
+    "base": {
+      "body.bump/1": 2,
+      "body.extract/1": 2,
+      "body.helper/1": 3,
+      "body.opacity-value/1": 2,
+      "body.outer/1": 2,
+      "body.score/1": 3,
+      "body.split/1": 2
+    },
+    "call": {
+      "body.bump/1": 2,
+      "body.extract/1": 2,
+      "body.helper/1": 3,
+      "body.opacity-value/1": 2,
+      "body.outer/1": 2,
+      "body.score/1": 3,
+      "body.split/1": 2
+    },
+    "leaf": {
+      "body.bump/1": 2,
+      "body.extract/1": 2,
+      "body.helper/1": 3,
+      "body.opacity-value/1": 2,
+      "body.outer/1": 2,
+      "body.score/1": 3,
+      "body.split/1": 2
+    }
+  },
+  "series": {
+    "base": {
+      "body.series/2": 10
+    },
+    "call": {
+      "body.series/2": 10,
+      "call.series/2": 10
+    },
+    "leaf": {
+      "body.series/2": 10,
+      "call.series/2": 10
+    }
+  },
+  "loop_guards": {
+    "base": {
+      "body.count-down/2": 7,
+      "body.total/1": 4,
+      "body.unrolled/1": 1
+    },
+    "call": {
+      "body.count-down/2": 7,
+      "body.total/1": 4,
+      "body.unrolled/1": 1,
+      "call.count-down/2": 5,
+      "fallback.count-down/2": 2
+    },
+    "leaf": {
+      "body.count-down/2": 2,
+      "body.total/1": 4,
+      "body.unrolled/1": 1,
+      "fallback.count-down/2": 2,
+      "leaf.count-down/2": 5
+    }
+  },
+  "tokens": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "template_guards": {
+    "base": {
+      "body.capture/1": 2,
+      "body.dynamic/0": 2,
+      "body.rest/3": 1,
+      "body.token/0": 1,
+      "body.token/1": 4
+    },
+    "call": {
+      "body.capture/1": 2,
+      "body.dynamic/0": 2,
+      "body.rest/3": 1,
+      "body.token/0": 1,
+      "body.token/1": 4
+    },
+    "leaf": {
+      "body.capture/1": 2,
+      "body.dynamic/0": 2,
+      "body.rest/3": 1,
+      "body.token/0": 1,
+      "body.token/1": 4
+    }
+  },
+  "declarations": {
+    "base": {},
+    "call": {},
+    "leaf": {}
+  },
+  "series_long": {
+    "base": {
+      "body.series/2": 10
+    },
+    "call": {
+      "body.series/2": 10,
+      "call.series/2": 10
+    },
+    "leaf": {
+      "body.series/2": 10,
+      "call.series/2": 10
+    }
+  },
+  "changed": {
+    "base": {
+      "body.captured/1": 1,
+      "body.shifted/2": 3,
+      "body.unfamiliar/1": 2
+    },
+    "call": {
+      "body.captured/1": 1,
+      "body.shifted/2": 3,
+      "body.unfamiliar/1": 2,
+      "call.shifted/2": 2,
+      "fallback.shifted/2": 1
+    },
+    "leaf": {
+      "body.captured/1": 1,
+      "body.shifted/2": 2,
+      "body.unfamiliar/1": 2,
+      "call.shifted/2": 1,
+      "fallback.shifted/2": 1,
+      "leaf.shifted/2": 1
+    }
+  },
+  "scalar": {
+    "base": {
+      "body.affine/1": 10000
+    },
+    "call": {
+      "body.affine/1": 10000,
+      "call.affine/1": 10000
+    },
+    "leaf": {
+      "leaf.affine/1": 10000
+    }
+  },
+  "train": {
+    "base": {
+      "body.positive/1": 1,
+      "body.steps/1": 1
+    },
+    "call": {
+      "body.positive/1": 1,
+      "body.steps/1": 1,
+      "call.positive/1": 1,
+      "call.steps/1": 1
+    },
+    "leaf": {
+      "body.positive/1": 1,
+      "call.positive/1": 1,
+      "leaf.steps/1": 1
+    }
+  },
+  "fn_guards": {
+    "base": {
+      "body.abs/1": 1,
+      "body.bounded/1": 2,
+      "body.captured/1": 1,
+      "body.count/1": 2,
+      "body.different/1": 1,
+      "body.magnitude/1": 2,
+      "body.renamed/0": 1,
+      "body.renamed/1": 4,
+      "body.renamed/3": 1
+    },
+    "call": {
+      "body.abs/1": 1,
+      "body.bounded/1": 2,
+      "body.captured/1": 1,
+      "body.count/1": 2,
+      "body.different/1": 1,
+      "body.magnitude/1": 2,
+      "body.renamed/0": 1,
+      "body.renamed/1": 4,
+      "body.renamed/3": 1,
+      "call.bounded/1": 1,
+      "call.magnitude/1": 1,
+      "call.renamed/1": 3,
+      "call.renamed/3": 1,
+      "fallback.bounded/1": 1,
+      "fallback.magnitude/1": 1,
+      "fallback.renamed/1": 1
+    },
+    "leaf": {
+      "body.abs/1": 1,
+      "body.bounded/1": 1,
+      "body.captured/1": 1,
+      "body.count/1": 2,
+      "body.different/1": 1,
+      "body.magnitude/1": 2,
+      "body.renamed/0": 1,
+      "body.renamed/1": 3,
+      "call.magnitude/1": 1,
+      "call.renamed/1": 2,
+      "fallback.bounded/1": 1,
+      "fallback.magnitude/1": 1,
+      "fallback.renamed/1": 1,
+      "leaf.bounded/1": 1,
+      "leaf.renamed/1": 1,
+      "leaf.renamed/3": 1
+    }
+  }
+}

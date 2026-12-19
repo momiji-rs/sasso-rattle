@@ -1,0 +1,10 @@
+@function positive($x) { @return abs($x); }
+@function steps($x) {
+  $sum: 0;
+  @while $x > 0 {
+    $sum: $sum + 2;
+    $x: $x - 1;
+  }
+  @return $sum;
+}
+.train { a: positive(-2); b: steps(5); }

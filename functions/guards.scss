@@ -1,0 +1,37 @@
+@use "sass:math";
+
+$hits: 0;
+@function count($x) {
+  $hits: $hits + 1 !global;
+  @return $x;
+}
+@function renamed($x, $multiplier: 5, $b: 9) {
+  $local: $x * $multiplier;
+  @return $local + $b;
+}
+@function different($x, $multiplier: 5, $b: 9) {
+  $local: $x * $multiplier;
+  @return $local - $b;
+}
+@function captured($x) { @return $hits + $x; }
+@function bounded($n) {
+  $acc: 0;
+  @while $n > 0 {
+    $acc: $acc + 1;
+    $n: $n - 1;
+  }
+  @return $acc;
+}
+@function magnitude($n) { @return abs($n); }
+.before {
+  defaults: renamed(4) renamed(3, 7, 1);
+  named: renamed($x: 2, $b: 3);
+  unseen: different(2);
+  units: renamed(3px);
+  effects: renamed(count(3)) renamed(count(7) + 1);
+  capture: captured(5);
+  budget: bounded(2) bounded(12500);
+  builtin: magnitude(-3);
+}
+@function abs($n) { @return $n + 100; }
+.after { changed: magnitude(-3); hits: $hits; }

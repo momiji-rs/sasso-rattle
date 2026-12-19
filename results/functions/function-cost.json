@@ -1,0 +1,82 @@
+[
+  {
+    "training": {
+      "bootstrap": 2,
+      "bulma": 1,
+      "repeat": 1,
+      "series": 1,
+      "loop_guards": 1,
+      "scalar": 1,
+      "train": 2
+    },
+    "programs": 8,
+    "profile_ns": 246188003,
+    "generate_ns": 1379168,
+    "rustc_ns": 105561538,
+    "archive_bytes": 16790
+  },
+  {
+    "training": {
+      "bootstrap": 2,
+      "bulma": 1,
+      "repeat": 1,
+      "series": 1,
+      "loop_guards": 1,
+      "scalar": 1,
+      "train": 2
+    },
+    "programs": 8,
+    "profile_ns": 258788049,
+    "generate_ns": 2326225,
+    "rustc_ns": 118221577,
+    "archive_bytes": 16790
+  },
+  {
+    "training": {
+      "bootstrap": 2,
+      "bulma": 1,
+      "repeat": 1,
+      "series": 1,
+      "loop_guards": 1,
+      "scalar": 1,
+      "train": 2
+    },
+    "programs": 8,
+    "profile_ns": 248963932,
+    "generate_ns": 658957,
+    "rustc_ns": 115873991,
+    "archive_bytes": 16790
+  },
+  {
+    "training": {
+      "bootstrap": 2,
+      "bulma": 1,
+      "repeat": 1,
+      "series": 1,
+      "loop_guards": 1,
+      "scalar": 1,
+      "train": 2
+    },
+    "programs": 8,
+    "profile_ns": 275563011,
+    "generate_ns": 842030,
+    "rustc_ns": 113064128,
+    "archive_bytes": 16790
+  },
+  {
+    "training": {
+      "bootstrap": 2,
+      "bulma": 1,
+      "repeat": 1,
+      "series": 1,
+      "loop_guards": 1,
+      "scalar": 1,
+      "train": 2
+    },
+    "programs": 8,
+    "profile_ns": 240051977,
+    "generate_ns": 582232,
+    "rustc_ns": 110957004,
+    "archive_bytes": 16790
+  }
+]

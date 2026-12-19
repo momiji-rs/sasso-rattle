@@ -1,0 +1,37 @@
+{
+  "cases": 145,
+  "base": {
+    "body.divide/2": 5,
+    "body.divide/3": 80,
+    "body.powerNumber/2": 55,
+    "body.sum/1": 5
+  },
+  "call": {
+    "body.divide/2": 5,
+    "body.divide/3": 80,
+    "body.powerNumber/2": 55,
+    "body.sum/1": 5,
+    "call.divide/2": 1,
+    "call.divide/3": 79,
+    "call.powerNumber/2": 55,
+    "call.sum/1": 4,
+    "fallback.divide/2": 3,
+    "fallback.divide/3": 1,
+    "fallback.sum/1": 1
+  },
+  "leaf": {
+    "body.divide/2": 4,
+    "body.divide/3": 56,
+    "body.powerNumber/2": 37,
+    "body.sum/1": 1,
+    "call.divide/3": 55,
+    "call.powerNumber/2": 37,
+    "fallback.divide/2": 3,
+    "fallback.divide/3": 1,
+    "fallback.sum/1": 1,
+    "leaf.divide/2": 1,
+    "leaf.divide/3": 24,
+    "leaf.powerNumber/2": 18,
+    "leaf.sum/1": 4
+  }
+}

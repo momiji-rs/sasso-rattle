@@ -1,0 +1,10 @@
+// One multiplication and one addition through a local and a default.
+@function affine($input, $scale: 3, $offset: 7) {
+  $product: $input * $scale;
+  @return $product + $offset;
+}
+$total: 0;
+@for $i from 1 through 10000 {
+  $total: $total + affine($i);
+}
+.scalar { total: $total; }

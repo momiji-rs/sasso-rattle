@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 14 · How much does the rest of the function cost?
+
+With native loops already enabled, compiling the surrounding SassScript function covered **1,707 of 1,766** Bootstrap `divide()` calls. Directly reading simple arguments as well cut retired user instructions by **8.17%** across the full Bootstrap compile. The two runs measured **1.11–1.18×** in a running process and **1.04–1.09×** with a new process each time.
+
+Bulma saved about 0.5% of instructions because earlier caching already removed most repeated work. A control that computed a weighted sum for 1,024 distinct colors saved about 46%.
+
+[Measurements and checks](results/functions/README.md) · [Function analysis](functions/specialize.rs) · [Generated Rust](results/functions/functions.rs)
 
 ## Experiment 13 · Compiling SassScript loops to native code
 
@@ -188,6 +196,8 @@ make test
 | `make bench-values` | Compare full compilations across three layouts and the numeric optimization. |
 | `make test-aot test-aot-units` | After [setup](results/aot/README.md#reproduce), check all four modes and the loop budget. |
 | `make bench-aot` | Compare tree evaluation, VM lowering, plan reuse and native loops, including fresh processes. |
+| `make test-functions test-functions-units` | After [setup](results/functions/README.md#reproduce), verify specialized functions and fallbacks. |
+| `make bench-functions` | Compare native functions and direct argument reads against the existing native loops. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
