@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十六 · `@extend` 的登記順序如何影響效能？
+
+在 1,024 組互不相依的合成案例中，先登記延伸、再出現目標規則時，依類別直接查找登記區段，讓同一程序內的完整編譯快了 **28.01–30.55 倍**。每次開新程序、與原版 sasso 相比，則快了 **15.10–16.12 倍**。若目標規則先出現，有效的做法是用反向索引按順序排定批次，並跳過沒有相依關係的工作。
+
+Bootstrap 和 Bulma 都沒用到登記區段查找。批次索引、相依性檢查和重寫結果共享一起啟用時，與實驗十五的設定相比，完整編譯分別少執行 **4.89% 和 2.59%** 的指令。八種模式在 389 個 sass-spec 案例的兩種輸出格式下結果一致。
+
+[測量與驗證](results/extend/README.md) · [批次排程與結果共享](extend/index.rs) · [登記區段查找](extend/direct.rs)
 
 ## 實驗十五 · 哪些選擇器可以略過 `@extend`？
 
@@ -184,6 +192,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-functions` | 比較預編譯函式、簡單引數捷徑與既有原生迴圈。 |
 | `make test-output test-output-units` | [安裝測試依賴](results/output/README.md#reproduce)後，比對六種輸出模式並執行單元測試。 |
 | `make profile-output`、`make bench-output` | 量測各階段成本，再個別比較選擇器篩選、mixin 特化及宣告合併。 |
+| `make test-extend test-extend-units test-extend-spec` | [安裝測試依賴](results/extend/README.md#reproduce)後，驗證兩個實驗程式、單元測試和固定版本的 SCSS 子集。 |
+| `make profile-extend`、`make bench-extend`、`make bench-extend-direct` | 量測延伸各階段成本，比較兩種登記順序。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 16 · How does registration order affect `@extend`?
+
+With 1,024 independent registrations **before** their target rules, looking up each class's registry range sped up in-process compilation **28.01–30.55×** over the same engine with that lookup disabled. Starting a new process each time, the optimized compiler measured **15.10–16.12×** against stock sasso on this generated input. When rules came first, a separate ordered batch index and dependency checks helped instead.
+
+Bootstrap and Bulma never used the registry shortcut. The batch index, dependency checks and result sharing together saved **4.89% and 2.59%** of full-compile instructions against the experiment 15 configuration. Eight modes agreed on 389 selected sass-spec cases in both output styles.
+
+[Measurements and checks](results/extend/README.md) · [Batch scheduling and reuse](extend/index.rs) · [Registry lookup](extend/direct.rs)
 
 ## Experiment 15 · Which selectors can skip `@extend`?
 
@@ -208,6 +216,8 @@ make test
 | `make bench-functions` | Compare native functions and direct argument reads against the existing native loops. |
 | `make test-output test-output-units` | After [setup](results/output/README.md#reproduce), check all six output modes and run unit tests. |
 | `make profile-output`, `make bench-output` | Time individual stages and compare selector filtering, mixin plans and declaration buffering. |
+| `make test-extend test-extend-units test-extend-spec` | After [setup](results/extend/README.md#reproduce), check both drivers, unit tests and the pinned SCSS subset. |
+| `make profile-extend`, `make bench-extend`, `make bench-extend-direct` | Profile extension work and compare the two registration orders. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

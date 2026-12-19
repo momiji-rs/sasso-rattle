@@ -1,0 +1,805 @@
+{
+  "cpu": 9,
+  "cases": {
+    "bootstrap": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 2544,
+        "dispatch": 508,
+        "batch": 88,
+        "fixpoint": 792,
+        "trim": 152,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 79374464,
+          "extend": 12241184,
+          "checks": 123542,
+          "scope": 361070,
+          "closure": 233064,
+          "parse": 4031903,
+          "dispatch": 2223317,
+          "batch": 514701,
+          "fixpoint": 3666785,
+          "trim": 106422,
+          "media": 980380
+        },
+        {
+          "total": 87633912,
+          "extend": 16261363,
+          "checks": 134894,
+          "scope": 483949,
+          "closure": 492330,
+          "parse": 1911050,
+          "dispatch": 5449856,
+          "batch": 558512,
+          "fixpoint": 6109764,
+          "trim": 102055,
+          "media": 1018953
+        },
+        {
+          "total": 79433635,
+          "extend": 17586591,
+          "checks": 118082,
+          "scope": 410754,
+          "closure": 365784,
+          "parse": 3624872,
+          "dispatch": 5721758,
+          "batch": 552998,
+          "fixpoint": 3858669,
+          "trim": 102208,
+          "media": 2831466
+        },
+        {
+          "total": 61912507,
+          "extend": 13113613,
+          "checks": 122892,
+          "scope": 352964,
+          "closure": 499789,
+          "parse": 1533481,
+          "dispatch": 3454732,
+          "batch": 515600,
+          "fixpoint": 4112594,
+          "trim": 1595863,
+          "media": 925698
+        },
+        {
+          "total": 61265362,
+          "extend": 10008412,
+          "checks": 132218,
+          "scope": 367483,
+          "closure": 480482,
+          "parse": 2032587,
+          "dispatch": 1301496,
+          "batch": 496531,
+          "fixpoint": 4049609,
+          "trim": 100519,
+          "media": 1047487
+        }
+      ]
+    },
+    "bulma": {
+      "counts": {
+        "checks": 1,
+        "scope": 73,
+        "closure": 73,
+        "parse": 4233,
+        "dispatch": 400,
+        "batch": 52,
+        "fixpoint": 663,
+        "trim": 319,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 122595075,
+          "extend": 15783966,
+          "checks": 404009,
+          "scope": 3297663,
+          "closure": 2169459,
+          "parse": 2106988,
+          "dispatch": 1616290,
+          "batch": 291496,
+          "fixpoint": 3032013,
+          "trim": 2851040,
+          "media": 15008
+        },
+        {
+          "total": 124930801,
+          "extend": 15732309,
+          "checks": 595858,
+          "scope": 1399016,
+          "closure": 2035044,
+          "parse": 2685774,
+          "dispatch": 2453180,
+          "batch": 303524,
+          "fixpoint": 3238545,
+          "trim": 3020586,
+          "media": 782
+        },
+        {
+          "total": 103747166,
+          "extend": 13401282,
+          "checks": 343014,
+          "scope": 1387288,
+          "closure": 1406475,
+          "parse": 2274644,
+          "dispatch": 1423857,
+          "batch": 386667,
+          "fixpoint": 2458514,
+          "trim": 3720022,
+          "media": 801
+        },
+        {
+          "total": 91024588,
+          "extend": 13352250,
+          "checks": 357983,
+          "scope": 1268169,
+          "closure": 1468397,
+          "parse": 2414384,
+          "dispatch": 2172026,
+          "batch": 528036,
+          "fixpoint": 2586143,
+          "trim": 2556321,
+          "media": 791
+        },
+        {
+          "total": 90887180,
+          "extend": 14883426,
+          "checks": 845839,
+          "scope": 1361390,
+          "closure": 1241636,
+          "parse": 1836182,
+          "dispatch": 3040640,
+          "batch": 344523,
+          "fixpoint": 3372628,
+          "trim": 2839837,
+          "media": 751
+        }
+      ]
+    },
+    "fontawesome": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 2015,
+        "dispatch": 1,
+        "batch": 0,
+        "fixpoint": 1,
+        "trim": 0,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 14072994,
+          "extend": 510839,
+          "checks": 41337,
+          "scope": 95980,
+          "closure": 5390,
+          "parse": 355198,
+          "dispatch": 4208,
+          "batch": 0,
+          "fixpoint": 8345,
+          "trim": 0,
+          "media": 381
+        },
+        {
+          "total": 11115951,
+          "extend": 518995,
+          "checks": 5121,
+          "scope": 105988,
+          "closure": 771,
+          "parse": 393950,
+          "dispatch": 3737,
+          "batch": 0,
+          "fixpoint": 8837,
+          "trim": 0,
+          "media": 591
+        },
+        {
+          "total": 19476409,
+          "extend": 480632,
+          "checks": 5539,
+          "scope": 95504,
+          "closure": 722,
+          "parse": 365201,
+          "dispatch": 3877,
+          "batch": 0,
+          "fixpoint": 9438,
+          "trim": 0,
+          "media": 351
+        },
+        {
+          "total": 16148630,
+          "extend": 506251,
+          "checks": 6143,
+          "scope": 98353,
+          "closure": 851,
+          "parse": 388190,
+          "dispatch": 4179,
+          "batch": 0,
+          "fixpoint": 8195,
+          "trim": 0,
+          "media": 340
+        },
+        {
+          "total": 14895107,
+          "extend": 494779,
+          "checks": 6022,
+          "scope": 107095,
+          "closure": 1012,
+          "parse": 367365,
+          "dispatch": 4519,
+          "batch": 0,
+          "fixpoint": 8275,
+          "trim": 0,
+          "media": 491
+        }
+      ]
+    },
+    "extend_heavy": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 142,
+        "dispatch": 63,
+        "batch": 450,
+        "fixpoint": 60,
+        "trim": 771,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 16913577,
+          "extend": 15831214,
+          "checks": 150802,
+          "scope": 288926,
+          "closure": 3720125,
+          "parse": 102920,
+          "dispatch": 671534,
+          "batch": 5207085,
+          "fixpoint": 89485,
+          "trim": 4978589,
+          "media": 621748
+        },
+        {
+          "total": 11647709,
+          "extend": 10526926,
+          "checks": 608423,
+          "scope": 251190,
+          "closure": 1078257,
+          "parse": 221366,
+          "dispatch": 599666,
+          "batch": 5280745,
+          "fixpoint": 67934,
+          "trim": 2350506,
+          "media": 68839
+        },
+        {
+          "total": 23308574,
+          "extend": 19713765,
+          "checks": 307578,
+          "scope": 637506,
+          "closure": 1968227,
+          "parse": 128367,
+          "dispatch": 1132985,
+          "batch": 11861279,
+          "fixpoint": 87754,
+          "trim": 3513365,
+          "media": 76704
+        },
+        {
+          "total": 17924565,
+          "extend": 16073559,
+          "checks": 158045,
+          "scope": 750937,
+          "closure": 2986013,
+          "parse": 359991,
+          "dispatch": 951176,
+          "batch": 4994348,
+          "fixpoint": 101482,
+          "trim": 5679754,
+          "media": 91813
+        },
+        {
+          "total": 7114348,
+          "extend": 6176426,
+          "checks": 133750,
+          "scope": 236320,
+          "closure": 1279152,
+          "parse": 68654,
+          "dispatch": 500096,
+          "batch": 2631277,
+          "fixpoint": 69670,
+          "trim": 1175653,
+          "media": 81854
+        }
+      ]
+    },
+    "sparse_64": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 64,
+        "dispatch": 64,
+        "batch": 64,
+        "fixpoint": 0,
+        "trim": 127,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 997553,
+          "extend": 699043,
+          "checks": 62347,
+          "scope": 113632,
+          "closure": 149209,
+          "parse": 54467,
+          "dispatch": 94060,
+          "batch": 214956,
+          "fixpoint": 0,
+          "trim": 9660,
+          "media": 712
+        },
+        {
+          "total": 905230,
+          "extend": 580741,
+          "checks": 54443,
+          "scope": 77104,
+          "closure": 171283,
+          "parse": 37445,
+          "dispatch": 67562,
+          "batch": 162665,
+          "fixpoint": 0,
+          "trim": 9768,
+          "media": 471
+        },
+        {
+          "total": 828295,
+          "extend": 611227,
+          "checks": 48200,
+          "scope": 84289,
+          "closure": 159672,
+          "parse": 43492,
+          "dispatch": 80263,
+          "batch": 184886,
+          "fixpoint": 0,
+          "trim": 10135,
+          "media": 290
+        },
+        {
+          "total": 1505337,
+          "extend": 1271247,
+          "checks": 122571,
+          "scope": 93392,
+          "closure": 165850,
+          "parse": 54261,
+          "dispatch": 97024,
+          "batch": 727532,
+          "fixpoint": 0,
+          "trim": 10437,
+          "media": 180
+        },
+        {
+          "total": 981603,
+          "extend": 670760,
+          "checks": 57779,
+          "scope": 91051,
+          "closure": 160474,
+          "parse": 48768,
+          "dispatch": 92534,
+          "batch": 209267,
+          "fixpoint": 0,
+          "trim": 10386,
+          "media": 501
+        }
+      ]
+    },
+    "sparse_256": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 256,
+        "dispatch": 256,
+        "batch": 256,
+        "fixpoint": 0,
+        "trim": 511,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 8087605,
+          "extend": 3936631,
+          "checks": 231995,
+          "scope": 368840,
+          "closure": 1264300,
+          "parse": 231871,
+          "dispatch": 726875,
+          "batch": 1037797,
+          "fixpoint": 0,
+          "trim": 74212,
+          "media": 741
+        },
+        {
+          "total": 4162676,
+          "extend": 3383192,
+          "checks": 246763,
+          "scope": 357615,
+          "closure": 883543,
+          "parse": 214808,
+          "dispatch": 708436,
+          "batch": 891788,
+          "fixpoint": 0,
+          "trim": 78806,
+          "media": 1433
+        },
+        {
+          "total": 3519118,
+          "extend": 2965809,
+          "checks": 190609,
+          "scope": 331602,
+          "closure": 817070,
+          "parse": 194814,
+          "dispatch": 566113,
+          "batch": 796582,
+          "fixpoint": 0,
+          "trim": 68198,
+          "media": 821
+        },
+        {
+          "total": 4374284,
+          "extend": 3172567,
+          "checks": 229180,
+          "scope": 329797,
+          "closure": 716742,
+          "parse": 214642,
+          "dispatch": 696718,
+          "batch": 910314,
+          "fixpoint": 0,
+          "trim": 74082,
+          "media": 1092
+        },
+        {
+          "total": 4533532,
+          "extend": 2563904,
+          "checks": 181290,
+          "scope": 302002,
+          "closure": 655912,
+          "parse": 166849,
+          "dispatch": 472490,
+          "batch": 720663,
+          "fixpoint": 0,
+          "trim": 63876,
+          "media": 822
+        }
+      ]
+    },
+    "sparse_512": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 512,
+        "dispatch": 512,
+        "batch": 512,
+        "fixpoint": 0,
+        "trim": 1023,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 9548358,
+          "extend": 8014437,
+          "checks": 455795,
+          "scope": 791539,
+          "closure": 1880860,
+          "parse": 498209,
+          "dispatch": 2376312,
+          "batch": 1875984,
+          "fixpoint": 0,
+          "trim": 132222,
+          "media": 3516
+        },
+        {
+          "total": 10238313,
+          "extend": 8940246,
+          "checks": 498336,
+          "scope": 896341,
+          "closure": 2704525,
+          "parse": 467558,
+          "dispatch": 2430866,
+          "batch": 1804801,
+          "fixpoint": 0,
+          "trim": 133772,
+          "media": 4047
+        },
+        {
+          "total": 10748932,
+          "extend": 9270196,
+          "checks": 466676,
+          "scope": 824726,
+          "closure": 1943058,
+          "parse": 489405,
+          "dispatch": 2476198,
+          "batch": 2875157,
+          "fixpoint": 0,
+          "trim": 192020,
+          "media": 2956
+        },
+        {
+          "total": 10657841,
+          "extend": 8871387,
+          "checks": 383760,
+          "scope": 680034,
+          "closure": 2132624,
+          "parse": 1308406,
+          "dispatch": 2409724,
+          "batch": 1823792,
+          "fixpoint": 0,
+          "trim": 131894,
+          "media": 1153
+        },
+        {
+          "total": 10053807,
+          "extend": 8858112,
+          "checks": 427272,
+          "scope": 1012577,
+          "closure": 2373197,
+          "parse": 456686,
+          "dispatch": 2503984,
+          "batch": 1953257,
+          "fixpoint": 0,
+          "trim": 129285,
+          "media": 1854
+        }
+      ]
+    },
+    "chains": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 32,
+        "dispatch": 32,
+        "batch": 192,
+        "fixpoint": 31,
+        "trim": 863,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 6078944,
+          "extend": 5538288,
+          "checks": 182161,
+          "scope": 347372,
+          "closure": 3586100,
+          "parse": 41417,
+          "dispatch": 236468,
+          "batch": 857668,
+          "fixpoint": 104164,
+          "trim": 182066,
+          "media": 872
+        },
+        {
+          "total": 5499917,
+          "extend": 4884972,
+          "checks": 186980,
+          "scope": 391783,
+          "closure": 2542426,
+          "parse": 43827,
+          "dispatch": 246418,
+          "batch": 1039639,
+          "fixpoint": 113320,
+          "trim": 319837,
+          "media": 742
+        },
+        {
+          "total": 5597751,
+          "extend": 5016729,
+          "checks": 234931,
+          "scope": 331034,
+          "closure": 2846265,
+          "parse": 45805,
+          "dispatch": 250945,
+          "batch": 1011142,
+          "fixpoint": 104767,
+          "trim": 191099,
+          "media": 741
+        },
+        {
+          "total": 5142045,
+          "extend": 4607140,
+          "checks": 186921,
+          "scope": 367262,
+          "closure": 2572432,
+          "parse": 41634,
+          "dispatch": 234504,
+          "batch": 892627,
+          "fixpoint": 132639,
+          "trim": 178220,
+          "media": 901
+        },
+        {
+          "total": 7281182,
+          "extend": 5966362,
+          "checks": 189896,
+          "scope": 384952,
+          "closure": 3023910,
+          "parse": 47818,
+          "dispatch": 645378,
+          "batch": 1374983,
+          "fixpoint": 115187,
+          "trim": 183136,
+          "media": 1102
+        }
+      ]
+    },
+    "repeated": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 512,
+        "dispatch": 512,
+        "batch": 1024,
+        "fixpoint": 0,
+        "trim": 1026,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 10538096,
+          "extend": 8080362,
+          "checks": 16571,
+          "scope": 115661,
+          "closure": 51747,
+          "parse": 755679,
+          "dispatch": 934025,
+          "batch": 5067688,
+          "fixpoint": 0,
+          "trim": 1138169,
+          "media": 822
+        },
+        {
+          "total": 9794099,
+          "extend": 8312347,
+          "checks": 16261,
+          "scope": 118534,
+          "closure": 46337,
+          "parse": 468589,
+          "dispatch": 1123465,
+          "batch": 5279279,
+          "fixpoint": 0,
+          "trim": 1259211,
+          "media": 671
+        },
+        {
+          "total": 10702875,
+          "extend": 9248996,
+          "checks": 15218,
+          "scope": 114603,
+          "closure": 46668,
+          "parse": 442525,
+          "dispatch": 902842,
+          "batch": 6609436,
+          "fixpoint": 0,
+          "trim": 1117033,
+          "media": 671
+        },
+        {
+          "total": 9158636,
+          "extend": 7722940,
+          "checks": 17112,
+          "scope": 117709,
+          "closure": 56365,
+          "parse": 438673,
+          "dispatch": 909073,
+          "batch": 5055466,
+          "fixpoint": 0,
+          "trim": 1127550,
+          "media": 992
+        },
+        {
+          "total": 12363825,
+          "extend": 9361668,
+          "checks": 16933,
+          "scope": 109726,
+          "closure": 47921,
+          "parse": 487270,
+          "dispatch": 903047,
+          "batch": 6359065,
+          "fixpoint": 0,
+          "trim": 1437085,
+          "media": 621
+        }
+      ]
+    },
+    "matrix": {
+      "counts": {
+        "checks": 1,
+        "scope": 1,
+        "closure": 1,
+        "parse": 1344,
+        "dispatch": 832,
+        "batch": 553,
+        "fixpoint": 1422,
+        "trim": 923,
+        "media": 1
+      },
+      "samples_ns": [
+        {
+          "total": 18223717,
+          "extend": 10881070,
+          "checks": 25818,
+          "scope": 296568,
+          "closure": 32562,
+          "parse": 1105303,
+          "dispatch": 1369146,
+          "batch": 2982434,
+          "fixpoint": 4318584,
+          "trim": 749813,
+          "media": 842
+        },
+        {
+          "total": 21145142,
+          "extend": 14328814,
+          "checks": 32100,
+          "scope": 209022,
+          "closure": 35116,
+          "parse": 1164205,
+          "dispatch": 1412181,
+          "batch": 3157802,
+          "fixpoint": 7508786,
+          "trim": 808730,
+          "media": 872
+        },
+        {
+          "total": 20693134,
+          "extend": 14882884,
+          "checks": 30327,
+          "scope": 215159,
+          "closure": 35487,
+          "parse": 3498320,
+          "dispatch": 3003225,
+          "batch": 3430497,
+          "fixpoint": 3875784,
+          "trim": 792883,
+          "media": 1202
+        },
+        {
+          "total": 29664869,
+          "extend": 18912290,
+          "checks": 32181,
+          "scope": 197276,
+          "closure": 33523,
+          "parse": 1353596,
+          "dispatch": 1937010,
+          "batch": 9799352,
+          "fixpoint": 4456961,
+          "trim": 1101510,
+          "media": 881
+        },
+        {
+          "total": 21481955,
+          "extend": 13634661,
+          "checks": 27071,
+          "scope": 269077,
+          "closure": 34364,
+          "parse": 1105097,
+          "dispatch": 1614717,
+          "batch": 2976281,
+          "fixpoint": 6613967,
+          "trim": 993155,
+          "media": 932
+        }
+      ]
+    }
+  }
+}

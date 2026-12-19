@@ -1,0 +1,194 @@
+{
+  "bootstrap": [
+    0,
+    0
+  ],
+  "bulma": [
+    0,
+    0
+  ],
+  "fontawesome": [
+    0,
+    0
+  ],
+  "arithmetic": [
+    0,
+    0
+  ],
+  "map_lookup": [
+    0,
+    0
+  ],
+  "scope": [
+    0,
+    0
+  ],
+  "large": [
+    0,
+    0
+  ],
+  "each_map": [
+    0,
+    0
+  ],
+  "extend_heavy": [
+    0,
+    0
+  ],
+  "large_map_literal": [
+    0,
+    0
+  ],
+  "legacy_deprecations": [
+    0,
+    0
+  ],
+  "module_calls": [
+    0,
+    0
+  ],
+  "selector_lists": [
+    0,
+    0
+  ],
+  "user_functions": [
+    0,
+    0
+  ],
+  "repeat": [
+    0,
+    0
+  ],
+  "unique": [
+    0,
+    0
+  ],
+  "guards": [
+    0,
+    0
+  ],
+  "series": [
+    0,
+    0
+  ],
+  "loop_guards": [
+    0,
+    0
+  ],
+  "tokens": [
+    0,
+    0
+  ],
+  "template_guards": [
+    0,
+    0
+  ],
+  "declarations": [
+    0,
+    0
+  ],
+  "series_long": [
+    0,
+    0
+  ],
+  "changed": [
+    0,
+    0
+  ],
+  "scalar": [
+    0,
+    0
+  ],
+  "train": [
+    0,
+    0
+  ],
+  "fn_guards": [
+    0,
+    0
+  ],
+  "batch": [
+    0,
+    0
+  ],
+  "output_guards": [
+    0,
+    0
+  ],
+  "extend_guards": [
+    1,
+    1
+  ],
+  "matrix": [
+    0,
+    0
+  ],
+  "sparse_64": [
+    0,
+    0
+  ],
+  "sparse_256": [
+    0,
+    0
+  ],
+  "sparse_512": [
+    0,
+    0
+  ],
+  "late_512": [
+    512,
+    512
+  ],
+  "sparse_4096": [
+    0,
+    0
+  ],
+  "chains": [
+    0,
+    0
+  ],
+  "repeated": [
+    0,
+    0
+  ],
+  "extend-boundary": [
+    0,
+    0
+  ],
+  "extend-cap": [
+    0,
+    0
+  ],
+  "extend-wide": [
+    0,
+    0
+  ],
+  "late_64": [
+    64,
+    64
+  ],
+  "late_256": [
+    256,
+    256
+  ],
+  "late_1024": [
+    1024,
+    1024
+  ],
+  "adjacent": [
+    1,
+    1
+  ],
+  "scattered": [
+    0,
+    0
+  ],
+  "newline": [
+    0,
+    0
+  ],
+  "pseudo": [
+    0,
+    0
+  ]
+}

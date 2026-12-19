@@ -1,0 +1,3 @@
+.same { origin: a; }
+%-local { private: a; }
+.only-a { @extend .same; @extend %-local; }

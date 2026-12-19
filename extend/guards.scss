@@ -1,0 +1,23 @@
+@use "scope-a";
+@use "scope-b";
+
+.line,
+.next { x: 1; }
+.line, .next { x: 2; }
+.line,
+.next { x: 3; }
+.target { x: 4; }
+.child { @extend .target; }
+.target { x: 5; }
+.grandchild { @extend .child; }
+:where(.target):not(.other) { x: 6; }
+.target { x: 7; }
+%left { x: 8; @extend %right; }
+%right { @extend %left; }
+.either { @extend %right; }
+.absent { @extend .missing !optional; }
+@media screen {
+  .within { x: 9; }
+  .also { @extend .within; }
+  .within { x: 10; }
+}

@@ -1,0 +1,838 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "full_batches": 6893,
+      "scheduled": 84,
+      "registry_skips": 54,
+      "rule_skips": 369,
+      "probes": 508,
+      "hits": 17,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 6893,
+      "scheduled": 84,
+      "registry_skips": 54,
+      "rule_skips": 369,
+      "probes": 508,
+      "hits": 17,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "full_batches": 754,
+      "scheduled": 52,
+      "registry_skips": 245,
+      "rule_skips": 270,
+      "probes": 400,
+      "hits": 6,
+      "foreign_builds": 2,
+      "foreign_requests": 31
+    },
+    "-c": {
+      "full_batches": 754,
+      "scheduled": 52,
+      "registry_skips": 245,
+      "rule_skips": 270,
+      "probes": 400,
+      "hits": 6,
+      "foreign_builds": 2,
+      "foreign_requests": 31
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "arithmetic": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "map_lookup": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "scope": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "large": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "each_map": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "extend_heavy": {
+    "expanded": {
+      "full_batches": 9198,
+      "scheduled": 450,
+      "registry_skips": 110,
+      "rule_skips": 0,
+      "probes": 63,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 9198,
+      "scheduled": 450,
+      "registry_skips": 110,
+      "rule_skips": 0,
+      "probes": 63,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "large_map_literal": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "legacy_deprecations": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "module_calls": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "selector_lists": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "user_functions": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "repeat": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "unique": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "guards": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "series": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "loop_guards": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "tokens": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "template_guards": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "declarations": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "series_long": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "changed": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "scalar": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "train": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "fn_guards": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "batch": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 0,
+      "rule_skips": 0,
+      "probes": 0,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "output_guards": {
+    "expanded": {
+      "full_batches": 4,
+      "scheduled": 2,
+      "registry_skips": 1,
+      "rule_skips": 0,
+      "probes": 3,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 4,
+      "scheduled": 2,
+      "registry_skips": 1,
+      "rule_skips": 0,
+      "probes": 3,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "extend_guards": {
+    "expanded": {
+      "full_batches": 54,
+      "scheduled": 10,
+      "registry_skips": 14,
+      "rule_skips": 2,
+      "probes": 14,
+      "hits": 1,
+      "foreign_builds": 2,
+      "foreign_requests": 4
+    },
+    "-c": {
+      "full_batches": 54,
+      "scheduled": 10,
+      "registry_skips": 14,
+      "rule_skips": 2,
+      "probes": 14,
+      "hits": 1,
+      "foreign_builds": 2,
+      "foreign_requests": 4
+    }
+  },
+  "matrix": {
+    "expanded": {
+      "full_batches": 216,
+      "scheduled": 42,
+      "registry_skips": 3,
+      "rule_skips": 24,
+      "probes": 832,
+      "hits": 754,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 216,
+      "scheduled": 42,
+      "registry_skips": 3,
+      "rule_skips": 24,
+      "probes": 832,
+      "hits": 754,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "sparse_64": {
+    "expanded": {
+      "full_batches": 4096,
+      "scheduled": 64,
+      "registry_skips": 63,
+      "rule_skips": 0,
+      "probes": 64,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 4096,
+      "scheduled": 64,
+      "registry_skips": 63,
+      "rule_skips": 0,
+      "probes": 64,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "sparse_256": {
+    "expanded": {
+      "full_batches": 65536,
+      "scheduled": 256,
+      "registry_skips": 255,
+      "rule_skips": 0,
+      "probes": 256,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 65536,
+      "scheduled": 256,
+      "registry_skips": 255,
+      "rule_skips": 0,
+      "probes": 256,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "sparse_512": {
+    "expanded": {
+      "full_batches": 262144,
+      "scheduled": 512,
+      "registry_skips": 511,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 262144,
+      "scheduled": 512,
+      "registry_skips": 511,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "late_512": {
+    "expanded": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 511,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 0,
+      "scheduled": 0,
+      "registry_skips": 511,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "sparse_4096": {
+    "expanded": {
+      "full_batches": 16777216,
+      "scheduled": 4096,
+      "registry_skips": 4095,
+      "rule_skips": 0,
+      "probes": 4096,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 16777216,
+      "scheduled": 4096,
+      "registry_skips": 4095,
+      "rule_skips": 0,
+      "probes": 4096,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "chains": {
+    "expanded": {
+      "full_batches": 6144,
+      "scheduled": 192,
+      "registry_skips": 32,
+      "rule_skips": 0,
+      "probes": 32,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 6144,
+      "scheduled": 192,
+      "registry_skips": 32,
+      "rule_skips": 0,
+      "probes": 32,
+      "hits": 0,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  },
+  "repeated": {
+    "expanded": {
+      "full_batches": 2,
+      "scheduled": 2,
+      "registry_skips": 1,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 511,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    },
+    "-c": {
+      "full_batches": 2,
+      "scheduled": 2,
+      "registry_skips": 1,
+      "rule_skips": 0,
+      "probes": 512,
+      "hits": 511,
+      "foreign_builds": 0,
+      "foreign_requests": 0
+    }
+  }
+}

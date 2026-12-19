@@ -32,27 +32,30 @@ def peak(command, path, expected):
     return int(line.split()[1])
 
 
-if __name__ == "__main__":
-    args = arguments()
+def measure_processes(args, paths, engines, cases, prefix):
     os.sched_setaffinity(0, {args.cpu})
-    paths = inputs()
     rows = {}
-    for name in ("bootstrap", "bulma", "fontawesome", "large", "batch"):
+    for name in cases:
         path = paths[name]
-        css, log = run(BIN, path, "base")
-        row = {key: {"us": [], "peak_kib": []} for key in ENGINES}
-        for key, (binary, mode) in ENGINES.items():
+        css, log = run(engines["base"][0], path, engines["base"][1])
+        row = {key: {"us": [], "peak_kib": []} for key in engines}
+        for key, (binary, mode) in engines.items():
             out, diag = run(binary, path, mode)
             compare(path, key, css, out)
             compare(path, key + " stderr", log, diag)
         for i in range(2 * args.rounds):
-            for key in reversed(ENGINES) if i % 2 else ENGINES:
+            for key in reversed(engines) if i % 2 else engines:
                 start = perf_counter_ns()
-                sp.run([*ENGINES[key], path, "0"], stdout=sp.DEVNULL, stderr=sp.DEVNULL, check=True)
+                sp.run([*engines[key], path, "0"], stdout=sp.DEVNULL, stderr=sp.DEVNULL, check=True)
                 row[key]["us"].append((perf_counter_ns() - start) / 1000)
         for i in range(3):
-            for key in reversed(ENGINES) if i % 2 else ENGINES:
-                row[key]["peak_kib"].append(peak(ENGINES[key], path, css))
+            for key in reversed(engines) if i % 2 else engines:
+                row[key]["peak_kib"].append(peak(engines[key], path, css))
         rows[name] = row
         print(name, {k: [round(median(x)) for x in v.values()] for k, v in row.items()}, flush=True)
-    (BUILD / f"output-process-{args.cpu}.json").write_text(json.dumps(rows, indent=2) + "\n")
+    (BUILD / f"{prefix}-process-{args.cpu}.json").write_text(json.dumps(rows, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    measure_processes(arguments(), inputs(), ENGINES,
+                      ("bootstrap", "bulma", "fontawesome", "large", "batch"), "output")
