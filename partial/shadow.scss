@@ -1,0 +1,18 @@
+@use "sass:map";
+@use "sass:color";
+@use "sass:math";
+
+@function map-get($source, $key) { @return overridden; }
+@mixin paint($v, $tone, $size) {
+  remapped: map-get($v, present);
+  exists: map.has-key($v, present);
+  value: map.get($v, present);
+  red: color.channel($tone, "red", $space: rgb);
+  light: color.channel($tone, "lightness", $space: hsl);
+  half: math.div($size, 2);
+}
+@for $i from 1 through 4 {
+  .a-#{$i} { @include paint((present: null), #314151, $i * 1px); }
+  .b-#{$i} { @include paint((present: $i), #aabbcc, $i * 1em); }
+  .c-#{$i} { @include paint((), #112233, $i * 1rem); }
+}

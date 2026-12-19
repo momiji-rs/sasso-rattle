@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十八 · 迴圈裡哪些運算值得重用？
+
+同一個迴圈查詢 1,024 項 map 的最後一個鍵 2,048 次，重用查詢結果讓程序內完整編譯快了 **12.03–13.68 倍**。每次改查不同鍵，加速就消失了。Bootstrap 和 Bulma 都沒有命中這項快取。
+
+相對於實驗十七的 `freeze` 版本，快取整個運算式讓 Bootstrap 和 Bulma 分別多執行 3.17% 和 3.91% 的指令。改成預先處理內建函式的固定參數，每次讀取最新的變數值，指令數分別減少 **6.51% 和 3.36%**。第二輪兩個框架的程序內編譯時間都幾乎沒變。13,841 份 SCSS 的 CSS 和編譯成敗一致，四份深層巢狀輸入的堆疊溢位診斷位置有差異。
+
+[量測與正確性檢查](results/partial/README.md) · [運算式重用](partial/plan.rs) · [固定參數處理](partial/recipe.rs)
 
 ## 實驗十七 · 複製 Sass 值要花多少成本？
 
@@ -204,6 +212,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make profile-extend`、`make bench-extend`、`make bench-extend-direct` | 量測延伸各階段成本，比較兩種登記順序。 |
 | `make test-storage test-storage-spec` | [安裝測試依賴](results/storage/README.md#reproduce)後，驗證八個執行檔，並比對固定版 sass-spec 的 UTF-8 SCSS 輸入。 |
 | `make profile-storage`、`make bench-storage`、`make bench-storage-follow` | 統計配置次數與容量，量測 AST 和 Sass 值的儲存方式。 |
+| `make test-recipe`、`make test-partial-spec`、`make bench-partial`、`make bench-recipe` | 驗證兩種部分求值策略，量測運算式重用和內建函式的固定參數處理。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

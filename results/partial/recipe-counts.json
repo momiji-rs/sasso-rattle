@@ -1,0 +1,99 @@
+{
+  "bootstrap": {
+    "recipe.map-get/0": 11807,
+    "recipe.map-has-key/0": 4138,
+    "recipe.type-of/0": 3258
+  },
+  "bulma": {
+    "recipe.channel/0": 19693,
+    "recipe.div/0": 1092,
+    "recipe.get/0": 4207,
+    "recipe.has-key/0": 9261,
+    "recipe.type-of/0": 3571
+  },
+  "fontawesome": {},
+  "arithmetic": {},
+  "map_lookup": {},
+  "scope": {},
+  "large": {
+    "recipe.div/0": 5600
+  },
+  "each_map": {},
+  "extend_heavy": {},
+  "large_map_literal": {
+    "recipe.get/0": 1
+  },
+  "legacy_deprecations": {},
+  "module_calls": {
+    "recipe.get/0": 320
+  },
+  "selector_lists": {},
+  "user_functions": {
+    "recipe.get/0": 540
+  },
+  "repeat": {
+    "recipe.div/0": 1024
+  },
+  "unique": {
+    "recipe.div/0": 1024
+  },
+  "guards": {
+    "recipe.channel/0": 5
+  },
+  "series": {},
+  "loop_guards": {},
+  "tokens": {},
+  "template_guards": {},
+  "declarations": {},
+  "series_long": {},
+  "changed": {},
+  "scalar": {},
+  "train": {},
+  "fn_guards": {},
+  "batch": {},
+  "output_guards": {},
+  "extend_guards": {},
+  "matrix": {},
+  "sparse_64": {},
+  "sparse_256": {},
+  "sparse_512": {},
+  "late_512": {},
+  "sparse_4096": {},
+  "chains": {},
+  "repeated": {},
+  "storage_guards": {},
+  "expressions": {},
+  "collections": {
+    "recipe.get/0": 1,
+    "recipe.reused/0": 1023
+  },
+  "changing": {
+    "recipe.get/0": 1024
+  },
+  "units": {},
+  "partial_guards": {
+    "recipe.get/0": 6
+  },
+  "formula": {},
+  "branch": {},
+  "varying": {},
+  "lookup_64": {
+    "recipe.get/0": 1,
+    "recipe.reused/0": 2047
+  },
+  "lookup_1024": {
+    "recipe.get/0": 1,
+    "recipe.reused/0": 2047
+  },
+  "rotate": {},
+  "shadow": {
+    "recipe.channel/0": 24,
+    "recipe.div/0": 12,
+    "recipe.get/0": 8,
+    "recipe.has-key/0": 8
+  },
+  "swap": {
+    "recipe.get/0": 16,
+    "recipe.reused/0": 2032
+  }
+}

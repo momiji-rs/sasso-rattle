@@ -1,0 +1,1262 @@
+{
+  "pin": "b39c3276821a6dc3dd4a0f7e1f63c48cb15e269b",
+  "cases": 13841,
+  "engines": [
+    "base",
+    "partial-base",
+    "partial-literal",
+    "partial-binary",
+    "partial-calls",
+    "partial-all",
+    "partial-adaptive",
+    "recipe-base",
+    "recipe-module",
+    "recipe-global",
+    "recipe-both",
+    "recipe-reuse"
+  ],
+  "base": {
+    "expanded": {
+      "ok": 10724,
+      "error": 3117
+    },
+    "compressed": {
+      "ok": 10724,
+      "error": 3117
+    }
+  },
+  "differences": [
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-literal",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-binary",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-calls",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-all",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        685
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        525
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        712
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "partial-adaptive",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        524
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-module",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-global",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-both",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        676
+      ],
+      "new": [
+        1,
+        694
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        530
+      ],
+      "new": [
+        1,
+        536
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        703
+      ],
+      "new": [
+        1,
+        722
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    },
+    {
+      "mode": "recipe-reuse",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        529
+      ],
+      "new": [
+        1,
+        535
+      ]
+    }
+  ]
+}

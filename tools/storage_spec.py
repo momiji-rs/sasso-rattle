@@ -23,10 +23,9 @@ def record(mode, name, style, a, b):
     differences.append(row)
 
 
-if __name__ == "__main__":
+def check_all(engines, prefix):
+    differences.clear()
     pin, cases = suite(all_scss=True)
-    engines = {"base": (BUILD / "extend-spec", "direct"),
-               **{v: (BUILD / f"storage-{v}-spec", "direct") for v in ALL_VARIANTS}}
     counts = {s: {"ok": 0, "error": 0} for s in ("expanded", "compressed")}
     for start in range(0, len(cases), 512):
         with TemporaryDirectory(dir=BUILD) as tmp:
@@ -40,7 +39,7 @@ if __name__ == "__main__":
         raise ValueError(counts)
     report = dict(pin=pin, cases=len(cases), engines=list(engines), base=counts, differences=differences)
     print(len(differences), "differences", counts)
-    (BUILD / "storage-spec.json").write_text(json.dumps(report, indent=2) + "\n")
+    (BUILD / f"{prefix}-spec.json").write_text(json.dumps(report, indent=2) + "\n")
     known = {f"libsass-todo-issues/issue_{n}" for n in (221260, 221262, 221264, 221292)}
     if any(d["kind"] != "overflow" or d["case"] not in known for d in differences):
         raise SystemExit("Unexpected output or diagnostic differences")
@@ -50,4 +49,10 @@ if __name__ == "__main__":
     oracle = json.loads(sp.check_output(["node", ROOT / "storage/overflow.cjs"],
                                        input=json.dumps(sources).encode()))
     print(oracle)
-    (BUILD / "storage-overflow.json").write_text(json.dumps(oracle, indent=2) + "\n")
+    (BUILD / f"{prefix}-overflow.json").write_text(json.dumps(oracle, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    engines = {"base": (BUILD / "extend-spec", "direct"),
+               **{v: (BUILD / f"storage-{v}-spec", "direct") for v in ALL_VARIANTS}}
+    check_all(engines, "storage")

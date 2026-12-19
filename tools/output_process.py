@@ -48,11 +48,11 @@ def measure_processes(args, paths, engines, cases, prefix):
                 start = perf_counter_ns()
                 sp.run([*engines[key], path, "0"], stdout=sp.DEVNULL, stderr=sp.DEVNULL, check=True)
                 row[key]["us"].append((perf_counter_ns() - start) / 1000)
-        for i in range(3):
+        for i in range(3 if len(css) > 4096 else 0):
             for key in reversed(engines) if i % 2 else engines:
                 row[key]["peak_kib"].append(peak(engines[key], path, css))
         rows[name] = row
-        print(name, {k: [round(median(x)) for x in v.values()] for k, v in row.items()}, flush=True)
+        print(name, {k: [round(median(x)) if x else None for x in v.values()] for k, v in row.items()}, flush=True)
     (BUILD / f"{prefix}-process-{args.cpu}.json").write_text(json.dumps(rows, indent=2) + "\n")
 
 

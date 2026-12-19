@@ -1,0 +1,5 @@
+$calls: 0;
+@function pow($a, $b) {
+  $calls: $calls + 1 !global;
+  @return $calls;
+}

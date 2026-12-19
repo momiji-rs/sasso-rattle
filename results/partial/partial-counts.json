@@ -1,0 +1,785 @@
+{
+  "bootstrap": {
+    "profile": {
+      "binary.lazy/2": 6980,
+      "binary.other/2": 20304,
+      "binary.simple/2": 31783,
+      "branch.if/1": 13702,
+      "global.RGBA/2": 40,
+      "global.abs/1": 205,
+      "global.add/2": 2,
+      "global.append/2": 1391,
+      "global.blue/1": 338,
+      "global.breakpoint-infix/2": 91,
+      "global.breakpoint-max/2": 18,
+      "global.breakpoint-min/2": 137,
+      "global.breakpoint-next/2": 18,
+      "global.call/2": 56,
+      "global.color-contrast/1": 96,
+      "global.comparable/2": 9,
+      "global.contrast-ratio/2": 149,
+      "global.divide/2": 1763,
+      "global.escape-svg/1": 4,
+      "global.get-function/1": 56,
+      "global.green/1": 338,
+      "global.if/3": 13250,
+      "global.index/2": 18,
+      "global.length/1": 42,
+      "global.luminance/1": 298,
+      "global.map-get/2": 11802,
+      "global.map-has-key/2": 4137,
+      "global.map-keys/1": 18,
+      "global.map-merge/2": 950,
+      "global.max/2": 62,
+      "global.mix/3": 237,
+      "global.nth/2": 1345,
+      "global.opacity/1": 157,
+      "global.opaque/2": 157,
+      "global.percentage/1": 206,
+      "global.red/1": 338,
+      "global.rfs-fluid-value/1": 22,
+      "global.rfs-value/1": 16,
+      "global.rgba/2": 205,
+      "global.shade-color/2": 25,
+      "global.str-index/2": 448,
+      "global.str-length/1": 194,
+      "global.str-replace/3": 319,
+      "global.str-slice/2": 232,
+      "global.str-slice/3": 321,
+      "global.tint-color/2": 15,
+      "global.to-rgb/1": 32,
+      "global.translateX/1": 12,
+      "global.translateY/1": 12,
+      "global.type-of/1": 3378,
+      "global.unit/1": 262,
+      "global.unquote/1": 42,
+      "global.url/1": 125,
+      "global.valid-radius/1": 38,
+      "global.var/1": 280,
+      "global.var/2": 40,
+      "global.zip/2": 71
+    },
+    "literal": {
+      "reject.arithmetic/0": 41,
+      "reject.comparison/0": 74,
+      "reject.logic/0": 34
+    },
+    "binary": {
+      "guarded.arithmetic/0": 17,
+      "guarded.comparison/0": 43,
+      "guarded.logic/0": 17,
+      "hit.arithmetic/0": 173,
+      "hit.comparison/0": 3110,
+      "hit.logic/0": 104,
+      "miss.arithmetic/0": 2088,
+      "miss.comparison/0": 6159,
+      "miss.logic/0": 2924,
+      "reject.arithmetic/0": 24,
+      "reject.comparison/0": 31,
+      "reject.logic/0": 17
+    },
+    "calls": {},
+    "all": {
+      "guarded.arithmetic/0": 17,
+      "guarded.comparison/0": 43,
+      "guarded.logic/0": 17,
+      "hit.arithmetic/0": 173,
+      "hit.comparison/0": 3110,
+      "hit.logic/0": 104,
+      "miss.arithmetic/0": 2088,
+      "miss.comparison/0": 6159,
+      "miss.logic/0": 2924,
+      "reject.arithmetic/0": 24,
+      "reject.comparison/0": 31,
+      "reject.logic/0": 17
+    },
+    "adaptive": {
+      "guarded.arithmetic/0": 17,
+      "guarded.comparison/0": 43,
+      "guarded.logic/0": 17,
+      "hit.arithmetic/0": 162,
+      "hit.comparison/0": 3005,
+      "hit.logic/0": 32,
+      "miss.arithmetic/0": 21,
+      "miss.comparison/0": 48,
+      "miss.logic/0": 24,
+      "reject.arithmetic/0": 24,
+      "reject.comparison/0": 31,
+      "reject.logic/0": 17
+    }
+  },
+  "bulma": {
+    "profile": {
+      "binary.lazy/2": 3519,
+      "binary.other/2": 33483,
+      "binary.simple/2": 41611,
+      "branch.if/1": 48732,
+      "color.adjust/3": 221,
+      "color.channel/3": 19840,
+      "cv.getVar/1": 532,
+      "cv.getVar/3": 4667,
+      "fn.bulmaColorBrightness/1": 55,
+      "fn.bulmaColorLuminance/1": 10054,
+      "fn.bulmaStringToNumber/1": 1674,
+      "global.abs/1": 55,
+      "global.buildHslaString/2": 1159,
+      "global.getVar/1": 84,
+      "global.getVar/3": 5098,
+      "global.hsl/3": 11000,
+      "global.if/3": 3397,
+      "global.linear-gradient/4": 22,
+      "global.powerNumber/2": 537,
+      "list.append/2": 1674,
+      "list.index/2": 3605,
+      "list.length/1": 66,
+      "list.nth/2": 138,
+      "map.get/2": 4206,
+      "map.has-key/2": 9261,
+      "map.keys/1": 3477,
+      "map.merge/2": 663,
+      "map.set/3": 1509,
+      "math.div/2": 12155,
+      "math.max/2": 210,
+      "math.min/2": 21,
+      "math.percentage/1": 182,
+      "math.round/1": 335,
+      "meta.type-of/1": 3623,
+      "string.length/1": 1674,
+      "string.slice/3": 5151
+    },
+    "literal": {
+      "fixed.arithmetic/0": 5,
+      "fixed.channel/0": 3,
+      "fixed.div/0": 1,
+      "fixed.round/0": 1,
+      "hit.round/0": 54,
+      "reject.adjust/0": 2,
+      "reject.append/0": 1,
+      "reject.arithmetic/0": 24,
+      "reject.bulmaColorBrightness/0": 1,
+      "reject.bulmaColorLuminance/0": 7,
+      "reject.bulmaStringToNumber/0": 1,
+      "reject.channel/0": 19,
+      "reject.comparison/0": 16,
+      "reject.div/0": 26,
+      "reject.get/0": 10,
+      "reject.getVar/0": 216,
+      "reject.has-key/0": 1,
+      "reject.index/0": 7,
+      "reject.keys/0": 1,
+      "reject.length/0": 3,
+      "reject.logic/0": 2,
+      "reject.max/0": 1,
+      "reject.merge/0": 1,
+      "reject.min/0": 1,
+      "reject.nth/0": 8,
+      "reject.percentage/0": 14,
+      "reject.round/0": 10,
+      "reject.set/0": 8,
+      "reject.slice/0": 2,
+      "reject.type-of/0": 5
+    },
+    "binary": {
+      "guarded.arithmetic/0": 5,
+      "guarded.comparison/0": 7,
+      "hit.arithmetic/0": 26,
+      "hit.comparison/0": 126,
+      "miss.arithmetic/0": 647,
+      "miss.comparison/0": 3488,
+      "reject.arithmetic/0": 24,
+      "reject.comparison/0": 9,
+      "reject.logic/0": 2
+    },
+    "calls": {
+      "fixed.channel/0": 3,
+      "guarded.channel/0": 19,
+      "guarded.div/0": 20,
+      "guarded.get/0": 9,
+      "guarded.has-key/0": 1,
+      "guarded.index/0": 2,
+      "guarded.length/0": 3,
+      "guarded.nth/0": 8,
+      "guarded.round/0": 7,
+      "guarded.slice/0": 2,
+      "guarded.type-of/0": 3,
+      "hit.channel/0": 286,
+      "hit.div/0": 97,
+      "hit.get/0": 86,
+      "hit.has-key/0": 20,
+      "hit.index/0": 2,
+      "hit.length/0": 45,
+      "hit.nth/0": 5,
+      "hit.round/0": 32,
+      "hit.slice/0": 82,
+      "hit.type-of/0": 82,
+      "miss.channel/0": 19520,
+      "miss.div/0": 955,
+      "miss.get/0": 4109,
+      "miss.has-key/0": 9240,
+      "miss.index/0": 40,
+      "miss.length/0": 1692,
+      "miss.nth/0": 125,
+      "miss.round/0": 144,
+      "miss.slice/0": 5067,
+      "miss.type-of/0": 3483,
+      "reject.adjust/0": 2,
+      "reject.append/0": 1,
+      "reject.bulmaColorBrightness/0": 1,
+      "reject.bulmaColorLuminance/0": 7,
+      "reject.bulmaStringToNumber/0": 1,
+      "reject.div/0": 7,
+      "reject.get/0": 1,
+      "reject.getVar/0": 216,
+      "reject.index/0": 5,
+      "reject.keys/0": 1,
+      "reject.max/0": 1,
+      "reject.merge/0": 1,
+      "reject.min/0": 1,
+      "reject.percentage/0": 14,
+      "reject.round/0": 4,
+      "reject.set/0": 8,
+      "reject.type-of/0": 2
+    },
+    "all": {
+      "fixed.arithmetic/0": 5,
+      "fixed.channel/0": 3,
+      "fixed.div/0": 1,
+      "fixed.round/0": 1,
+      "guarded.arithmetic/0": 19,
+      "guarded.channel/0": 19,
+      "guarded.comparison/0": 15,
+      "guarded.div/0": 26,
+      "guarded.get/0": 9,
+      "guarded.has-key/0": 1,
+      "guarded.index/0": 2,
+      "guarded.length/0": 3,
+      "guarded.max/0": 1,
+      "guarded.min/0": 1,
+      "guarded.nth/0": 8,
+      "guarded.round/0": 10,
+      "guarded.slice/0": 2,
+      "guarded.type-of/0": 5,
+      "hit.arithmetic/0": 152,
+      "hit.channel/0": 28,
+      "hit.comparison/0": 270,
+      "hit.div/0": 137,
+      "hit.index/0": 2,
+      "hit.length/0": 41,
+      "hit.max/0": 2,
+      "hit.min/0": 2,
+      "hit.nth/0": 5,
+      "hit.round/0": 120,
+      "hit.slice/0": 41,
+      "hit.type-of/0": 3,
+      "miss.arithmetic/0": 5263,
+      "miss.channel/0": 19520,
+      "miss.comparison/0": 27163,
+      "miss.div/0": 11863,
+      "miss.get/0": 4109,
+      "miss.has-key/0": 9240,
+      "miss.index/0": 40,
+      "miss.length/0": 1692,
+      "miss.max/0": 207,
+      "miss.min/0": 18,
+      "miss.nth/0": 125,
+      "miss.round/0": 184,
+      "miss.slice/0": 5067,
+      "miss.type-of/0": 3533,
+      "reject.adjust/0": 2,
+      "reject.append/0": 1,
+      "reject.arithmetic/0": 5,
+      "reject.bulmaColorBrightness/0": 1,
+      "reject.bulmaColorLuminance/0": 7,
+      "reject.bulmaStringToNumber/0": 1,
+      "reject.comparison/0": 1,
+      "reject.get/0": 1,
+      "reject.getVar/0": 216,
+      "reject.index/0": 5,
+      "reject.keys/0": 1,
+      "reject.logic/0": 2,
+      "reject.merge/0": 1,
+      "reject.percentage/0": 14,
+      "reject.set/0": 8
+    },
+    "adaptive": {
+      "fixed.arithmetic/0": 5,
+      "fixed.channel/0": 3,
+      "fixed.div/0": 1,
+      "fixed.round/0": 1,
+      "guarded.arithmetic/0": 19,
+      "guarded.channel/0": 19,
+      "guarded.comparison/0": 15,
+      "guarded.div/0": 26,
+      "guarded.get/0": 9,
+      "guarded.has-key/0": 1,
+      "guarded.index/0": 2,
+      "guarded.length/0": 3,
+      "guarded.max/0": 1,
+      "guarded.min/0": 1,
+      "guarded.nth/0": 8,
+      "guarded.round/0": 10,
+      "guarded.slice/0": 2,
+      "guarded.type-of/0": 5,
+      "hit.arithmetic/0": 47,
+      "hit.channel/0": 20,
+      "hit.comparison/0": 57,
+      "hit.div/0": 97,
+      "hit.round/0": 95,
+      "miss.arithmetic/0": 34,
+      "miss.channel/0": 38,
+      "miss.comparison/0": 26,
+      "miss.div/0": 44,
+      "miss.get/0": 16,
+      "miss.has-key/0": 2,
+      "miss.index/0": 4,
+      "miss.length/0": 6,
+      "miss.max/0": 2,
+      "miss.min/0": 2,
+      "miss.nth/0": 16,
+      "miss.round/0": 16,
+      "miss.slice/0": 4,
+      "miss.type-of/0": 10,
+      "reject.adjust/0": 2,
+      "reject.append/0": 1,
+      "reject.arithmetic/0": 5,
+      "reject.bulmaColorBrightness/0": 1,
+      "reject.bulmaColorLuminance/0": 7,
+      "reject.bulmaStringToNumber/0": 1,
+      "reject.comparison/0": 1,
+      "reject.get/0": 1,
+      "reject.getVar/0": 216,
+      "reject.index/0": 5,
+      "reject.keys/0": 1,
+      "reject.logic/0": 2,
+      "reject.merge/0": 1,
+      "reject.percentage/0": 14,
+      "reject.set/0": 8
+    }
+  },
+  "fontawesome": {
+    "profile": {
+      "binary.lazy/2": 220,
+      "binary.other/2": 220,
+      "binary.simple/2": 1069,
+      "branch.if/1": 440,
+      "global.abs/1": 220,
+      "global.fa-divide/2": 24,
+      "global.fa-divide/3": 86,
+      "global.if/3": 110,
+      "global.unquote/1": 1962
+    },
+    "literal": {
+      "reject.arithmetic/0": 6,
+      "reject.logic/0": 2
+    },
+    "binary": {
+      "guarded.arithmetic/0": 1,
+      "guarded.logic/0": 2,
+      "hit.arithmetic/0": 15,
+      "miss.arithmetic/0": 94,
+      "miss.logic/0": 218,
+      "reject.arithmetic/0": 5
+    },
+    "calls": {},
+    "all": {
+      "guarded.arithmetic/0": 1,
+      "guarded.logic/0": 2,
+      "hit.arithmetic/0": 15,
+      "miss.arithmetic/0": 94,
+      "miss.logic/0": 218,
+      "reject.arithmetic/0": 5
+    },
+    "adaptive": {
+      "guarded.arithmetic/0": 1,
+      "guarded.logic/0": 2,
+      "miss.arithmetic/0": 2,
+      "miss.logic/0": 4,
+      "reject.arithmetic/0": 5
+    }
+  },
+  "large": {
+    "profile": {
+      "global.darken/2": 800,
+      "global.lighten/2": 800,
+      "global.mix/3": 400,
+      "global.percentage/1": 2400,
+      "global.rgba/2": 400,
+      "math.div/2": 5600
+    },
+    "literal": {
+      "reject.div/0": 3
+    },
+    "binary": {},
+    "calls": {
+      "guarded.div/0": 3,
+      "hit.div/0": 1197,
+      "miss.div/0": 4400
+    },
+    "all": {
+      "guarded.div/0": 3,
+      "hit.div/0": 1197,
+      "miss.div/0": 4400
+    },
+    "adaptive": {
+      "guarded.div/0": 3,
+      "miss.div/0": 6
+    }
+  },
+  "units": {
+    "profile": {
+      "binary.other/2": 1024,
+      "binary.simple/2": 2048,
+      "math.acos/1": 1024,
+      "math.div/2": 2048
+    },
+    "literal": {
+      "fixed.acos/0": 1,
+      "hit.acos/0": 1023,
+      "reject.arithmetic/0": 1,
+      "reject.div/0": 2
+    },
+    "binary": {
+      "guarded.arithmetic/0": 1,
+      "miss.arithmetic/0": 1023
+    },
+    "calls": {
+      "fixed.acos/0": 1,
+      "hit.acos/0": 1023,
+      "reject.div/0": 2
+    },
+    "all": {
+      "fixed.acos/0": 1,
+      "guarded.arithmetic/0": 1,
+      "guarded.div/0": 2,
+      "hit.acos/0": 1023,
+      "miss.arithmetic/0": 1023,
+      "miss.div/0": 2046
+    },
+    "adaptive": {
+      "fixed.acos/0": 1,
+      "guarded.arithmetic/0": 1,
+      "guarded.div/0": 2,
+      "hit.acos/0": 1023,
+      "miss.arithmetic/0": 2,
+      "miss.div/0": 4
+    }
+  },
+  "formula": {
+    "profile": {
+      "binary.other/2": 12288,
+      "binary.simple/2": 4096,
+      "math.div/2": 4096,
+      "math.pow/2": 4096,
+      "math.sqrt/1": 4096
+    },
+    "literal": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.arithmetic/0": 4095,
+      "reject.arithmetic/0": 2,
+      "reject.pow/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 3
+    },
+    "calls": {
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.div/0": 4095,
+      "hit.sqrt/0": 4095,
+      "reject.pow/0": 1
+    },
+    "all": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 2,
+      "guarded.pow/0": 1,
+      "hit.arithmetic/0": 4095,
+      "miss.arithmetic/0": 4095
+    },
+    "adaptive": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 2,
+      "guarded.pow/0": 1,
+      "hit.arithmetic/0": 4095,
+      "miss.arithmetic/0": 2
+    }
+  },
+  "branch": {
+    "profile": {
+      "binary.lazy/2": 4096,
+      "binary.other/2": 12288,
+      "binary.simple/2": 12288,
+      "branch.if/1": 4096,
+      "math.div/2": 4096,
+      "math.pow/2": 4096,
+      "math.sqrt/1": 4096
+    },
+    "literal": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.arithmetic/0": 4095,
+      "reject.arithmetic/0": 1,
+      "reject.comparison/0": 1,
+      "reject.logic/0": 1,
+      "reject.pow/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 2,
+      "reject.comparison/0": 1,
+      "reject.logic/0": 1
+    },
+    "calls": {
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.div/0": 4095,
+      "hit.sqrt/0": 4095,
+      "reject.pow/0": 1
+    },
+    "all": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 1,
+      "guarded.comparison/0": 1,
+      "guarded.logic/0": 1,
+      "guarded.pow/0": 1,
+      "hit.logic/0": 4095
+    },
+    "adaptive": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 1,
+      "guarded.comparison/0": 1,
+      "guarded.logic/0": 1,
+      "guarded.pow/0": 1,
+      "hit.logic/0": 4095
+    }
+  },
+  "varying": {
+    "profile": {
+      "binary.other/2": 12288,
+      "binary.simple/2": 4096,
+      "math.div/2": 4096,
+      "math.pow/2": 4096,
+      "math.sqrt/1": 4096
+    },
+    "literal": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.arithmetic/0": 4095,
+      "reject.arithmetic/0": 2,
+      "reject.pow/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 3
+    },
+    "calls": {
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "hit.div/0": 4095,
+      "hit.sqrt/0": 4095,
+      "reject.pow/0": 1
+    },
+    "all": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 2,
+      "guarded.pow/0": 1,
+      "hit.arithmetic/0": 4095,
+      "miss.arithmetic/0": 8190,
+      "miss.pow/0": 4095
+    },
+    "adaptive": {
+      "fixed.arithmetic/0": 1,
+      "fixed.div/0": 1,
+      "fixed.sqrt/0": 1,
+      "guarded.arithmetic/0": 2,
+      "guarded.pow/0": 1,
+      "hit.arithmetic/0": 4095,
+      "miss.arithmetic/0": 4,
+      "miss.pow/0": 2
+    }
+  },
+  "lookup_64": {
+    "profile": {
+      "binary.other/2": 2048,
+      "map.get/2": 2048
+    },
+    "literal": {
+      "reject.arithmetic/0": 1,
+      "reject.get/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 1
+    },
+    "calls": {
+      "guarded.get/0": 1,
+      "hit.get/0": 2047
+    },
+    "all": {
+      "guarded.arithmetic/0": 1,
+      "guarded.get/0": 1,
+      "hit.get/0": 2047,
+      "miss.arithmetic/0": 2047
+    },
+    "adaptive": {
+      "guarded.arithmetic/0": 1,
+      "guarded.get/0": 1,
+      "hit.get/0": 2047,
+      "miss.arithmetic/0": 2
+    }
+  },
+  "lookup_1024": {
+    "profile": {
+      "binary.other/2": 2048,
+      "map.get/2": 2048
+    },
+    "literal": {
+      "reject.arithmetic/0": 1,
+      "reject.get/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 1
+    },
+    "calls": {
+      "guarded.get/0": 1,
+      "hit.get/0": 2047
+    },
+    "all": {
+      "guarded.arithmetic/0": 1,
+      "guarded.get/0": 1,
+      "hit.get/0": 2047,
+      "miss.arithmetic/0": 2047
+    },
+    "adaptive": {
+      "guarded.arithmetic/0": 1,
+      "guarded.get/0": 1,
+      "hit.get/0": 2047,
+      "miss.arithmetic/0": 2
+    }
+  },
+  "rotate": {
+    "profile": {
+      "binary.other/2": 2048,
+      "binary.simple/2": 2048,
+      "map.get/2": 2048
+    },
+    "literal": {
+      "reject.arithmetic/0": 1,
+      "reject.get/0": 1
+    },
+    "binary": {
+      "reject.arithmetic/0": 1
+    },
+    "calls": {
+      "reject.get/0": 1
+    },
+    "all": {
+      "reject.arithmetic/0": 1,
+      "reject.get/0": 1
+    },
+    "adaptive": {
+      "reject.arithmetic/0": 1,
+      "reject.get/0": 1
+    }
+  },
+  "partial_guards": {
+    "profile": {
+      "binary.lazy/2": 18,
+      "binary.other/2": 29,
+      "binary.simple/2": 48,
+      "branch.if/1": 30,
+      "global.tick/0": 8,
+      "list.nth/2": 6,
+      "list.set-nth/3": 1,
+      "m.div/2": 4,
+      "m.pow/2": 12,
+      "map.get/2": 6,
+      "map.set/3": 1,
+      "math.pow/2": 6
+    },
+    "literal": {
+      "reject.arithmetic/0": 5,
+      "reject.comparison/0": 1,
+      "reject.div/0": 1,
+      "reject.get/0": 1,
+      "reject.logic/0": 3,
+      "reject.nth/0": 1,
+      "reject.pow/0": 3,
+      "reject.set-nth/0": 1,
+      "reject.set/0": 1
+    },
+    "binary": {
+      "guarded.arithmetic/0": 1,
+      "hit.arithmetic/0": 1,
+      "miss.arithmetic/0": 1,
+      "reject.arithmetic/0": 4,
+      "reject.comparison/0": 1,
+      "reject.logic/0": 3
+    },
+    "calls": {
+      "guarded.get/0": 1,
+      "guarded.nth/0": 1,
+      "guarded.pow/0": 2,
+      "hit.get/0": 1,
+      "hit.nth/0": 1,
+      "hit.pow/0": 3,
+      "miss.get/0": 4,
+      "miss.nth/0": 4,
+      "miss.pow/0": 7,
+      "reject.div/0": 1,
+      "reject.pow/0": 1,
+      "reject.set-nth/0": 1,
+      "reject.set/0": 1
+    },
+    "all": {
+      "guarded.arithmetic/0": 3,
+      "guarded.div/0": 1,
+      "guarded.get/0": 1,
+      "guarded.nth/0": 1,
+      "guarded.pow/0": 2,
+      "hit.arithmetic/0": 2,
+      "hit.pow/0": 3,
+      "miss.arithmetic/0": 9,
+      "miss.div/0": 3,
+      "miss.get/0": 4,
+      "miss.nth/0": 4,
+      "miss.pow/0": 7,
+      "reject.arithmetic/0": 2,
+      "reject.comparison/0": 1,
+      "reject.logic/0": 3,
+      "reject.pow/0": 1,
+      "reject.set-nth/0": 1,
+      "reject.set/0": 1
+    },
+    "adaptive": {
+      "guarded.arithmetic/0": 3,
+      "guarded.div/0": 1,
+      "guarded.get/0": 1,
+      "guarded.nth/0": 1,
+      "guarded.pow/0": 2,
+      "hit.arithmetic/0": 2,
+      "hit.pow/0": 1,
+      "miss.arithmetic/0": 5,
+      "miss.div/0": 2,
+      "miss.get/0": 2,
+      "miss.nth/0": 2,
+      "miss.pow/0": 4,
+      "reject.arithmetic/0": 2,
+      "reject.comparison/0": 1,
+      "reject.logic/0": 3,
+      "reject.pow/0": 1,
+      "reject.set-nth/0": 1,
+      "reject.set/0": 1
+    }
+  }
+}

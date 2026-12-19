@@ -1,0 +1,43 @@
+@use "sass:map";
+@use "sass:math" as m;
+@use "sass:list";
+@use "custom" as math;
+
+$seen: 0;
+@function tick() {
+  $seen: $seen + 1 !global;
+  @return $seen;
+}
+@mixin shadow($x) {
+  $inner: m.pow($x, 2);
+  inner: $inner;
+}
+$x: 5;
+$table: (a: 1px, b: 2px);
+$values: (1, 2, 3);
+@for $i from 1 through 6 {
+  @if $i == 3 {
+    $x: 7;
+    $table: map.set($table, b, 80px);
+    $values: list.set-nth($values, 2, 99);
+  }
+  @if $i == 5 { $x: 5; }
+  .v-#{$i} {
+    same: m.pow($x, 2);
+    @include shadow($i);
+    nested: map.get($table, b) + list.nth($values, 2) * 1px;
+    custom: math.pow(1, 2);
+    effects: tick() * 2 + 1;
+    @if $x == 5 or tick() > 0 { taken: $seen; }
+    @if false and m.pow($undefined, 3) { bad: $undefined; }
+    @if true or list.nth((1, 2), 10) { ok: yes; }
+  }
+}
+@each $n in 1px, 1em, 1px {
+  .units { width: ($n + $n) * 2; }
+}
+$j: 0;
+@while $j < 4 {
+  .w { x: m.div(30px, $j + 1); }
+  $j: $j + 1;
+}
