@@ -1,0 +1,10 @@
+$ink: vendor.$blue;
+$factor: vendor.powerNumber(2, 3);
+$base: 2px;
+$gap: $base * $factor;
+@function step($n) { @return $gap * $n; }
+@function pad($n) { @return step($n) + 1px; }
+.a { width: pad(3); color: $ink; }
+.b { width: step(4); }
+.c { color: $ink; }
+.d { opacity: 0.7; }

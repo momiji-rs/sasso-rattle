@@ -1,0 +1,62 @@
+[
+  {
+    "edits": 0,
+    "VmRSS_KiB": 82276,
+    "VmHWM_KiB": 83076
+  },
+  {
+    "edits": 12,
+    "VmRSS_KiB": 84180,
+    "VmHWM_KiB": 84180
+  },
+  {
+    "edits": 60,
+    "VmRSS_KiB": 84256,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 120,
+    "VmRSS_KiB": 84320,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 180,
+    "VmRSS_KiB": 83512,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 240,
+    "VmRSS_KiB": 84256,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 300,
+    "VmRSS_KiB": 84324,
+    "VmHWM_KiB": 84324
+  },
+  {
+    "edits": 360,
+    "VmRSS_KiB": 83784,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 420,
+    "VmRSS_KiB": 84256,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 480,
+    "VmRSS_KiB": 84256,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 540,
+    "VmRSS_KiB": 84256,
+    "VmHWM_KiB": 84320
+  },
+  {
+    "edits": 600,
+    "VmRSS_KiB": 84360,
+    "VmHWM_KiB": 84360
+  }
+]

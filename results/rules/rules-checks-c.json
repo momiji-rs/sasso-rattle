@@ -1,0 +1,32 @@
+{
+  "one": {
+    "library_rebuilds": 0,
+    "rules": 1,
+    "css_bytes": 878001
+  },
+  "variable": {
+    "library_rebuilds": 0,
+    "rules": 100,
+    "css_bytes": 878000
+  },
+  "function": {
+    "library_rebuilds": 0,
+    "rules": 1000,
+    "css_bytes": 878083
+  },
+  "global": {
+    "library_rebuilds": 0,
+    "rules": 10000,
+    "css_bytes": 879666
+  },
+  "palette": {
+    "library_rebuilds": 0,
+    "rules": 100,
+    "css_bytes": 878000
+  },
+  "binding": {
+    "library_rebuilds": 1,
+    "rules": 100,
+    "css_bytes": 878000
+  }
+}

@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗九 · 改一個變數，需要重算幾條規則？
+
+在 Bulma 1.0.4 加上 10,000 條產生的應用規則中，這個 Rust 原型會追蹤變數與函式的相依關係。保留同一個編譯程序時，修改影響 100 條規則的間距變數，重編譯比完整編譯快 **51.05–72.21 倍**。改動全部規則共用的間距，則快 **5.05–5.93 倍**。
+
+把同樣 100 條規則從藍色改成紅色，如果兩種顏色已經讀入，切換本地變數只需 **1.57–2.11 ms**。直接修改框架成員的綁定會重算整個 Bulma，需 **83.89–99.49 ms**。兩種寫法在展開和壓縮模式下分別產生相同的 CSS。首次建立快取多用約 12% 指令。這項實驗只處理受限的單行宣告和扁平規則。
+
+[量測與限制](results/rules/README.md) · [相依分析](rules/plan.rs) · [增量編譯](rules/session.rs) · [驗證](tools/rule_bench.py)
 
 ## 實驗八 · 修改樣式後，多久能拿到新 CSS？
 
@@ -114,6 +122,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-builtins` | 比較內建函式特化、單次編譯內的快取與整合版。設定 `CALL_CONFIRM=1` 會反轉版本順序並縮小測試集。 |
 | `make test-edits test-edits-units` | [安裝測試依賴](results/incremental/README.md#reproduce)後，驗證修改、還原、依賴失效與上游單元測試。 |
 | `make bench-edits` | 比較建立快取、重編譯與擴展函式快取的耗時。不同樣式規模的量測指令見實驗報告。 |
+| `make test-rules test-rules-units` | [安裝測試依賴](results/rules/README.md#reproduce)後，核對輸出、受影響的規則數與上游單元測試。 |
+| `make bench-rules` | 量測修改不同範圍、重建框架和第一次建立快取的成本。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

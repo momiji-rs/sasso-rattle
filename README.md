@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 09 · How many rules does one edit invalidate?
+
+With Bulma 1.0.4 and 10,000 generated application rules, changing a margin variable used by 100 rules was **51.05–72.21× faster** than full compilation in the same Rust engine. Changing a spacing value used by all 10,000 was **5.05–5.93× faster**. Both measurements use a warm session.
+
+Switching 100 rules from blue to red took **1.57–2.11 ms** when both colors were already loaded. Editing the module binding took **83.89–99.49 ms** because the session reevaluated Bulma. Both changes produced identical CSS in each output style. The first build used about 12% more instructions to populate the cache. The prototype supports a restricted set of one-line definitions and flat rules.
+
+[Measurements and limits](results/rules/README.md) · [Dependency analysis](rules/plan.rs) · [Session](rules/session.rs) · [Checks](tools/rule_bench.py)
 
 ## Experiment 08 · How fast can an edit be?
 
@@ -138,6 +146,8 @@ make test
 | `make bench-builtins` | Compare dispatch, within-compile caching and the combined compiler. Set `CALL_CONFIRM=1` for the shorter reverse-order run. |
 | `make test-edits test-edits-units` | After [setup](results/incremental/README.md#reproduce), check edit and revert sequences, dependency invalidation and upstream units. |
 | `make bench-edits` | Measure first builds, changed applications and scalar memoization. See the report for the rule-count sweep. |
+| `make test-rules test-rules-units` | After [setup](results/rules/README.md#reproduce), check CSS, invalidation counts and compiler units. |
+| `make bench-rules` | Measure sparse and broad edits, module reloads and the first build. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

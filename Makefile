@@ -109,3 +109,4 @@ include runtime/targets.mk
 include vm/targets.mk
 include builtins/targets.mk
 include incremental/targets.mk
+include rules/targets.mk
