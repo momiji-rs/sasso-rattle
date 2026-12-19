@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md)
 
-用 Rattle 實作、證明並量測 [sasso](https://github.com/momiji-rs/sasso) 的部分演算法。目前可執行的實驗包含選擇器判斷、未加引號的 CSS 字串輸出、source map 的 Base64-VLQ 編碼，以及 Ryū 浮點數格式化。SCSS 仍由 Rust 版 sasso 編譯以收集輸入。此專案尚無獨立的 SCSS → CSS 編譯器。
+本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器，比較解析速度與記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗三 · SCSS 解析器
+
+兩次量測中，採用各自預設的記憶體配置器時，Rattle 在 9 個檔案中有 8 個解析較快。對照 sasso CLI 使用的 `ScopedAlloc`，Rattle 在 3 個檔案上較快。大型 map 的解析耗時減少 **25–26%**，每多保留一棵 AST 的常駐記憶體增加約 **25%**。選擇器列表的解析耗時增加 **32–35%**。這些數字只涵蓋建立與釋放 AST 的過程。
+
+四個版本在 272 份 SCSS 輸入上產生相同的 AST 文字表示，另有 272 個刻意截斷的案例，錯誤內容和位置也一致。[游標函式](cursor/src/lib.rt)的 [AnTT 規格](cursor/specs/Lib.antt)涵蓋換行後回到第 1 欄、其餘字元前進一欄、行列值達到 `u32::MAX` 時停止遞增。若將換行後的欄位改為 0，證明就會失敗。完整語法與 Dart Sass 相容性仍需另行驗證。
+
+詳見[實驗設計、數據與建置成本](results/parser/README.md)。
 
 ## 實驗二 · 小數捨入與單位輸出
 
@@ -37,17 +45,21 @@ make mutation
 make layout
 make bench BENCH_ARGS="--cpu 4 --rounds 6"
 make bench-numbers BENCH_ARGS="--cpu 11 --rounds 6"
+make bench-parser BENCH_ARGS="--cpu 4 --rounds 6"
+make profile-parser
 ```
 
 | 指令 | 內容 |
 |---|---|
-| `make test` | 建置兩組實驗，逐筆比對兩組真實語料與邊界輸入。預設目標。 |
-| `make proof` | 單獨檢查選擇器和進位判斷的合約、證明與型別，不需要先產生語料。 |
-| `make mutation` | 先確認證明成立，再分別讓暫存副本漏記百分號和錯過半數進位，確認兩項證明皆失敗。 |
+| `make test` | 執行三組實驗，比對 474,241 筆重播結果與 1,632 筆解析結果。預設目標。 |
+| `make proof` | 單獨檢查選擇器、進位判斷和游標的合約、證明與型別，不需要先產生語料。 |
+| `make mutation` | 先確認證明成立，再分別讓暫存副本漏記百分號、錯過半數進位、換行後回到第 0 欄，確認三項證明皆失敗。 |
 | `make layout` | 列出 Rust 和 Rattle 的 AST 型別大小，單位為 bytes。 |
 | `make bench` | 實驗一先跑逐筆比對，再交錯計時，寫出 `build/results.json`。預設選第一個可用 CPU、四輪 ABBA。 |
 | `make bench-numbers` | 執行實驗二，將數字輸出耗時寫入 `build/numbers.json`。 |
-| `make clean` | 移除本專案的 build 目錄及三份產生的原始碼，保留 Bazel 快取。 |
+| `make bench-parser` | 執行實驗三，將解析耗時與記憶體用量寫入 `build/parser.json`。 |
+| `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
+| `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 
 [本機測量紀錄](results/README.md) 收錄兩次實際執行的樣本與限制。
 

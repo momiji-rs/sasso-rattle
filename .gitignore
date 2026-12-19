@@ -4,3 +4,4 @@
 __pycache__/
 /layout/src/main.rs
 /numbers/src/kernels.rs
+/parsebench/src/upstream/

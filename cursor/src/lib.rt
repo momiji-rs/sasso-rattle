@@ -1,0 +1,13 @@
+#![targets("x86_64-linux")]
+
+/// Source position after consuming one Unicode scalar.
+#[total]
+pub fn advance(line: u32, col: u32, ch: char) -> (u32, u32)
+    ensures { result ≡ specs.advance line col ch }
+{
+    if ch == '\n' {
+        (line.saturating_add(1), 1)
+    } else {
+        (line, col.saturating_add(1))
+    }
+}

@@ -1,0 +1,8 @@
+from RattleGenerated.Prelude use cond, eqb, ℕ, ◌+◌
+from Prim.Native.Nat use min
+
+-- LF is U+000A. Clamp source coordinates to the u32 range.
+abbrev pub advance : ℕ → ℕ → ℕ → ℕ × ℕ
+advance line col ch = cond (eqb ch 10)
+    (min (line + 1) 4294967295, 1)
+    (line, min (col + 1) 4294967295)

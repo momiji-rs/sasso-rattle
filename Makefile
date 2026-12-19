@@ -8,15 +8,16 @@ GENERATED := replay/src/kernels.rs layout/src/main.rs numbers/src/kernels.rs
 
 .PHONY: test bench build proof mutation prepare layout clean numbers bench-numbers
 
-test: build numbers
+test: build numbers parser
 	$(PYTHON) tools/run.py
 	$(PYTHON) tools/dimensions.py
+	$(PYTHON) tools/parser_bench.py
 
 bench: build
 	$(PYTHON) tools/run.py --bench $(BENCH_ARGS)
 
 proof:
-	$(BAZEL) build //selector //rounding
+	$(BAZEL) build //selector //rounding //cursor
 
 mutation: proof
 	$(PYTHON) tools/mutation.py
@@ -41,7 +42,7 @@ layout: prepare
 	@paste build/rust.sizes build/rattle.sizes
 
 clean:
-	rm -rf build
+	rm -rf build parsebench/src/upstream
 	rm -f $(GENERATED)
 
 numbers: prepare build/numbers
@@ -52,3 +53,25 @@ build/numbers: numbers/src/main.rs numbers/src/kernels.rs rust-toolchain.toml Ma
 
 bench-numbers: numbers
 	$(PYTHON) tools/dimensions.py --bench $(BENCH_ARGS)
+
+.PHONY: parser bench-parser parser-source
+
+PARSER_GENERATED := parsebench/src/upstream/ast.rs build/parser-inputs/corpus/generated/large.scss
+parser-source: $(PARSER_GENERATED)
+
+$(PARSER_GENERATED) &: tools/parser_source.py tools/prepare.py
+	$(PYTHON) tools/parser_source.py
+
+build/parse-rust build/parse-arena &: parsebench/src/main.rs $(PARSER_GENERATED) rust-toolchain.toml Makefile
+	$(RUSTC) $(RUSTFLAGS) $< -o build/parse-rust
+	$(RUSTC) $(RUSTFLAGS) --cfg 'feature="arena"' $< -o build/parse-arena
+
+parser: build/parse-rust build/parse-arena
+	$(BAZEL) build //parsebench //parsebench:parsebench_proved
+
+bench-parser: parser
+	$(PYTHON) tools/parser_bench.py --bench $(BENCH_ARGS)
+
+.PHONY: profile-parser
+profile-parser: parser-source
+	$(PYTHON) tools/parser_profile.py

@@ -6,11 +6,17 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
-Can [Rattle](https://github.com/anthropics/rattle) prove a Sass selector optimization correct? How fast is its generated code on real compiler inputs?
+How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We build the SCSS parser from [sasso](https://github.com/momiji-rs/sasso) with both toolchains and replay individual compiler functions. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
-This experiment records calls made by [sasso](https://github.com/momiji-rs/sasso), a Rust Sass compiler, and replays them through Rust and Rattle. It includes machine-checked contracts for a selector scanner and a decimal rounding decision. **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+**For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 03 · SCSS parser
+
+Rattle took less time on eight of nine files with both toolchains’ default allocators. Against **Rust with sasso’s CLI allocator**, Rattle took less time on three. It cut parse time by **25–26%** for a large map, used **25% more resident memory** per additional live tree for that input, and took **32–35% longer** for selector lists. All four builds agreed on 272 AST dumps and 272 parser errors. The proof covers one source position update.
+
+[Timing and memory](results/parser/README.md) · [Cursor contract](cursor/src/lib.rt) · [AnTT specification](cursor/specs/Lib.antt)
 
 ## Experiment 02 · CSS numbers
 
@@ -18,7 +24,7 @@ Does Ryū’s advantage survive Sass rounding and unit output? On the same fract
 
 [Read the measurements](results/numbers/README.md) · [Rounding contract](rounding/src/lib.rt) · [AnTT proof](rounding/proofs/Lib.antt)
 
-The new proof covers the decision to keep, truncate or round up based on the eleventh fractional digit. Changing `>=` to `>` fails the proof for the digit `5`. The proof stops before carry propagation. The numeric suite checks 184,666 outputs across both Rattle builds, both CSS styles and the raw Ryū control.
+The rounding proof covers the decision to keep, truncate or round up based on the eleventh fractional digit. Changing `>=` to `>` fails the proof for the digit `5`. The proof stops before carry propagation. The numeric suite checks 184,666 outputs across both Rattle builds, both CSS styles and the raw Ryū control.
 
 ## What the proof covers
 
@@ -75,11 +81,13 @@ make test
 
 | Command | What it does |
 |---|---|
-| `make proof` | Check the selector and rounding proofs without collecting traces. |
-| `make mutation` | Check both original proofs, then require each deliberately broken copy to fail. |
-| `make test` | Run both experiments and check 474,241 length-prefixed outputs item by item. |
+| `make proof` | Check selector, rounding and cursor proofs without collecting traces. |
+| `make mutation` | Check all three original proofs, then require each deliberately broken copy to fail. |
+| `make test` | Check 474,241 replay outputs and 1,632 parser results against Rust. |
 | `make bench` | Check and time experiment 01, writing `build/results.json`. |
 | `make bench-numbers` | Check and time experiment 02, writing `build/numbers.json`. |
+| `make bench-parser` | Check and time experiment 03, including resident memory, writing `build/parser.json`. |
+| `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
 

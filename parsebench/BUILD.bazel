@@ -1,0 +1,20 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "parsebench",
+    crate_edition = "2021",
+    debug_assertions = False,
+    o3 = True,
+    const_eval = True,
+    deps = ["@rattle//library/std"],
+)
+
+rattle_binary(
+    name = "parsebench_proved",
+    crate_edition = "2021",
+    crate_features = ["proved_cursor"],
+    debug_assertions = False,
+    o3 = True,
+    const_eval = True,
+    deps = ["//cursor", "@rattle//library/std"],
+)

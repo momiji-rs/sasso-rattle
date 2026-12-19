@@ -1,0 +1,56 @@
+{
+  "sasso": "e7d331a41739d2db008e5f58fa3f92bb03ccae2a",
+  "runs": [
+    {
+      "wall_s": 10.41924488171935,
+      "action_s": {
+        "Creating source manifest for //parsebench:parsebench_proved": 0.000651,
+        "Writing repo mapping manifest for //parsebench:parsebench_proved": 0.000823,
+        "Running the interface step of //cursor:cursor": 0.00885,
+        "Running the bodies step of //cursor:cursor": 0.009868,
+        "Running the bodies step of //parsebench:parsebench_proved": 0.066724,
+        "Checking the theorem of //cursor:cursor.tests": 0.0856,
+        "Checking the contracts of //cursor:cursor": 0.464253,
+        "Checking the theorem of //parsebench:parsebench_proved.tests": 0.189244,
+        "Checking the theorem of //cursor:cursor": 0.98069,
+        "Checking the typing of //cursor:cursor": 0.650258,
+        "Checking the theorem of //parsebench:parsebench_proved": 6.743681,
+        "Checking the verdict of //parsebench:parsebench_proved": 3.034949
+      }
+    },
+    {
+      "wall_s": 9.793641305994242,
+      "action_s": {
+        "Creating source manifest for //parsebench:parsebench_proved": 0.00064,
+        "Writing repo mapping manifest for //parsebench:parsebench_proved": 0.000725,
+        "Running the interface step of //cursor:cursor": 0.008448,
+        "Running the bodies step of //cursor:cursor": 0.009099,
+        "Running the bodies step of //parsebench:parsebench_proved": 0.058056,
+        "Checking the theorem of //cursor:cursor.tests": 0.071101,
+        "Checking the contracts of //cursor:cursor": 0.358254,
+        "Checking the theorem of //parsebench:parsebench_proved.tests": 0.129652,
+        "Checking the theorem of //cursor:cursor": 0.746255,
+        "Checking the typing of //cursor:cursor": 0.524192,
+        "Checking the theorem of //parsebench:parsebench_proved": 6.081211,
+        "Checking the verdict of //parsebench:parsebench_proved": 3.207039
+      }
+    },
+    {
+      "wall_s": 9.929219416342676,
+      "action_s": {
+        "Creating source manifest for //parsebench:parsebench_proved": 0.000647,
+        "Writing repo mapping manifest for //parsebench:parsebench_proved": 0.000712,
+        "Running the interface step of //cursor:cursor": 0.009223,
+        "Running the bodies step of //cursor:cursor": 0.009619,
+        "Running the bodies step of //parsebench:parsebench_proved": 0.061926,
+        "Checking the theorem of //cursor:cursor.tests": 0.075083,
+        "Checking the contracts of //cursor:cursor": 0.36401,
+        "Checking the theorem of //parsebench:parsebench_proved.tests": 0.129851,
+        "Checking the theorem of //cursor:cursor": 0.819104,
+        "Checking the typing of //cursor:cursor": 0.425892,
+        "Checking the theorem of //parsebench:parsebench_proved": 6.041667,
+        "Checking the verdict of //parsebench:parsebench_proved": 3.361229
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Require specific proof failures in disposable copies of both libraries."""
+"""Require specific proof failures in disposable copies of the libraries."""
 from pathlib import Path
 import os
 import shutil
@@ -30,3 +30,4 @@ def reject(crate, original, broken, diagnostic):
 BUILD.mkdir(exist_ok=True)
 reject("selector", "percent = true;", "percent = false;", "error: `classify` has goals")
 reject("rounding", ">= b'5'", "> b'5'", "`way.element-fraction.value` = `53`")
+reject("cursor", "add(1), 1)", "add(1), 0)", "error: `advance` has goals")
