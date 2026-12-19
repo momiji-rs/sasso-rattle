@@ -146,3 +146,4 @@ include finish/targets.mk
 include arguments/targets.mk
 include splice/targets.mk
 include utility/targets.mk
+include leaf/targets.mk

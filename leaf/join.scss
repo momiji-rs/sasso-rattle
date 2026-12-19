@@ -1,0 +1,6 @@
+$name: "chip";
+$size: -lg;
+@for $i from 1 through 2048 {
+  $suffix: "-#{$i}";
+  .#{$name + $size + $suffix} { order: $i; }
+}

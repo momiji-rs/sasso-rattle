@@ -37,7 +37,7 @@ def generate(version, meter):
                       "pathmemo": "pathmemo-src", "tailguard": "tailguard-src",
                       "segments": "segments-src", "finish-reuse": "finish-reuse-src",
                       "finish-direct": "finish-direct-src", "arg-scratch": "arg-scratch-src",
-                      "arguments": "arguments-src", "splice": "splice-src", "utility": "utility-src"}[version]
+                      "arguments": "arguments-src", "splice": "splice-src", "utility": "utility-src", "leaf": "leaf-src"}[version]
     shutil.copytree(source, dest, dirs_exist_ok=True)
     if version == "stock":
         (dest / "framework.rs").write_text((source / "lib.rs").read_text() +

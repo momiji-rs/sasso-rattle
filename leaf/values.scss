@@ -1,0 +1,22 @@
+$a: "item";
+$b: "-";
+$c: 3;
+.#{$a + $b + $c} { order: 1; }
+$c: "茶";
+.#{$a + $b + $c} { order: 2; }
+$c: 'bar, .extra';
+.#{$a + $b + $c} { order: 3; }
+$c: 'foo:hover';
+.#{$a + $b + $c} { order: 4; }
+$c: 'one';
+.parent { .#{$a + $b + $c} { order: 5; } }
+$a: 2;
+$b: 3;
+$n: 4;
+.n-#{$a + $b + $n} { order: 6; }
+$called: 0;
+@function next-key() {
+  $called: $called + 1 !global;
+  @return "name";
+}
+.k-#{next-key() + $c + $c} { count: $called; }

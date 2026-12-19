@@ -1,0 +1,271 @@
+{
+  "version": "1.104.1",
+  "combinations": 72,
+  "errors": [
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ],
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ]
+  ],
+  "sha256": {
+    "matrix.scss": {
+      "expanded": {
+        "css": "8ece772300f8b7b8cabe1304154859a075b536621cd05f76d376ebc949066bb6",
+        "mappings": "22fa0f9b361c7a4ea1327ffb7539947724b3f2b5d86500f47078c213e6ad8def"
+      },
+      "compressed": {
+        "css": "8b797a1fce607e7f5b92dc6901b842030091af811da9c70548fc23808bb5abaf",
+        "mappings": "bd9c9c2cceb587f6509f167f865be04acefb3f00370673f4f45f115fbcfa7c77"
+      }
+    },
+    "guards.scss": {
+      "expanded": {
+        "css": "97443b9d2038908badd4143eb0225e7718fc2419ecf9bd7028a11c522dad5d4c",
+        "mappings": "87a6de19cf76a46cb0b91701255a8c43aadeae0d8b46a6aed13b174da9371f54"
+      },
+      "compressed": {
+        "css": "78a8b0f1f3a476db8f79fab90d546df9960fc24f99f555111568bc21b7dcbf0b",
+        "mappings": "e7d51e91b5609aa5d5c68732aeeee9a5084ec886946e69a75ecf280e8b107d07"
+      }
+    },
+    "weave.scss": {
+      "expanded": {
+        "css": "1004bc3e3f458337c921596faeb89dbe62ddb6bc953258ed41c569287af47eb5",
+        "mappings": "cedd3c030d7390888a4f2b6ab85c6aeded6fee364d7f2a14f9c5269ca2229b54"
+      },
+      "compressed": {
+        "css": "f41eabf85d8bbab70bf37d2e596009ea72a18f13d69e8890d45e3281eb0a1bfd",
+        "mappings": "e11ce2a45c95b6974cf0330f25495c86000b9f5bea4918a914376c4ee8505506"
+      }
+    },
+    "parse.scss": {
+      "expanded": {
+        "css": "70ce9102ac0d5c73950a995a7f24068050eaee9f11bf2055ead8848e9a8dcbcf",
+        "mappings": "7f534d5f0b7fa2b840f634fa8d83c662c6b445c67ad2bfdfc686bc1f1299d266"
+      },
+      "compressed": {
+        "css": "c3e52051ad0d5285c5d48afed37303c4d27862fa9951938766e2361c5ad86bf5",
+        "mappings": "93936d932ecdbf27b5c1679413d714b38e8c3d754e3279831db13a38e548bfd5"
+      }
+    },
+    "flat.scss": {
+      "expanded": {
+        "css": "bcbf434dea5ddcf5387bb6d9e52d54686e42d9bfc3c11aaa9a242d4fe9ec05ea",
+        "mappings": "c18cc539ccc8fa0a7a6a32ad7b1f057bbc2cc6b24bdefa4843110af7a216f230"
+      },
+      "compressed": {
+        "css": "3c8547ef2b23e6fbb0db171480c117150a64f9a02b8c71a9c27ec192dd49a786",
+        "mappings": "f3ee759648824c6c30239d4abe79c03fc9d78ec6935f7a053cb29eecec2f33b8"
+      }
+    },
+    "join.scss": {
+      "expanded": {
+        "css": "7f1ad8ef20f4f62ae23eb154d466c60efc30c8a5a9d1bfd09847bf67aeba354a",
+        "mappings": "7433ead181ee34082b0ee1c87aac1d398c207e28fe25af50db74b643ee6f58a4"
+      },
+      "compressed": {
+        "css": "d6bdb0c45113af1430195c4b4afb83103ffc5dff99ff207ebfaed92138d6042d",
+        "mappings": "64ef8fdaba3cb09ccfb1e6fdf0d30a4b3d41f742f24b042eb8ea22d6aef8c1ed"
+      }
+    },
+    "groups.scss": {
+      "expanded": {
+        "css": "13ceb44622ff163b752806b89ef42145e19a9e284da9694a1501109fc0f948b4",
+        "mappings": "e12453ca5459a6ac76079f3a1ec6eb7fb5fb1d557747dca2d855171c930095d8"
+      },
+      "compressed": {
+        "css": "3cfed186a445b30a0d32d74b02d6401f3861fbabbbd039ff81a17df84ed0a14f",
+        "mappings": "7af6ea6782531cdc658f78464103c1557361ceb9ee4bd2c1d09e9f52c26ea2d7"
+      }
+    },
+    "values.scss": {
+      "expanded": {
+        "css": "c27d84c9673139ad30ccdd97d13ac7b5a3e9dbad45868e0a503cccfb9d69b1ec",
+        "mappings": "4b0885ac7386cae3e0b6ddc79aab4fa9be46856d7af13868820ada89266b5cb3"
+      },
+      "compressed": {
+        "css": "0ca0d7ec93dbccd97a39a5a216935d35f0d15146ad77a3f5dc3b78346b9ea955",
+        "mappings": "9c9f229d0a58e4cbdc3a17a743406c4ff6c73c646a83ee1d0c667c11bb62c0da"
+      }
+    },
+    "classes.scss": {
+      "expanded": {
+        "css": "ec44e180672fb662480572eb0f549adcecb10e1d71f8dda2845b863d1d84b22b",
+        "mappings": "0e9dfa8abc45ca320737d356b6a7e9bca5997b277b871e266b67ddbb58d46e56"
+      },
+      "compressed": {
+        "css": "efc79f83421e985c8723eb667a99680428f2004389145a3cf5be23d21d309f55",
+        "mappings": "e1deb8de90828140d32179ebadc22eac7d7ac566d900bc248b40b1dbba6c392c"
+      }
+    }
+  },
+  "classes": 48,
+  "invisible": {
+    "expanded": {
+      "stock": ".escape {\n  z: root;\n}\n.next {\n  z: 3;\n}",
+      "dart": ".escape {\n  z: root;\n}\n\n.next {\n  z: 3;\n}"
+    },
+    "compressed": {
+      "stock": ".escape{z:root}.next{z:3}",
+      "dart": ".escape{z:root}.next{z:3}"
+    }
+  },
+  "leaf/error.scss": {
+    "dart": [
+      [
+        "Undefined variable.",
+        5,
+        14
+      ],
+      [
+        "Undefined variable.",
+        5,
+        14
+      ]
+    ],
+    "observed": {
+      "mapped": [
+        [
+          "Undefined variable.",
+          5,
+          14
+        ],
+        [
+          "Undefined variable.",
+          5,
+          14
+        ]
+      ],
+      "utility-stable": [
+        [
+          "Undefined variable.",
+          5,
+          14
+        ],
+        [
+          "Undefined variable.",
+          5,
+          14
+        ]
+      ],
+      "leaf-class": [
+        [
+          "Undefined variable.",
+          5,
+          14
+        ],
+        [
+          "Undefined variable.",
+          5,
+          14
+        ]
+      ],
+      "leaf-block": [
+        [
+          "Undefined variable.",
+          5,
+          14
+        ],
+        [
+          "Undefined variable.",
+          5,
+          14
+        ]
+      ],
+      "leaf-join": [
+        [
+          "Undefined variable.",
+          5,
+          14
+        ],
+        [
+          "Undefined variable.",
+          5,
+          14
+        ]
+      ]
+    }
+  },
+  "utility/error.scss": {
+    "dart": [
+      [
+        "Undefined variable.",
+        10,
+        26
+      ],
+      [
+        "Undefined variable.",
+        10,
+        26
+      ]
+    ],
+    "observed": {
+      "mapped": [
+        [
+          "Undefined variable.",
+          10,
+          26
+        ],
+        [
+          "Undefined variable.",
+          10,
+          26
+        ]
+      ],
+      "utility-stable": [
+        [
+          "Undefined variable.",
+          10,
+          26
+        ],
+        [
+          "Undefined variable.",
+          10,
+          26
+        ]
+      ],
+      "leaf-class": [
+        [
+          "Undefined variable.",
+          10,
+          26
+        ],
+        [
+          "Undefined variable.",
+          10,
+          26
+        ]
+      ],
+      "leaf-block": [
+        [
+          "Undefined variable.",
+          10,
+          26
+        ],
+        [
+          "Undefined variable.",
+          10,
+          26
+        ]
+      ],
+      "leaf-join": [
+        [
+          "Undefined variable.",
+          10,
+          26
+        ],
+        [
+          "Undefined variable.",
+          10,
+          26
+        ]
+      ]
+    }
+  }
+}

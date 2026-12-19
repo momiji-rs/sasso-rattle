@@ -1,0 +1,5 @@
+.parent {
+  @at-root .escape { z: root; }
+  .invisible {}
+}
+.next { z: 3; }

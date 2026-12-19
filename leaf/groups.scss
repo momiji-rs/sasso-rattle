@@ -1,0 +1,22 @@
+$base: "box";
+$suffix: -lg;
+$id: "-1";
+.#{$base + $suffix + $id} { a: 1; }
+.before { @extend .later; }
+.later { b: 2; }
+.after { @extend .box-lg-1; }
+.parent {
+  x: before;
+  .child { y: nested; }
+  x: after;
+  @at-root .escape { z: root; }
+}
+.next { z: 3; }
+@media (width > 20rem) {
+  .in-media { order: 1; }
+  .in-media-2 { order: 2; }
+}
+%hidden { color: red; }
+.visible { @extend %hidden; }
+.unused { /* omitted in compressed */ }
+@keyframes slide { from { left: 0; } to { left: 1px; } }

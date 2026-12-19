@@ -1,0 +1,5 @@
+$a: "name";
+$b: "-";
+$c: "end";
+.#{$a + $b + $c} { order: 1; }
+.#{$a + $b + $missing} { order: 2; }
