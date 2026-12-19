@@ -1,0 +1,6 @@
+@function wrap($x, $suffix) { @return "item-#{$x}#{$suffix}"; }
+@function compose($x, $override, $size: 2) {
+  $first: wrap($x, "-a");
+  @if ($override) { $first: $override; }
+  @return "#{$first}/#{wrap($x, '-b')}/#{$size}";
+}

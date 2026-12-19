@@ -1,0 +1,4 @@
+.test {
+  before: 1;
+  @include batch((first: 1, second: (bad: 2)));
+}

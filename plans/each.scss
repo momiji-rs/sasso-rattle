@@ -1,0 +1,8 @@
+@function prop($key, $prefix) { @return "--#{$prefix}#{$key}"; }
+@mixin write($key, $val, $prefix) {
+  $p: prop($key, $prefix);
+  #{$p}: #{$val};
+}
+@mixin batch($map, $prefix: "p") {
+  @each $k, $v in $map { @include write($k, $v, $prefix); }
+}

@@ -1,0 +1,27 @@
+.one {
+  content: compose(3, false);
+  content: compose(7, 0, 4);
+  content: compose(5, $override: null);
+  @include batch((first: 1, last: 2));
+  @include batch((one: 11, two: 10px/20px), "retry");
+  @include batch(((list1 1), (list2 2)), "list");
+  @include batch($map: (named: 4));
+}
+
+// The same callers must see fresh bindings. Both replacements have effects.
+$count: 0;
+@function wrap($x, $suffix) {
+  $count: $count + 1 !global;
+  @warn $count;
+  @return "new-#{$x}#{$suffix}";
+}
+@mixin write($key, $val, $prefix) {
+  $count: $count + 1 !global;
+  @warn $count;
+  #{$prefix}-#{$key}: $val;
+}
+.two {
+  content: compose(9, "override");
+  @include batch((a: 1, b: 2));
+  count: $count;
+}
