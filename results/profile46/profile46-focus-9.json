@@ -1,0 +1,495 @@
+{
+  "cpu": 9,
+  "period": 180001,
+  "names": {
+    "divide": "divide",
+    "luminance": "luminance",
+    "replace": "str-replace",
+    "rfs": "rfs-fluid-value",
+    "color": "bulmaColorLuminance",
+    "getvar": "getVar",
+    "hsla": "buildHslaString",
+    "brightness": "bulmaColorBrightness",
+    "utility": "generate-utility",
+    "breakpoint": "media-breakpoint-up",
+    "palette": "generate-color-palette",
+    "register": "register-var",
+    "group": "register-vars",
+    "scheme": "generate-on-scheme-colors"
+  },
+  "cases": {
+    "bootstrap": {
+      "before": {
+        "iterations": 2,
+        "samples": {
+          "stack": [
+            {
+              "us": 22668.692,
+              "cycles": 101567029.33333333,
+              "instructions": 232987400.33333334
+            },
+            {
+              "us": 22540.471,
+              "cycles": 105309021.33333333,
+              "instructions": 232987401.33333334
+            },
+            {
+              "us": 35476.2585,
+              "cycles": 145040373.66666666,
+              "instructions": 232987300.0
+            },
+            {
+              "us": 24106.2055,
+              "cycles": 113412800.66666667,
+              "instructions": 232987249.33333334
+            },
+            {
+              "us": 22802.2375,
+              "cycles": 102213058.0,
+              "instructions": 232987186.33333334
+            },
+            {
+              "us": 28870.646,
+              "cycles": 131143016.66666667,
+              "instructions": 232987207.33333334
+            },
+            {
+              "us": 33896.117,
+              "cycles": 140723144.33333334,
+              "instructions": 232987115.0
+            },
+            {
+              "us": 34809.2765,
+              "cycles": 150156834.0,
+              "instructions": 232987214.66666666
+            }
+          ],
+          "marked": [
+            {
+              "us": 24415.286,
+              "cycles": 107031111.66666667,
+              "instructions": 233040386.0
+            },
+            {
+              "us": 22790.4205,
+              "cycles": 103132499.66666667,
+              "instructions": 233040177.66666666
+            },
+            {
+              "us": 23865.604,
+              "cycles": 123771433.33333333,
+              "instructions": 233040487.0
+            },
+            {
+              "us": 23101.294,
+              "cycles": 108973487.66666667,
+              "instructions": 233040238.66666666
+            },
+            {
+              "us": 31882.446,
+              "cycles": 141020808.33333334,
+              "instructions": 233040586.33333334
+            },
+            {
+              "us": 33081.9885,
+              "cycles": 148784331.0,
+              "instructions": 233040573.66666666
+            },
+            {
+              "us": 36179.434,
+              "cycles": 153127051.66666666,
+              "instructions": 233040391.33333334
+            },
+            {
+              "us": 35229.2195,
+              "cycles": 150618073.66666666,
+              "instructions": 233040517.0
+            }
+          ]
+        },
+        "events": {
+          "cycles": {
+            "iterations": 22,
+            "samples": 17617,
+            "rooted": 17592,
+            "marked": {
+              "other": 10810,
+              "luminance": 1071,
+              "divide": 934,
+              "rfs": 258,
+              "breakpoint": 919,
+              "replace": 292,
+              "utility": 3308
+            }
+          },
+          "instructions": {
+            "iterations": 13,
+            "samples": 10285,
+            "rooted": 10279,
+            "marked": {
+              "other": 5931,
+              "luminance": 673,
+              "divide": 816,
+              "rfs": 118,
+              "breakpoint": 526,
+              "replace": 239,
+              "utility": 1976
+            }
+          }
+        }
+      },
+      "after": {
+        "iterations": 2,
+        "samples": {
+          "stack": [
+            {
+              "us": 19609.8685,
+              "cycles": 88221007.0,
+              "instructions": 208159684.0
+            },
+            {
+              "us": 20401.28,
+              "cycles": 96659401.0,
+              "instructions": 208159785.33333334
+            },
+            {
+              "us": 21537.042,
+              "cycles": 96162621.66666667,
+              "instructions": 208159435.66666666
+            },
+            {
+              "us": 20938.0725,
+              "cycles": 95569759.33333333,
+              "instructions": 208159773.0
+            },
+            {
+              "us": 22430.4695,
+              "cycles": 98047825.0,
+              "instructions": 208159818.33333334
+            },
+            {
+              "us": 25907.032,
+              "cycles": 112794170.66666667,
+              "instructions": 208159493.0
+            },
+            {
+              "us": 21833.744,
+              "cycles": 95375686.33333333,
+              "instructions": 208159643.66666666
+            },
+            {
+              "us": 23237.3695,
+              "cycles": 101589359.66666667,
+              "instructions": 208159470.33333334
+            }
+          ],
+          "marked": [
+            {
+              "us": 19600.05,
+              "cycles": 89227607.0,
+              "instructions": 208235217.33333334
+            },
+            {
+              "us": 20445.192,
+              "cycles": 93036111.0,
+              "instructions": 208235291.0
+            },
+            {
+              "us": 24813.9395,
+              "cycles": 112103701.66666667,
+              "instructions": 208235403.0
+            },
+            {
+              "us": 19630.743,
+              "cycles": 93860951.33333333,
+              "instructions": 208235375.0
+            },
+            {
+              "us": 23132.002,
+              "cycles": 110760512.0,
+              "instructions": 208235449.0
+            },
+            {
+              "us": 27648.757,
+              "cycles": 125412172.66666667,
+              "instructions": 208235361.0
+            },
+            {
+              "us": 29899.097,
+              "cycles": 131845611.0,
+              "instructions": 208235214.33333334
+            },
+            {
+              "us": 22492.2205,
+              "cycles": 106256232.66666667,
+              "instructions": 208235225.33333334
+            }
+          ]
+        },
+        "events": {
+          "cycles": {
+            "iterations": 27,
+            "samples": 16587,
+            "rooted": 16574,
+            "marked": {
+              "other": 10653,
+              "luminance": 1100,
+              "divide": 1074,
+              "rfs": 244,
+              "breakpoint": 864,
+              "replace": 312,
+              "utility": 2327
+            }
+          },
+          "instructions": {
+            "iterations": 14,
+            "samples": 10700,
+            "rooted": 10696,
+            "marked": {
+              "other": 6487,
+              "luminance": 790,
+              "divide": 1021,
+              "rfs": 148,
+              "breakpoint": 577,
+              "replace": 243,
+              "utility": 1430
+            }
+          }
+        }
+      }
+    },
+    "bulma": {
+      "before": {
+        "iterations": 2,
+        "samples": {
+          "stack": [
+            {
+              "us": 34467.89,
+              "cycles": 162405856.66666666,
+              "instructions": 303922446.6666667
+            },
+            {
+              "us": 34423.547,
+              "cycles": 147768277.0,
+              "instructions": 303922312.6666667
+            },
+            {
+              "us": 30737.6865,
+              "cycles": 145758993.0,
+              "instructions": 303922226.0
+            },
+            {
+              "us": 30872.64,
+              "cycles": 139890844.33333334,
+              "instructions": 303922448.6666667
+            },
+            {
+              "us": 31022.802,
+              "cycles": 136799697.33333334,
+              "instructions": 303922630.6666667
+            },
+            {
+              "us": 26270.469,
+              "cycles": 123710194.66666667,
+              "instructions": 303922295.3333333
+            },
+            {
+              "us": 32355.875,
+              "cycles": 149909008.0,
+              "instructions": 303922818.6666667
+            },
+            {
+              "us": 27839.1645,
+              "cycles": 127752779.33333333,
+              "instructions": 303922219.6666667
+            }
+          ],
+          "marked": [
+            {
+              "us": 30169.8755,
+              "cycles": 138582074.66666666,
+              "instructions": 303949592.3333333
+            },
+            {
+              "us": 30248.333,
+              "cycles": 133091296.66666667,
+              "instructions": 303950137.6666667
+            },
+            {
+              "us": 34444.9175,
+              "cycles": 150311978.0,
+              "instructions": 303949655.0
+            },
+            {
+              "us": 29578.7105,
+              "cycles": 152690699.33333334,
+              "instructions": 303950005.0
+            },
+            {
+              "us": 26746.2375,
+              "cycles": 128682306.0,
+              "instructions": 303950384.3333333
+            },
+            {
+              "us": 28616.3835,
+              "cycles": 129657449.66666667,
+              "instructions": 303949776.0
+            },
+            {
+              "us": 30003.969,
+              "cycles": 139114464.33333334,
+              "instructions": 303949593.3333333
+            },
+            {
+              "us": 27759.7555,
+              "cycles": 127055626.33333333,
+              "instructions": 303949806.0
+            }
+          ]
+        },
+        "events": {
+          "cycles": {
+            "iterations": 22,
+            "samples": 18245,
+            "rooted": 18230,
+            "marked": {
+              "other": 14260,
+              "color": 352,
+              "scheme": 280,
+              "palette": 3271,
+              "brightness": 67
+            }
+          },
+          "instructions": {
+            "iterations": 10,
+            "samples": 10885,
+            "rooted": 10880,
+            "marked": {
+              "other": 8132,
+              "color": 265,
+              "scheme": 216,
+              "brightness": 40,
+              "palette": 2227
+            }
+          }
+        }
+      },
+      "after": {
+        "iterations": 2,
+        "samples": {
+          "stack": [
+            {
+              "us": 40199.577,
+              "cycles": 178894186.0,
+              "instructions": 279324951.6666667
+            },
+            {
+              "us": 35133.6905,
+              "cycles": 159208968.33333334,
+              "instructions": 279325847.6666667
+            },
+            {
+              "us": 37234.4195,
+              "cycles": 161248474.66666666,
+              "instructions": 279326057.0
+            },
+            {
+              "us": 32215.837,
+              "cycles": 151398185.0,
+              "instructions": 279325628.0
+            },
+            {
+              "us": 28445.628,
+              "cycles": 129838985.33333333,
+              "instructions": 279326003.0
+            },
+            {
+              "us": 44495.713,
+              "cycles": 182006427.0,
+              "instructions": 279325667.0
+            },
+            {
+              "us": 42861.4045,
+              "cycles": 178338010.33333334,
+              "instructions": 279325960.0
+            },
+            {
+              "us": 37627.052,
+              "cycles": 173280540.33333334,
+              "instructions": 279325928.6666667
+            }
+          ],
+          "marked": [
+            {
+              "us": 29646.8885,
+              "cycles": 143183806.66666666,
+              "instructions": 279412387.3333333
+            },
+            {
+              "us": 34530.5075,
+              "cycles": 149432954.0,
+              "instructions": 279412526.3333333
+            },
+            {
+              "us": 30448.168,
+              "cycles": 139453365.66666666,
+              "instructions": 279412816.6666667
+            },
+            {
+              "us": 38613.053,
+              "cycles": 169210433.33333334,
+              "instructions": 279412664.0
+            },
+            {
+              "us": 33056.6105,
+              "cycles": 159212722.33333334,
+              "instructions": 279412426.6666667
+            },
+            {
+              "us": 30517.2825,
+              "cycles": 147629577.66666666,
+              "instructions": 279412515.6666667
+            },
+            {
+              "us": 44763.9265,
+              "cycles": 195296977.33333334,
+              "instructions": 279412753.0
+            },
+            {
+              "us": 42977.878,
+              "cycles": 186946295.66666666,
+              "instructions": 279412498.0
+            }
+          ]
+        },
+        "events": {
+          "cycles": {
+            "iterations": 19,
+            "samples": 17158,
+            "rooted": 17143,
+            "marked": {
+              "other": 13247,
+              "scheme": 324,
+              "color": 334,
+              "palette": 3189,
+              "brightness": 48,
+              "group": 1
+            }
+          },
+          "instructions": {
+            "iterations": 11,
+            "samples": 11480,
+            "rooted": 11473,
+            "marked": {
+              "other": 8459,
+              "color": 296,
+              "scheme": 203,
+              "palette": 2477,
+              "brightness": 38
+            }
+          }
+        }
+      }
+    }
+  }
+}

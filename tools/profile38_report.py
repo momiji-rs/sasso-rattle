@@ -41,7 +41,7 @@ def focus(data, name, metric):
     return both
 
 
-def detail(data, name, metric, traffic):
+def detail(data, name, metric, traffic, parts=PARTS):
     if name not in data["cases"]:
         return {}
     rec = data["cases"][name]
@@ -50,7 +50,7 @@ def detail(data, name, metric, traffic):
     assert all(len(rows) == 2 * data["rounds"] for rows in rec["samples"].values())
     assert samples["rooted"] >= 1500 and 0.9 <= samples["rooted"] / samples["samples"] <= 1
     assert sum(samples["sections"].values()) == samples["extend"] > 0
-    keys = sum(PARTS.values(), ())
+    keys = sum(parts.values(), ())
     assert len(set(keys)) == len(keys)
     assert set(samples["sections"]) <= set(keys)
     for style in ("expanded", "compressed"):
@@ -61,7 +61,7 @@ def detail(data, name, metric, traffic):
             assert sum(row[field] for row in meta["costs"].values()) == value
     costs = rec["details"]["expanded"]["costs"]
     sections = {}
-    for label, steps in PARTS.items():
+    for label, steps in parts.items():
         n = sum(samples["sections"].get(s, 0) for s in steps)
         sections[label] = dict(share=n / samples["extend"], full=n / samples["rooted"],
                                alloc=sum(costs[k]["alloc"] for k in steps),

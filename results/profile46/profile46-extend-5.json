@@ -1,0 +1,1220 @@
+{
+  "cpu": 5,
+  "period": 180001,
+  "rounds": 4,
+  "cases": {
+    "extend_heavy": {
+      "details": {
+        "compressed": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 1,
+            "rank_for": 0,
+            "rewrite_with_scopes": 5,
+            "rewrite_nodes": 5,
+            "extend_selector_list": 142,
+            "parse_list": 107,
+            "build_extend_plan": 1,
+            "extend_selectors": 63,
+            "extend_complex_breaks": 721,
+            "extend_list_batch": 450,
+            "trim_breaks": 661,
+            "complex_specificity": 3604,
+            "complex_is_superselector": 3304,
+            "extend_to_fixpoint_inner": 60,
+            "expand_extensions": 1,
+            "extend_component": 132
+          },
+          "costs": {
+            "other": {
+              "alloc": 1594,
+              "bytes": 181878,
+              "realloc": 244,
+              "copy_bytes": 40320
+            },
+            "first_media_error": {
+              "alloc": 329,
+              "bytes": 24012,
+              "realloc": 38,
+              "copy_bytes": 1152
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 445,
+              "bytes": 87116,
+              "realloc": 6,
+              "copy_bytes": 40320
+            },
+            "rank_for": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_with_scopes": {
+              "alloc": 4,
+              "bytes": 20,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 63,
+              "bytes": 1512,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 195,
+              "bytes": 35681,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 1011,
+              "bytes": 64160,
+              "realloc": 250,
+              "copy_bytes": 0
+            },
+            "build_extend_plan": {
+              "alloc": 727,
+              "bytes": 76934,
+              "realloc": 34,
+              "copy_bytes": 10488
+            },
+            "extend_selectors": {
+              "alloc": 9666,
+              "bytes": 430952,
+              "realloc": 325,
+              "copy_bytes": 53192
+            },
+            "extend_complex_breaks": {
+              "alloc": 6185,
+              "bytes": 270488,
+              "realloc": 2048,
+              "copy_bytes": 4292
+            },
+            "extend_list_batch": {
+              "alloc": 6152,
+              "bytes": 1438874,
+              "realloc": 481,
+              "copy_bytes": 132000
+            },
+            "trim_breaks": {
+              "alloc": 741,
+              "bytes": 139040,
+              "realloc": 481,
+              "copy_bytes": 16640
+            },
+            "complex_specificity": {
+              "alloc": 6624,
+              "bytes": 85952,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 11782,
+              "bytes": 375614,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 684,
+              "bytes": 24573,
+              "realloc": 252,
+              "copy_bytes": 648
+            },
+            "expand_extensions": {
+              "alloc": 5978,
+              "bytes": 656358,
+              "realloc": 48,
+              "copy_bytes": 91104
+            },
+            "extend_component": {
+              "alloc": 7352,
+              "bytes": 384504,
+              "realloc": 1176,
+              "copy_bytes": 14800
+            }
+          }
+        },
+        "expanded": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 1,
+            "rank_for": 0,
+            "rewrite_with_scopes": 5,
+            "rewrite_nodes": 5,
+            "extend_selector_list": 142,
+            "parse_list": 107,
+            "build_extend_plan": 1,
+            "extend_selectors": 63,
+            "extend_complex_breaks": 721,
+            "extend_list_batch": 450,
+            "trim_breaks": 661,
+            "complex_specificity": 3604,
+            "complex_is_superselector": 3304,
+            "extend_to_fixpoint_inner": 60,
+            "expand_extensions": 1,
+            "extend_component": 132
+          },
+          "costs": {
+            "other": {
+              "alloc": 1594,
+              "bytes": 181878,
+              "realloc": 244,
+              "copy_bytes": 40320
+            },
+            "first_media_error": {
+              "alloc": 329,
+              "bytes": 24012,
+              "realloc": 38,
+              "copy_bytes": 1152
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 445,
+              "bytes": 87116,
+              "realloc": 6,
+              "copy_bytes": 40320
+            },
+            "rank_for": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_with_scopes": {
+              "alloc": 4,
+              "bytes": 20,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 63,
+              "bytes": 1512,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 195,
+              "bytes": 35681,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 1011,
+              "bytes": 64160,
+              "realloc": 250,
+              "copy_bytes": 0
+            },
+            "build_extend_plan": {
+              "alloc": 727,
+              "bytes": 76934,
+              "realloc": 34,
+              "copy_bytes": 10488
+            },
+            "extend_selectors": {
+              "alloc": 9666,
+              "bytes": 430952,
+              "realloc": 325,
+              "copy_bytes": 53192
+            },
+            "extend_complex_breaks": {
+              "alloc": 6185,
+              "bytes": 270488,
+              "realloc": 2048,
+              "copy_bytes": 4292
+            },
+            "extend_list_batch": {
+              "alloc": 6152,
+              "bytes": 1438874,
+              "realloc": 481,
+              "copy_bytes": 132000
+            },
+            "trim_breaks": {
+              "alloc": 741,
+              "bytes": 139040,
+              "realloc": 481,
+              "copy_bytes": 16640
+            },
+            "complex_specificity": {
+              "alloc": 6624,
+              "bytes": 85952,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 11782,
+              "bytes": 375614,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 684,
+              "bytes": 24573,
+              "realloc": 252,
+              "copy_bytes": 648
+            },
+            "expand_extensions": {
+              "alloc": 5978,
+              "bytes": 656358,
+              "realloc": 48,
+              "copy_bytes": 91104
+            },
+            "extend_component": {
+              "alloc": 7352,
+              "bytes": 384504,
+              "realloc": 1176,
+              "copy_bytes": 14800
+            }
+          }
+        }
+      },
+      "samples": {
+        "stack": [
+          {
+            "us": 2460.042,
+            "cycles": 12669718.25,
+            "instructions": 29364174.75
+          },
+          {
+            "us": 2948.222,
+            "cycles": 15514068.5,
+            "instructions": 29364276.0
+          },
+          {
+            "us": 2462.4233333333336,
+            "cycles": 12749816.5,
+            "instructions": 29364357.5
+          },
+          {
+            "us": 2393.761,
+            "cycles": 12234588.25,
+            "instructions": 29364261.25
+          },
+          {
+            "us": 2377.998,
+            "cycles": 12395432.25,
+            "instructions": 29364464.75
+          },
+          {
+            "us": 2424.572,
+            "cycles": 12624074.75,
+            "instructions": 29364253.25
+          },
+          {
+            "us": 2312.5553333333337,
+            "cycles": 12325288.75,
+            "instructions": 29364385.0
+          },
+          {
+            "us": 2308.9753333333333,
+            "cycles": 12166760.5,
+            "instructions": 29364354.0
+          }
+        ],
+        "detail": [
+          {
+            "us": 2257.7723333333333,
+            "cycles": 11729374.5,
+            "instructions": 29359076.0
+          },
+          {
+            "us": 2197.2653333333333,
+            "cycles": 11594972.25,
+            "instructions": 29359072.75
+          },
+          {
+            "us": 2237.117,
+            "cycles": 11700230.0,
+            "instructions": 29358884.5
+          },
+          {
+            "us": 2604.6336666666666,
+            "cycles": 13140805.5,
+            "instructions": 29359158.0
+          },
+          {
+            "us": 2372.548,
+            "cycles": 12279077.0,
+            "instructions": 29359064.5
+          },
+          {
+            "us": 2261.8266666666664,
+            "cycles": 11901653.0,
+            "instructions": 29359077.5
+          },
+          {
+            "us": 2404.451,
+            "cycles": 12380790.75,
+            "instructions": 29358910.25
+          },
+          {
+            "us": 2377.3403333333335,
+            "cycles": 12471634.0,
+            "instructions": 29359027.5
+          }
+        ]
+      },
+      "events": {
+        "instructions": {
+          "iterations": 111,
+          "samples": 8744,
+          "rooted": 8742,
+          "extend": 7686,
+          "sections": {
+            "other": 93,
+            "first_media_error": 100,
+            "build_extend_plan": 128,
+            "expand_extensions": 467,
+            "extend_complex_breaks": 755,
+            "rewrite_nodes": 9,
+            "extend_selectors": 1297,
+            "extend_list_batch": 1904,
+            "trim_breaks": 687,
+            "complex_specificity": 226,
+            "complex_is_superselector": 1308,
+            "extend_selector_list": 58,
+            "parse_list": 74,
+            "extend_component": 448,
+            "extend_to_fixpoint_inner": 81,
+            "rewrite_nodes_scoped": 50,
+            "rewrite_with_scopes": 1
+          }
+        },
+        "cycles": {
+          "iterations": 268,
+          "samples": 17659,
+          "rooted": 17647,
+          "extend": 15284,
+          "sections": {
+            "first_media_error": 414,
+            "rewrite_nodes_scoped": 488,
+            "build_extend_plan": 420,
+            "expand_extensions": 895,
+            "extend_complex_breaks": 1491,
+            "trim_breaks": 1070,
+            "extend_selector_list": 148,
+            "extend_selectors": 2310,
+            "extend_list_batch": 4882,
+            "complex_is_superselector": 1492,
+            "complex_specificity": 353,
+            "parse_list": 119,
+            "extend_component": 714,
+            "other": 323,
+            "extend_to_fixpoint_inner": 145,
+            "rewrite_nodes": 16,
+            "rewrite_with_scopes": 4
+          }
+        }
+      }
+    },
+    "bulma": {
+      "details": {
+        "compressed": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 73,
+            "rank_for": 5,
+            "rewrite_with_scopes": 334,
+            "rewrite_nodes": 334,
+            "extend_selector_list": 4233,
+            "parse_list": 1348,
+            "build_extend_plan": 73,
+            "extend_selectors": 124,
+            "extend_complex_breaks": 696,
+            "extend_list_batch": 52,
+            "trim_breaks": 130,
+            "complex_specificity": 9329,
+            "complex_is_superselector": 7266,
+            "extend_to_fixpoint_inner": 395,
+            "expand_extensions": 73,
+            "extend_component": 658
+          },
+          "costs": {
+            "other": {
+              "alloc": 2804,
+              "bytes": 384880,
+              "realloc": 236,
+              "copy_bytes": 17904
+            },
+            "first_media_error": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 1250,
+              "bytes": 150477,
+              "realloc": 23,
+              "copy_bytes": 41440
+            },
+            "rank_for": {
+              "alloc": 569,
+              "bytes": 87340,
+              "realloc": 40,
+              "copy_bytes": 6624
+            },
+            "rewrite_with_scopes": {
+              "alloc": 336,
+              "bytes": 9078,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 153,
+              "bytes": 3672,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 956,
+              "bytes": 102792,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 16987,
+              "bytes": 941986,
+              "realloc": 7060,
+              "copy_bytes": 2288
+            },
+            "build_extend_plan": {
+              "alloc": 1951,
+              "bytes": 164876,
+              "realloc": 84,
+              "copy_bytes": 11808
+            },
+            "extend_selectors": {
+              "alloc": 7146,
+              "bytes": 496931,
+              "realloc": 234,
+              "copy_bytes": 41808
+            },
+            "extend_complex_breaks": {
+              "alloc": 5975,
+              "bytes": 280388,
+              "realloc": 1299,
+              "copy_bytes": 16869
+            },
+            "extend_list_batch": {
+              "alloc": 505,
+              "bytes": 69647,
+              "realloc": 4,
+              "copy_bytes": 800
+            },
+            "trim_breaks": {
+              "alloc": 171,
+              "bytes": 48320,
+              "realloc": 42,
+              "copy_bytes": 13760
+            },
+            "complex_specificity": {
+              "alloc": 11032,
+              "bytes": 98892,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 25031,
+              "bytes": 613672,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 9333,
+              "bytes": 324375,
+              "realloc": 4294,
+              "copy_bytes": 45082
+            },
+            "expand_extensions": {
+              "alloc": 10583,
+              "bytes": 1303010,
+              "realloc": 94,
+              "copy_bytes": 99680
+            },
+            "extend_component": {
+              "alloc": 15753,
+              "bytes": 717357,
+              "realloc": 1810,
+              "copy_bytes": 47607
+            }
+          }
+        },
+        "expanded": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 73,
+            "rank_for": 5,
+            "rewrite_with_scopes": 334,
+            "rewrite_nodes": 334,
+            "extend_selector_list": 4233,
+            "parse_list": 1348,
+            "build_extend_plan": 73,
+            "extend_selectors": 124,
+            "extend_complex_breaks": 696,
+            "extend_list_batch": 52,
+            "trim_breaks": 130,
+            "complex_specificity": 9329,
+            "complex_is_superselector": 7266,
+            "extend_to_fixpoint_inner": 395,
+            "expand_extensions": 73,
+            "extend_component": 658
+          },
+          "costs": {
+            "other": {
+              "alloc": 2804,
+              "bytes": 384880,
+              "realloc": 236,
+              "copy_bytes": 17904
+            },
+            "first_media_error": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 1250,
+              "bytes": 150477,
+              "realloc": 23,
+              "copy_bytes": 41440
+            },
+            "rank_for": {
+              "alloc": 569,
+              "bytes": 87340,
+              "realloc": 40,
+              "copy_bytes": 6624
+            },
+            "rewrite_with_scopes": {
+              "alloc": 336,
+              "bytes": 9078,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 153,
+              "bytes": 3672,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 956,
+              "bytes": 102792,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 16987,
+              "bytes": 941986,
+              "realloc": 7060,
+              "copy_bytes": 2288
+            },
+            "build_extend_plan": {
+              "alloc": 1951,
+              "bytes": 164876,
+              "realloc": 84,
+              "copy_bytes": 11808
+            },
+            "extend_selectors": {
+              "alloc": 7146,
+              "bytes": 496931,
+              "realloc": 234,
+              "copy_bytes": 41808
+            },
+            "extend_complex_breaks": {
+              "alloc": 5975,
+              "bytes": 280388,
+              "realloc": 1299,
+              "copy_bytes": 16869
+            },
+            "extend_list_batch": {
+              "alloc": 505,
+              "bytes": 69647,
+              "realloc": 4,
+              "copy_bytes": 800
+            },
+            "trim_breaks": {
+              "alloc": 171,
+              "bytes": 48320,
+              "realloc": 42,
+              "copy_bytes": 13760
+            },
+            "complex_specificity": {
+              "alloc": 11032,
+              "bytes": 98892,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 25031,
+              "bytes": 613672,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 9333,
+              "bytes": 324375,
+              "realloc": 4294,
+              "copy_bytes": 45082
+            },
+            "expand_extensions": {
+              "alloc": 10583,
+              "bytes": 1303010,
+              "realloc": 94,
+              "copy_bytes": 99680
+            },
+            "extend_component": {
+              "alloc": 15753,
+              "bytes": 717357,
+              "realloc": 1810,
+              "copy_bytes": 47607
+            }
+          }
+        }
+      },
+      "samples": {
+        "stack": [
+          {
+            "us": 24598.788666666667,
+            "cycles": 116289891.75,
+            "instructions": 279281032.5
+          },
+          {
+            "us": 23855.302666666666,
+            "cycles": 117269802.25,
+            "instructions": 279281221.0
+          },
+          {
+            "us": 24863.43533333333,
+            "cycles": 119066924.5,
+            "instructions": 279281269.75
+          },
+          {
+            "us": 24373.118,
+            "cycles": 116572953.0,
+            "instructions": 279281422.0
+          },
+          {
+            "us": 35872.422,
+            "cycles": 166075022.25,
+            "instructions": 279281161.0
+          },
+          {
+            "us": 25084.3,
+            "cycles": 119893994.25,
+            "instructions": 279281458.0
+          },
+          {
+            "us": 24719.96933333333,
+            "cycles": 132819066.75,
+            "instructions": 279281286.25
+          },
+          {
+            "us": 24202.24066666667,
+            "cycles": 114944138.5,
+            "instructions": 279281193.25
+          }
+        ],
+        "detail": [
+          {
+            "us": 25904.65033333333,
+            "cycles": 118764664.75,
+            "instructions": 279400712.75
+          },
+          {
+            "us": 31114.796,
+            "cycles": 138825763.25,
+            "instructions": 279400538.25
+          },
+          {
+            "us": 24921.93833333333,
+            "cycles": 118028592.5,
+            "instructions": 279400601.5
+          },
+          {
+            "us": 25615.50733333333,
+            "cycles": 119486427.75,
+            "instructions": 279400910.5
+          },
+          {
+            "us": 24549.132,
+            "cycles": 118371548.5,
+            "instructions": 279400504.5
+          },
+          {
+            "us": 24467.194666666666,
+            "cycles": 115981103.0,
+            "instructions": 279400504.5
+          },
+          {
+            "us": 26512.945666666667,
+            "cycles": 124723482.5,
+            "instructions": 279400413.25
+          },
+          {
+            "us": 27831.137333333332,
+            "cycles": 129270278.0,
+            "instructions": 279400417.5
+          }
+        ]
+      },
+      "events": {
+        "instructions": {
+          "iterations": 12,
+          "samples": 10107,
+          "rooted": 10105,
+          "extend": 1357,
+          "sections": {
+            "other": 41,
+            "rewrite_nodes_scoped": 102,
+            "rank_for": 43,
+            "expand_extensions": 126,
+            "parse_list": 207,
+            "build_extend_plan": 36,
+            "complex_specificity": 79,
+            "extend_complex_breaks": 64,
+            "extend_selectors": 65,
+            "extend_component": 125,
+            "complex_is_superselector": 234,
+            "trim_breaks": 34,
+            "extend_to_fixpoint_inner": 91,
+            "extend_list_batch": 7,
+            "extend_selector_list": 74,
+            "rewrite_nodes": 19,
+            "rewrite_with_scopes": 10
+          }
+        },
+        "cycles": {
+          "iterations": 28,
+          "samples": 19513,
+          "rooted": 19492,
+          "extend": 2801,
+          "sections": {
+            "other": 138,
+            "rank_for": 75,
+            "build_extend_plan": 87,
+            "expand_extensions": 284,
+            "rewrite_nodes_scoped": 144,
+            "rewrite_with_scopes": 50,
+            "extend_complex_breaks": 95,
+            "rewrite_nodes": 119,
+            "extend_selectors": 150,
+            "extend_component": 235,
+            "extend_to_fixpoint_inner": 178,
+            "complex_specificity": 116,
+            "parse_list": 281,
+            "complex_is_superselector": 294,
+            "trim_breaks": 49,
+            "extend_selector_list": 486,
+            "extend_list_batch": 19,
+            "first_media_error": 1
+          }
+        }
+      }
+    },
+    "bootstrap": {
+      "details": {
+        "compressed": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 1,
+            "rank_for": 0,
+            "rewrite_with_scopes": 110,
+            "rewrite_nodes": 110,
+            "extend_selector_list": 2544,
+            "parse_list": 910,
+            "build_extend_plan": 1,
+            "extend_selectors": 122,
+            "extend_complex_breaks": 696,
+            "extend_list_batch": 84,
+            "trim_breaks": 94,
+            "complex_specificity": 245,
+            "complex_is_superselector": 121,
+            "extend_to_fixpoint_inner": 410,
+            "expand_extensions": 1,
+            "extend_component": 544
+          },
+          "costs": {
+            "other": {
+              "alloc": 716,
+              "bytes": 84416,
+              "realloc": 182,
+              "copy_bytes": 9600
+            },
+            "first_media_error": {
+              "alloc": 810,
+              "bytes": 52278,
+              "realloc": 484,
+              "copy_bytes": 2688
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 188,
+              "bytes": 22882,
+              "realloc": 4,
+              "copy_bytes": 9600
+            },
+            "rank_for": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_with_scopes": {
+              "alloc": 114,
+              "bytes": 590,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 163,
+              "bytes": 3912,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 1119,
+              "bytes": 124956,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 13275,
+              "bytes": 707654,
+              "realloc": 5544,
+              "copy_bytes": 2186
+            },
+            "build_extend_plan": {
+              "alloc": 361,
+              "bytes": 29616,
+              "realloc": 36,
+              "copy_bytes": 2648
+            },
+            "extend_selectors": {
+              "alloc": 5584,
+              "bytes": 351664,
+              "realloc": 535,
+              "copy_bytes": 18152
+            },
+            "extend_complex_breaks": {
+              "alloc": 4243,
+              "bytes": 181959,
+              "realloc": 508,
+              "copy_bytes": 4084
+            },
+            "extend_list_batch": {
+              "alloc": 676,
+              "bytes": 124375,
+              "realloc": 32,
+              "copy_bytes": 5920
+            },
+            "trim_breaks": {
+              "alloc": 96,
+              "bytes": 15680,
+              "realloc": 28,
+              "copy_bytes": 320
+            },
+            "complex_specificity": {
+              "alloc": 74,
+              "bytes": 412,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 461,
+              "bytes": 15771,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 7951,
+              "bytes": 322490,
+              "realloc": 3264,
+              "copy_bytes": 33705
+            },
+            "expand_extensions": {
+              "alloc": 1534,
+              "bytes": 206878,
+              "realloc": 21,
+              "copy_bytes": 23360
+            },
+            "extend_component": {
+              "alloc": 6632,
+              "bytes": 224804,
+              "realloc": 414,
+              "copy_bytes": 6088
+            }
+          }
+        },
+        "expanded": {
+          "calls": {
+            "first_media_error": 1,
+            "rewrite_nodes_scoped": 1,
+            "rank_for": 0,
+            "rewrite_with_scopes": 110,
+            "rewrite_nodes": 110,
+            "extend_selector_list": 2544,
+            "parse_list": 910,
+            "build_extend_plan": 1,
+            "extend_selectors": 122,
+            "extend_complex_breaks": 696,
+            "extend_list_batch": 84,
+            "trim_breaks": 94,
+            "complex_specificity": 245,
+            "complex_is_superselector": 121,
+            "extend_to_fixpoint_inner": 410,
+            "expand_extensions": 1,
+            "extend_component": 544
+          },
+          "costs": {
+            "other": {
+              "alloc": 716,
+              "bytes": 84416,
+              "realloc": 182,
+              "copy_bytes": 9600
+            },
+            "first_media_error": {
+              "alloc": 810,
+              "bytes": 52278,
+              "realloc": 484,
+              "copy_bytes": 2688
+            },
+            "rewrite_nodes_scoped": {
+              "alloc": 188,
+              "bytes": 22882,
+              "realloc": 4,
+              "copy_bytes": 9600
+            },
+            "rank_for": {
+              "alloc": 0,
+              "bytes": 0,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_with_scopes": {
+              "alloc": 114,
+              "bytes": 590,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "rewrite_nodes": {
+              "alloc": 163,
+              "bytes": 3912,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_selector_list": {
+              "alloc": 1119,
+              "bytes": 124956,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "parse_list": {
+              "alloc": 13275,
+              "bytes": 707654,
+              "realloc": 5544,
+              "copy_bytes": 2186
+            },
+            "build_extend_plan": {
+              "alloc": 361,
+              "bytes": 29616,
+              "realloc": 36,
+              "copy_bytes": 2648
+            },
+            "extend_selectors": {
+              "alloc": 5584,
+              "bytes": 351664,
+              "realloc": 535,
+              "copy_bytes": 18152
+            },
+            "extend_complex_breaks": {
+              "alloc": 4243,
+              "bytes": 181959,
+              "realloc": 508,
+              "copy_bytes": 4084
+            },
+            "extend_list_batch": {
+              "alloc": 676,
+              "bytes": 124375,
+              "realloc": 32,
+              "copy_bytes": 5920
+            },
+            "trim_breaks": {
+              "alloc": 96,
+              "bytes": 15680,
+              "realloc": 28,
+              "copy_bytes": 320
+            },
+            "complex_specificity": {
+              "alloc": 74,
+              "bytes": 412,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "complex_is_superselector": {
+              "alloc": 461,
+              "bytes": 15771,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "extend_to_fixpoint_inner": {
+              "alloc": 7951,
+              "bytes": 322490,
+              "realloc": 3264,
+              "copy_bytes": 33705
+            },
+            "expand_extensions": {
+              "alloc": 1534,
+              "bytes": 206878,
+              "realloc": 21,
+              "copy_bytes": 23360
+            },
+            "extend_component": {
+              "alloc": 6632,
+              "bytes": 224804,
+              "realloc": 414,
+              "copy_bytes": 6088
+            }
+          }
+        }
+      },
+      "samples": {
+        "stack": [
+          {
+            "us": 19746.33466666667,
+            "cycles": 93727122.0,
+            "instructions": 208114592.25
+          },
+          {
+            "us": 20012.283666666666,
+            "cycles": 92146588.25,
+            "instructions": 208114888.75
+          },
+          {
+            "us": 21518.101333333332,
+            "cycles": 98147881.25,
+            "instructions": 208114765.0
+          },
+          {
+            "us": 18420.061,
+            "cycles": 91751099.5,
+            "instructions": 208114663.0
+          },
+          {
+            "us": 18503.538,
+            "cycles": 86716838.25,
+            "instructions": 208114718.75
+          },
+          {
+            "us": 18699.362,
+            "cycles": 87507219.0,
+            "instructions": 208114859.75
+          },
+          {
+            "us": 19301.927,
+            "cycles": 89844415.0,
+            "instructions": 208114675.5
+          },
+          {
+            "us": 22231.553666666667,
+            "cycles": 100993401.0,
+            "instructions": 208114717.25
+          }
+        ],
+        "detail": [
+          {
+            "us": 19622.04133333333,
+            "cycles": 91799231.5,
+            "instructions": 208253757.5
+          },
+          {
+            "us": 19884.474,
+            "cycles": 93888100.5,
+            "instructions": 208253652.75
+          },
+          {
+            "us": 23243.397,
+            "cycles": 103805168.5,
+            "instructions": 208253663.75
+          },
+          {
+            "us": 18551.524666666668,
+            "cycles": 88113761.5,
+            "instructions": 208253881.0
+          },
+          {
+            "us": 18125.251,
+            "cycles": 85150404.25,
+            "instructions": 208253676.25
+          },
+          {
+            "us": 17885.163333333334,
+            "cycles": 84781007.5,
+            "instructions": 208253720.25
+          },
+          {
+            "us": 20844.994,
+            "cycles": 95101238.5,
+            "instructions": 208253680.0
+          },
+          {
+            "us": 18562.44166666667,
+            "cycles": 87277713.0,
+            "instructions": 208253739.75
+          }
+        ]
+      },
+      "events": {
+        "instructions": {
+          "iterations": 16,
+          "samples": 10871,
+          "rooted": 10867,
+          "extend": 1312,
+          "sections": {
+            "other": 16,
+            "first_media_error": 171,
+            "expand_extensions": 41,
+            "extend_list_batch": 43,
+            "extend_selector_list": 151,
+            "extend_selectors": 134,
+            "rewrite_with_scopes": 6,
+            "parse_list": 290,
+            "extend_complex_breaks": 77,
+            "extend_to_fixpoint_inner": 223,
+            "rewrite_nodes": 9,
+            "extend_component": 119,
+            "complex_is_superselector": 9,
+            "rewrite_nodes_scoped": 5,
+            "build_extend_plan": 9,
+            "trim_breaks": 7,
+            "complex_specificity": 2
+          }
+        },
+        "cycles": {
+          "iterations": 37,
+          "samples": 20041,
+          "rooted": 20027,
+          "extend": 2772,
+          "sections": {
+            "other": 63,
+            "first_media_error": 819,
+            "build_extend_plan": 29,
+            "expand_extensions": 74,
+            "rewrite_with_scopes": 22,
+            "extend_list_batch": 66,
+            "extend_selector_list": 501,
+            "parse_list": 372,
+            "extend_component": 163,
+            "rewrite_nodes": 30,
+            "extend_complex_breaks": 116,
+            "extend_to_fixpoint_inner": 230,
+            "extend_selectors": 201,
+            "rewrite_nodes_scoped": 59,
+            "complex_specificity": 5,
+            "trim_breaks": 12,
+            "complex_is_superselector": 10
+          }
+        }
+      }
+    }
+  }
+}

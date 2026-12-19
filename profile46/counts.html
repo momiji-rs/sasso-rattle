@@ -1,0 +1,61 @@
+<script>
+{
+  const {allocations, trim}=JSON.parse(el("profiles").textContent);
+  const box=document.createElement("article");
+  box.className="breakdown";
+  box.innerHTML=`
+    <h2>Allocation requests per compile</h2>
+    <p>Expanded CSS · Counts come from a separate allocator run. The CPU and event menus only affect the sample tables.</p>
+    <table><thead><tr><th scope="col">Phase</th><th scope="col">Exp. 37</th>
+      <th scope="col">Exp. 45</th><th scope="col">Change</th></tr></thead>
+      <tbody id="allocs"></tbody></table>
+    <p data-note id="allocSummary"></p>`;
+  el("extension").before(box);
+  const note=document.createElement("p");
+  note.id="trimCounts";
+  el("saving").before(note);
+  const fmt=n=>n.toLocaleString("en-US");
+  function counts(){
+    const {before,after}=allocations[sheet.value], table=el("allocs");
+    table.replaceChildren();
+    const sum=values=>Object.values(values).reduce((a,b)=>a+b,0);
+    const total=sum(after);
+    for(const phase of Object.keys(after).sort((a,b)=>after[b]-after[a])){
+      const row=table.insertRow(), head=document.createElement("th");
+      head.scope="row"; head.textContent=phase; row.append(head);
+      const delta=after[phase]-before[phase];
+      row.insertCell().textContent=fmt(before[phase]);
+      row.insertCell().textContent=fmt(after[phase]);
+      row.insertCell().textContent=(delta>0?"+":"")+fmt(delta);
+    }
+    el("allocSummary").textContent=fmt(sum(before))+" → "+fmt(total)+" requests in total. "+
+      "Extension accounts for "+percent(after["@extend"]/total)+" of the current total.";
+    const t=trim[sheet.value];
+    note.textContent="During trimming, "+fmt(t.specificity)+" specificity checks involved "+
+      fmt(t.distinct)+" distinct candidates summed across lists. Of "+fmt(t.coverage)+
+      " superselector checks, "+fmt(t.covered)+" succeeded. Original selectors triggered "+
+      fmt(t.original_eq)+" equality checks. These counts exclude lists above the 100-entry cutoff.";
+  }
+  sheet.addEventListener("change",counts);
+  counts();
+}
+</script>
+<script>
+{
+  const target=document.createElement("p");
+  el("caption").after(target);
+  function budget(){
+    const {stock,after}=record();
+    const work=evaluator.reduce((total,key)=>total+after.shares[key],0);
+    const base=stock/after.total, left=base/10-(1-work);
+    const unit=metric.value==="cycles"?"cycle":"instruction";
+    const result=base>=10?"The measured ratio already reaches 10×.":
+      left<=0?"Work outside the evaluator alone exceeds the 10× budget.":
+      "The evaluator would need a "+ratio(work/left)+" reduction in "+unit+" count to reach 10× overall.";
+    target.textContent="Starting from experiment 45, the evaluator accounts for "+percent(work)+
+      " of the "+unit+" count. Holding all other work fixed caps the ratio at "+ratio(base/(1-work))+". "+result;
+  }
+  for(const menu of [sheet,cpu,metric])menu.addEventListener("change",budget);
+  budget();
+}
+</script>
