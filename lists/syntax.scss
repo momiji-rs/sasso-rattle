@@ -1,0 +1,8 @@
+.a, .b:is(.x, .y) { case: functional; }
+.a, .icon[data-name="x,y"] { case: attribute; }
+.a, .b > .child { case: child; }
+.a, .b + .c { case: sibling; }
+.a, .coffee\,tea { case: escaped; }
+.a, .樹 { case: unicode; }
+.a, .target:hover { case: target; }
+.extra { @extend .target; }

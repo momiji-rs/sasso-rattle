@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Selector lists](results/lists/README.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 28 · Which selector lists can skip parsing?
+
+Checking multi-selector lists after a cache miss avoided **152 parses on Bootstrap** and **130 on Bulma**, matching experiment 27's prediction. Full compiles used 0.62% and 0.44% fewer user instructions with mixed elapsed times.
+
+A focused workload with 32 unrelated selectors per list sped up **2.27–2.60×**. When the last entry of a repeated list was an extension target, checking before the cache added 6.96% more instructions. Checking after it added only 0.10%.
+
+[Measurements and limitations](results/lists/README.md) · [List guard](lists/guard.rs) · [Decisions and allocations](results/lists/lists-counts.json)
 
 ## Experiment 27 · Where does compile time go after the evaluator changes?
 
@@ -318,6 +326,7 @@ make test
 | `make test-dispatch`, `make test-dispatch-spec`, `make test-dispatch-timed-spec`, `make bench-dispatch` | Check parser classifications and measure allocations, parsing and full compiles. |
 | `make test-dimensions`, `make test-dimensions-spec`, `make test-dimensions-timed-spec`, `make bench-dimensions`, `make bench-dimensions-total` | Verify unit handling and compare against experiment 25 and stock sasso. |
 | `make test-hotspots`, `make test-hotspots-selectors`, `make bench-hotspots` | Remeasure six full compiles and attribute CPU cycles, instructions and allocations by phase. |
+| `make test-lists`, `make test-lists-spec`, `make test-lists-timed-spec`, `make bench-lists` | Check selector lists, source maps and the cost of testing before or after cache lookup. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

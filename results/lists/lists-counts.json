@@ -1,0 +1,3280 @@
+{
+  "inputs": 121,
+  "version": "1.104.1",
+  "errors": [
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ],
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ]
+  ],
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 491,
+            "independent": 369,
+            "extended": 122,
+            "cached": 17
+          },
+          "total": {
+            "alloc": 258719,
+            "bytes": 18598286,
+            "realloc": 34846,
+            "copy_bytes": 1752377
+          },
+          "extend": {
+            "alloc": 84135,
+            "bytes": 4557474,
+            "realloc": 12444,
+            "copy_bytes": 147415
+          },
+          "emit": {
+            "alloc": 4325,
+            "bytes": 925526,
+            "realloc": 2626,
+            "copy_bytes": 437763
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 233,
+            "entries": 433,
+            "kept": 154,
+            "parsed": 339,
+            "independent": 217,
+            "extended": 122,
+            "cached": 15
+          },
+          "total": {
+            "alloc": 254323,
+            "bytes": 18293103,
+            "realloc": 33136,
+            "copy_bytes": 1748827
+          },
+          "extend": {
+            "alloc": 80921,
+            "bytes": 4271746,
+            "realloc": 11357,
+            "copy_bytes": 146551
+          },
+          "emit": {
+            "alloc": 3143,
+            "bytes": 906071,
+            "realloc": 2003,
+            "copy_bytes": 435077
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 233,
+            "entries": 433,
+            "kept": 154,
+            "parsed": 339,
+            "independent": 217,
+            "extended": 122,
+            "cached": 15
+          },
+          "total": {
+            "alloc": 254477,
+            "bytes": 18293440,
+            "realloc": 33136,
+            "copy_bytes": 1748827
+          },
+          "extend": {
+            "alloc": 81075,
+            "bytes": 4272083,
+            "realloc": 11357,
+            "copy_bytes": 146551
+          },
+          "emit": {
+            "alloc": 3143,
+            "bytes": 906071,
+            "realloc": 2003,
+            "copy_bytes": 435077
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 491,
+            "independent": 369,
+            "extended": 122,
+            "cached": 17
+          },
+          "total": {
+            "alloc": 260471,
+            "bytes": 18509271,
+            "realloc": 35942,
+            "copy_bytes": 1702127
+          },
+          "extend": {
+            "alloc": 84135,
+            "bytes": 4557474,
+            "realloc": 12444,
+            "copy_bytes": 147415
+          },
+          "emit": {
+            "alloc": 5782,
+            "bytes": 877183,
+            "realloc": 3700,
+            "copy_bytes": 387513
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 233,
+            "entries": 433,
+            "kept": 154,
+            "parsed": 339,
+            "independent": 217,
+            "extended": 122,
+            "cached": 15
+          },
+          "total": {
+            "alloc": 256075,
+            "bytes": 18204088,
+            "realloc": 34232,
+            "copy_bytes": 1698577
+          },
+          "extend": {
+            "alloc": 80921,
+            "bytes": 4271746,
+            "realloc": 11357,
+            "copy_bytes": 146551
+          },
+          "emit": {
+            "alloc": 4600,
+            "bytes": 857728,
+            "realloc": 3077,
+            "copy_bytes": 384827
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 233,
+            "entries": 433,
+            "kept": 154,
+            "parsed": 339,
+            "independent": 217,
+            "extended": 122,
+            "cached": 15
+          },
+          "total": {
+            "alloc": 256229,
+            "bytes": 18204425,
+            "realloc": 34232,
+            "copy_bytes": 1698577
+          },
+          "extend": {
+            "alloc": 81075,
+            "bytes": 4272083,
+            "realloc": 11357,
+            "copy_bytes": 146551
+          },
+          "emit": {
+            "alloc": 4600,
+            "bytes": 857728,
+            "realloc": 3077,
+            "copy_bytes": 384827
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 394,
+            "independent": 270,
+            "extended": 124,
+            "cached": 6
+          },
+          "total": {
+            "alloc": 584823,
+            "bytes": 41769927,
+            "realloc": 42577,
+            "copy_bytes": 3515753
+          },
+          "extend": {
+            "alloc": 206732,
+            "bytes": 9972523,
+            "realloc": 17282,
+            "copy_bytes": 431770
+          },
+          "emit": {
+            "alloc": 5220,
+            "bytes": 1957147,
+            "realloc": 3444,
+            "copy_bytes": 951252
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 185,
+            "entries": 373,
+            "kept": 134,
+            "parsed": 264,
+            "independent": 140,
+            "extended": 124,
+            "cached": 2
+          },
+          "total": {
+            "alloc": 579664,
+            "bytes": 41498135,
+            "realloc": 39838,
+            "copy_bytes": 3509228
+          },
+          "extend": {
+            "alloc": 203274,
+            "bytes": 9726553,
+            "realloc": 15654,
+            "copy_bytes": 429658
+          },
+          "emit": {
+            "alloc": 3519,
+            "bytes": 1931325,
+            "realloc": 2333,
+            "copy_bytes": 946839
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 184,
+            "entries": 372,
+            "kept": 134,
+            "parsed": 264,
+            "independent": 140,
+            "extended": 124,
+            "cached": 2
+          },
+          "total": {
+            "alloc": 579798,
+            "bytes": 41498457,
+            "realloc": 39838,
+            "copy_bytes": 3509228
+          },
+          "extend": {
+            "alloc": 203408,
+            "bytes": 9726875,
+            "realloc": 15654,
+            "copy_bytes": 429658
+          },
+          "emit": {
+            "alloc": 3519,
+            "bytes": 1931325,
+            "realloc": 2333,
+            "copy_bytes": 946839
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 394,
+            "independent": 270,
+            "extended": 124,
+            "cached": 6
+          },
+          "total": {
+            "alloc": 586424,
+            "bytes": 41255780,
+            "realloc": 43692,
+            "copy_bytes": 3269993
+          },
+          "extend": {
+            "alloc": 206732,
+            "bytes": 9972523,
+            "realloc": 17282,
+            "copy_bytes": 431770
+          },
+          "emit": {
+            "alloc": 6699,
+            "bytes": 1515594,
+            "realloc": 4537,
+            "copy_bytes": 705492
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 185,
+            "entries": 373,
+            "kept": 134,
+            "parsed": 264,
+            "independent": 140,
+            "extended": 124,
+            "cached": 2
+          },
+          "total": {
+            "alloc": 581265,
+            "bytes": 40983988,
+            "realloc": 40953,
+            "copy_bytes": 3263468
+          },
+          "extend": {
+            "alloc": 203274,
+            "bytes": 9726553,
+            "realloc": 15654,
+            "copy_bytes": 429658
+          },
+          "emit": {
+            "alloc": 4998,
+            "bytes": 1489772,
+            "realloc": 3426,
+            "copy_bytes": 701079
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 184,
+            "entries": 372,
+            "kept": 134,
+            "parsed": 264,
+            "independent": 140,
+            "extended": 124,
+            "cached": 2
+          },
+          "total": {
+            "alloc": 581399,
+            "bytes": 40984310,
+            "realloc": 40953,
+            "copy_bytes": 3263468
+          },
+          "extend": {
+            "alloc": 203408,
+            "bytes": 9726875,
+            "realloc": 15654,
+            "copy_bytes": 429658
+          },
+          "emit": {
+            "alloc": 4998,
+            "bytes": 1489772,
+            "realloc": 3426,
+            "copy_bytes": 701079
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 61193,
+            "bytes": 6871876,
+            "realloc": 1527,
+            "copy_bytes": 881148
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 5,
+            "bytes": 18640,
+            "realloc": 13,
+            "copy_bytes": 9224
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 61193,
+            "bytes": 6871876,
+            "realloc": 1527,
+            "copy_bytes": 881148
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 5,
+            "bytes": 18640,
+            "realloc": 13,
+            "copy_bytes": 9224
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 61193,
+            "bytes": 6871876,
+            "realloc": 1527,
+            "copy_bytes": 881148
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 5,
+            "bytes": 18640,
+            "realloc": 13,
+            "copy_bytes": 9224
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57385,
+            "bytes": 6784506,
+            "realloc": 1533,
+            "copy_bytes": 873652
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 19,
+            "bytes": 3906,
+            "realloc": 19,
+            "copy_bytes": 1728
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57385,
+            "bytes": 6784506,
+            "realloc": 1533,
+            "copy_bytes": 873652
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 19,
+            "bytes": 3906,
+            "realloc": 19,
+            "copy_bytes": 1728
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57385,
+            "bytes": 6784506,
+            "realloc": 1533,
+            "copy_bytes": 873652
+          },
+          "extend": {
+            "alloc": 58,
+            "bytes": 6791,
+            "realloc": 4,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 19,
+            "bytes": 3906,
+            "realloc": 19,
+            "copy_bytes": 1728
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 76577,
+            "bytes": 10292514,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 76577,
+            "bytes": 10292514,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 76577,
+            "bytes": 10292514,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 86477,
+            "bytes": 10350616,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 86477,
+            "bytes": 10350616,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 86477,
+            "bytes": 10350616,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "extend": {
+            "alloc": 0,
+            "bytes": 0,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 8,
+            "realloc": 16,
+            "copy_bytes": 0
+          }
+        }
+      }
+    },
+    "extend_heavy": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188071,
+            "bytes": 10744669,
+            "realloc": 9281,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1463,
+            "bytes": 54782,
+            "realloc": 882,
+            "copy_bytes": 18228
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188071,
+            "bytes": 10744669,
+            "realloc": 9281,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1463,
+            "bytes": 54782,
+            "realloc": 882,
+            "copy_bytes": 18228
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188071,
+            "bytes": 10744669,
+            "realloc": 9281,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1463,
+            "bytes": 54782,
+            "realloc": 882,
+            "copy_bytes": 18228
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188213,
+            "bytes": 10744776,
+            "realloc": 9298,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1491,
+            "bytes": 55538,
+            "realloc": 894,
+            "copy_bytes": 18228
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188213,
+            "bytes": 10744776,
+            "realloc": 9298,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1491,
+            "bytes": 55538,
+            "realloc": 894,
+            "copy_bytes": 18228
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 63,
+            "independent": 0,
+            "extended": 63,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 188213,
+            "bytes": 10744776,
+            "realloc": 9298,
+            "copy_bytes": 861835
+          },
+          "extend": {
+            "alloc": 181360,
+            "bytes": 10058323,
+            "realloc": 8025,
+            "copy_bytes": 735048
+          },
+          "emit": {
+            "alloc": 1491,
+            "bytes": 55538,
+            "realloc": 894,
+            "copy_bytes": 18228
+          }
+        }
+      }
+    },
+    "selector_lists": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1052038,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1052038,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1052038,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1046272,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1046272,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 0,
+            "independent": 0,
+            "extended": 0,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 12719,
+            "bytes": 1046272,
+            "realloc": 205,
+            "copy_bytes": 58995
+          },
+          "extend": {
+            "alloc": 1,
+            "bytes": 2304,
+            "realloc": 0,
+            "copy_bytes": 0
+          },
+          "emit": {
+            "alloc": 1,
+            "bytes": 14,
+            "realloc": 13,
+            "copy_bytes": 0
+          }
+        }
+      }
+    },
+    "extend_guards": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 13,
+            "independent": 2,
+            "extended": 11,
+            "cached": 1
+          },
+          "total": {
+            "alloc": 7731,
+            "bytes": 503255,
+            "realloc": 549,
+            "copy_bytes": 33630
+          },
+          "extend": {
+            "alloc": 6996,
+            "bytes": 436900,
+            "realloc": 428,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 74,
+            "bytes": 1989,
+            "realloc": 33,
+            "copy_bytes": 484
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 3,
+            "entries": 6,
+            "kept": 3,
+            "parsed": 11,
+            "independent": 0,
+            "extended": 11,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 7680,
+            "bytes": 499449,
+            "realloc": 539,
+            "copy_bytes": 33630
+          },
+          "extend": {
+            "alloc": 6960,
+            "bytes": 433298,
+            "realloc": 424,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 59,
+            "bytes": 1785,
+            "realloc": 27,
+            "copy_bytes": 484
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 3,
+            "entries": 6,
+            "kept": 3,
+            "parsed": 11,
+            "independent": 0,
+            "extended": 11,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 7682,
+            "bytes": 499453,
+            "realloc": 539,
+            "copy_bytes": 33630
+          },
+          "extend": {
+            "alloc": 6962,
+            "bytes": 433302,
+            "realloc": 424,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 59,
+            "bytes": 1785,
+            "realloc": 27,
+            "copy_bytes": 484
+          }
+        }
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 13,
+            "independent": 2,
+            "extended": 11,
+            "cached": 1
+          },
+          "total": {
+            "alloc": 7748,
+            "bytes": 503606,
+            "realloc": 557,
+            "copy_bytes": 33662
+          },
+          "extend": {
+            "alloc": 6996,
+            "bytes": 436900,
+            "realloc": 428,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 91,
+            "bytes": 2493,
+            "realloc": 41,
+            "copy_bytes": 516
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 3,
+            "entries": 6,
+            "kept": 3,
+            "parsed": 11,
+            "independent": 0,
+            "extended": 11,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 7696,
+            "bytes": 499544,
+            "realloc": 547,
+            "copy_bytes": 33534
+          },
+          "extend": {
+            "alloc": 6960,
+            "bytes": 433298,
+            "realloc": 424,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 75,
+            "bytes": 2033,
+            "realloc": 35,
+            "copy_bytes": 388
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 3,
+            "entries": 6,
+            "kept": 3,
+            "parsed": 11,
+            "independent": 0,
+            "extended": 11,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 7698,
+            "bytes": 499548,
+            "realloc": 547,
+            "copy_bytes": 33534
+          },
+          "extend": {
+            "alloc": 6962,
+            "bytes": 433302,
+            "realloc": 424,
+            "copy_bytes": 24063
+          },
+          "emit": {
+            "alloc": 75,
+            "bytes": 2033,
+            "realloc": 35,
+            "copy_bytes": 388
+          }
+        }
+      }
+    },
+    "list_guards": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 4,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 1078,
+            "bytes": 76920,
+            "realloc": 133,
+            "copy_bytes": 3305
+          },
+          "extend": {
+            "alloc": 739,
+            "bytes": 51327,
+            "realloc": 70,
+            "copy_bytes": 1296
+          },
+          "emit": {
+            "alloc": 82,
+            "bytes": 1958,
+            "realloc": 48,
+            "copy_bytes": 544
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 19,
+            "kept": 4,
+            "parsed": 3,
+            "independent": 0,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 892,
+            "bytes": 66842,
+            "realloc": 58,
+            "copy_bytes": 2809
+          },
+          "extend": {
+            "alloc": 614,
+            "bytes": 42255,
+            "realloc": 29,
+            "copy_bytes": 1008
+          },
+          "emit": {
+            "alloc": 21,
+            "bytes": 952,
+            "realloc": 14,
+            "copy_bytes": 336
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 19,
+            "kept": 4,
+            "parsed": 3,
+            "independent": 0,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 895,
+            "bytes": 66854,
+            "realloc": 58,
+            "copy_bytes": 2809
+          },
+          "extend": {
+            "alloc": 617,
+            "bytes": 42267,
+            "realloc": 29,
+            "copy_bytes": 1008
+          },
+          "emit": {
+            "alloc": 21,
+            "bytes": 952,
+            "realloc": 14,
+            "copy_bytes": 336
+          }
+        },
+        "mapping_sha256": "78ce04df2d053aa488cc7106241a5fb396d64aac5ba801998006603b882e80a5"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 4,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 1079,
+            "bytes": 77114,
+            "realloc": 133,
+            "copy_bytes": 3445
+          },
+          "extend": {
+            "alloc": 739,
+            "bytes": 51327,
+            "realloc": 70,
+            "copy_bytes": 1296
+          },
+          "emit": {
+            "alloc": 83,
+            "bytes": 2238,
+            "realloc": 48,
+            "copy_bytes": 684
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 19,
+            "kept": 4,
+            "parsed": 3,
+            "independent": 0,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 892,
+            "bytes": 66724,
+            "realloc": 58,
+            "copy_bytes": 2793
+          },
+          "extend": {
+            "alloc": 614,
+            "bytes": 42255,
+            "realloc": 29,
+            "copy_bytes": 1008
+          },
+          "emit": {
+            "alloc": 21,
+            "bytes": 920,
+            "realloc": 14,
+            "copy_bytes": 320
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 19,
+            "kept": 4,
+            "parsed": 3,
+            "independent": 0,
+            "extended": 3,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 895,
+            "bytes": 66736,
+            "realloc": 58,
+            "copy_bytes": 2793
+          },
+          "extend": {
+            "alloc": 617,
+            "bytes": 42267,
+            "realloc": 29,
+            "copy_bytes": 1008
+          },
+          "emit": {
+            "alloc": 21,
+            "bytes": 920,
+            "realloc": 14,
+            "copy_bytes": 320
+          }
+        },
+        "mapping_sha256": "0b0b423a1ed206b0052f05e6a406588c729f04bde309ea69ad82143be176e656"
+      }
+    },
+    "list_syntax": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 777,
+            "bytes": 54502,
+            "realloc": 88,
+            "copy_bytes": 2439
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 53,
+            "bytes": 1647,
+            "realloc": 18,
+            "copy_bytes": 510
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 14,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 777,
+            "bytes": 54502,
+            "realloc": 88,
+            "copy_bytes": 2439
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 53,
+            "bytes": 1647,
+            "realloc": 18,
+            "copy_bytes": 510
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 14,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 777,
+            "bytes": 54502,
+            "realloc": 88,
+            "copy_bytes": 2439
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 53,
+            "bytes": 1647,
+            "realloc": 18,
+            "copy_bytes": 510
+          }
+        },
+        "mapping_sha256": "27c212c60ecfda8500169e6d3cfcc85fed276ef25d8269e18bc4e095d5ea17d7"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 793,
+            "bytes": 54204,
+            "realloc": 94,
+            "copy_bytes": 2195
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 69,
+            "bytes": 1438,
+            "realloc": 24,
+            "copy_bytes": 266
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 14,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 793,
+            "bytes": 54204,
+            "realloc": 94,
+            "copy_bytes": 2195
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 69,
+            "bytes": 1438,
+            "realloc": 24,
+            "copy_bytes": 266
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 7,
+            "entries": 14,
+            "kept": 0,
+            "parsed": 7,
+            "independent": 5,
+            "extended": 2,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 793,
+            "bytes": 54204,
+            "realloc": 94,
+            "copy_bytes": 2195
+          },
+          "extend": {
+            "alloc": 482,
+            "bytes": 33063,
+            "realloc": 42,
+            "copy_bytes": 480
+          },
+          "emit": {
+            "alloc": 69,
+            "bytes": 1438,
+            "realloc": 24,
+            "copy_bytes": 266
+          }
+        },
+        "mapping_sha256": "f250aafa559b9775e1d620c6606799a6e4f545c439933a772150d05cb9ac1a7e"
+      }
+    },
+    "list_unique": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 51547,
+            "bytes": 3903937,
+            "realloc": 12331,
+            "copy_bytes": 393169
+          },
+          "extend": {
+            "alloc": 25829,
+            "bytes": 2334094,
+            "realloc": 6657,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 8720,
+            "bytes": 271712,
+            "realloc": 4111,
+            "copy_bytes": 65472
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17225,
+            "bytes": 1315617,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17737,
+            "bytes": 1319713,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 733,
+            "bytes": 21506,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "d89c501ae8e7d31f58023e82b7734a8e1d1556d1fdd841ebdbffe7fbbe625bec"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 51547,
+            "bytes": 3895673,
+            "realloc": 12331,
+            "copy_bytes": 393137
+          },
+          "extend": {
+            "alloc": 25829,
+            "bytes": 2334094,
+            "realloc": 6657,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 8720,
+            "bytes": 271648,
+            "realloc": 4111,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17225,
+            "bytes": 1307417,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17737,
+            "bytes": 1311513,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 733,
+            "bytes": 21506,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "a9cf370d8751427e0da658942814336452437e783b3586a7625c4f36973d498d"
+      }
+    },
+    "list_repeat": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 27003,
+            "bytes": 1556258,
+            "realloc": 5694,
+            "copy_bytes": 246001
+          },
+          "extend": {
+            "alloc": 1804,
+            "bytes": 42048,
+            "realloc": 20,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 8720,
+            "bytes": 270284,
+            "realloc": 4111,
+            "copy_bytes": 65472
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 16706,
+            "bytes": 1261412,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17218,
+            "bytes": 1265508,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 733,
+            "bytes": 21506,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "d89c501ae8e7d31f58023e82b7734a8e1d1556d1fdd841ebdbffe7fbbe625bec"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 27003,
+            "bytes": 1547994,
+            "realloc": 5694,
+            "copy_bytes": 245969
+          },
+          "extend": {
+            "alloc": 1804,
+            "bytes": 42048,
+            "realloc": 20,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 8720,
+            "bytes": 270220,
+            "realloc": 4111,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 16706,
+            "bytes": 1253212,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 17218,
+            "bytes": 1257308,
+            "realloc": 1588,
+            "copy_bytes": 180241
+          },
+          "extend": {
+            "alloc": 733,
+            "bytes": 21506,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 15,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "5a4f8a59bc8c3705297a4aa0ea2c492fa6a71510dd06ef04f5822f098b45c518"
+      }
+    },
+    "list_first": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104457,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104457,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104457,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "mapping_sha256": "d89c501ae8e7d31f58023e82b7734a8e1d1556d1fdd841ebdbffe7fbbe625bec"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095937,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095937,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095937,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "mapping_sha256": "7a4f8089935894adc7a06e97a29afb85fc73123b4b4dd77d6a4d746054d60bd9"
+      }
+    },
+    "list_last": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104453,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104453,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184154,
+            "bytes": 15104453,
+            "realloc": 21035,
+            "copy_bytes": 1929041
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 288864,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "mapping_sha256": "37480354f9780fd5a36711a68fedeb9311ec6685f892606d95a2043d638fa65d"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095933,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095933,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 0,
+            "extended": 513,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 184155,
+            "bytes": 15095933,
+            "realloc": 21035,
+            "copy_bytes": 1929137
+          },
+          "extend": {
+            "alloc": 157413,
+            "bytes": 13513370,
+            "realloc": 14849,
+            "copy_bytes": 1683680
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 289056,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "mapping_sha256": "7a4f8089935894adc7a06e97a29afb85fc73123b4b4dd77d6a4d746054d60bd9"
+      }
+    },
+    "list_unsupported": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 56154,
+            "bytes": 4086517,
+            "realloc": 14891,
+            "copy_bytes": 397137
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 280672,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 56154,
+            "bytes": 4086517,
+            "realloc": 14891,
+            "copy_bytes": 397137
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 280672,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 56154,
+            "bytes": 4086517,
+            "realloc": 14891,
+            "copy_bytes": 397137
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 280672,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "mapping_sha256": "786be9a77565f535bc4ef994f13f25ac12a1fc7bfa13df1b994c7460841aa640"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57179,
+            "bytes": 4095405,
+            "realloc": 15915,
+            "copy_bytes": 397233
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 298784,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57179,
+            "bytes": 4095405,
+            "realloc": 15915,
+            "copy_bytes": 397233
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 298784,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 57179,
+            "bytes": 4095405,
+            "realloc": 15915,
+            "copy_bytes": 397233
+          },
+          "extend": {
+            "alloc": 27365,
+            "bytes": 2413966,
+            "realloc": 7681,
+            "copy_bytes": 147680
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 298784,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "mapping_sha256": "d1bf715fd88163523294572e6fb03dd10ccc9965545533561af48e9f7d192ff5"
+      }
+    },
+    "list_long": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 163157,
+            "bytes": 12450589,
+            "realloc": 54319,
+            "copy_bytes": 1474513
+          },
+          "extend": {
+            "alloc": 88285,
+            "bytes": 8979350,
+            "realloc": 32257,
+            "copy_bytes": 1032416
+          },
+          "emit": {
+            "alloc": 33296,
+            "bytes": 1081952,
+            "realloc": 16401,
+            "copy_bytes": 261696
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 16384,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 41803,
+            "bytes": 2406773,
+            "realloc": 5688,
+            "copy_bytes": 180625
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 17,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 16384,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 41803,
+            "bytes": 2406773,
+            "realloc": 5688,
+            "copy_bytes": 180625
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 17,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "ec449c30c6a68d1895b2188fc44ece9148bbf63efc30dea069d5c935257da852"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 513,
+            "independent": 512,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 163157,
+            "bytes": 12430037,
+            "realloc": 54319,
+            "copy_bytes": 1474481
+          },
+          "extend": {
+            "alloc": 88285,
+            "bytes": 8979350,
+            "realloc": 32257,
+            "copy_bytes": 1032416
+          },
+          "emit": {
+            "alloc": 33296,
+            "bytes": 1081888,
+            "realloc": 16401,
+            "copy_bytes": 261664
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 16384,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 41803,
+            "bytes": 2386285,
+            "realloc": 5688,
+            "copy_bytes": 180625
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 17,
+            "copy_bytes": 0
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 16384,
+            "kept": 512,
+            "parsed": 1,
+            "independent": 0,
+            "extended": 1,
+            "cached": 0
+          },
+          "total": {
+            "alloc": 41803,
+            "bytes": 2386285,
+            "realloc": 5688,
+            "copy_bytes": 180625
+          },
+          "extend": {
+            "alloc": 221,
+            "bytes": 17410,
+            "realloc": 10,
+            "copy_bytes": 224
+          },
+          "emit": {
+            "alloc": 6,
+            "bytes": 76,
+            "realloc": 17,
+            "copy_bytes": 0
+          }
+        },
+        "mapping_sha256": "a7d1a12fe57ffb902e15d71e26b0d2d0c9fcceecde2bdfece54db12e827ca160"
+      }
+    },
+    "cached_first": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599829,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599829,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 1,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599829,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "mapping_sha256": "d89c501ae8e7d31f58023e82b7734a8e1d1556d1fdd841ebdbffe7fbbe625bec"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591309,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 512,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591309,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 1,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591309,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "mapping_sha256": "45cd72afcddef3de1b1a2a552951f30354a3944f7f668fdcaa539979256b5bdb"
+      }
+    },
+    "cached_last": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599825,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599825,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 8,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28283,
+            "bytes": 1599825,
+            "realloc": 6222,
+            "copy_bytes": 248873
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 287436,
+            "realloc": 4623,
+            "copy_bytes": 65344
+          }
+        },
+        "mapping_sha256": "37480354f9780fd5a36711a68fedeb9311ec6685f892606d95a2043d638fa65d"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591305,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591305,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 8,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 0,
+            "extended": 2,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 28284,
+            "bytes": 1591305,
+            "realloc": 6222,
+            "copy_bytes": 248969
+          },
+          "extend": {
+            "alloc": 2061,
+            "bytes": 64367,
+            "realloc": 36,
+            "copy_bytes": 3512
+          },
+          "emit": {
+            "alloc": 9744,
+            "bytes": 287628,
+            "realloc": 4623,
+            "copy_bytes": 65440
+          }
+        },
+        "mapping_sha256": "45cd72afcddef3de1b1a2a552951f30354a3944f7f668fdcaa539979256b5bdb"
+      }
+    },
+    "cached_unsupported": {
+      "expanded": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 30077,
+            "bytes": 1655034,
+            "realloc": 7232,
+            "copy_bytes": 249969
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 279244,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 30077,
+            "bytes": 1655034,
+            "realloc": 7232,
+            "copy_bytes": 249969
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 279244,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 8,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 30077,
+            "bytes": 1655034,
+            "realloc": 7232,
+            "copy_bytes": 249969
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 9743,
+            "bytes": 279244,
+            "realloc": 5135,
+            "copy_bytes": 69440
+          }
+        },
+        "mapping_sha256": "786be9a77565f535bc4ef994f13f25ac12a1fc7bfa13df1b994c7460841aa640"
+      },
+      "compressed": {
+        "baseline": {
+          "counts": {
+            "checked": 0,
+            "entries": 0,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 31102,
+            "bytes": 1663922,
+            "realloc": 8256,
+            "copy_bytes": 250065
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 297356,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "before_cache": {
+          "counts": {
+            "checked": 512,
+            "entries": 4096,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 31102,
+            "bytes": 1663922,
+            "realloc": 8256,
+            "copy_bytes": 250065
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 297356,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "after_cache": {
+          "counts": {
+            "checked": 1,
+            "entries": 8,
+            "kept": 0,
+            "parsed": 2,
+            "independent": 1,
+            "extended": 1,
+            "cached": 511
+          },
+          "total": {
+            "alloc": 31102,
+            "bytes": 1663922,
+            "realloc": 8256,
+            "copy_bytes": 250065
+          },
+          "extend": {
+            "alloc": 1807,
+            "bytes": 42204,
+            "realloc": 22,
+            "copy_bytes": 512
+          },
+          "emit": {
+            "alloc": 10768,
+            "bytes": 297356,
+            "realloc": 6159,
+            "copy_bytes": 69536
+          }
+        },
+        "mapping_sha256": "915b9d4c7f3b632fd461a56f6d110186e0902c6afa495c65e7c15bb161d8cefe"
+      }
+    }
+  }
+}

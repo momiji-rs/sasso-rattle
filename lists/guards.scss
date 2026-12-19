@@ -1,0 +1,17 @@
+.first,
+.second:hover, .third #entry {
+  alpha: 1;
+  &.active, &:focus { beta: 2; }
+}
+
+.repeat, .repeat { display: block; }
+.target, .other { color: red; }
+.safe, .target { color: blue; }
+.hidden, %secret { content: "keep the visible selector"; }
+.use { @extend .target; }
+.reveal { @extend %secret; }
+
+@media screen {
+  .card,
+  .card strong, span.important { padding: 4px; }
+}

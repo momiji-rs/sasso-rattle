@@ -130,3 +130,4 @@ include fusion/targets.mk
 include dispatch/targets.mk
 include dimensions/targets.mk
 include hotspots/targets.mk
+include lists/targets.mk
