@@ -1,0 +1,45 @@
+@use "sass:map" as m;
+@use "fake";
+$seen: (old: null);
+$key: old;
+$items: (a: 1, b: 2, c: 3);
+$read: 0;
+@function watched() {
+  $read: $read + 1 !global;
+  @return old;
+}
+.guards {
+  @each $x, $v in $items {
+    @if m.has-key($seen, $key) == false { @error "unreachable"; }
+  }
+  @each $x, $v in $items {
+    @if fake.has-key($seen, $key) { selected: $x; }
+  }
+  @each $x, $v in $items {
+    @if m.has-key($seen, watched()) == false { selected: $x; }
+  }
+  @each $x, $v in $items {
+    @if m.has-key($seen, $key) { @warn "item #{$x}"; $key: $x !global; }
+  }
+  @each $x, $v in $items {
+    @if m.has-key($seen, $key) != true {
+      $seen: m.set($seen, $key, $v) !global;
+      @warn "insert #{$x}";
+    }
+  }
+  $outer-key: old;
+  @each $outer_key in new, old, new {
+    @if m.has-key($seen, $outer-key) { alias: $outer_key; }
+  }
+  @each $entry in ((b: 1), (old: 2)) {
+    @if m.has-key($entry, $outer-key) { entry: m.get($entry, $outer-key); }
+  }
+  @each $x, $v in $items {
+    @if m.has-key($seen, $key) == false { missing: $v; } @else { found: $x; }
+  }
+  @each $x, $v in $items {
+    @if m.has-key($seen, $key) == false { missing: $v; }
+    always: $x;
+  }
+  total: fake.$calls $read $key m.get($seen, $key);
+}

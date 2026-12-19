@@ -1,0 +1,16 @@
+@use "sass:map" as m;
+$items: (ITEMS);
+$target: selected;
+.work {
+  $count: 0;
+  @for $i from 1 through BATCHES {
+    $index: INITIAL;
+    @each $k, $v in $items {
+      @if (m.has-key($index, KEY) == false) {
+        $count: $count + 1;
+        UPDATE
+      }
+    }
+  }
+  count: $count;
+}

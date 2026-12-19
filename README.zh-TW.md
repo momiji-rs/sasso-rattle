@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md) · [實驗三十五](results/contrast/README.md) · [實驗三十六](results/scan/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md) · [實驗三十五](results/contrast/README.md) · [實驗三十六](results/scan/README.md) · [實驗三十七](results/tailguard/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗三十七 · 何時能停止重複查詢同一個鍵？
+
+Bulma 找不到合適配色時，會用另一段迴圈補上預設值。只要確認後面的迭代都不會執行條件分支，就能提早結束。這次省下 **9,261 次迭代中的 9,180 次**，完整編譯比實驗三十六少用 **4.64% 的使用者態指令**。在同一執行檔切換最佳化，長批次配對加速中位數為 **1.018–1.021 倍**。
+
+這相當於手動移除該迴圈可省指令的 **97.53%**。鍵值一開始就存在的合成樣本比實驗三十六快 10.52–10.56 倍。Bulma 完整編譯相較原版 sasso 的累計加速為 4.30–4.83 倍。
+
+[量測與限制](results/tailguard/README.md) · [Rust 實作](tailguard/plan.rs) · [修改原始碼的對照實驗](tools/tailguard_control.py)
 
 ## 實驗三十六 · 能在寫入迴圈變數前先篩選配色嗎？
 
@@ -375,6 +383,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-shades`、`make test-shades-units`、`make test-shades-spec`、`make test-shades-timed-spec`、`make test-shades-trace`、`make bench-shades`、`make bench-shades-cycles`、`make bench-shades-memory` | 驗證顏色重用、記錄 HSL 呼叫順序並量測完整編譯 |
 | `make test-contrast`、`make test-contrast-units`、`make test-contrast-spec`、`make test-contrast-timed-spec`、`make test-contrast-matrix`、`make test-contrast-stop`、`make bench-contrast`、`make bench-contrast-cycles`、`make bench-contrast-memory`、`make bench-contrast-stop` | 驗證跨敘述融合，量測不同失敗處理策略 |
 | `make test-scan`、`make test-scan-units`、`make test-scan-spec`、`make test-scan-timed-spec`、`make test-scan-matrix`、`make bench-scan`、`make bench-scan-cycles`、`make bench-scan-memory`、`make bench-scan-styles` | 驗證配色迴圈的執行結果，量測延後寫入與重用前景色的效益 |
+| `make test-tailguard`、`make test-tailguard-units`、`make test-tailguard-spec`、`make test-tailguard-timed-spec`、`make bench-tailguard`、`make bench-tailguard-cycles`、`make bench-tailguard-control` | 驗證迴圈提早結束的條件，與手動移除迴圈的效果比較 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

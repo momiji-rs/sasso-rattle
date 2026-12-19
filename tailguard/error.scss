@@ -1,0 +1,10 @@
+@use "sass:map";
+$index: (old: true);
+$key: old;
+.test {
+  @each $v in a, b, c {
+    @if map.has-key($index, $key) {
+      @if $v == b { @error "second item"; }
+    }
+  }
+}

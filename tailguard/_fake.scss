@@ -1,0 +1,5 @@
+$calls: 0;
+@function has-key($map, $key) {
+  $calls: $calls + 1 !global;
+  @return $calls == 2;
+}
