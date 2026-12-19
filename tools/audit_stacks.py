@@ -29,7 +29,10 @@ def leaf_name(symbol):
     return symbol[:180]
 
 
-def summarize(trace):
+def summarize(trace, contexts=False, markers=()):
+    marked = Counter()
+    labels = {f"framework::eval::control_flow::mark_{m}": m for m in markers}
+    callers = {name: Counter() for name in ("call_function", "run_mixin", "outside")}
     owners = Counter()
     inclusive = Counter()
     hot = defaultdict(Counter)
@@ -46,18 +49,31 @@ def summarize(trace):
         call_tree += "call_function" in marks or "run_mixin" in marks
         owner = METHODS[marks[0]]
         owners[owner] += 1
+        if markers:
+            marked[next((labels[s.split("::<", 1)[0]] for s in frames
+                         if s.split("::<", 1)[0] in labels), "other")] += 1
+        if contexts:
+            # Frames run leaf to root. A nested function inside a mixin
+            # owns its own subtree, even while evaluating call arguments.
+            context = next((m for m in marks if m in ("call_function", "run_mixin")), "outside")
+            callers[context][owner] += 1
         hot[owner][leaf_name(frames[0])] += 1
         inclusive.update(set(marks))
     if rooted < 1500 or rooted / total < 0.90:
         raise ValueError(f"Insufficient rooted samples {rooted}/{total}")
     assert sum(owners.values()) == rooted
-    return dict(samples=total, rooted=rooted, call_tree=call_tree,
+    result = dict(samples=total, rooted=rooted, call_tree=call_tree,
                 exclusive={k: owners[k] for k in GROUPS},
                 inclusive={m: inclusive[m] for m in METHODS},
                 leaf={k: dict(hot[k].most_common(8)) for k in GROUPS})
+    if contexts:
+        result["contexts"] = {label: {k: c[k] for k in GROUPS} for label, c in callers.items()}
+    if markers:
+        result["marked"] = dict(marked)
+    return result
 
 
-def sample(binary, mode, path, n, css, event="cycles:u"):
+def sample(binary, mode, path, n, css, event="cycles:u", contexts=False, markers=()):
     with TemporaryDirectory(dir=BUILD) as tmp:
         data = Path(tmp) / "samples"
         p = sp.run(["perf", "record", "-q", "-e", event, "-c", str(PERIOD),
@@ -67,7 +83,7 @@ def sample(binary, mode, path, n, css, event="cycles:u"):
             raise RuntimeError(p.stderr[-1500:])
         compare(path, "perf record", css, p.stdout)
         trace = sp.check_output(["perf", "script", "-i", data, "-F", "ip,sym", "--no-inline"], text=True)
-    return dict(iterations=n, **summarize(trace))
+    return dict(iterations=n, **summarize(trace, contexts, markers))
 
 
 def measure(args):

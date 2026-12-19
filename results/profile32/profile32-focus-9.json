@@ -1,0 +1,237 @@
+{
+  "cpu": 9,
+  "period": 180001,
+  "names": {
+    "utility": "generate-utility",
+    "palette": "generate-color-palette",
+    "divide": "divide",
+    "luminance": "luminance",
+    "color": "bulmaColorLuminance"
+  },
+  "cases": {
+    "bootstrap": {
+      "iterations": 2,
+      "samples": {
+        "stack": [
+          {
+            "us": 17710.3185,
+            "cycles": 83093044.0,
+            "instructions": 232651116.33333334
+          },
+          {
+            "us": 19338.816,
+            "cycles": 88920695.33333333,
+            "instructions": 232651190.0
+          },
+          {
+            "us": 21145.638,
+            "cycles": 96255880.66666667,
+            "instructions": 232651066.0
+          },
+          {
+            "us": 21637.802,
+            "cycles": 98764689.33333333,
+            "instructions": 232651257.0
+          },
+          {
+            "us": 22085.918,
+            "cycles": 116245671.66666667,
+            "instructions": 232651114.0
+          },
+          {
+            "us": 31896.4515,
+            "cycles": 143269354.0,
+            "instructions": 232651217.66666666
+          },
+          {
+            "us": 31950.8885,
+            "cycles": 144170214.33333334,
+            "instructions": 232651188.66666666
+          },
+          {
+            "us": 31568.8465,
+            "cycles": 142190245.0,
+            "instructions": 232651253.66666666
+          }
+        ],
+        "marked": [
+          {
+            "us": 17889.3195,
+            "cycles": 83186175.33333333,
+            "instructions": 232703688.33333334
+          },
+          {
+            "us": 17579.5935,
+            "cycles": 82727219.66666667,
+            "instructions": 232703612.0
+          },
+          {
+            "us": 21571.823,
+            "cycles": 98390247.66666667,
+            "instructions": 232703917.33333334
+          },
+          {
+            "us": 22635.5355,
+            "cycles": 114405856.33333333,
+            "instructions": 232703766.66666666
+          },
+          {
+            "us": 29172.1715,
+            "cycles": 121895928.33333333,
+            "instructions": 232703646.33333334
+          },
+          {
+            "us": 31541.3545,
+            "cycles": 143329221.66666666,
+            "instructions": 232703612.0
+          },
+          {
+            "us": 32450.7965,
+            "cycles": 146131487.33333334,
+            "instructions": 232703662.66666666
+          },
+          {
+            "us": 31937.243,
+            "cycles": 145004214.33333334,
+            "instructions": 232703761.66666666
+          }
+        ]
+      },
+      "events": {
+        "cycles": {
+          "iterations": 25,
+          "samples": 21212,
+          "rooted": 21197,
+          "marked": {
+            "other": 14532,
+            "luminance": 1326,
+            "divide": 1152,
+            "utility": 4187
+          }
+        },
+        "instructions": {
+          "iterations": 13,
+          "samples": 10389,
+          "rooted": 10386,
+          "marked": {
+            "other": 6862,
+            "luminance": 740,
+            "divide": 789,
+            "utility": 1995
+          }
+        }
+      }
+    },
+    "bulma": {
+      "iterations": 2,
+      "samples": {
+        "stack": [
+          {
+            "us": 54212.807,
+            "cycles": 246074721.33333334,
+            "instructions": 379675200.0
+          },
+          {
+            "us": 31443.396,
+            "cycles": 161515404.66666666,
+            "instructions": 379675455.6666667
+          },
+          {
+            "us": 30834.212,
+            "cycles": 150891766.33333334,
+            "instructions": 379675429.6666667
+          },
+          {
+            "us": 31851.4115,
+            "cycles": 150950477.0,
+            "instructions": 379675232.3333333
+          },
+          {
+            "us": 28967.0065,
+            "cycles": 137547210.66666666,
+            "instructions": 379675467.3333333
+          },
+          {
+            "us": 28682.257,
+            "cycles": 139393944.66666666,
+            "instructions": 379675286.6666667
+          },
+          {
+            "us": 30540.8665,
+            "cycles": 143267659.33333334,
+            "instructions": 379675270.0
+          },
+          {
+            "us": 31718.0565,
+            "cycles": 149530211.0,
+            "instructions": 379675255.6666667
+          }
+        ],
+        "marked": [
+          {
+            "us": 30661.237,
+            "cycles": 173154437.0,
+            "instructions": 379751981.6666667
+          },
+          {
+            "us": 34250.8215,
+            "cycles": 154323244.0,
+            "instructions": 379751846.3333333
+          },
+          {
+            "us": 28933.3285,
+            "cycles": 135693100.33333334,
+            "instructions": 379751933.3333333
+          },
+          {
+            "us": 28351.04,
+            "cycles": 135489336.66666666,
+            "instructions": 379751822.6666667
+          },
+          {
+            "us": 31279.844,
+            "cycles": 146545471.0,
+            "instructions": 379751976.3333333
+          },
+          {
+            "us": 31781.701,
+            "cycles": 150932703.0,
+            "instructions": 379751894.0
+          },
+          {
+            "us": 31870.848,
+            "cycles": 147209950.33333334,
+            "instructions": 379751917.3333333
+          },
+          {
+            "us": 32172.5495,
+            "cycles": 151164089.0,
+            "instructions": 379751855.6666667
+          }
+        ]
+      },
+      "events": {
+        "cycles": {
+          "iterations": 20,
+          "samples": 18475,
+          "rooted": 18460,
+          "marked": {
+            "other": 12832,
+            "color": 336,
+            "palette": 5292
+          }
+        },
+        "instructions": {
+          "iterations": 8,
+          "samples": 8850,
+          "rooted": 8844,
+          "marked": {
+            "other": 5890,
+            "color": 139,
+            "palette": 2815
+          }
+        }
+      }
+    }
+  }
+}

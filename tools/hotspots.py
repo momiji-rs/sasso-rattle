@@ -13,9 +13,9 @@ SOURCES = {"before": "current", "after": "dimensions"}
 EVENTS = ("cycles:u", "instructions:u")
 
 
-def observers(kind):
-    return {key: (BUILD / f"audit-{source}-{kind}", VERSIONS[key][1])
-            for key, source in SOURCES.items()}
+def observers(kind, versions=VERSIONS, sources=SOURCES):
+    return {key: (BUILD / f"audit-{source}-{kind}", versions[key][1])
+            for key, source in sources.items()}
 
 
 STACK = observers("stack")
@@ -26,17 +26,17 @@ def save(name, result):
     (BUILD / f"hotspots-{name}.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 
 
-def check(paths):
+def check(paths, versions=VERSIONS, stack=STACK, meter=METER, save=save):
     verify(paths, {})
     cases = {}
     for name, path in paths.items():
         for suffix, style in (("", "expanded"), ("-c", "compressed")):
             css, log = run(CLEAN["stock"][0], path, "compile" + suffix)
-            for family in (VERSIONS, STACK, METER):
+            for family in (versions, stack, meter):
                 for version, (binary, mode) in family.items():
                     output, diagnostics = run(binary, path, mode + suffix)
                     compare(path, binary.name, css, output)
-                    if family is METER:
+                    if family is meter:
                         line, = (s for s in diagnostics.splitlines(keepends=True) if s.startswith(b"TRAFFIC "))
                         diagnostics = diagnostics.replace(line, b"", 1)
                         if name in CASES:
@@ -48,10 +48,10 @@ def check(paths):
     print(f"Verified {len(paths)} inputs in both styles across six builds.", flush=True)
 
 
-def measure(args, paths):
+def measure(args, paths, versions=VERSIONS, stack=STACK, save=save, contexts=False):
     os.sched_setaffinity(0, {args.cpu})
     reverse = os.getenv("HOTSPOTS_CONFIRM") == "1"
-    commands = {"stock": CLEAN["stock"], **VERSIONS, **{k + "_stack": v for k, v in STACK.items()}}
+    commands = {"stock": CLEAN["stock"], **versions, **{k + "_stack": v for k, v in stack.items()}}
     data = {}
     for name in reversed(CASES) if reverse else CASES:
         path = paths[name]
@@ -79,12 +79,12 @@ def measure(args, paths):
         result = {}
         for event in reversed(EVENTS) if reverse else EVENTS:
             result[event] = {}
-            for key in reversed(STACK) if reverse else STACK:
+            for key in reversed(stack) if reverse else stack:
                 # Aim for at least 8k samples even on low-IPC runs.
                 metric = event.split(":")[0]
                 per_compile = min(s[metric] for s in rows[key + "_stack"]["samples"])
                 n = max(4, rows[key]["iterations"] * 7, int(8000 * PERIOD / per_compile) + 1)
-                row = sample(*STACK[key], path, n, css, event)
+                row = sample(*stack[key], path, n, css, event, contexts=contexts)
                 print(name, event, key, row["rooted"], flush=True)
                 result[event][key] = row
         stacks[name] = result

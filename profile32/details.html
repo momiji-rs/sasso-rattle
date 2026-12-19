@@ -1,0 +1,72 @@
+<style>
+.details{margin:20px 0 32px}
+.details h2{font-size:20px;margin:18px 16px 4px}
+.details .strip{display:flex;margin:14px 16px 9px;height:14px;border-radius:4px;overflow:hidden}
+.strip span:nth-child(1){background:#007663}
+.strip span:nth-child(2){background:#6479b1}
+.strip span:nth-child(3){background:#d8e0eb}
+#keys{display:flex;flex-wrap:wrap;gap:8px 20px}
+#keys span{font-weight:650}
+#keys span:first-child{color:#007663}
+#keys span:nth-child(2){color:#485f9b}
+.details td:nth-child(3){font-weight:400;color:inherit}
+.details td:last-child{color:#007663;font-weight:700}
+.details td:nth-child(4){width:auto}
+.details tr th:first-child{overflow-wrap:anywhere}
+.details p:last-child{margin-top:12px}
+@media(max-width:740px){
+.details tr>*:nth-child(4){display:table-cell}
+.details tr>*:nth-child(2){display:none}
+.details th:first-child{width:38%}
+.details h2{font-size:18px}
+}
+</style>
+<script>
+{
+  const panel=document.createElement("article");
+  panel.className="details";
+  panel.innerHTML=`
+    <h2>Where expressions run</h2>
+    <p id="what"></p>
+    <div class="strip" aria-hidden="true"></div>
+    <p id="keys"></p>
+    <table>
+      <thead><tr><th scope="col">Sass context</th><th scope="col">Exp. 26 visits</th>
+        <th scope="col">Exp. 30 visits</th><th scope="col">Of which<br>arguments</th>
+        <th scope="col" id="share"></th></tr></thead>
+      <tbody id="owners"></tbody>
+    </table>
+    <p id="method"></p>`;
+  document.querySelector("main").append(panel);
+  const ranks=JSON.parse(el("profiles").textContent).ranks;
+  function details(){
+    const {after,markers}=record(), unit=metric.value==="cycles"?"cycles":"instructions";
+    const data=ranks[sheet.value], before=new Map(data.before.map(x=>[x.name,x.visits]));
+    const contexts=[["run_mixin","Mixin"],["call_function","Function"],["outside","Outside both"]];
+    el("what").textContent="Experiment 30 · Share of expression "+unit+" by nearest direct Sass call. The table ranks contexts by evaluation visits.";
+    const strip=panel.querySelector(".strip"), keys=el("keys"), table=el("owners");
+    strip.replaceChildren();keys.replaceChildren();table.replaceChildren();
+    for(const [id,name] of contexts){
+      const bar=document.createElement("span"), label=document.createElement("span");
+      bar.style.width=percent(after.expr_context[id]);
+      label.textContent=name+" "+bar.style.width;
+      strip.append(bar);keys.append(label);
+    }
+    el("share").textContent="Body % of total "+unit;
+    const entries=data.after.filter(r=>r.visits).slice(0,10);
+    for(const item of entries){
+      const row=table.insertRow(), head=document.createElement("th");
+      head.scope="row";
+      head.textContent=item.name.replace(/^mixin:/,"@mixin ").replace(/^fn:/,"@function ").replace(/^outside$/,"Outside calls");
+      row.append(head);
+      for(const value of [before.get(item.name)??0,item.visits,item.args])
+        row.insertCell().textContent=value.toLocaleString("en-US");
+      const key=item.name.substring(item.name.indexOf(":")+1);
+      row.insertCell().textContent=Object.hasOwn(markers,key)?percent(markers[key]):"—";
+    }
+    el("method").textContent="Counts assign each visit to its nearest active call. Body shares come from separate samples of selected interpreted bodies, including descendants up to the next marked body. A dash means no measurement. These shares overlap the phase table.";
+  }
+  for(const control of [sheet,cpu,metric])control.addEventListener("change",details);
+  details();
+}
+</script>

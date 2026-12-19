@@ -134,3 +134,4 @@ include lists/targets.mk
 include plans/targets.mk
 include pathmemo/targets.mk
 include dependencies/targets.mk
+include profile32/targets.mk
