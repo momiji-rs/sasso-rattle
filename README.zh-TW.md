@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗二十二 · 哪些運算式值得快取？
+
+在部分 map 查詢和色彩轉換重用上次結果，相較實驗二十，Bootstrap 和 Bulma 完整編譯分別少執行 **0.83% 和 1.34%** 的使用者態指令。在同一個執行檔中開關快取，兩個框架的耗時加速比分別為 1.00 倍和 1.06–1.07 倍。
+
+把快取從一個鍵擴大到八個，Bulma 符合條件的 `map.get` 查詢命中率從 **21.4% 升到 96.2%**，整體只多省 0.06 個百分點的指令。輪替九個鍵的壓力測試則每次都落空，指令數增加 7.40%。
+
+[量測與正確性檢查](results/reuse/README.md) · [運算式觀測工具](reuse/profile.rs) · [呼叫位置快取](reuse/last.rs)
 
 ## 實驗二十一 · 只改求值器，完整編譯能快十倍嗎？
 
@@ -240,6 +248,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-positions`、`make test-intrinsic-spec`、`make bench-intrinsic`、`make bench-positions`、`make cpu-intrinsic` | 檢查內建函式和鍵位置索引，量測編譯時間與程序 CPU 時間。 |
 | `make test-directory`、`make test-bindings-spec`、`make bench-bindings`、`make bench-directory`、`make bench-binding-depth` | 比較變數位置快取、共用位置表及巢狀深度對效能的影響。 |
 | `make test-audit`、`python3 tools/audit_model.py --source results/audit --check` | 驗證量測版本，並以已發表的數據重算加速模型。 |
+| `make test-reuse`、`make test-reuse-spec`、`make bench-reuse` | 驗證運算式快取，並比較保留一個鍵和八個鍵的成本。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

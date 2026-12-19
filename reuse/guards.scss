@@ -1,0 +1,30 @@
+@use "sass:map";
+@use "sass:color";
+
+@mixin inspect-keys($m, $tone) {
+  @each $key in "a", a, "absent", absent, b, b, 96px, 1in, a {
+    .entry {
+      key: $key;
+      present: map.has-key($m, $key);
+      data: map.get($m, $key);
+      literal: map.get($m, b);
+      channel: color.channel($tone, "red", $space: rgb);
+    }
+  }
+}
+
+$m: (a: null, b: "one", 1in: 3);
+@include inspect-keys($m, #ff0088);
+$m: map.set($m, a, 2);
+$m: map.set($m, b, "two");
+$m: map.set($m, absent, 4);
+@include inspect-keys($m, #11ab33);
+@include inspect-keys(map.remove($m, a), #ff0088);
+
+@function map-get($table, $key) {
+  @return shadow;
+}
+@for $i from 1 through 3 {
+  $key: b;
+  .test { global: map-get($m, $key); builtin: map.get($m, $key); }
+}
