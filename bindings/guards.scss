@@ -1,0 +1,48 @@
+@use "forward" as f;
+@use "source" as s;
+@use "sass:meta";
+@use "sass:math";
+
+$amount: 5px;
+@function captured($n, $base: $amount) {
+  @if $n == 0 { @return $base; }
+  $amount: $n * 10px;
+  @return $amount + captured($n - 1) + $amount;
+}
+@mixin work($amount) {
+  $total: 0px;
+  @for $i from 1 through 8 {
+    $amount: $amount + 1px;
+    $total: $total + $amount;
+    @include s.call(90px) using ($inner) {
+      $total: $total + $inner + $amount;
+      check: $amount $inner meta.variable-exists(amount);
+    }
+    @each $amount in 2px, 3px {
+      inner: $amount;
+    }
+    outer: $amount;
+    $total: $total + $amount;
+    s.$amount: $amount;
+    module: f.$amount s.current() f.current();
+  }
+  result: $total;
+}
+.test {
+  @include work(2px);
+  @include work(120px);
+  recursion: captured(4);
+  global: $amount;
+  module: f.current();
+}
+@mixin dynamic($v) {
+  $sum: 0;
+  @for $i from 1 through 6 {
+    @if $i == 3 { $v: "shadow"; }
+    @if $i == 5 { $v: 42; }
+    x: $v;
+    @if meta.type-of($v) == number { $sum: $sum + math.div($v, 2); }
+  }
+  y: $sum;
+}
+.d { @include dynamic(12); }

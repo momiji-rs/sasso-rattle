@@ -1,0 +1,457 @@
+{
+  "bootstrap": {
+    "lazy": {
+      "directory.direct/1": 21450,
+      "directory.direct/2": 36558,
+      "directory.direct/3": 52844,
+      "directory.direct/4": 2970,
+      "directory.direct/5": 2851,
+      "directory.direct/6": 63,
+      "directory.direct/7": 6,
+      "directory.table/1": 1147,
+      "directory.table/2": 2605,
+      "directory.table/3": 1939,
+      "directory.table/4": 205,
+      "directory.table/5": 379,
+      "directory.table/6": 360,
+      "directory.table/7": 1530,
+      "directory.table/8": 3,
+      "directory.table/9": 51,
+      "directory.walk/1": 11471,
+      "directory.walk/2": 3453,
+      "directory.walk/3": 1186,
+      "directory.walk/4": 395,
+      "directory.walk/5": 330,
+      "directory.walk/6": 66,
+      "directory.walk/7": 65
+    },
+    "bind": {
+      "directory.direct/1": 31015,
+      "directory.direct/2": 38115,
+      "directory.direct/3": 53492,
+      "directory.direct/4": 3092,
+      "directory.direct/5": 3092,
+      "directory.direct/6": 63,
+      "directory.direct/7": 6,
+      "directory.table/1": 1147,
+      "directory.table/2": 2605,
+      "directory.table/3": 1939,
+      "directory.table/4": 205,
+      "directory.table/5": 379,
+      "directory.table/6": 360,
+      "directory.table/7": 1530,
+      "directory.table/8": 3,
+      "directory.table/9": 51,
+      "directory.walk/1": 1906,
+      "directory.walk/2": 1896,
+      "directory.walk/3": 538,
+      "directory.walk/4": 273,
+      "directory.walk/5": 89,
+      "directory.walk/6": 66,
+      "directory.walk/7": 65
+    },
+    "write": {
+      "directory.direct/1": 31015,
+      "directory.direct/2": 38115,
+      "directory.direct/3": 53492,
+      "directory.direct/4": 3092,
+      "directory.direct/5": 3092,
+      "directory.direct/6": 63,
+      "directory.direct/7": 6,
+      "directory.table/1": 1147,
+      "directory.table/2": 2605,
+      "directory.table/3": 1939,
+      "directory.table/4": 205,
+      "directory.table/5": 379,
+      "directory.table/6": 360,
+      "directory.table/7": 1530,
+      "directory.table/8": 3,
+      "directory.table/9": 51,
+      "directory.walk/1": 1906,
+      "directory.walk/2": 1896,
+      "directory.walk/3": 538,
+      "directory.walk/4": 273,
+      "directory.walk/5": 89,
+      "directory.walk/6": 66,
+      "directory.walk/7": 65,
+      "directory.write/1": 11875,
+      "directory.write/2": 13659,
+      "directory.write/3": 7819,
+      "directory.write/4": 111,
+      "directory.write/5": 55
+    },
+    "expand": {
+      "directory.direct/1": 31015,
+      "directory.direct/2": 38115,
+      "directory.direct/3": 53492,
+      "directory.direct/4": 3092,
+      "directory.direct/5": 3092,
+      "directory.direct/6": 63,
+      "directory.direct/7": 6,
+      "directory.table/1": 1147,
+      "directory.table/2": 2605,
+      "directory.table/3": 1939,
+      "directory.table/4": 205,
+      "directory.table/5": 379,
+      "directory.table/6": 360,
+      "directory.table/7": 1530,
+      "directory.table/8": 3,
+      "directory.table/9": 51,
+      "directory.walk/1": 1906,
+      "directory.walk/2": 1896,
+      "directory.walk/3": 538,
+      "directory.walk/4": 273,
+      "directory.walk/5": 89,
+      "directory.walk/6": 66,
+      "directory.walk/7": 65,
+      "directory.write/1": 11875,
+      "directory.write/2": 13659,
+      "directory.write/3": 7819,
+      "directory.write/4": 111,
+      "directory.write/5": 55
+    }
+  },
+  "bulma": {
+    "lazy": {
+      "directory.direct/1": 70128,
+      "directory.direct/2": 53161,
+      "directory.direct/3": 45240,
+      "directory.direct/4": 770,
+      "directory.direct/5": 81,
+      "directory.table/1": 62,
+      "directory.table/2": 566,
+      "directory.table/3": 121,
+      "directory.table/4": 199,
+      "directory.table/5": 138,
+      "directory.walk/1": 23968,
+      "directory.walk/2": 13705,
+      "directory.walk/3": 10372,
+      "directory.walk/4": 2033,
+      "directory.walk/5": 966,
+      "directory.walk/6": 129
+    },
+    "bind": {
+      "directory.direct/1": 86532,
+      "directory.direct/2": 58282,
+      "directory.direct/3": 46986,
+      "directory.direct/4": 770,
+      "directory.direct/5": 81,
+      "directory.table/1": 62,
+      "directory.table/2": 566,
+      "directory.table/3": 121,
+      "directory.table/4": 199,
+      "directory.table/5": 138,
+      "directory.walk/1": 7564,
+      "directory.walk/2": 8584,
+      "directory.walk/3": 8626,
+      "directory.walk/4": 2033,
+      "directory.walk/5": 966,
+      "directory.walk/6": 129
+    },
+    "write": {
+      "directory.direct/1": 86532,
+      "directory.direct/2": 58282,
+      "directory.direct/3": 46986,
+      "directory.direct/4": 770,
+      "directory.direct/5": 81,
+      "directory.table/1": 62,
+      "directory.table/2": 566,
+      "directory.table/3": 121,
+      "directory.table/4": 199,
+      "directory.table/5": 138,
+      "directory.walk/1": 7564,
+      "directory.walk/2": 8584,
+      "directory.walk/3": 8626,
+      "directory.walk/4": 2033,
+      "directory.walk/5": 966,
+      "directory.walk/6": 129,
+      "directory.write/1": 35896,
+      "directory.write/2": 16318,
+      "directory.write/3": 4564,
+      "directory.write/4": 1156,
+      "directory.write/5": 1047,
+      "directory.write/6": 129
+    },
+    "expand": {
+      "directory.direct/1": 86532,
+      "directory.direct/2": 58282,
+      "directory.direct/3": 46986,
+      "directory.direct/4": 770,
+      "directory.direct/5": 81,
+      "directory.table/1": 62,
+      "directory.table/2": 566,
+      "directory.table/3": 121,
+      "directory.table/4": 199,
+      "directory.table/5": 138,
+      "directory.walk/1": 7564,
+      "directory.walk/2": 8584,
+      "directory.walk/3": 8626,
+      "directory.walk/4": 2033,
+      "directory.walk/5": 966,
+      "directory.walk/6": 129,
+      "directory.write/1": 35896,
+      "directory.write/2": 16318,
+      "directory.write/3": 4564,
+      "directory.write/4": 1156,
+      "directory.write/5": 1047,
+      "directory.write/6": 129
+    }
+  },
+  "fontawesome": {
+    "lazy": {
+      "directory.direct/1": 2708,
+      "directory.direct/2": 2312,
+      "directory.table/1": 2556,
+      "directory.table/2": 2076,
+      "directory.table/3": 1978,
+      "directory.walk/1": 786,
+      "directory.walk/2": 13
+    },
+    "bind": {
+      "directory.direct/1": 3207,
+      "directory.direct/2": 2320,
+      "directory.table/1": 2556,
+      "directory.table/2": 2076,
+      "directory.table/3": 1978,
+      "directory.walk/1": 287,
+      "directory.walk/2": 5
+    },
+    "write": {
+      "directory.direct/1": 3207,
+      "directory.direct/2": 2320,
+      "directory.table/1": 2556,
+      "directory.table/2": 2076,
+      "directory.table/3": 1978,
+      "directory.walk/1": 287,
+      "directory.walk/2": 5,
+      "directory.write/1": 232,
+      "directory.write/2": 16
+    },
+    "expand": {
+      "directory.direct/1": 3207,
+      "directory.direct/2": 2320,
+      "directory.table/1": 2556,
+      "directory.table/2": 2076,
+      "directory.table/3": 1978,
+      "directory.walk/1": 287,
+      "directory.walk/2": 5,
+      "directory.write/1": 232,
+      "directory.write/2": 16
+    }
+  },
+  "binding_guards": {
+    "lazy": {
+      "directory.direct/1": 56,
+      "directory.direct/2": 107,
+      "directory.direct/3": 39,
+      "directory.table/2": 39,
+      "directory.walk/1": 64,
+      "directory.walk/2": 66,
+      "directory.walk/3": 33
+    },
+    "bind": {
+      "directory.direct/1": 114,
+      "directory.direct/2": 113,
+      "directory.direct/3": 40,
+      "directory.table/2": 39,
+      "directory.walk/1": 6,
+      "directory.walk/2": 60,
+      "directory.walk/3": 32
+    },
+    "write": {
+      "directory.direct/1": 114,
+      "directory.direct/2": 113,
+      "directory.direct/3": 40,
+      "directory.table/2": 39,
+      "directory.walk/1": 6,
+      "directory.walk/2": 60,
+      "directory.walk/3": 32,
+      "directory.write/2": 48,
+      "directory.write/3": 22
+    },
+    "expand": {
+      "directory.direct/1": 114,
+      "directory.direct/2": 113,
+      "directory.direct/3": 40,
+      "directory.table/2": 39,
+      "directory.walk/1": 6,
+      "directory.walk/2": 60,
+      "directory.walk/3": 32,
+      "directory.write/2": 48,
+      "directory.write/3": 22
+    }
+  },
+  "shallow": {
+    "lazy": {
+      "directory.direct/2": 10236,
+      "directory.walk/2": 5
+    },
+    "bind": {
+      "directory.direct/2": 10241
+    },
+    "write": {
+      "directory.direct/2": 10241,
+      "directory.write/2": 2048
+    },
+    "expand": {
+      "directory.direct/2": 10241,
+      "directory.write/2": 2048
+    }
+  },
+  "depth64": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.direct/66": 8188,
+      "directory.walk/2": 1,
+      "directory.walk/66": 4
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.direct/66": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.direct/66": 8192,
+      "directory.write/2": 2048
+    },
+    "expand": {
+      "directory.direct/2": 2049,
+      "directory.direct/66": 8192,
+      "directory.write/2": 2048
+    }
+  },
+  "churn": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.direct/3": 2047,
+      "directory.direct/67": 8188,
+      "directory.walk/2": 1,
+      "directory.walk/3": 1,
+      "directory.walk/67": 4
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192,
+      "directory.write/3": 2048
+    },
+    "expand": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192,
+      "directory.write/3": 2048
+    }
+  },
+  "collision": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.direct/3": 2047,
+      "directory.direct/67": 8188,
+      "directory.walk/2": 1,
+      "directory.walk/3": 1,
+      "directory.walk/67": 4
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192,
+      "directory.write/3": 2048
+    },
+    "expand": {
+      "directory.direct/2": 2049,
+      "directory.direct/3": 2048,
+      "directory.direct/67": 8192,
+      "directory.write/3": 2048
+    }
+  },
+  "width33": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.table/10": 8192,
+      "directory.walk/2": 1
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192,
+      "directory.write/2": 2048
+    },
+    "expand": {
+      "directory.direct/10": 8192,
+      "directory.direct/2": 2049,
+      "directory.write/2": 2048
+    }
+  },
+  "outer_write": {
+    "lazy": {
+      "directory.direct/66": 10236,
+      "directory.walk/66": 5
+    },
+    "bind": {
+      "directory.direct/66": 10241
+    },
+    "write": {
+      "directory.direct/66": 10241,
+      "directory.write/66": 2048
+    },
+    "expand": {
+      "directory.direct/66": 10241,
+      "directory.write/66": 2048
+    }
+  },
+  "width64": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.table/10": 8192,
+      "directory.walk/2": 1
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192,
+      "directory.write/2": 2048
+    },
+    "expand": {
+      "directory.direct/10": 8192,
+      "directory.direct/2": 2049,
+      "directory.write/2": 2048
+    }
+  },
+  "width65": {
+    "lazy": {
+      "directory.direct/2": 2048,
+      "directory.table/10": 8192,
+      "directory.walk/2": 1
+    },
+    "bind": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192
+    },
+    "write": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192,
+      "directory.write/2": 2048
+    },
+    "expand": {
+      "directory.direct/2": 2049,
+      "directory.table/10": 8192,
+      "directory.write/2": 2048
+    }
+  }
+}

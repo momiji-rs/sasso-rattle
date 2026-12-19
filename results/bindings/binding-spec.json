@@ -1,0 +1,1036 @@
+{
+  "pin": "b39c3276821a6dc3dd4a0f7e1f63c48cb15e269b",
+  "cases": 13841,
+  "engines": [
+    "base",
+    "binding-base",
+    "binding-small",
+    "binding-wide",
+    "binding-epoch",
+    "binding-bucket",
+    "directory-lazy",
+    "directory-bind",
+    "directory-write",
+    "directory-expand"
+  ],
+  "base": {
+    "expanded": {
+      "ok": 10724,
+      "error": 3117
+    },
+    "compressed": {
+      "ok": 10724,
+      "error": 3117
+    }
+  },
+  "differences": [
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-base",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-small",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-wide",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-epoch",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "binding-bucket",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-lazy",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-bind",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-write",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221260",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        695
+      ],
+      "new": [
+        1,
+        676
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221262",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        536
+      ],
+      "new": [
+        1,
+        530
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221264",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        722
+      ],
+      "new": [
+        1,
+        703
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "expanded",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    },
+    {
+      "mode": "directory-expand",
+      "case": "libsass-todo-issues/issue_221292",
+      "style": "compressed",
+      "kind": "overflow",
+      "old": [
+        1,
+        535
+      ],
+      "new": [
+        1,
+        529
+      ]
+    }
+  ]
+}

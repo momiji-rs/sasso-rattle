@@ -16,12 +16,16 @@ def cpu_us():
 
 
 def sample(args):
-    os.sched_setaffinity(0, {args.cpu})
     paths = inputs()
     engines = {"stock": (STOCK, "compile"), "previous": (PREVIOUS, "reuse"),
                "all": (BIN, "all"), "index": (INDEX, "index")}
+    sample_cpu(args, paths, engines, ("bootstrap", "bulma", "changing_key", "rotate"), "intrinsic")
+
+
+def sample_cpu(args, paths, engines, cases, prefix):
+    os.sched_setaffinity(0, {args.cpu})
     rows = {}
-    for name in ("bootstrap", "bulma", "changing_key", "rotate"):
+    for name in cases:
         path = paths[name]
         row = {key: {"cpu_us": [], "elapsed_us": []} for key in engines}
         expected = None
@@ -41,7 +45,7 @@ def sample(args):
                 row[key]["elapsed_us"].append(elapsed)
         rows[name] = row
         print(name, {k: round(median(v["cpu_us"])) for k, v in row.items()}, flush=True)
-    (BUILD / f"intrinsic-cpu-{args.cpu}.json").write_text(json.dumps(rows, indent=2) + "\n")
+    (BUILD / f"{prefix}-cpu-{args.cpu}.json").write_text(json.dumps(rows, indent=2) + "\n")
 
 
 if __name__ == "__main__":
