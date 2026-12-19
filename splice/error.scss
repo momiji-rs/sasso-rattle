@@ -1,0 +1,5 @@
+$ok: "before";
+.demo {
+  first: "#{$ok}";
+  second: "prefix-#{$missing}-suffix";
+}

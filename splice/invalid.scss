@@ -1,0 +1,5 @@
+$bad: (name: value);
+.demo {
+  first: "good #{1px}";
+  second: "#{$bad}";
+}

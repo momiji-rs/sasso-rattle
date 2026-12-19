@@ -144,3 +144,4 @@ include profile38/targets.mk
 include segments/targets.mk
 include finish/targets.mk
 include arguments/targets.mk
+include splice/targets.mk

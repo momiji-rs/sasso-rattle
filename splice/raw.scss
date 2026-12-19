@@ -1,0 +1,7 @@
+$x: "a string with spaces";
+.demo {
+  @for $i from 1 through 1024 {
+    content: "#{$x}";
+    token: #{$x};
+  }
+}

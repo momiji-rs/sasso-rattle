@@ -1,0 +1,16 @@
+@function noisy($x) {
+  @warn $x;
+  @return "nested-#{$x}-end";
+}
+$value: "hello world";
+.demo {
+  raw: #{$value};
+  quoted: "#{$value}";
+  nested: "a#{noisy($value)}b#{noisy(3px)}c";
+  null: "before#{null}after";
+  empty: "#{null}";
+  list: "#{'one' 'two'}";
+  math: "#{calc(10% + 2px)}";
+  escaped: "#{'a\a b'}";
+  unicode: "#{'夏天'}";
+}

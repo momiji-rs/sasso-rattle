@@ -1,0 +1,161 @@
+{
+  "version": "1.104.1",
+  "combinations": 72,
+  "errors": [
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ],
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ]
+  ],
+  "sha256": {
+    "matrix.scss": {
+      "expanded": {
+        "css": "8ece772300f8b7b8cabe1304154859a075b536621cd05f76d376ebc949066bb6",
+        "mappings": "22fa0f9b361c7a4ea1327ffb7539947724b3f2b5d86500f47078c213e6ad8def"
+      },
+      "compressed": {
+        "css": "8b797a1fce607e7f5b92dc6901b842030091af811da9c70548fc23808bb5abaf",
+        "mappings": "bd9c9c2cceb587f6509f167f865be04acefb3f00370673f4f45f115fbcfa7c77"
+      }
+    },
+    "guards.scss": {
+      "expanded": {
+        "css": "97443b9d2038908badd4143eb0225e7718fc2419ecf9bd7028a11c522dad5d4c",
+        "mappings": "87a6de19cf76a46cb0b91701255a8c43aadeae0d8b46a6aed13b174da9371f54"
+      },
+      "compressed": {
+        "css": "78a8b0f1f3a476db8f79fab90d546df9960fc24f99f555111568bc21b7dcbf0b",
+        "mappings": "e7d51e91b5609aa5d5c68732aeeee9a5084ec886946e69a75ecf280e8b107d07"
+      }
+    },
+    "weave.scss": {
+      "expanded": {
+        "css": "1004bc3e3f458337c921596faeb89dbe62ddb6bc953258ed41c569287af47eb5",
+        "mappings": "cedd3c030d7390888a4f2b6ab85c6aeded6fee364d7f2a14f9c5269ca2229b54"
+      },
+      "compressed": {
+        "css": "f41eabf85d8bbab70bf37d2e596009ea72a18f13d69e8890d45e3281eb0a1bfd",
+        "mappings": "e11ce2a45c95b6974cf0330f25495c86000b9f5bea4918a914376c4ee8505506"
+      }
+    },
+    "parse.scss": {
+      "expanded": {
+        "css": "70ce9102ac0d5c73950a995a7f24068050eaee9f11bf2055ead8848e9a8dcbcf",
+        "mappings": "7f534d5f0b7fa2b840f634fa8d83c662c6b445c67ad2bfdfc686bc1f1299d266"
+      },
+      "compressed": {
+        "css": "c3e52051ad0d5285c5d48afed37303c4d27862fa9951938766e2361c5ad86bf5",
+        "mappings": "93936d932ecdbf27b5c1679413d714b38e8c3d754e3279831db13a38e548bfd5"
+      }
+    },
+    "raw.scss": {
+      "expanded": {
+        "css": "bad077e6700e021c8e57e303680932f451673a71032adf162d25e439279acd7c",
+        "mappings": "2ee072c47ff8a9ee344e2d9c5bc75fa9f4872e5f5edd9034717c9736886cdd25"
+      },
+      "compressed": {
+        "css": "3d7318017eff21d6760c4df2cc8a6ac3aa7cbd37687a888cd1431aca2a2784a8",
+        "mappings": "756e3da5ca0d607b880313ace023885f6c72b4ca687e7e8cdda76a5113e55f2f"
+      }
+    },
+    "join.scss": {
+      "expanded": {
+        "css": "e461b1b643f493650295ae58003c4d94529c54689f110b35b06d4f6c2071be53",
+        "mappings": "2ee072c47ff8a9ee344e2d9c5bc75fa9f4872e5f5edd9034717c9736886cdd25"
+      },
+      "compressed": {
+        "css": "5111310a9006b6b2e45d55e733ed10a3f5c40a7c6137b9ad262c32cb76f26fd1",
+        "mappings": "15dba1199db4e2fa288a8eb72863b99c2e895887835dcde8c62767365265280e"
+      }
+    },
+    "nested.scss": {
+      "expanded": {
+        "css": "716ea93b90d71967028ecfc10cd37368f847e7bb0921eea6502f30df5f5ae850",
+        "mappings": "71c253c7c7ecfe94444a13ca63372dfc974d1e3c318de735e473b0918ecb19b8"
+      },
+      "compressed": {
+        "css": "a0deb75407eaffefa68f4323e709aa17e85eb9ffbbda0aa38c26f2f5923314b3",
+        "mappings": "10b419c6c7a439b10273aeca84a3b1a128486441a8bb8385759e171f45bdbcce"
+      }
+    },
+    "values.scss": {
+      "expanded": {
+        "css": "2c52b841110428956b35c44ad007460b493bdb0e16af3ac5f4204c61a25051c2",
+        "mappings": "a880a4d2db08f42d92476363ff069cde51aa5fde6e99d6021edba807d7c78514"
+      },
+      "compressed": {
+        "css": "1d32521cfb1a6d6d72459dab8a074f26a12251ddbf799f5d1ab1b8cd053a3de7",
+        "mappings": "5496633d529892d12d64aee92838955015298eb80b4b79ead23fea9ebb8e5231"
+      }
+    },
+    "strings.scss": {
+      "expanded": {
+        "css": "009d113c6e017c9479b7b01ddeb844f713eac9142f9256eaadd1154235f63b3b",
+        "mappings": "2ea94729d422b1bd2127fe1a0b6bc576956bd1dc0ec5f12b9e4301f4b0b975b9"
+      },
+      "compressed": {
+        "css": "4ec961800c3b6657ebba09b7783dbf5e924e81dc901655e77cde8e629d8d500d",
+        "mappings": "79fbf171f668093d99a008d2e10fb84447ed7895d49008b524fe6608cf07df05"
+      }
+    }
+  },
+  "strings": 48,
+  "error": {
+    "dart": [
+      [
+        "Undefined variable.",
+        4,
+        21
+      ],
+      [
+        "Undefined variable.",
+        4,
+        21
+      ]
+    ],
+    "observed": [
+      [
+        "Undefined variable.",
+        4,
+        21
+      ],
+      [
+        "Undefined variable.",
+        4,
+        21
+      ]
+    ]
+  },
+  "invalid": {
+    "dart": [
+      [
+        "(name: value) isn't a valid CSS value.",
+        4,
+        14
+      ],
+      [
+        "(name: value) isn't a valid CSS value.",
+        4,
+        14
+      ]
+    ],
+    "observed": [
+      [
+        "(name: value) isn't a valid CSS value.",
+        0,
+        0
+      ],
+      [
+        "(name: value) isn't a valid CSS value.",
+        0,
+        0
+      ]
+    ]
+  }
+}

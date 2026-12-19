@@ -1,0 +1,7 @@
+$prefix: "token";
+.demo {
+  @for $i from 1 through 1024 {
+    content: "#{$prefix}-#{$i}-#{$prefix}";
+    dyn-#{$i}: "part-#{$i * 1px}";
+  }
+}

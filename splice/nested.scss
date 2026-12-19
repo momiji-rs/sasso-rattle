@@ -1,0 +1,26 @@
+@function key($name) { @return "--color-#{$name}"; }
+@function read($name) {
+  $slot: key($name);
+  @return var(#{$slot});
+}
+@function pair($a, $b) {
+  @return "前綴 #{read($a)}:#{read($b)}";
+}
+
+.one {
+  content: pair(primary, hover);
+  content: pair(primary, 夜);
+  content: pair(next, again);
+  content: "outer #{pair(first, last)} suffix";
+}
+
+$hits: 0;
+@function key($name) {
+  $hits: $hits + 1 !global;
+  @warn $name;
+  @return "--new-#{$name}";
+}
+.two {
+  content: pair(before, after);
+  hits: $hits;
+}
