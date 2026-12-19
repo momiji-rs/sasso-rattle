@@ -1,0 +1,4204 @@
+{
+  "cpu": 5,
+  "period": 180001,
+  "cases": {
+    "outer_write": {
+      "instructions:u": {
+        "after": {
+          "iterations": 483,
+          "samples": 7887,
+          "rooted": 7595,
+          "call_tree": 7312,
+          "exclusive": {
+            "pipeline": 15,
+            "parse": 246,
+            "emit": 4,
+            "validate": 4,
+            "statements": 1492,
+            "rules": 4,
+            "declarations": 0,
+            "extend": 1,
+            "modules": 0,
+            "expressions": 5821,
+            "builtins": 0,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 3,
+            "arguments": 0,
+            "bindings": 5
+          },
+          "inclusive": {
+            "compile": 7595,
+            "compile_inner": 7594,
+            "parse_inner": 246,
+            "emit": 4,
+            "validate_declarations": 4,
+            "eval_sheet": 7326,
+            "exec": 7316,
+            "eval_style_rule": 6,
+            "eval_decl": 1,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 5821,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 7314,
+            "run_mixin": 7312,
+            "eval_call_args_inner": 0,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 2,
+            "leave_callable": 2
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::value::Value)>>": 4,
+              "framework::compile_inner": 2,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 2,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 1,
+              "<alloc::rc::Rc<str>>::drop_slow": 1,
+              "<core::str::lossy::Utf8Chunks as core::iter::traits::iterator::Iterator>::next": 1,
+              "<std::path::Path>::parent": 1
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 38,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 19,
+              "[unresolved]": 17,
+              "<framework::parser::Parser>::parse_statements_into": 17,
+              "<framework::parser::Parser>::try_keyword": 13,
+              "<framework::parser::Parser>::parse_statements::<alloc::boxed::Box<[framework::ast::Stmt]>>": 11,
+              "<framework::parser::Parser>::skip_ws_inline": 10,
+              "<framework::parser::Parser>::parse_var_decl": 10
+            },
+            "emit": {
+              "framework::emit::emit_node_expanded": 2,
+              "framework::emit::emit_decl_value_expanded": 1,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 4
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::set_local": 439,
+              "<framework::eval::Evaluator>::set_declared_variable": 325,
+              "[unresolved]": 167,
+              "<framework::eval::Evaluator>::exec": 144,
+              "<framework::eval::slots::Frame>::get_mut": 127,
+              "<framework::eval::Evaluator>::apply_var": 113,
+              "core::ptr::drop_glue::<framework::value::Number>": 82,
+              "core::ptr::drop_glue::<framework::value::Value>": 34
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 2,
+              "framework::eval::normalize_selector_facts": 1,
+              "framework::eval::trim_selector_part": 1
+            },
+            "declarations": {},
+            "extend": {
+              "framework::eval::rewrite_nodes_scoped": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 2221,
+              "framework::eval::binop::eval_binary": 1391,
+              "<framework::value::Value>::without_slash": 571,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 362,
+              "[unresolved]": 299,
+              "<framework::value::Units as core::clone::Clone>::clone": 296,
+              "<framework::eval::Evaluator>::dimensional_binary::{closure#0}": 267,
+              "framework::eval::binop::coerce_pair": 247
+            },
+            "builtins": {},
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "HashMap/HashSet": 1,
+              "core::ptr::drop_glue::<core::option::Option<framework::eval::ContentBlock>>": 1,
+              "<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>": 1
+            },
+            "arguments": {},
+            "bindings": {
+              "<framework::eval::Evaluator>::leave_callable": 2,
+              "<framework::eval::Evaluator>::enter_callable": 1,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 1,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1
+            }
+          }
+        },
+        "before": {
+          "iterations": 504,
+          "samples": 7777,
+          "rooted": 7495,
+          "call_tree": 7195,
+          "exclusive": {
+            "pipeline": 10,
+            "parse": 266,
+            "emit": 0,
+            "validate": 9,
+            "statements": 1586,
+            "rules": 5,
+            "declarations": 3,
+            "extend": 1,
+            "modules": 0,
+            "expressions": 5614,
+            "builtins": 0,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 0,
+            "arguments": 0,
+            "bindings": 1
+          },
+          "inclusive": {
+            "compile": 7495,
+            "compile_inner": 7493,
+            "parse_inner": 266,
+            "emit": 0,
+            "validate_declarations": 9,
+            "eval_sheet": 7210,
+            "exec": 7200,
+            "eval_style_rule": 8,
+            "eval_decl": 3,
+            "eval_custom_decl": 0,
+            "apply_extends": 1,
+            "load_module": 0,
+            "eval_expr_inner": 5614,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 7195,
+            "run_mixin": 7195,
+            "eval_call_args_inner": 0,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 1,
+            "leave_callable": 0
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 4,
+              "<alloc::string::String>::from_utf8_lossy": 1,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::value::Value)>>": 1,
+              "[unresolved]": 1,
+              "<alloc::rc::Rc<core::cell::RefCell<framework::eval::slots::Frame>>>::drop_slow": 1,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 1
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 31,
+              "<framework::parser::Parser>::parse_statements_into": 24,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 22,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 16,
+              "<framework::parser::Parser>::parse_var_decl": 15,
+              "<framework::parser::Parser>::skip_ws_inline": 14,
+              "<framework::parser::Parser>::try_keyword": 14,
+              "[unresolved]": 10
+            },
+            "emit": {},
+            "validate": {
+              "framework::eval::validate_decl_scope": 9
+            },
+            "statements": {
+              "[unresolved]": 385,
+              "<framework::eval::Evaluator>::exec": 293,
+              "<framework::eval::Evaluator>::set_declared_variable": 226,
+              "<framework::eval::Evaluator>::set_local": 190,
+              "<framework::eval::Evaluator>::apply_var": 151,
+              "<framework::eval::slots::Frame>::get_mut": 140,
+              "core::ptr::drop_glue::<framework::value::Number>": 90,
+              "core::ptr::drop_glue::<framework::value::Value>": 52
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 2,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1,
+              "[unresolved]": 1,
+              "framework::eval::find_stray_selector_char": 1
+            },
+            "declarations": {
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1,
+              "trunc": 1,
+              "core::str::converts::from_utf8": 1
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1782,
+              "framework::eval::binop::eval_binary": 1549,
+              "<framework::eval::Evaluator>::unitless_leaf": 579,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 508,
+              "<framework::value::Value>::without_slash": 416,
+              "framework::eval::binop::coerce_pair": 359,
+              "[unresolved]": 289,
+              "<framework::value::Units as core::clone::Clone>::clone": 77
+            },
+            "builtins": {},
+            "functions": {},
+            "function_body": {},
+            "mixins": {},
+            "arguments": {},
+            "bindings": {
+              "<framework::eval::Evaluator>::enter_origin_file": 1
+            }
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 640,
+          "samples": 7740,
+          "rooted": 7464,
+          "call_tree": 7143,
+          "exclusive": {
+            "pipeline": 29,
+            "parse": 242,
+            "emit": 6,
+            "validate": 7,
+            "statements": 1506,
+            "rules": 13,
+            "declarations": 2,
+            "extend": 10,
+            "modules": 0,
+            "expressions": 5641,
+            "builtins": 0,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 1,
+            "arguments": 2,
+            "bindings": 5
+          },
+          "inclusive": {
+            "compile": 7464,
+            "compile_inner": 7459,
+            "parse_inner": 242,
+            "emit": 6,
+            "validate_declarations": 7,
+            "eval_sheet": 7180,
+            "exec": 7148,
+            "eval_style_rule": 17,
+            "eval_decl": 3,
+            "eval_custom_decl": 0,
+            "apply_extends": 10,
+            "load_module": 0,
+            "eval_expr_inner": 5641,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 7144,
+            "run_mixin": 7143,
+            "eval_call_args_inner": 2,
+            "bind_evaled_into_scope": 1,
+            "enter_callable": 3,
+            "leave_callable": 1
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 10,
+              "framework::compile_inner": 5,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 2,
+              "framework::compile": 2,
+              "<alloc::rc::Rc<core::cell::RefCell<framework::eval::slots::Frame>>>::drop_slow": 1,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::value::Value)>>": 1,
+              "core::ptr::drop_glue::<std::collections::hash::map::HashMap<alloc::string::String, alloc::string::String, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>": 1,
+              "malloc": 1
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 24,
+              "<framework::parser::Parser>::scan_ident_to_scratch": 23,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 22,
+              "[unresolved]": 12,
+              "<framework::parser::Parser>::try_keyword": 11,
+              "<framework::parser::Parser>::finish_relational": 11,
+              "<framework::parser::Parser>::parse_var_decl": 10,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 10
+            },
+            "emit": {
+              "framework::emit::emit_node_expanded": 2,
+              "framework::emit::emit": 1,
+              "[unresolved]": 1,
+              "framework::emit::emit_decl_value_expanded": 1,
+              "framework::emit::close_block": 1
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 7
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::set_declared_variable": 390,
+              "[unresolved]": 315,
+              "<framework::eval::Evaluator>::apply_var": 221,
+              "<framework::eval::Evaluator>::exec": 193,
+              "<framework::eval::Evaluator>::set_local": 91,
+              "<framework::eval::slots::Frame>::get_mut": 89,
+              "core::ptr::drop_glue::<framework::value::Value>": 85,
+              "core::ptr::drop_glue::<framework::value::Number>": 43
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 8,
+              "<framework::eval::Evaluator>::intern_current_file": 1,
+              "framework::eval::materialize_interior_group_ends": 1,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1,
+              "HashMap/HashSet": 1,
+              "[unresolved]": 1
+            },
+            "declarations": {
+              "core::str::converts::from_utf8": 1,
+              "framework::value::push_num": 1
+            },
+            "extend": {
+              "framework::eval::rewrite_nodes_scoped": 4,
+              "<framework::eval::Evaluator>::apply_extends": 4,
+              "framework::eval::rewrite_with_scopes": 1,
+              "core::ptr::drop_glue::<std::collections::hash::set::HashSet<framework::selector::Simple, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1947,
+              "framework::eval::binop::eval_binary": 1545,
+              "<framework::eval::Evaluator>::dimensional_binary::{closure#0}": 371,
+              "<framework::eval::Evaluator>::unitless_leaf": 337,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 324,
+              "framework::eval::binop::coerce_pair": 324,
+              "<framework::value::Units as core::clone::Clone>::clone": 269,
+              "<framework::value::Value>::without_slash": 265
+            },
+            "builtins": {},
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::exec_include": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::enter_callable": 2,
+              "core::ptr::drop_glue::<framework::value::Value>": 1,
+              "core::ptr::drop_glue::<alloc::vec::into_iter::IntoIter<(alloc::string::String, framework::value::Value)>>": 1,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1
+            }
+          }
+        },
+        "before": {
+          "iterations": 848,
+          "samples": 9749,
+          "rooted": 9380,
+          "call_tree": 8928,
+          "exclusive": {
+            "pipeline": 38,
+            "parse": 344,
+            "emit": 7,
+            "validate": 13,
+            "statements": 2219,
+            "rules": 31,
+            "declarations": 1,
+            "extend": 13,
+            "modules": 0,
+            "expressions": 6696,
+            "builtins": 0,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 6,
+            "arguments": 3,
+            "bindings": 9
+          },
+          "inclusive": {
+            "compile": 9380,
+            "compile_inner": 9372,
+            "parse_inner": 344,
+            "emit": 7,
+            "validate_declarations": 13,
+            "eval_sheet": 8978,
+            "exec": 8941,
+            "eval_style_rule": 36,
+            "eval_decl": 2,
+            "eval_custom_decl": 0,
+            "apply_extends": 13,
+            "load_module": 0,
+            "eval_expr_inner": 6696,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 0,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 8929,
+            "run_mixin": 8928,
+            "eval_call_args_inner": 3,
+            "bind_evaled_into_scope": 2,
+            "enter_callable": 2,
+            "leave_callable": 5
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 9,
+              "framework::compile_inner": 7,
+              "HashMap/HashSet": 2,
+              "framework::compile": 2,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 2,
+              "<alloc::rc::Rc<core::cell::RefCell<framework::eval::slots::Frame>>>::drop_slow": 1,
+              "<std::path::Components as core::iter::traits::double_ended::DoubleEndedIterator>::next_back": 1,
+              "framework::eval::hoist_css_imports::scan": 1
+            },
+            "parse": {
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 36,
+              "<framework::parser::Parser>::scan_ident_to_scratch": 30,
+              "<framework::parser::Parser>::parse_statements_into": 26,
+              "[unresolved]": 23,
+              "<framework::parser::Parser>::skip_ws_inline": 20,
+              "<framework::parser::Parser>::parse_var_decl": 18,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 15,
+              "<framework::parser::Parser>::parse_value": 12
+            },
+            "emit": {
+              "framework::emit::emit_item_expanded": 3,
+              "[unresolved]": 1,
+              "framework::emit::write_selector_list": 1,
+              "framework::emit::emit_node_expanded": 1,
+              "framework::emit::close_block": 1
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 13
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::set_local": 539,
+              "<framework::eval::Evaluator>::set_declared_variable": 490,
+              "<framework::eval::Evaluator>::exec": 335,
+              "[unresolved]": 248,
+              "<framework::eval::slots::Frame>::get_mut": 211,
+              "<framework::eval::Evaluator>::apply_var": 122,
+              "core::ptr::drop_glue::<framework::value::Value>": 93,
+              "core::ptr::drop_glue::<framework::value::Number>": 62
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 14,
+              "framework::eval::trim_selector_part": 4,
+              "framework::eval::normalize_selector_facts": 3,
+              "[unresolved]": 2,
+              "<framework::eval::Sink>::flush_rule_block": 2,
+              "<framework::eval::Sink>::emit_style_rule": 1,
+              "<str>::trim_matches::<framework::selector::parse::is_css_whitespace>": 1,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1
+            },
+            "declarations": {
+              "core::str::converts::from_utf8": 1
+            },
+            "extend": {
+              "<framework::eval::Evaluator>::apply_extends": 5,
+              "framework::eval::rewrite_nodes_scoped": 4,
+              "framework::eval::rewrite_with_scopes": 3,
+              "framework::selector::expand_extensions": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1873,
+              "framework::eval::binop::eval_binary": 1635,
+              "<framework::eval::Evaluator>::unitless_leaf": 892,
+              "framework::eval::binop::coerce_pair": 599,
+              "[unresolved]": 495,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 436,
+              "<framework::value::Value>::without_slash": 390,
+              "<framework::value::Units as core::clone::Clone>::clone": 279
+            },
+            "builtins": {},
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 3,
+              "<alloc::raw_vec::RawVec<core::option::Option<framework::eval::ContentBlock>>>::grow_one": 1,
+              "<framework::eval::Evaluator>::exec_include": 1,
+              "<framework::eval::Evaluator>::push_scope": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 3
+            },
+            "bindings": {
+              "core::ptr::drop_glue::<framework::value::Number>": 2,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 1,
+              "core::ptr::drop_glue::<hashbrown::raw::RawTable<(alloc::string::String, framework::value::Value)>>": 1,
+              "core::ptr::drop_glue::<framework::value::Value>": 1,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1,
+              "<framework::eval::Evaluator>::enter_callable": 1,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::value::Value)>>": 1,
+              "<framework::eval::Evaluator>::leave_callable": 1
+            }
+          }
+        }
+      }
+    },
+    "extend_heavy": {
+      "instructions:u": {
+        "after": {
+          "iterations": 42,
+          "samples": 9338,
+          "rooted": 9335,
+          "call_tree": 0,
+          "exclusive": {
+            "pipeline": 54,
+            "parse": 435,
+            "emit": 121,
+            "validate": 3,
+            "statements": 140,
+            "rules": 172,
+            "declarations": 45,
+            "extend": 8300,
+            "modules": 0,
+            "expressions": 42,
+            "builtins": 22,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 0,
+            "arguments": 1,
+            "bindings": 0
+          },
+          "inclusive": {
+            "compile": 9335,
+            "compile_inner": 9335,
+            "parse_inner": 435,
+            "emit": 121,
+            "validate_declarations": 3,
+            "eval_sheet": 8721,
+            "exec": 397,
+            "eval_style_rule": 389,
+            "eval_decl": 108,
+            "eval_custom_decl": 0,
+            "apply_extends": 8300,
+            "load_module": 0,
+            "eval_expr_inner": 65,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 22,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 5,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 11,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 8,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 7,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 5,
+              "<alloc::rc::Rc<str>>::drop_slow": 5,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 4,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 4,
+              "core::ptr::drop_glue::<framework::ast::Template>": 2
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 81,
+              "<framework::parser::Parser>::parse_template_mode": 69,
+              "<framework::parser::Parser>::try_keyword": 29,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 26,
+              "[unresolved]": 24,
+              "<framework::parser::Parser>::parse_number": 12,
+              "<f64 as core::str::traits::FromStr>::from_str": 12,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 12
+            },
+            "emit": {
+              "<framework::selector::Complex>::render": 23,
+              "[unresolved]": 19,
+              "framework::emit::emit_node_expanded": 11,
+              "<alloc::string::String as core::fmt::Write>::write_str": 8,
+              "framework::emit::write_selector_list": 8,
+              "<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>": 6,
+              "framework::emit::emit_item_expanded": 6,
+              "alloc::fmt::format::format_inner": 6
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 3
+            },
+            "statements": {
+              "[unresolved]": 29,
+              "<framework::eval::Evaluator>::exec": 27,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 10,
+              "framework::selector::parse::read_ident": 10,
+              "framework::selector::parse::parse_complex": 10,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 8,
+              "framework::selector::parse::parse_compound": 6,
+              "framework::ast_writer::walk_stmts": 4
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 54,
+              "[unresolved]": 10,
+              "<framework::eval::Sink>::flush_rule_block": 9,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 9,
+              "framework::eval::normalize_selector_facts": 7,
+              "framework::eval::materialize_interior_group_ends": 6,
+              "framework::eval::trim_selector_part": 6,
+              "framework::eval::find_stray_selector_char": 6
+            },
+            "declarations": {
+              "<framework::eval::Evaluator>::eval_decl": 8,
+              "core::ptr::drop_glue::<framework::value::Value>": 5,
+              "<framework::value::List>::write_css": 5,
+              "framework::value::push_num": 3,
+              "[unresolved]": 3,
+              "<alloc::rc::Rc<framework::value::Color>>::drop_slow": 3,
+              "framework::value::push_unquoted": 2,
+              "trunc": 2
+            },
+            "extend": {
+              "[unresolved]": 730,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 626,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 606,
+              "framework::selector::extend_list_batch": 561,
+              "framework::selector::extend_complex_breaks": 537,
+              "framework::selector::to_dart": 468,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 392,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 338
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 23,
+              "<framework::ast::CallFacts>::of": 3,
+              "framework::value::push_num": 2,
+              "<framework::eval::Evaluator>::residual": 2,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 2,
+              "framework::eval::binop::eval_div": 1,
+              "<core::cell::once::OnceCell<core::option::Option<alloc::boxed::Box<framework::eval::recipe::Recipe>>>>::try_init::<<core::cell::once::OnceCell<core::option::Option<alloc::boxed::Bo": 1,
+              "framework::builtins::global_builtin_replacement": 1
+            },
+            "builtins": {
+              "<framework::builtins::color::legacy::Channels>::collect": 3,
+              "alloc::fmt::format::format_inner": 3,
+              "[unresolved]": 2,
+              "core::fmt::write": 2,
+              "framework::builtins::color::legacy::rgb_repr": 2,
+              "core::str::converts::from_utf8": 1,
+              "<alloc::string::String as core::fmt::Write>::write_str": 1,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {},
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 1
+            },
+            "bindings": {}
+          }
+        },
+        "before": {
+          "iterations": 42,
+          "samples": 9588,
+          "rooted": 9584,
+          "call_tree": 0,
+          "exclusive": {
+            "pipeline": 54,
+            "parse": 435,
+            "emit": 153,
+            "validate": 8,
+            "statements": 137,
+            "rules": 163,
+            "declarations": 45,
+            "extend": 8512,
+            "modules": 0,
+            "expressions": 46,
+            "builtins": 28,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 0,
+            "arguments": 3,
+            "bindings": 0
+          },
+          "inclusive": {
+            "compile": 9584,
+            "compile_inner": 9583,
+            "parse_inner": 435,
+            "emit": 153,
+            "validate_declarations": 8,
+            "eval_sheet": 8934,
+            "exec": 392,
+            "eval_style_rule": 378,
+            "eval_decl": 122,
+            "eval_custom_decl": 0,
+            "apply_extends": 8512,
+            "load_module": 0,
+            "eval_expr_inner": 77,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 28,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 7,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 10,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 7,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 5,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 5,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 5,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 5,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 4,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 3
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 74,
+              "<framework::parser::Parser>::parse_template_mode": 67,
+              "<framework::parser::Parser>::try_keyword": 34,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 31,
+              "[unresolved]": 22,
+              "<framework::parser::Parser>::finish_tpl_scratch": 14,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 13,
+              "<framework::parser::Parser>::scan_ident_to_scratch": 12
+            },
+            "emit": {
+              "<framework::selector::Complex>::render": 31,
+              "[unresolved]": 21,
+              "alloc::fmt::format::format_inner": 16,
+              "<alloc::string::String as core::fmt::Write>::write_str": 10,
+              "framework::emit::emit_node_expanded": 10,
+              "<framework::selector::Compound>::render": 8,
+              "core::fmt::write": 8,
+              "__rustc::__rust_realloc": 6
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 8
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 21,
+              "[unresolved]": 21,
+              "framework::selector::parse::read_ident": 10,
+              "framework::selector::parse::parse_compound": 8,
+              "framework::ast_writer::walk_stmts": 7,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 7,
+              "framework::selector::parse::parse_complex": 6,
+              "<framework::eval::Sink>::push_item": 6
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 57,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 11,
+              "[unresolved]": 9,
+              "framework::eval::materialize_interior_group_ends": 8,
+              "framework::eval::replace_parent_refs": 7,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 6,
+              "framework::eval::normalize_selector_facts": 5,
+              "<framework::eval::Evaluator>::push_scope": 4
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 7,
+              "<framework::eval::Evaluator>::eval_decl": 6,
+              "framework::value::push_num": 5,
+              "[unresolved]": 4,
+              "<framework::value::Value>::write_css": 3,
+              "core::ptr::drop_glue::<framework::value::Value>": 2,
+              "<alloc::vec::Vec<framework::value::Value>>::extend_desugared::<core::iter::adapters::map::Map<core::iter::adapters::filter::Filter<core::slice::iter::IterMut<framework::value::Valu": 2,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 2
+            },
+            "extend": {
+              "[unresolved]": 814,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 700,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 587,
+              "framework::selector::extend_list_batch": 540,
+              "framework::selector::to_dart": 462,
+              "framework::selector::extend_complex_breaks": 457,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 386,
+              "<alloc::string::String as core::clone::Clone>::clone": 380
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 19,
+              "framework::builtins::global_builtin_replacement": 4,
+              "<framework::ast::CallFacts>::of": 3,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 3,
+              "<alloc::raw_vec::RawVecInner>::try_allocate_in": 2,
+              "<alloc::rc::Rc<[framework::value::Value]> as core::convert::From<alloc::vec::Vec<framework::value::Value>>>::from": 2,
+              "framework::builtins::is_builtin": 2,
+              "core::ptr::drop_glue::<core::option::Option<alloc::string::String>>": 1
+            },
+            "builtins": {
+              "framework::builtins::color::try_call": 4,
+              "framework::value::push_num": 3,
+              "framework::ryu::format64": 3,
+              "framework::builtins::color::legacy::rgb_repr": 2,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 2,
+              "<alloc::string::String as core::fmt::Display>::fmt": 2,
+              "<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>": 2,
+              "<framework::value::Value>::color": 1
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {},
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 3
+            },
+            "bindings": {}
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 50,
+          "samples": 9671,
+          "rooted": 9660,
+          "call_tree": 0,
+          "exclusive": {
+            "pipeline": 146,
+            "parse": 262,
+            "emit": 314,
+            "validate": 6,
+            "statements": 197,
+            "rules": 149,
+            "declarations": 42,
+            "extend": 8401,
+            "modules": 0,
+            "expressions": 91,
+            "builtins": 43,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 0,
+            "arguments": 9,
+            "bindings": 0
+          },
+          "inclusive": {
+            "compile": 9660,
+            "compile_inner": 9656,
+            "parse_inner": 262,
+            "emit": 314,
+            "validate_declarations": 6,
+            "eval_sheet": 8932,
+            "exec": 451,
+            "eval_style_rule": 425,
+            "eval_decl": 183,
+            "eval_custom_decl": 1,
+            "apply_extends": 8401,
+            "load_module": 0,
+            "eval_expr_inner": 143,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 43,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 25,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 24,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 18,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 15,
+              "<alloc::rc::Rc<str>>::drop_slow": 14,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 13,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 12,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 10,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 5
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 39,
+              "<framework::parser::Parser>::parse_template_mode": 27,
+              "<framework::parser::Parser>::try_keyword": 14,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 13,
+              "<framework::parser::Parser>::parse_number": 11,
+              "<framework::parser::Parser>::plain_ident": 10,
+              "[unresolved]": 10,
+              "<framework::parser::Parser>::skip_ws_inline": 8
+            },
+            "emit": {
+              "[unresolved]": 64,
+              "<framework::selector::Complex>::render": 41,
+              "alloc::fmt::format::format_inner": 23,
+              "core::fmt::write": 23,
+              "framework::emit::write_selector_list": 21,
+              "framework::emit::emit_node_expanded": 21,
+              "<framework::selector::Simple>::render": 21,
+              "<alloc::string::String as core::fmt::Write>::write_str": 18
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 6
+            },
+            "statements": {
+              "[unresolved]": 78,
+              "<framework::eval::Evaluator>::exec": 28,
+              "framework::selector::parse::read_ident": 10,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 6,
+              "framework::selector::parse::parse_compound": 5,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 5,
+              "framework::ast_writer::walk_stmts": 4,
+              "framework::eval::find_stray_selector_char": 4
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 45,
+              "framework::eval::materialize_interior_group_ends": 14,
+              "framework::eval::normalize_selector_facts": 8,
+              "framework::eval::split_parent_refs": 6,
+              "<framework::eval::Sink>::flush_rule_block": 5,
+              "[unresolved]": 5,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 4,
+              "framework::eval::split_commas": 4
+            },
+            "declarations": {
+              "<framework::eval::Evaluator>::eval_decl": 14,
+              "<framework::value::Value>::write_css": 6,
+              "<framework::value::List>::write_css": 3,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 3,
+              "framework::value::push_unquoted": 3,
+              "framework::value::push_num": 2,
+              "framework::eval::trim_shared": 2,
+              "[unresolved]": 2
+            },
+            "extend": {
+              "[unresolved]": 1188,
+              "framework::selector::extend_list_batch": 595,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 572,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 537,
+              "HashMap/HashSet": 448,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 422,
+              "framework::selector::extend_complex_breaks": 375,
+              "<alloc::string::String as core::clone::Clone>::clone": 363
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 29,
+              "<framework::ast::CallFacts>::of": 11,
+              "<framework::builtins::Dispatch>::of": 5,
+              "HashMap/HashSet": 4,
+              "framework::builtins::global_builtin_replacement": 4,
+              "core::ptr::drop_glue::<framework::value::Value>": 3,
+              "framework::value::push_num": 3,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 3
+            },
+            "builtins": {
+              "framework::builtins::color::try_call": 5,
+              "alloc::fmt::format::format_inner": 4,
+              "framework::value::push_num": 4,
+              "<framework::builtins::color::legacy::Channels>::validate_count": 3,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 3,
+              "framework::builtins::call_body_from": 3,
+              "<framework::builtins::color::legacy::Channels>::validate_numeric": 3,
+              "[unresolved]": 3
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {},
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 9
+            },
+            "bindings": {}
+          }
+        },
+        "before": {
+          "iterations": 49,
+          "samples": 8802,
+          "rooted": 8785,
+          "call_tree": 0,
+          "exclusive": {
+            "pipeline": 127,
+            "parse": 240,
+            "emit": 278,
+            "validate": 3,
+            "statements": 183,
+            "rules": 169,
+            "declarations": 36,
+            "extend": 7638,
+            "modules": 0,
+            "expressions": 75,
+            "builtins": 34,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 0,
+            "arguments": 2,
+            "bindings": 0
+          },
+          "inclusive": {
+            "compile": 8785,
+            "compile_inner": 8778,
+            "parse_inner": 240,
+            "emit": 278,
+            "validate_declarations": 3,
+            "eval_sheet": 8137,
+            "exec": 411,
+            "eval_style_rule": 384,
+            "eval_decl": 146,
+            "eval_custom_decl": 0,
+            "apply_extends": 7638,
+            "load_module": 0,
+            "eval_expr_inner": 111,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 34,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 0,
+            "run_mixin": 0,
+            "eval_call_args_inner": 12,
+            "bind_evaled_into_scope": 0,
+            "enter_callable": 0,
+            "leave_callable": 0
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 16,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 16,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 13,
+              "<alloc::rc::Rc<str>>::drop_slow": 11,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 11,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 9,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 8,
+              "core::ptr::drop_glue::<framework::ast::Template>": 6
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 43,
+              "<framework::parser::Parser>::parse_template_mode": 27,
+              "[unresolved]": 17,
+              "<framework::parser::Parser>::try_keyword": 13,
+              "<framework::parser::Parser>::skip_ws_inline": 13,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 9,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 7,
+              "<framework::parser::Parser>::parse_args_after_paren_opt_empty_second": 6
+            },
+            "emit": {
+              "[unresolved]": 60,
+              "<framework::selector::Complex>::render": 37,
+              "alloc::fmt::format::format_inner": 31,
+              "framework::emit::emit_node_expanded": 21,
+              "<framework::selector::Simple>::render": 20,
+              "framework::emit::emit_item_expanded": 15,
+              "<alloc::string::String as core::fmt::Write>::write_str": 12,
+              "core::fmt::write": 11
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 3
+            },
+            "statements": {
+              "[unresolved]": 77,
+              "<framework::eval::Evaluator>::exec": 24,
+              "framework::selector::parse::read_ident": 7,
+              "framework::ast_writer::walk_expr": 7,
+              "framework::selector::parse::parse_complex": 6,
+              "framework::eval::hoist_css_imports::scan": 4,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 4,
+              "framework::eval::find_stray_selector_char": 3
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 57,
+              "[unresolved]": 10,
+              "<framework::eval::Sink>::flush_rule_block": 8,
+              "framework::eval::split_parent_refs": 6,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 6,
+              "<str>::trim_matches::<framework::selector::parse::is_css_whitespace>": 5,
+              "framework::selector::validate_pseudo_args_inner": 4,
+              "framework::eval::trim_selector_part": 4
+            },
+            "declarations": {
+              "<framework::eval::Evaluator>::eval_decl": 9,
+              "core::str::converts::from_utf8": 3,
+              "<framework::value::Number>::write_css": 3,
+              "core::ptr::drop_glue::<framework::value::Value>": 3,
+              "<framework::eval::Evaluator>::eval_template_shared": 2,
+              "[unresolved]": 2,
+              "framework::value::drop_work": 2,
+              "trunc": 2
+            },
+            "extend": {
+              "[unresolved]": 1114,
+              "framework::selector::extend_list_batch": 592,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 529,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 508,
+              "framework::selector::extend_complex_breaks": 396,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 372,
+              "<framework::selector::Simple as core::hash::Hash>::hash::<framework::fxhash::FxHasher>": 335,
+              "HashMap/HashSet": 334
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 18,
+              "framework::eval::normalize_arg_name": 6,
+              "<framework::ast::CallFacts>::of": 6,
+              "framework::builtins::global_builtin_replacement": 5,
+              "core::ptr::drop_glue::<framework::value::Value>": 5,
+              "<framework::value::Number>::div": 3,
+              "framework::ryu::format64": 3,
+              "[unresolved]": 3
+            },
+            "builtins": {
+              "framework::builtins::color::legacy::rgb_repr": 4,
+              "framework::builtins::color::try_call": 4,
+              "framework::builtins::call_body_from": 4,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 3,
+              "framework::ryu::format64": 3,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 2,
+              "<framework::builtins::color::legacy::Channels>::validate_numeric": 2,
+              "<alloc::string::String as core::fmt::Write>::write_str": 2
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {},
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 2
+            },
+            "bindings": {}
+          }
+        }
+      }
+    },
+    "large": {
+      "instructions:u": {
+        "after": {
+          "iterations": 21,
+          "samples": 7535,
+          "rooted": 7530,
+          "call_tree": 4142,
+          "exclusive": {
+            "pipeline": 237,
+            "parse": 186,
+            "emit": 633,
+            "validate": 0,
+            "statements": 719,
+            "rules": 1755,
+            "declarations": 1839,
+            "extend": 70,
+            "modules": 0,
+            "expressions": 1582,
+            "builtins": 294,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 21,
+            "arguments": 144,
+            "bindings": 50
+          },
+          "inclusive": {
+            "compile": 7530,
+            "compile_inner": 7527,
+            "parse_inner": 186,
+            "emit": 633,
+            "validate_declarations": 0,
+            "eval_sheet": 6474,
+            "exec": 6387,
+            "eval_style_rule": 6213,
+            "eval_decl": 3635,
+            "eval_custom_decl": 26,
+            "apply_extends": 70,
+            "load_module": 0,
+            "eval_expr_inner": 2008,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 294,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 4157,
+            "run_mixin": 4142,
+            "eval_call_args_inner": 378,
+            "bind_evaled_into_scope": 35,
+            "enter_callable": 3,
+            "leave_callable": 12
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 111,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 65,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 40,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 13,
+              "core::ptr::drop_glue::<framework::value::Value>": 3,
+              "[unresolved]": 2,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 1,
+              "HashMap/HashSet": 1
+            },
+            "parse": {
+              "<framework::parser::Parser>::unary": 32,
+              "<framework::parser::Parser>::primary": 27,
+              "[unresolved]": 24,
+              "<framework::parser::Parser>::parse_hex": 14,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 13,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 10,
+              "<framework::parser::Parser>::skip_ws_inline": 10,
+              "<framework::value::Color>::from_hex": 9
+            },
+            "emit": {
+              "framework::emit::emit_item_expanded": 217,
+              "[unresolved]": 183,
+              "framework::emit::emit_node_expanded": 128,
+              "framework::emit::write_selector_list": 53,
+              "framework::emit::emit_decl_value_expanded": 29,
+              "framework::emit::emit": 10,
+              "core::slice::memchr::memchr_aligned": 6,
+              "framework::emit::close_block": 5
+            },
+            "validate": {},
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 170,
+              "<framework::eval::Sink>::push_item": 125,
+              "[unresolved]": 97,
+              "core::str::count::char_count_general_case": 48,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 41,
+              "<framework::eval::Evaluator>::set_local": 41,
+              "<framework::eval::slots::Frame>::insert_at": 32,
+              "framework::eval::split_commas": 13
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 715,
+              "<framework::eval::ResolvedSelectors>::push_owned": 141,
+              "framework::eval::split_parent_refs": 114,
+              "<framework::eval::Sink>::flush_rule_block": 76,
+              "[unresolved]": 76,
+              "framework::eval::split_commas": 66,
+              "framework::eval::resolve_selectors_opt::{closure#4}": 54,
+              "framework::eval::find_stray_selector_char": 53
+            },
+            "declarations": {
+              "framework::ryu::format64": 459,
+              "framework::value::push_num": 398,
+              "[unresolved]": 145,
+              "core::str::converts::from_utf8": 131,
+              "<framework::eval::Evaluator>::eval_decl": 122,
+              "core::slice::memchr::memchr_aligned": 118,
+              "<framework::value::Number>::write_css": 62,
+              "<framework::value::Color>::write_css_mode": 56
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 61,
+              "core::slice::memchr::memchr_aligned": 9
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 463,
+              "<framework::value::Value>::without_slash": 191,
+              "[unresolved]": 117,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 110,
+              "framework::diag::split_lines": 108,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 81,
+              "<framework::eval::Evaluator>::residual": 52,
+              "<framework::eval::Evaluator>::probe_already_done": 52
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 46,
+              "framework::builtins::color::try_call": 28,
+              "framework::builtins::colorspace::hsl_to_srgb": 27,
+              "framework::builtins::color::legacy::fn_adjust_lightness": 23,
+              "framework::builtins::color::math::convert_modern": 21,
+              "framework::builtins::color::math::normalize_degenerate": 18,
+              "framework::builtins::colorspace::srgb_to_hsl": 15,
+              "framework::builtins::color::legacy::fn_mix": 14
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 8,
+              "HashMap/HashSet": 5,
+              "<framework::eval::Evaluator>::exec_include": 3,
+              "framework::eval::normalize_arg_name": 2,
+              "[unresolved]": 2,
+              "<framework::eval::Evaluator>::leave_module_file": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 116,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 11,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 8,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 4,
+              "<framework::eval::Evaluator>::resolve_site": 3,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 16,
+              "<framework::eval::slots::Frame>::insert_at": 14,
+              "<framework::eval::Evaluator>::leave_callable": 8,
+              "[unresolved]": 3,
+              "<framework::eval::Evaluator>::pop_scope": 3,
+              "<framework::eval::Evaluator>::enter_callable": 3,
+              "core::ptr::drop_glue::<framework::value::Value>": 1,
+              "core::ptr::drop_glue::<(alloc::vec::Vec<framework::value::Value>, alloc::vec::Vec<framework::eval::VarSpan>)>": 1
+            }
+          }
+        },
+        "before": {
+          "iterations": 21,
+          "samples": 8863,
+          "rooted": 8860,
+          "call_tree": 5029,
+          "exclusive": {
+            "pipeline": 237,
+            "parse": 187,
+            "emit": 631,
+            "validate": 0,
+            "statements": 807,
+            "rules": 2149,
+            "declarations": 2389,
+            "extend": 80,
+            "modules": 0,
+            "expressions": 1753,
+            "builtins": 396,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 30,
+            "arguments": 162,
+            "bindings": 39
+          },
+          "inclusive": {
+            "compile": 8860,
+            "compile_inner": 8855,
+            "parse_inner": 187,
+            "emit": 631,
+            "validate_declarations": 0,
+            "eval_sheet": 7805,
+            "exec": 7706,
+            "eval_style_rule": 7509,
+            "eval_decl": 4484,
+            "eval_custom_decl": 28,
+            "apply_extends": 80,
+            "load_module": 0,
+            "eval_expr_inner": 2299,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 396,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 5042,
+            "run_mixin": 5029,
+            "eval_call_args_inner": 388,
+            "bind_evaled_into_scope": 18,
+            "enter_callable": 9,
+            "leave_callable": 12
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 119,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 63,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 32,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 9,
+              "[unresolved]": 5,
+              "framework::emit::emit_node_expanded": 5,
+              "core::ptr::drop_glue::<framework::eval::DepProbe>": 2,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 1
+            },
+            "parse": {
+              "<framework::parser::Parser>::primary": 28,
+              "<framework::parser::Parser>::unary": 21,
+              "<framework::parser::Parser>::parse_hex": 16,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 14,
+              "[unresolved]": 13,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 12,
+              "<framework::parser::Parser>::parse_quoted_string": 11,
+              "<framework::parser::Parser>::skip_ws_inline": 10
+            },
+            "emit": {
+              "framework::emit::emit_item_expanded": 218,
+              "[unresolved]": 183,
+              "framework::emit::emit_node_expanded": 111,
+              "framework::emit::write_selector_list": 40,
+              "framework::emit::emit_decl_value_expanded": 31,
+              "core::slice::memchr::memchr_aligned": 15,
+              "framework::emit::emit": 15,
+              "framework::emit::close_block": 14
+            },
+            "validate": {},
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 185,
+              "[unresolved]": 106,
+              "<framework::eval::Sink>::push_item": 105,
+              "core::str::count::char_count_general_case": 62,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 53,
+              "<framework::eval::Evaluator>::set_local": 31,
+              "<framework::value::Value as core::clone::Clone>::clone": 24,
+              "<framework::eval::slots::Frame>::insert_at": 23
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 875,
+              "<framework::eval::ResolvedSelectors>::push_owned": 157,
+              "framework::eval::split_parent_refs": 132,
+              "<framework::eval::Sink>::flush_rule_block": 83,
+              "framework::eval::replace_parent_refs": 76,
+              "[unresolved]": 67,
+              "framework::eval::split_commas": 64,
+              "framework::eval::trim_selector_part": 59
+            },
+            "declarations": {
+              "framework::ryu::format64": 564,
+              "framework::value::push_num": 502,
+              "core::str::converts::from_utf8": 180,
+              "<framework::eval::Evaluator>::eval_decl": 179,
+              "[unresolved]": 161,
+              "core::slice::memchr::memchr_aligned": 159,
+              "trunc": 75,
+              "<framework::value::Color>::write_css_mode": 68
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 71,
+              "core::slice::memchr::memchr_aligned": 9
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 533,
+              "<framework::value::Value>::without_slash": 157,
+              "[unresolved]": 130,
+              "framework::diag::split_lines": 101,
+              "<framework::eval::Evaluator>::residual": 97,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 93,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 82,
+              "<framework::eval::Evaluator>::probe_already_done": 56
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 55,
+              "framework::builtins::color::try_call": 54,
+              "framework::builtins::colorspace::srgb_to_hsl": 37,
+              "framework::builtins::color::legacy::fn_adjust_lightness": 23,
+              "framework::builtins::color::math::convert_modern": 21,
+              "framework::builtins::colorspace::hsl_to_srgb": 19,
+              "framework::builtins::color::legacy::fn_mix": 16,
+              "framework::builtins::as_color": 16
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 14,
+              "<framework::eval::Evaluator>::exec_include": 5,
+              "HashMap/HashSet": 3,
+              "[unresolved]": 3,
+              "<framework::eval::Evaluator>::push_scope": 2,
+              "<framework::eval::Evaluator>::pop_scope": 1,
+              "core::ptr::drop_glue::<alloc::vec::into_iter::IntoIter<(alloc::string::String, framework::value::Value)>>": 1,
+              "core::ptr::drop_glue::<core::option::Option<framework::eval::ContentBlock>>": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 131,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 17,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 10,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 2,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::enter_callable": 9,
+              "<framework::eval::Evaluator>::leave_callable": 8,
+              "<framework::eval::slots::Frame>::insert_at": 6,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 6,
+              "[unresolved]": 5,
+              "core::ptr::drop_glue::<framework::value::Value>": 3,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::eval::VarSpan)>>": 1,
+              "<framework::eval::Evaluator>::pop_scope": 1
+            }
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 23,
+          "samples": 7183,
+          "rooted": 7174,
+          "call_tree": 3044,
+          "exclusive": {
+            "pipeline": 619,
+            "parse": 93,
+            "emit": 1406,
+            "validate": 1,
+            "statements": 626,
+            "rules": 1332,
+            "declarations": 1189,
+            "extend": 333,
+            "modules": 0,
+            "expressions": 1151,
+            "builtins": 248,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 28,
+            "arguments": 105,
+            "bindings": 43
+          },
+          "inclusive": {
+            "compile": 7174,
+            "compile_inner": 7149,
+            "parse_inner": 93,
+            "emit": 1406,
+            "validate_declarations": 1,
+            "eval_sheet": 5054,
+            "exec": 4708,
+            "eval_style_rule": 4462,
+            "eval_decl": 2507,
+            "eval_custom_decl": 24,
+            "apply_extends": 333,
+            "load_module": 0,
+            "eval_expr_inner": 1497,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 248,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 3055,
+            "run_mixin": 3044,
+            "eval_call_args_inner": 255,
+            "bind_evaled_into_scope": 22,
+            "enter_callable": 7,
+            "leave_callable": 14
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 260,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 158,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 119,
+              "[unresolved]": 24,
+              "framework::emit::emit_node_expanded": 21,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 8,
+              "core::ptr::drop_glue::<framework::eval::DepProbe>": 5,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 4
+            },
+            "parse": {
+              "[unresolved]": 10,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 8,
+              "<framework::parser::Parser>::parse_hex": 7,
+              "<framework::parser::Parser>::unary": 7,
+              "<framework::parser::Parser>::primary": 5,
+              "<framework::parser::Parser>::finish_delimited_list": 4,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 3,
+              "<framework::parser::Parser>::parse_statements_into": 3
+            },
+            "emit": {
+              "framework::emit::emit_item_expanded": 381,
+              "[unresolved]": 353,
+              "framework::emit::emit_node_expanded": 253,
+              "framework::emit::write_selector_list": 241,
+              "framework::emit::emit_decl_value_expanded": 78,
+              "core::slice::memchr::memchr_aligned": 37,
+              "framework::emit::continue_span": 25,
+              "framework::emit::emit": 19
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 1
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 126,
+              "[unresolved]": 99,
+              "<framework::value::Value as core::clone::Clone>::clone": 65,
+              "<framework::eval::Sink>::push_item": 55,
+              "<framework::eval::Evaluator>::set_local": 55,
+              "core::str::count::char_count_general_case": 33,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 28,
+              "<framework::eval::slots::Frame>::insert_at": 24
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 525,
+              "<framework::eval::ResolvedSelectors>::push_owned": 112,
+              "[unresolved]": 84,
+              "<framework::eval::Sink>::flush_rule_block": 75,
+              "framework::eval::materialize_interior_group_ends": 63,
+              "framework::eval::split_parent_refs": 63,
+              "framework::eval::resolve_selectors_opt::{closure#4}": 53,
+              "framework::eval::split_commas": 38
+            },
+            "declarations": {
+              "framework::ryu::format64": 291,
+              "framework::value::push_num": 252,
+              "<framework::eval::Evaluator>::eval_decl": 93,
+              "[unresolved]": 92,
+              "core::str::converts::from_utf8": 74,
+              "core::slice::memchr::memchr_aligned": 70,
+              "trunc": 35,
+              "<framework::value::Number>::write_css": 34
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 277,
+              "core::slice::memchr::memchr_aligned": 48,
+              "<framework::eval::Evaluator>::apply_extends": 3,
+              "framework::eval::rewrite_nodes_scoped": 2,
+              "core::ptr::drop_glue::<std::collections::hash::map::HashMap<framework::selector::Simple, u64, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>": 2,
+              "framework::selector::expand_extensions": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 346,
+              "<framework::value::Value>::without_slash": 126,
+              "[unresolved]": 99,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 79,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 55,
+              "<framework::eval::Evaluator>::residual": 46,
+              "<framework::eval::Evaluator>::probe_already_done": 37,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 31
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 41,
+              "framework::builtins::colorspace::srgb_to_hsl": 24,
+              "framework::builtins::color::try_call": 20,
+              "framework::builtins::color::math::convert_modern": 18,
+              "framework::builtins::color::legacy::fn_adjust_lightness": 17,
+              "framework::builtins::color::math::normalize_degenerate": 16,
+              "framework::builtins::colorspace::hsl_to_srgb": 15,
+              "framework::builtins::call_dispatched": 11
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 12,
+              "<framework::eval::Evaluator>::exec_include": 4,
+              "HashMap/HashSet": 4,
+              "<framework::eval::Evaluator>::leave_module_file": 2,
+              "[unresolved]": 2,
+              "<framework::eval::Evaluator>::enter_origin_file": 1,
+              "framework::eval::normalize_arg_name": 1,
+              "core::ptr::drop_glue::<core::option::Option<framework::eval::ContentBlock>>": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 78,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 11,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 8,
+              "<framework::eval::Evaluator>::resolve_site": 3,
+              "<framework::value::Value>::without_slash": 2,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 2,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 10,
+              "<framework::eval::Evaluator>::leave_callable": 8,
+              "<framework::eval::slots::Frame>::insert_at": 6,
+              "<framework::eval::Evaluator>::enter_callable": 5,
+              "<framework::eval::Evaluator>::pop_scope": 4,
+              "[unresolved]": 4,
+              "<framework::eval::Evaluator>::enter_origin_file": 2,
+              "core::ptr::drop_glue::<framework::value::Value>": 2
+            }
+          }
+        },
+        "before": {
+          "iterations": 23,
+          "samples": 7592,
+          "rooted": 7580,
+          "call_tree": 3120,
+          "exclusive": {
+            "pipeline": 686,
+            "parse": 101,
+            "emit": 1492,
+            "validate": 0,
+            "statements": 641,
+            "rules": 1469,
+            "declarations": 1233,
+            "extend": 353,
+            "modules": 0,
+            "expressions": 1192,
+            "builtins": 245,
+            "functions": 0,
+            "function_body": 0,
+            "mixins": 22,
+            "arguments": 110,
+            "bindings": 36
+          },
+          "inclusive": {
+            "compile": 7580,
+            "compile_inner": 7556,
+            "parse_inner": 101,
+            "emit": 1492,
+            "validate_declarations": 0,
+            "eval_sheet": 5301,
+            "exec": 4931,
+            "eval_style_rule": 4735,
+            "eval_decl": 2594,
+            "eval_custom_decl": 19,
+            "apply_extends": 353,
+            "load_module": 0,
+            "eval_expr_inner": 1544,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 245,
+            "call_module": 0,
+            "call_function": 0,
+            "run_fn_body": 0,
+            "exec_include": 3132,
+            "run_mixin": 3120,
+            "eval_call_args_inner": 254,
+            "bind_evaled_into_scope": 14,
+            "enter_callable": 6,
+            "leave_callable": 16
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 247,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 193,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 131,
+              "framework::emit::emit_node_expanded": 56,
+              "[unresolved]": 20,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 7,
+              "<alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>>::drop_slow": 6,
+              "core::ptr::drop_glue::<framework::value::Value>": 6
+            },
+            "parse": {
+              "<framework::parser::Parser>::unary": 17,
+              "<framework::parser::Parser>::primary": 9,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 7,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 6,
+              "<framework::parser::Parser>::finish_delimited_list": 6,
+              "<framework::parser::Parser>::skip_ws_inline": 4,
+              "<framework::parser::Parser>::parse_statements_into": 4,
+              "<framework::value::Color>::from_hex": 4
+            },
+            "emit": {
+              "framework::emit::emit_item_expanded": 401,
+              "[unresolved]": 338,
+              "framework::emit::emit_node_expanded": 254,
+              "framework::emit::write_selector_list": 224,
+              "framework::emit::emit_decl_value_expanded": 111,
+              "core::slice::memchr::memchr_aligned": 56,
+              "framework::emit::continue_span": 45,
+              "framework::emit::close_block": 44
+            },
+            "validate": {},
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 132,
+              "[unresolved]": 102,
+              "<framework::eval::Evaluator>::set_local": 67,
+              "<framework::eval::Sink>::push_item": 63,
+              "<framework::value::Value as core::clone::Clone>::clone": 40,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 34,
+              "<framework::eval::slots::Frame>::insert_at": 25,
+              "core::str::count::char_count_general_case": 21
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 557,
+              "<framework::eval::ResolvedSelectors>::push_owned": 117,
+              "framework::eval::split_parent_refs": 89,
+              "[unresolved]": 74,
+              "framework::eval::materialize_interior_group_ends": 70,
+              "framework::eval::resolve_selectors_opt::{closure#4}": 60,
+              "<framework::eval::Sink>::flush_rule_block": 58,
+              "framework::eval::replace_parent_refs": 38
+            },
+            "declarations": {
+              "framework::ryu::format64": 308,
+              "framework::value::push_num": 218,
+              "[unresolved]": 104,
+              "<framework::eval::Evaluator>::eval_decl": 102,
+              "core::str::converts::from_utf8": 80,
+              "core::slice::memchr::memchr_aligned": 69,
+              "<framework::value::Number>::write_css": 49,
+              "<framework::value::Color>::write_css_mode": 42
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 298,
+              "core::slice::memchr::memchr_aligned": 48,
+              "<framework::eval::Evaluator>::apply_extends": 4,
+              "framework::selector::expand_extensions": 1,
+              "framework::selector::source_specificity_map": 1,
+              "framework::eval::rewrite_nodes_scoped": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 352,
+              "<framework::value::Value>::without_slash": 133,
+              "[unresolved]": 101,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 66,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 64,
+              "HashMap/HashSet": 52,
+              "<framework::eval::Evaluator>::residual": 39,
+              "<framework::eval::Evaluator>::probe_already_done": 37
+            },
+            "builtins": {
+              "framework::builtins::colorspace::srgb_to_hsl": 32,
+              "framework::builtins::call_body_from": 29,
+              "framework::builtins::color::try_call": 23,
+              "framework::builtins::color::math::convert_modern": 19,
+              "framework::builtins::color::legacy::fn_adjust_lightness": 14,
+              "<framework::value::Value>::color": 14,
+              "framework::builtins::color::math::normalize_degenerate": 12,
+              "compiler_builtins::math::libm_math::fmod::fmod": 11
+            },
+            "functions": {},
+            "function_body": {},
+            "mixins": {
+              "<framework::eval::Evaluator>::exec_include": 6,
+              "<framework::eval::Evaluator>::run_mixin": 5,
+              "[unresolved]": 3,
+              "<framework::eval::Evaluator>::leave_module_file": 3,
+              "HashMap/HashSet": 3,
+              "<framework::eval::Evaluator>::push_scope": 2
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 91,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 11,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 5,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 2,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 1
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::leave_callable": 13,
+              "<framework::eval::Evaluator>::enter_callable": 6,
+              "<framework::eval::slots::Frame>::insert_at": 6,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 6,
+              "<framework::eval::Evaluator>::pop_scope": 3,
+              "[unresolved]": 2
+            }
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "instructions:u": {
+        "after": {
+          "iterations": 42,
+          "samples": 7864,
+          "rooted": 7859,
+          "call_tree": 406,
+          "exclusive": {
+            "pipeline": 278,
+            "parse": 2551,
+            "emit": 310,
+            "validate": 9,
+            "statements": 948,
+            "rules": 1116,
+            "declarations": 493,
+            "extend": 54,
+            "modules": 0,
+            "expressions": 1573,
+            "builtins": 235,
+            "functions": 15,
+            "function_body": 75,
+            "mixins": 1,
+            "arguments": 164,
+            "bindings": 37
+          },
+          "inclusive": {
+            "compile": 7859,
+            "compile_inner": 7856,
+            "parse_inner": 2551,
+            "emit": 310,
+            "validate_declarations": 9,
+            "eval_sheet": 7258,
+            "exec": 7169,
+            "eval_style_rule": 3510,
+            "eval_decl": 1995,
+            "eval_custom_decl": 0,
+            "apply_extends": 54,
+            "load_module": 0,
+            "eval_expr_inner": 2099,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 235,
+            "call_module": 0,
+            "call_function": 381,
+            "run_fn_body": 365,
+            "exec_include": 387,
+            "run_mixin": 387,
+            "eval_call_args_inner": 464,
+            "bind_evaled_into_scope": 18,
+            "enter_callable": 6,
+            "leave_callable": 13
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 82,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 49,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 46,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 40,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 36,
+              "<alloc::rc::Rc<str>>::drop_slow": 10,
+              "<alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>>::drop_slow": 5,
+              "<alloc::rc::Rc<(alloc::string::String, framework::Syntax, framework::ast::Stylesheet, alloc::rc::Rc<str>, core::option::Option<alloc::string::String>)>>::drop_slow": 5
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 567,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 471,
+              "<framework::parser::Parser>::parse_statements_into": 181,
+              "[unresolved]": 136,
+              "<framework::parser::Parser>::parse_var_decl": 124,
+              "<framework::parser::Parser>::parse_quoted_string": 123,
+              "<framework::parser::Parser>::scan_ident_into_scratch::<true>": 87,
+              "<framework::parser::Parser>::parse_map_after_first_key": 76
+            },
+            "emit": {
+              "framework::emit::write_selector_list": 77,
+              "framework::emit::emit_node_expanded": 61,
+              "framework::emit::emit_item_expanded": 60,
+              "[unresolved]": 49,
+              "core::slice::memchr::memchr_aligned": 27,
+              "framework::emit::emit_decl_value_expanded": 12,
+              "framework::emit::close_block": 11,
+              "framework::emit::emit": 7
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 9
+            },
+            "statements": {
+              "HashMap/HashSet": 164,
+              "[unresolved]": 80,
+              "<framework::eval::Evaluator>::apply_var": 67,
+              "<framework::eval::Evaluator>::exec": 64,
+              "<framework::eval::Evaluator>::set_local": 56,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 44,
+              "core::str::count::char_count_general_case": 43,
+              "framework::ast_writer::walk_expr": 42
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 516,
+              "framework::eval::normalize_selector_facts": 98,
+              "<framework::eval::Sink>::flush_rule_block": 75,
+              "framework::eval::materialize_interior_group_ends": 68,
+              "framework::eval::find_stray_selector_char": 49,
+              "framework::eval::split_commas": 43,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 31,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 30
+            },
+            "declarations": {
+              "<framework::eval::Evaluator>::eval_decl": 59,
+              "framework::value::push_unquoted": 58,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 33,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 32,
+              "alloc::fmt::format::format_inner": 31,
+              "<u32 as core::fmt::LowerHex>::fmt": 25,
+              "[unresolved]": 23,
+              "<framework::eval::Evaluator>::eval_template_parts": 23
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 39,
+              "core::slice::memchr::memchr_aligned": 9,
+              "[unresolved]": 3,
+              "framework::selector::parse::split_top": 1,
+              "framework::selector::parse::read_ident": 1,
+              "framework::selector::parse::parse_complex": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 411,
+              "HashMap/HashSet": 266,
+              "<framework::value::Value>::without_slash": 240,
+              "[unresolved]": 129,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 124,
+              "framework::eval::normalize_arg_name": 43,
+              "<framework::eval::Evaluator>::eval_template_parts": 33,
+              "<framework::value::Value as core::clone::Clone>::clone": 31
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 68,
+              "[unresolved]": 40,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 22,
+              "framework::builtins::string::fn_set_quoted": 19,
+              "framework::builtins::string::require_string": 14,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 11,
+              "framework::builtins::math::as_num": 10,
+              "framework::builtins::call_dispatched": 9
+            },
+            "functions": {
+              "[unresolved]": 7,
+              "<framework::eval::Evaluator>::call_function": 5,
+              "<framework::eval::specialize::Builder>::expr": 1,
+              "<framework::eval::Evaluator>::leave_module_file": 1,
+              "<framework::eval::specialize::Builder>::local": 1
+            },
+            "function_body": {
+              "<framework::eval::registers::Machine>::run": 20,
+              "<framework::eval::Evaluator>::set_declared_variable": 11,
+              "<framework::eval::Evaluator>::run_fn_body": 9,
+              "<framework::eval::slots::Frame>::insert_at": 9,
+              "[unresolved]": 8,
+              "<framework::eval::slots::Frame>::get_mut": 3,
+              "<framework::eval::Evaluator>::apply_var": 3,
+              "<framework::eval::Evaluator>::absent_function": 2
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 142,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 7,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 6,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 4,
+              "<framework::eval::Evaluator>::eval_template_shared": 2,
+              "<core::cell::once::OnceCell<alloc::boxed::Box<framework::ast::CallFacts>>>::try_init::<<core::cell::once::OnceCell<alloc::boxed::Box<framework::ast::CallFacts>>>::get_or_init<<fram": 1,
+              "[unresolved]": 1,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 1
+            },
+            "bindings": {
+              "<framework::eval::slots::Frame>::insert_at": 10,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 7,
+              "<framework::eval::Evaluator>::leave_callable": 5,
+              "<framework::eval::Evaluator>::pop_scope": 5,
+              "<framework::eval::Evaluator>::enter_callable": 4,
+              "core::ptr::drop_glue::<framework::value::Value>": 2,
+              "<framework::eval::Evaluator>::enter_origin_file": 2,
+              "core::ptr::drop_glue::<alloc::vec::into_iter::IntoIter<(alloc::string::String, framework::value::Value)>>": 1
+            }
+          }
+        },
+        "before": {
+          "iterations": 42,
+          "samples": 7528,
+          "rooted": 7524,
+          "call_tree": 458,
+          "exclusive": {
+            "pipeline": 288,
+            "parse": 2572,
+            "emit": 294,
+            "validate": 8,
+            "statements": 910,
+            "rules": 993,
+            "declarations": 455,
+            "extend": 55,
+            "modules": 0,
+            "expressions": 1415,
+            "builtins": 209,
+            "functions": 30,
+            "function_body": 95,
+            "mixins": 0,
+            "arguments": 151,
+            "bindings": 49
+          },
+          "inclusive": {
+            "compile": 7524,
+            "compile_inner": 7522,
+            "parse_inner": 2572,
+            "emit": 294,
+            "validate_declarations": 8,
+            "eval_sheet": 6934,
+            "exec": 6832,
+            "eval_style_rule": 3173,
+            "eval_decl": 1817,
+            "eval_custom_decl": 1,
+            "apply_extends": 55,
+            "load_module": 0,
+            "eval_expr_inner": 1947,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 209,
+            "call_module": 0,
+            "call_function": 434,
+            "run_fn_body": 415,
+            "exec_include": 445,
+            "run_mixin": 445,
+            "eval_call_args_inner": 425,
+            "bind_evaled_into_scope": 34,
+            "enter_callable": 8,
+            "leave_callable": 7
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 84,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 56,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 47,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 38,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 26,
+              "<alloc::rc::Rc<str>>::drop_slow": 19,
+              "<alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>>::drop_slow": 8,
+              "framework::emit::emit_node_expanded": 2
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 578,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 468,
+              "[unresolved]": 177,
+              "<framework::parser::Parser>::parse_statements_into": 153,
+              "<framework::parser::Parser>::parse_var_decl": 122,
+              "<framework::parser::Parser>::plain_ident": 97,
+              "<framework::parser::Parser>::parse_quoted_string": 97,
+              "<framework::parser::Parser>::parse_map_after_first_key": 85
+            },
+            "emit": {
+              "framework::emit::emit_node_expanded": 85,
+              "framework::emit::write_selector_list": 71,
+              "framework::emit::emit_item_expanded": 67,
+              "[unresolved]": 42,
+              "core::slice::memchr::memchr_aligned": 14,
+              "framework::emit::emit_decl_value_expanded": 6,
+              "framework::emit::close_block": 3,
+              "framework::emit::continue_span": 3
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 8
+            },
+            "statements": {
+              "HashMap/HashSet": 141,
+              "[unresolved]": 108,
+              "<framework::eval::Evaluator>::exec": 66,
+              "<framework::eval::Evaluator>::set_local": 61,
+              "<framework::eval::Evaluator>::apply_var": 56,
+              "core::str::count::char_count_general_case": 52,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 40,
+              "core::slice::memchr::memchr_aligned": 33
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 404,
+              "framework::eval::normalize_selector_facts": 95,
+              "framework::eval::materialize_interior_group_ends": 86,
+              "<framework::eval::Sink>::flush_rule_block": 83,
+              "framework::eval::find_stray_selector_char": 51,
+              "framework::eval::split_commas": 43,
+              "framework::eval::trim_selector_part": 30,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 27
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 72,
+              "<framework::eval::Evaluator>::eval_decl": 58,
+              "alloc::fmt::format::format_inner": 45,
+              "[unresolved]": 31,
+              "core::fmt::write": 26,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 25,
+              "<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>": 23,
+              "<u32 as core::fmt::LowerHex>::fmt": 22
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 45,
+              "core::slice::memchr::memchr_aligned": 4,
+              "[unresolved]": 4,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 1,
+              "__rustc::__rust_realloc": 1
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 370,
+              "<framework::value::Value>::without_slash": 261,
+              "HashMap/HashSet": 253,
+              "[unresolved]": 124,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 94,
+              "framework::eval::normalize_arg_name": 38,
+              "<framework::eval::Evaluator>::eval_template_parts": 35,
+              "<framework::value::Value as core::clone::Clone>::clone": 24
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 64,
+              "[unresolved]": 47,
+              "framework::builtins::string::fn_set_quoted": 18,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 12,
+              "framework::builtins::math::as_num": 8,
+              "framework::value::push_unquoted": 8,
+              "framework::builtins::call_dispatched": 8,
+              "alloc::rc::rc_inner_layout_for_value_layout": 6
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 10,
+              "[unresolved]": 9,
+              "<framework::eval::Evaluator>::leave_call": 3,
+              "framework::eval::registers::store": 2,
+              "<framework::eval::specialize::Builder>::block": 2,
+              "<framework::eval::specialize::Builder>::expr": 1,
+              "<framework::eval::Evaluator>::enter_origin_file": 1,
+              "<framework::eval::slots::Frame>::insert_at": 1
+            },
+            "function_body": {
+              "<framework::eval::registers::Machine>::run": 21,
+              "<framework::eval::slots::Frame>::insert_at": 17,
+              "<framework::eval::Evaluator>::set_declared_variable": 17,
+              "<framework::eval::Evaluator>::run_fn_body": 14,
+              "<framework::eval::Evaluator>::apply_var": 6,
+              "[unresolved]": 6,
+              "<framework::eval::Evaluator>::push_scope": 2,
+              "core::ptr::drop_glue::<framework::value::Value>": 2
+            },
+            "mixins": {},
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 126,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 10,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 6,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 5,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 3,
+              "<core::cell::once::OnceCell<alloc::boxed::Box<framework::ast::CallFacts>>>::try_init::<<core::cell::once::OnceCell<alloc::boxed::Box<framework::ast::CallFacts>>>::get_or_init<<fram": 1
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 17,
+              "<framework::eval::slots::Frame>::insert_at": 16,
+              "<framework::eval::Evaluator>::enter_callable": 8,
+              "<framework::eval::Evaluator>::leave_callable": 4,
+              "<framework::eval::Evaluator>::pop_scope": 1,
+              "__rustc::__rust_realloc": 1,
+              "core::ptr::drop_glue::<framework::value::Value>": 1,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::eval::VarSpan)>>": 1
+            }
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 50,
+          "samples": 6834,
+          "rooted": 6822,
+          "call_tree": 433,
+          "exclusive": {
+            "pipeline": 296,
+            "parse": 1648,
+            "emit": 406,
+            "validate": 6,
+            "statements": 1014,
+            "rules": 1060,
+            "declarations": 392,
+            "extend": 224,
+            "modules": 0,
+            "expressions": 1346,
+            "builtins": 156,
+            "functions": 33,
+            "function_body": 94,
+            "mixins": 9,
+            "arguments": 107,
+            "bindings": 31
+          },
+          "inclusive": {
+            "compile": 6822,
+            "compile_inner": 6809,
+            "parse_inner": 1648,
+            "emit": 406,
+            "validate_declarations": 6,
+            "eval_sheet": 6106,
+            "exec": 5845,
+            "eval_style_rule": 2852,
+            "eval_decl": 1550,
+            "eval_custom_decl": 1,
+            "apply_extends": 224,
+            "load_module": 0,
+            "eval_expr_inner": 1763,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 156,
+            "call_module": 0,
+            "call_function": 373,
+            "run_fn_body": 342,
+            "exec_include": 362,
+            "run_mixin": 358,
+            "eval_call_args_inner": 355,
+            "bind_evaled_into_scope": 19,
+            "enter_callable": 6,
+            "leave_callable": 6
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 61,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 60,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 39,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 35,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 30,
+              "<alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>>::drop_slow": 16,
+              "<alloc::rc::Rc<str>>::drop_slow": 15,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 10
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 308,
+              "<framework::parser::Parser>::parse_map_after_first_key": 144,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 123,
+              "[unresolved]": 117,
+              "<framework::parser::Parser>::parse_quoted_string": 108,
+              "<framework::parser::Parser>::parse_statements_into": 104,
+              "<framework::parser::Parser>::primary": 75,
+              "<framework::parser::Parser>::parse_var_decl": 74
+            },
+            "emit": {
+              "framework::emit::emit_node_expanded": 103,
+              "[unresolved]": 86,
+              "framework::emit::emit_item_expanded": 85,
+              "framework::emit::write_selector_list": 69,
+              "framework::emit::emit_decl_value_expanded": 25,
+              "core::slice::memchr::memchr_aligned": 23,
+              "framework::emit::emit": 6,
+              "framework::emit::continue_span": 5
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 6
+            },
+            "statements": {
+              "HashMap/HashSet": 208,
+              "[unresolved]": 95,
+              "<framework::eval::Evaluator>::exec": 76,
+              "<framework::eval::Evaluator>::apply_var": 62,
+              "<framework::eval::Evaluator>::set_local": 62,
+              "core::str::count::char_count_general_case": 57,
+              "<framework::value::Value as core::clone::Clone>::clone": 37,
+              "core::slice::memchr::memchr_aligned": 34
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 465,
+              "framework::eval::materialize_interior_group_ends": 85,
+              "framework::eval::normalize_selector_facts": 76,
+              "[unresolved]": 58,
+              "<framework::eval::Sink>::flush_rule_block": 56,
+              "framework::eval::find_stray_selector_char": 56,
+              "framework::eval::trim_selector_part": 29,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 27
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 55,
+              "<framework::eval::Evaluator>::eval_decl": 54,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 27,
+              "<framework::eval::Evaluator>::eval_template_parts": 22,
+              "alloc::fmt::format::format_inner": 21,
+              "<u32 as core::fmt::LowerHex>::fmt": 20,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 17,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 17
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 150,
+              "core::slice::memchr::memchr_aligned": 35,
+              "[unresolved]": 5,
+              "<framework::eval::Evaluator>::apply_extends": 5,
+              "framework::selector::extend_selectors": 4,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 3,
+              "HashMap/HashSet": 3,
+              "framework::selector::source_specificity_map": 2
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 397,
+              "HashMap/HashSet": 237,
+              "<framework::value::Value>::without_slash": 150,
+              "[unresolved]": 131,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 77,
+              "<framework::eval::Evaluator>::eval_template_parts": 30,
+              "framework::eval::normalize_arg_name": 29,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 28
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 47,
+              "[unresolved]": 18,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 14,
+              "framework::builtins::call_dispatched": 11,
+              "framework::builtins::string::fn_set_quoted": 11,
+              "framework::builtins::string::require_string": 9,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 5,
+              "framework::value::push_num": 4
+            },
+            "functions": {
+              "[unresolved]": 10,
+              "<framework::eval::Evaluator>::call_function": 8,
+              "<framework::eval::specialize::Builder>::expr": 4,
+              "__rustc::__rust_realloc": 2,
+              "<framework::eval::specialize::Builder>::local": 2,
+              "<framework::eval::specialize::Builder>::reg": 1,
+              "<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>": 1,
+              "kernels::lookup": 1
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 26,
+              "<framework::eval::slots::Frame>::insert_at": 14,
+              "[unresolved]": 11,
+              "<framework::eval::Evaluator>::apply_var": 9,
+              "<framework::eval::Evaluator>::set_declared_variable": 7,
+              "<framework::eval::registers::Machine>::run": 7,
+              "<framework::eval::slots::Frame>::get_mut": 4,
+              "core::ptr::drop_glue::<framework::value::Value>": 3
+            },
+            "mixins": {
+              "[unresolved]": 2,
+              "<framework::eval::Evaluator>::run_mixin": 2,
+              "<framework::eval::Evaluator>::leave_module_file": 1,
+              "HashMap/HashSet": 1,
+              "<framework::eval::Evaluator>::exec_include": 1,
+              "framework::eval::normalize_arg_name": 1,
+              "<framework::eval::Evaluator>::push_scope": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 80,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 9,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 8,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 5,
+              "<framework::eval::Evaluator>::eval_template_shared": 4,
+              "[unresolved]": 1
+            },
+            "bindings": {
+              "<framework::eval::slots::Frame>::insert_at": 8,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 8,
+              "<framework::eval::Evaluator>::enter_callable": 5,
+              "<framework::eval::Evaluator>::leave_callable": 3,
+              "core::ptr::drop_glue::<framework::value::Number>": 2,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 2,
+              "<framework::eval::Evaluator>::enter_origin_file": 1,
+              "<framework::eval::Evaluator>::pop_scope": 1
+            }
+          }
+        },
+        "before": {
+          "iterations": 47,
+          "samples": 6703,
+          "rooted": 6692,
+          "call_tree": 420,
+          "exclusive": {
+            "pipeline": 282,
+            "parse": 1593,
+            "emit": 446,
+            "validate": 6,
+            "statements": 978,
+            "rules": 1072,
+            "declarations": 401,
+            "extend": 244,
+            "modules": 0,
+            "expressions": 1281,
+            "builtins": 150,
+            "functions": 16,
+            "function_body": 72,
+            "mixins": 3,
+            "arguments": 114,
+            "bindings": 34
+          },
+          "inclusive": {
+            "compile": 6692,
+            "compile_inner": 6679,
+            "parse_inner": 1593,
+            "emit": 446,
+            "validate_declarations": 6,
+            "eval_sheet": 5949,
+            "exec": 5669,
+            "eval_style_rule": 2815,
+            "eval_decl": 1465,
+            "eval_custom_decl": 1,
+            "apply_extends": 244,
+            "load_module": 0,
+            "eval_expr_inner": 1662,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 150,
+            "call_module": 0,
+            "call_function": 361,
+            "run_fn_body": 340,
+            "exec_include": 355,
+            "run_mixin": 353,
+            "eval_call_args_inner": 335,
+            "bind_evaled_into_scope": 19,
+            "enter_callable": 10,
+            "leave_callable": 5
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 70,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 54,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 42,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 31,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 28,
+              "<alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>>::drop_slow": 9,
+              "<alloc::rc::Rc<str>>::drop_slow": 9,
+              "core::ptr::drop_glue::<framework::ast::Template>": 8
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 348,
+              "<framework::parser::Parser>::parse_map_after_first_key": 118,
+              "[unresolved]": 118,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 113,
+              "<framework::parser::Parser>::parse_statements_into": 84,
+              "<framework::parser::Parser>::parse_var_decl": 74,
+              "<framework::parser::Parser>::parse_quoted_string": 73,
+              "<framework::parser::Parser>::primary": 65
+            },
+            "emit": {
+              "framework::emit::emit_node_expanded": 132,
+              "framework::emit::emit_item_expanded": 105,
+              "framework::emit::write_selector_list": 86,
+              "[unresolved]": 70,
+              "core::slice::memchr::memchr_aligned": 15,
+              "framework::emit::emit_decl_value_expanded": 14,
+              "framework::emit::close_block": 8,
+              "framework::emit::emit": 7
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 6
+            },
+            "statements": {
+              "HashMap/HashSet": 193,
+              "[unresolved]": 85,
+              "<framework::eval::Evaluator>::exec": 75,
+              "<framework::eval::Evaluator>::apply_var": 73,
+              "<framework::eval::Evaluator>::set_local": 55,
+              "core::str::count::char_count_general_case": 47,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 41,
+              "<framework::value::Value as core::clone::Clone>::clone": 39
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 437,
+              "framework::eval::materialize_interior_group_ends": 109,
+              "framework::eval::normalize_selector_facts": 66,
+              "framework::eval::find_stray_selector_char": 52,
+              "[unresolved]": 49,
+              "<framework::eval::Sink>::flush_rule_block": 37,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 32,
+              "framework::eval::trim_selector_part": 29
+            },
+            "declarations": {
+              "<framework::eval::Evaluator>::eval_decl": 60,
+              "framework::value::push_unquoted": 34,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 29,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 25,
+              "<u32 as core::fmt::LowerHex>::fmt": 22,
+              "<framework::eval::Evaluator>::eval_template_parts": 20,
+              "alloc::fmt::format::format_inner": 20,
+              "<framework::eval::Evaluator>::eval_template_shared": 19
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 168,
+              "core::slice::memchr::memchr_aligned": 32,
+              "[unresolved]": 14,
+              "<framework::eval::Evaluator>::apply_extends": 6,
+              "framework::selector::extend_selectors": 4,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 3,
+              "<framework::selector::TComp as core::clone::Clone>::clone": 2,
+              "framework::selector::extend_complex_breaks": 2
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 336,
+              "HashMap/HashSet": 233,
+              "<framework::value::Value>::without_slash": 165,
+              "[unresolved]": 126,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 88,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 35,
+              "framework::eval::normalize_arg_name": 26,
+              "<framework::eval::Evaluator>::eval_template_parts": 21
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 50,
+              "[unresolved]": 16,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 13,
+              "framework::builtins::string::fn_set_quoted": 13,
+              "framework::builtins::call_dispatched": 12,
+              "framework::builtins::string::require_string": 7,
+              "alloc::fmt::format::format_inner": 5,
+              "alloc::str::join_generic_copy::<str, u8, alloc::string::String>": 4
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 6,
+              "[unresolved]": 3,
+              "framework::eval::templates::render": 1,
+              "<framework::eval::specialize::Builder>::calc": 1,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 1,
+              "<framework::eval::Evaluator>::leave_call": 1,
+              "<framework::eval::specialize::Builder>::block": 1,
+              "<framework::eval::specialize::Builder>::local": 1
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 21,
+              "<framework::eval::registers::Machine>::run": 10,
+              "<framework::eval::Evaluator>::set_declared_variable": 9,
+              "[unresolved]": 6,
+              "<framework::eval::slots::Frame>::insert_at": 6,
+              "<framework::eval::slots::Frame>::get_mut": 5,
+              "core::ptr::drop_glue::<framework::value::Value>": 4,
+              "<framework::eval::Evaluator>::pop_scope": 2
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::exec_include": 2,
+              "<framework::eval::Evaluator>::run_mixin": 1
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 94,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 10,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 4,
+              "<framework::eval::Evaluator>::eval_template_shared": 3,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 2,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 1
+            },
+            "bindings": {
+              "<framework::eval::slots::Frame>::insert_at": 9,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 8,
+              "<framework::eval::Evaluator>::enter_callable": 6,
+              "<framework::eval::Evaluator>::pop_scope": 3,
+              "<framework::eval::Evaluator>::enter_origin_file": 2,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 1,
+              "core::ptr::drop_glue::<framework::value::Value>": 1,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 1
+            }
+          }
+        }
+      }
+    },
+    "bulma": {
+      "instructions:u": {
+        "after": {
+          "iterations": 14,
+          "samples": 26089,
+          "rooted": 26081,
+          "call_tree": 15175,
+          "exclusive": {
+            "pipeline": 340,
+            "parse": 2778,
+            "emit": 511,
+            "validate": 13,
+            "statements": 2649,
+            "rules": 1946,
+            "declarations": 328,
+            "extend": 3323,
+            "modules": 985,
+            "expressions": 6856,
+            "builtins": 1690,
+            "functions": 1522,
+            "function_body": 666,
+            "mixins": 1323,
+            "arguments": 794,
+            "bindings": 357
+          },
+          "inclusive": {
+            "compile": 26081,
+            "compile_inner": 26080,
+            "parse_inner": 2778,
+            "emit": 511,
+            "validate_declarations": 13,
+            "eval_sheet": 25227,
+            "exec": 21898,
+            "eval_style_rule": 17570,
+            "eval_decl": 1781,
+            "eval_custom_decl": 91,
+            "apply_extends": 3323,
+            "load_module": 21850,
+            "eval_expr_inner": 11535,
+            "eval_builtin_module_call": 3413,
+            "call_dispatched": 425,
+            "call_module": 836,
+            "call_function": 5748,
+            "run_fn_body": 3515,
+            "exec_include": 14411,
+            "run_mixin": 14394,
+            "eval_call_args_inner": 3384,
+            "bind_evaled_into_scope": 168,
+            "enter_callable": 70,
+            "leave_callable": 123
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 117,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 114,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 55,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 12,
+              "core::ptr::drop_glue::<framework::eval::Evaluator>": 7,
+              "<alloc::rc::Rc<str>>::drop_slow": 7,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 6,
+              "<alloc::rc::Rc<framework::eval::VarOrigin>>::drop_slow": 6
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 345,
+              "<framework::parser::Parser>::parse_statements_into": 296,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 246,
+              "<framework::parser::Parser>::parse_template_mode": 207,
+              "[unresolved]": 183,
+              "<framework::parser::Parser>::parse_quoted_string": 140,
+              "<framework::parser::Parser>::try_keyword": 112,
+              "<framework::parser::Parser>::skip_ws_inline": 102
+            },
+            "emit": {
+              "[unresolved]": 166,
+              "framework::emit::emit_node_expanded": 85,
+              "framework::emit::emit_item_expanded": 75,
+              "framework::emit::write_selector_list": 31,
+              "core::slice::memchr::memchr_aligned": 26,
+              "<framework::selector::Complex>::render": 22,
+              "alloc::fmt::format::format_inner": 22,
+              "<framework::selector::Compound>::render": 15
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 13
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 356,
+              "<framework::eval::Evaluator>::set_declared_variable": 318,
+              "<framework::eval::Evaluator>::apply_var": 288,
+              "[unresolved]": 215,
+              "<framework::eval::Evaluator>::set_local": 204,
+              "core::ptr::drop_glue::<framework::value::Value>": 154,
+              "<framework::eval::slots::Frame>::get_mut": 98,
+              "<framework::eval::slots::Frame>::insert_at": 79
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 558,
+              "<framework::eval::ResolvedSelectors>::push_owned": 109,
+              "framework::eval::split_commas": 97,
+              "framework::eval::find_stray_selector_char": 85,
+              "framework::eval::split_parent_refs": 82,
+              "framework::eval::replace_parent_refs": 78,
+              "framework::eval::normalize_selector_slow": 76,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 69
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 96,
+              "<framework::eval::Evaluator>::eval_decl": 61,
+              "[unresolved]": 35,
+              "framework::ryu::format64": 14,
+              "<framework::value::List>::write_css": 12,
+              "<framework::value::Value>::write_css": 11,
+              "<framework::eval::Evaluator>::intern_current_file": 9,
+              "framework::value::push_num": 8
+            },
+            "extend": {
+              "framework::selector::to_dart": 248,
+              "HashMap/HashSet": 237,
+              "[unresolved]": 211,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 186,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 147,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 131,
+              "framework::selector::extend_complex_breaks": 125,
+              "framework::eval::rewrite_with_scopes": 120
+            },
+            "modules": {
+              "<alloc::vec::Vec<framework::eval::OutItem> as core::clone::Clone>::clone": 183,
+              "[unresolved]": 93,
+              "<framework::eval::OutNode as core::clone::Clone>::clone": 68,
+              "HashMap/HashSet": 44,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 41,
+              "framework::ast_writer::walk_expr": 28,
+              "framework::diag::split_lines": 27,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 25
+            },
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1513,
+              "<framework::value::Value>::without_slash": 683,
+              "[unresolved]": 629,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 444,
+              "<framework::eval::Evaluator>::read_intrinsic": 357,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 293,
+              "<framework::eval::Evaluator>::resolve_site": 209,
+              "<framework::eval::Evaluator>::channel_operand": 202
+            },
+            "builtins": {
+              "<framework::eval::Evaluator>::eval_builtin_module_call": 318,
+              "framework::builtins::call_body_from": 144,
+              "HashMap/HashSet": 108,
+              "[unresolved]": 107,
+              "<alloc::vec::Vec<(framework::value::Value, framework::value::Value)> as core::clone::Clone>::clone": 83,
+              "framework::value::push_unquoted": 72,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 62,
+              "<framework::value::Value as core::clone::Clone>::clone": 39
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 415,
+              "framework::eval::templates::render": 290,
+              "[unresolved]": 186,
+              "HashMap/HashSet": 114,
+              "<framework::value::Value>::write_interp": 90,
+              "core::slice::ascii::is_ascii::runtime": 56,
+              "core::slice::memchr::memchr_aligned": 41,
+              "<framework::eval::Module>::var_origin": 37
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 169,
+              "<framework::eval::slots::Frame>::insert_at": 135,
+              "<framework::eval::Evaluator>::set_declared_variable": 103,
+              "<framework::eval::Evaluator>::apply_var": 56,
+              "[unresolved]": 45,
+              "<framework::eval::slots::Frame>::get_mut": 19,
+              "core::ptr::drop_glue::<framework::value::Value>": 18,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 15
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 205,
+              "[unresolved]": 148,
+              "core::iter::adapters::try_process::<core::iter::adapters::map::Map<core::slice::iter::Iter<usize>, framework::eval::output::include::{closure#3}>, framework::value::Value, core::op": 138,
+              "framework::eval::templates::render": 109,
+              "framework::value::push_unquoted": 93,
+              "HashMap/HashSet": 91,
+              "<framework::eval::Evaluator>::stamp": 47,
+              "<framework::eval::Evaluator>::exec_include": 43
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 680,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 22,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 18,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 16,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 16,
+              "<framework::eval::Evaluator>::eval_template_shared": 9,
+              "<framework::value::Value>::without_slash": 8,
+              "__rustc::__rust_realloc": 7
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 83,
+              "<framework::eval::Evaluator>::enter_callable": 60,
+              "<framework::eval::slots::Frame>::insert_at": 59,
+              "<framework::eval::Evaluator>::leave_callable": 52,
+              "core::ptr::drop_glue::<framework::value::Value>": 31,
+              "<framework::eval::Evaluator>::pop_scope": 19,
+              "[unresolved]": 14,
+              "<framework::value::Map as core::ops::drop::Drop>::drop": 13
+            }
+          }
+        },
+        "before": {
+          "iterations": 14,
+          "samples": 26466,
+          "rooted": 26457,
+          "call_tree": 16189,
+          "exclusive": {
+            "pipeline": 340,
+            "parse": 2730,
+            "emit": 512,
+            "validate": 16,
+            "statements": 2560,
+            "rules": 1797,
+            "declarations": 315,
+            "extend": 2986,
+            "modules": 953,
+            "expressions": 8198,
+            "builtins": 1601,
+            "functions": 1500,
+            "function_body": 596,
+            "mixins": 1346,
+            "arguments": 697,
+            "bindings": 310
+          },
+          "inclusive": {
+            "compile": 26457,
+            "compile_inner": 26453,
+            "parse_inner": 2730,
+            "emit": 512,
+            "validate_declarations": 16,
+            "eval_sheet": 25603,
+            "exec": 22612,
+            "eval_style_rule": 18409,
+            "eval_decl": 1654,
+            "eval_custom_decl": 89,
+            "apply_extends": 2986,
+            "load_module": 22573,
+            "eval_expr_inner": 12609,
+            "eval_builtin_module_call": 3663,
+            "call_dispatched": 329,
+            "call_module": 902,
+            "call_function": 5892,
+            "run_fn_body": 3732,
+            "exec_include": 15503,
+            "run_mixin": 15480,
+            "eval_call_args_inner": 3317,
+            "bind_evaled_into_scope": 173,
+            "enter_callable": 45,
+            "leave_callable": 99
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 126,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 103,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 57,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 8,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 8,
+              "<alloc::rc::Rc<str>>::drop_slow": 8,
+              "[unresolved]": 4,
+              "core::ptr::drop_glue::<std::collections::hash::map::HashMap<alloc::string::String, (framework::value::Value, alloc::rc::Rc<framework::eval::VarOrigin>), core::hash::BuildHasherDefa": 4
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 373,
+              "<framework::parser::Parser>::parse_statements_into": 300,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 246,
+              "<framework::parser::Parser>::parse_template_mode": 210,
+              "[unresolved]": 166,
+              "<framework::parser::Parser>::parse_quoted_string": 157,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 113,
+              "<framework::parser::Parser>::binary_expr::<<framework::parser::Parser>::finish_or_expr>": 94
+            },
+            "emit": {
+              "[unresolved]": 142,
+              "framework::emit::emit_node_expanded": 97,
+              "framework::emit::emit_item_expanded": 81,
+              "<framework::selector::Complex>::render": 29,
+              "core::slice::memchr::memchr_aligned": 25,
+              "framework::emit::write_selector_list": 21,
+              "alloc::fmt::format::format_inner": 21,
+              "framework::emit::emit_decl_value_expanded": 11
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 16
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 359,
+              "<framework::eval::Evaluator>::apply_var": 302,
+              "<framework::eval::Evaluator>::set_declared_variable": 269,
+              "<framework::eval::Evaluator>::set_local": 267,
+              "[unresolved]": 206,
+              "<framework::eval::slots::Frame>::get_mut": 113,
+              "core::ptr::drop_glue::<framework::value::Value>": 101,
+              "<framework::eval::slots::Frame>::insert_at": 82
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 539,
+              "<framework::eval::ResolvedSelectors>::push_owned": 92,
+              "framework::eval::split_commas": 88,
+              "framework::eval::find_stray_selector_char": 80,
+              "framework::eval::replace_parent_refs": 79,
+              "framework::eval::normalize_selector_slow": 72,
+              "framework::eval::split_parent_refs": 65,
+              "[unresolved]": 60
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 83,
+              "<framework::eval::Evaluator>::eval_decl": 46,
+              "[unresolved]": 21,
+              "framework::value::push_num": 17,
+              "framework::ryu::format64": 16,
+              "<framework::value::List>::write_css": 13,
+              "<framework::value::Value>::write_css": 12,
+              "<framework::eval::Evaluator>::eval_template_parts": 9
+            },
+            "extend": {
+              "framework::selector::to_dart": 241,
+              "HashMap/HashSet": 224,
+              "[unresolved]": 177,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 175,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 138,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 120,
+              "framework::selector::extend_complex_breaks": 113,
+              "framework::eval::rewrite_with_scopes": 102
+            },
+            "modules": {
+              "<alloc::vec::Vec<framework::eval::OutItem> as core::clone::Clone>::clone": 180,
+              "[unresolved]": 76,
+              "<framework::eval::OutNode as core::clone::Clone>::clone": 72,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 47,
+              "HashMap/HashSet": 40,
+              "framework::diag::split_lines": 29,
+              "framework::ast_writer::walk_expr": 23,
+              "<std::path::Path>::_join": 23
+            },
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1383,
+              "HashMap/HashSet": 1081,
+              "[unresolved]": 1020,
+              "<framework::value::Value>::without_slash": 841,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 489,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 453,
+              "<framework::eval::Evaluator>::residual": 409,
+              "<framework::eval::Evaluator>::read_intrinsic": 339
+            },
+            "builtins": {
+              "<framework::eval::Evaluator>::eval_builtin_module_call": 287,
+              "framework::builtins::call_body_from": 149,
+              "[unresolved]": 127,
+              "HashMap/HashSet": 122,
+              "<alloc::vec::Vec<(framework::value::Value, framework::value::Value)> as core::clone::Clone>::clone": 100,
+              "framework::value::push_unquoted": 55,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 54,
+              "<framework::value::Value>::sass_eq": 51
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 442,
+              "framework::eval::templates::render": 279,
+              "[unresolved]": 166,
+              "HashMap/HashSet": 138,
+              "<framework::value::Value>::write_interp": 79,
+              "core::slice::memchr::memchr_aligned": 51,
+              "core::slice::ascii::is_ascii::runtime": 49,
+              "core::ptr::drop_glue::<framework::value::Value>": 33
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 147,
+              "<framework::eval::slots::Frame>::insert_at": 120,
+              "<framework::eval::Evaluator>::set_declared_variable": 106,
+              "<framework::eval::Evaluator>::apply_var": 55,
+              "[unresolved]": 45,
+              "<framework::eval::slots::Frame>::get_mut": 19,
+              "<framework::eval::Evaluator>::set_local": 11,
+              "<framework::eval::Evaluator>::pop_scope": 11
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 165,
+              "core::iter::adapters::try_process::<core::iter::adapters::map::Map<core::slice::iter::Iter<usize>, framework::eval::output::include::{closure#3}>, framework::value::Value, core::op": 158,
+              "[unresolved]": 136,
+              "framework::value::push_unquoted": 132,
+              "framework::eval::templates::render": 94,
+              "HashMap/HashSet": 88,
+              "core::ptr::drop_glue::<framework::value::Value>": 53,
+              "<framework::value::Value>::write_interp": 51
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 609,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 18,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 17,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 16,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 11,
+              "__rustc::__rust_realloc": 8,
+              "<framework::value::Value>::without_slash": 8,
+              "<framework::eval::Evaluator>::eval_template_shared": 4
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 88,
+              "<framework::eval::slots::Frame>::insert_at": 53,
+              "<framework::eval::Evaluator>::leave_callable": 41,
+              "<framework::eval::Evaluator>::enter_callable": 35,
+              "core::ptr::drop_glue::<framework::value::Value>": 26,
+              "[unresolved]": 12,
+              "<framework::value::Map as core::ops::drop::Drop>::drop": 10,
+              "<framework::eval::Evaluator>::pop_scope": 10
+            }
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 14,
+          "samples": 22068,
+          "rooted": 22042,
+          "call_tree": 11528,
+          "exclusive": {
+            "pipeline": 1049,
+            "parse": 1474,
+            "emit": 1301,
+            "validate": 24,
+            "statements": 2256,
+            "rules": 1611,
+            "declarations": 257,
+            "extend": 2743,
+            "modules": 1401,
+            "expressions": 4965,
+            "builtins": 1396,
+            "functions": 1089,
+            "function_body": 610,
+            "mixins": 1041,
+            "arguments": 572,
+            "bindings": 253
+          },
+          "inclusive": {
+            "compile": 22042,
+            "compile_inner": 22023,
+            "parse_inner": 1474,
+            "emit": 1301,
+            "validate_declarations": 24,
+            "eval_sheet": 19685,
+            "exec": 16926,
+            "eval_style_rule": 13376,
+            "eval_decl": 1270,
+            "eval_custom_decl": 59,
+            "apply_extends": 2743,
+            "load_module": 16867,
+            "eval_expr_inner": 8655,
+            "eval_builtin_module_call": 2871,
+            "call_dispatched": 243,
+            "call_module": 806,
+            "call_function": 4386,
+            "run_fn_body": 2766,
+            "exec_include": 11018,
+            "run_mixin": 10992,
+            "eval_call_args_inner": 2421,
+            "bind_evaled_into_scope": 120,
+            "enter_callable": 53,
+            "leave_callable": 83
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 386,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 303,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 121,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 32,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 29,
+              "core::ptr::drop_glue::<framework::value::Value>": 28,
+              "core::ptr::drop_glue::<framework::eval::Module>": 20,
+              "<alloc::rc::Rc<str>>::drop_slow": 19
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 175,
+              "<framework::parser::Parser>::scan_ident_to_scratch": 160,
+              "<framework::parser::Parser>::parse_template_mode": 124,
+              "<framework::parser::Parser>::skip_ws_inline": 98,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 73,
+              "<framework::parser::Parser>::parse_quoted_string": 69,
+              "[unresolved]": 56,
+              "<framework::parser::Parser>::try_keyword": 49
+            },
+            "emit": {
+              "[unresolved]": 488,
+              "framework::emit::emit_node_expanded": 249,
+              "framework::emit::emit_item_expanded": 152,
+              "framework::emit::write_selector_list": 116,
+              "core::slice::memchr::memchr_aligned": 66,
+              "<framework::selector::Complex>::render": 41,
+              "alloc::fmt::format::format_inner": 29,
+              "<framework::selector::Simple>::render": 22
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 24
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 359,
+              "<framework::eval::Evaluator>::set_declared_variable": 261,
+              "<framework::eval::Evaluator>::apply_var": 205,
+              "[unresolved]": 192,
+              "<framework::eval::Evaluator>::set_local": 118,
+              "core::ptr::drop_glue::<framework::value::Value>": 110,
+              "<framework::eval::slots::Frame>::get_mut": 103,
+              "HashMap/HashSet": 84
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 491,
+              "<framework::eval::ResolvedSelectors>::push_owned": 90,
+              "framework::eval::find_stray_selector_char": 68,
+              "[unresolved]": 67,
+              "framework::eval::split_commas": 55,
+              "framework::eval::split_parent_refs": 55,
+              "framework::eval::replace_parent_refs": 54,
+              "core::slice::memchr::memchr_aligned": 48
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 58,
+              "<framework::eval::Evaluator>::eval_decl": 37,
+              "[unresolved]": 22,
+              "framework::value::push_num": 12,
+              "<framework::eval::Evaluator>::eval_template_shared": 11,
+              "framework::ryu::format64": 10,
+              "core::ptr::drop_glue::<framework::value::Value>": 10,
+              "framework::value::value_is_blank": 8
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 352,
+              "HashMap/HashSet": 205,
+              "[unresolved]": 165,
+              "framework::selector::to_dart": 150,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 146,
+              "core::slice::memchr::memchr_aligned": 118,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 102,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 97
+            },
+            "modules": {
+              "<alloc::vec::Vec<framework::eval::OutItem> as core::clone::Clone>::clone": 392,
+              "[unresolved]": 147,
+              "<framework::eval::OutNode as core::clone::Clone>::clone": 99,
+              "HashMap/HashSet": 95,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 38,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 37,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 37,
+              "framework::ast_writer::walk_expr": 31
+            },
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1183,
+              "[unresolved]": 502,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 351,
+              "<framework::value::Value>::without_slash": 309,
+              "<framework::eval::Evaluator>::read_intrinsic": 190,
+              "HashMap/HashSet": 163,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 158,
+              "<framework::eval::Evaluator>::resolve_site": 151
+            },
+            "builtins": {
+              "<framework::eval::Evaluator>::eval_builtin_module_call": 256,
+              "framework::builtins::call_body_from": 117,
+              "<alloc::vec::Vec<(framework::value::Value, framework::value::Value)> as core::clone::Clone>::clone": 113,
+              "HashMap/HashSet": 94,
+              "[unresolved]": 94,
+              "framework::builtins::call_module": 51,
+              "<framework::value::Value as core::clone::Clone>::clone": 42,
+              "<framework::value::Value>::sass_eq": 40
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 280,
+              "framework::eval::templates::render": 181,
+              "[unresolved]": 136,
+              "HashMap/HashSet": 110,
+              "<framework::value::Value>::write_interp": 48,
+              "core::slice::memchr::memchr_aligned": 29,
+              "core::ptr::drop_glue::<framework::value::Value>": 29,
+              "core::ptr::drop_glue::<alloc::vec::Vec<(alloc::string::String, framework::value::Value)>>": 25
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 170,
+              "<framework::eval::Evaluator>::set_declared_variable": 89,
+              "<framework::eval::slots::Frame>::insert_at": 78,
+              "<framework::eval::Evaluator>::apply_var": 47,
+              "[unresolved]": 34,
+              "core::ptr::drop_glue::<framework::value::Value>": 30,
+              "<framework::eval::Evaluator>::push_scope": 17,
+              "<framework::eval::Evaluator>::expression_node": 15
+            },
+            "mixins": {
+              "core::iter::adapters::try_process::<core::iter::adapters::map::Map<core::slice::iter::Iter<usize>, framework::eval::output::include::{closure#3}>, framework::value::Value, core::op": 112,
+              "<framework::eval::Evaluator>::run_mixin": 111,
+              "HashMap/HashSet": 88,
+              "[unresolved]": 87,
+              "framework::eval::templates::render": 73,
+              "framework::value::push_unquoted": 68,
+              "core::ptr::drop_glue::<framework::value::Value>": 39,
+              "<framework::value::Value>::write_interp": 38
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 484,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 23,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 15,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 12,
+              "<framework::eval::Evaluator>::eval_template_shared": 9,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 8,
+              "[unresolved]": 6,
+              "__rustc::__rust_realloc": 5
+            },
+            "bindings": {
+              "<framework::eval::slots::Frame>::insert_at": 59,
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 42,
+              "<framework::eval::Evaluator>::enter_callable": 39,
+              "core::ptr::drop_glue::<framework::value::Value>": 25,
+              "<framework::eval::Evaluator>::leave_callable": 22,
+              "<framework::eval::Evaluator>::pop_scope": 17,
+              "<framework::eval::Evaluator>::enter_origin_file": 14,
+              "<framework::value::Map as core::ops::drop::Drop>::drop": 8
+            }
+          }
+        },
+        "before": {
+          "iterations": 14,
+          "samples": 23314,
+          "rooted": 23296,
+          "call_tree": 12671,
+          "exclusive": {
+            "pipeline": 1057,
+            "parse": 1393,
+            "emit": 1332,
+            "validate": 32,
+            "statements": 2298,
+            "rules": 1563,
+            "declarations": 241,
+            "extend": 2844,
+            "modules": 1408,
+            "expressions": 6307,
+            "builtins": 1322,
+            "functions": 1103,
+            "function_body": 518,
+            "mixins": 1079,
+            "arguments": 507,
+            "bindings": 292
+          },
+          "inclusive": {
+            "compile": 23296,
+            "compile_inner": 23270,
+            "parse_inner": 1393,
+            "emit": 1332,
+            "validate_declarations": 32,
+            "eval_sheet": 20901,
+            "exec": 18041,
+            "eval_style_rule": 14530,
+            "eval_decl": 1381,
+            "eval_custom_decl": 68,
+            "apply_extends": 2844,
+            "load_module": 17972,
+            "eval_expr_inner": 9820,
+            "eval_builtin_module_call": 3099,
+            "call_dispatched": 272,
+            "call_module": 716,
+            "call_function": 4574,
+            "run_fn_body": 2960,
+            "exec_include": 12095,
+            "run_mixin": 12076,
+            "eval_call_args_inner": 2488,
+            "bind_evaled_into_scope": 138,
+            "enter_callable": 74,
+            "leave_callable": 84
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 400,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 293,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 149,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 32,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 29,
+              "[unresolved]": 24,
+              "<alloc::rc::Rc<str>>::drop_slow": 17,
+              "core::ptr::drop_glue::<framework::eval::Module>": 11
+            },
+            "parse": {
+              "<framework::parser::Parser>::parse_statements_into": 168,
+              "<framework::parser::Parser>::scan_ident_to_scratch": 126,
+              "<framework::parser::Parser>::parse_template_mode": 105,
+              "<framework::parser::Parser>::skip_ws_inline": 81,
+              "[unresolved]": 75,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 71,
+              "<framework::parser::Parser>::try_keyword": 69,
+              "<framework::parser::Parser>::parse_quoted_string": 64
+            },
+            "emit": {
+              "[unresolved]": 524,
+              "framework::emit::emit_node_expanded": 241,
+              "framework::emit::emit_item_expanded": 191,
+              "framework::emit::write_selector_list": 105,
+              "core::slice::memchr::memchr_aligned": 55,
+              "<framework::selector::Complex>::render": 52,
+              "<framework::selector::Simple>::render": 26,
+              "<framework::selector::Compound>::render": 22
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 32
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 370,
+              "<framework::eval::Evaluator>::set_declared_variable": 234,
+              "<framework::eval::Evaluator>::apply_var": 222,
+              "[unresolved]": 168,
+              "<framework::eval::Evaluator>::set_local": 146,
+              "core::ptr::drop_glue::<framework::value::Value>": 103,
+              "HashMap/HashSet": 83,
+              "<framework::eval::slots::Frame>::get_mut": 79
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 485,
+              "<framework::eval::ResolvedSelectors>::push_owned": 76,
+              "[unresolved]": 74,
+              "framework::eval::split_commas": 57,
+              "framework::eval::find_stray_selector_char": 57,
+              "core::slice::memchr::memchr_aligned": 51,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 51,
+              "framework::eval::split_parent_refs": 51
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 67,
+              "<framework::eval::Evaluator>::eval_decl": 46,
+              "framework::value::push_num": 17,
+              "[unresolved]": 13,
+              "framework::ryu::format64": 13,
+              "core::ptr::drop_glue::<framework::value::Value>": 10,
+              "<framework::eval::Evaluator>::eval_template_parts": 8,
+              "<alloc::vec::Vec<framework::value::Value>>::extend_desugared::<core::iter::adapters::map::Map<core::iter::adapters::filter::Filter<core::slice::iter::IterMut<framework::value::Valu": 7
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 377,
+              "HashMap/HashSet": 192,
+              "[unresolved]": 181,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 154,
+              "framework::selector::to_dart": 149,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 113,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 109,
+              "core::slice::memchr::memchr_aligned": 105
+            },
+            "modules": {
+              "<alloc::vec::Vec<framework::eval::OutItem> as core::clone::Clone>::clone": 455,
+              "[unresolved]": 144,
+              "<framework::eval::OutNode as core::clone::Clone>::clone": 97,
+              "HashMap/HashSet": 70,
+              "<alloc::vec::Vec<framework::eval::OutNode> as core::clone::Clone>::clone": 49,
+              "core::ptr::drop_glue::<framework::ast::Expr>": 39,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 36,
+              "framework::ast_writer::walk_expr": 34
+            },
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1207,
+              "HashMap/HashSet": 793,
+              "[unresolved]": 767,
+              "<framework::value::Value>::without_slash": 546,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 359,
+              "<framework::eval::Evaluator>::residual": 308,
+              "<framework::eval::Evaluator>::residual::{closure#1}": 282,
+              "<framework::eval::Evaluator>::read_intrinsic": 212
+            },
+            "builtins": {
+              "<framework::eval::Evaluator>::eval_builtin_module_call": 223,
+              "<alloc::vec::Vec<(framework::value::Value, framework::value::Value)> as core::clone::Clone>::clone": 111,
+              "framework::builtins::call_body_from": 108,
+              "[unresolved]": 104,
+              "HashMap/HashSet": 64,
+              "framework::value::push_unquoted": 43,
+              "<framework::value::Value as core::clone::Clone>::clone": 41,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 35
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 325,
+              "framework::eval::templates::render": 168,
+              "[unresolved]": 110,
+              "HashMap/HashSet": 103,
+              "<framework::value::Value>::write_interp": 66,
+              "core::slice::memchr::memchr_aligned": 37,
+              "<alloc::rc::Rc<str> as core::convert::From<alloc::string::String>>::from": 27,
+              "core::slice::ascii::is_ascii::runtime": 25
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 129,
+              "<framework::eval::Evaluator>::set_declared_variable": 88,
+              "<framework::eval::slots::Frame>::insert_at": 78,
+              "[unresolved]": 49,
+              "<framework::eval::Evaluator>::apply_var": 48,
+              "<framework::eval::Evaluator>::pop_scope": 21,
+              "<framework::eval::slots::Frame>::get_mut": 16,
+              "<framework::eval::Evaluator>::push_scope": 13
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 126,
+              "core::iter::adapters::try_process::<core::iter::adapters::map::Map<core::slice::iter::Iter<usize>, framework::eval::output::include::{closure#3}>, framework::value::Value, core::op": 109,
+              "[unresolved]": 107,
+              "framework::eval::templates::render": 73,
+              "HashMap/HashSet": 73,
+              "framework::value::push_unquoted": 72,
+              "<framework::value::Value>::write_interp": 38,
+              "framework::eval::normalize_arg_name": 33
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 436,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 16,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 15,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 8,
+              "<framework::value::Value>::without_slash": 7,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 7,
+              "<framework::eval::Evaluator>::eval_call_args_inner::{closure#0}": 4,
+              "__rustc::__rust_realloc": 4
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 76,
+              "<framework::eval::Evaluator>::enter_callable": 60,
+              "<framework::eval::slots::Frame>::insert_at": 44,
+              "<framework::eval::Evaluator>::leave_callable": 39,
+              "core::ptr::drop_glue::<framework::value::Value>": 17,
+              "<framework::eval::Evaluator>::enter_origin_file": 14,
+              "<framework::eval::Evaluator>::pop_scope": 10,
+              "<alloc::rc::Rc<alloc::vec::Vec<(framework::value::Value, framework::value::Value)>>>::drop_slow": 5
+            }
+          }
+        }
+      }
+    },
+    "bootstrap": {
+      "instructions:u": {
+        "after": {
+          "iterations": 14,
+          "samples": 17377,
+          "rooted": 17367,
+          "call_tree": 9953,
+          "exclusive": {
+            "pipeline": 211,
+            "parse": 2872,
+            "emit": 319,
+            "validate": 13,
+            "statements": 1501,
+            "rules": 1257,
+            "declarations": 516,
+            "extend": 2032,
+            "modules": 0,
+            "expressions": 5973,
+            "builtins": 889,
+            "functions": 401,
+            "function_body": 688,
+            "mixins": 85,
+            "arguments": 306,
+            "bindings": 304
+          },
+          "inclusive": {
+            "compile": 17367,
+            "compile_inner": 17365,
+            "parse_inner": 2872,
+            "emit": 319,
+            "validate_declarations": 13,
+            "eval_sheet": 16828,
+            "exec": 14776,
+            "eval_style_rule": 7133,
+            "eval_decl": 1470,
+            "eval_custom_decl": 1218,
+            "apply_extends": 2032,
+            "load_module": 0,
+            "eval_expr_inner": 8438,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 889,
+            "call_module": 0,
+            "call_function": 4776,
+            "run_fn_body": 4538,
+            "exec_include": 8653,
+            "run_mixin": 8647,
+            "eval_call_args_inner": 1750,
+            "bind_evaled_into_scope": 877,
+            "enter_callable": 52,
+            "leave_callable": 99
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 66,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 29,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 22,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 21,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 17,
+              "<alloc::rc::Rc<str>>::drop_slow": 12,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 11,
+              "core::ptr::drop_glue::<framework::ast::Template>": 8
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 459,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 260,
+              "<framework::parser::Parser>::parse_statements_into": 260,
+              "<framework::parser::Parser>::parse_template_mode": 215,
+              "<framework::parser::Parser>::scan_ident_into_scratch::<true>": 188,
+              "<framework::parser::Parser>::try_keyword": 143,
+              "<framework::parser::Parser>::skip_ws_inline": 139,
+              "[unresolved]": 98
+            },
+            "emit": {
+              "[unresolved]": 71,
+              "framework::emit::emit_item_expanded": 51,
+              "framework::emit::emit_node_expanded": 48,
+              "<framework::selector::Complex>::render": 40,
+              "framework::emit::write_selector_list": 16,
+              "core::slice::memchr::memchr_aligned": 15,
+              "framework::emit::emit_decl_value_expanded": 11,
+              "<framework::selector::Compound>::render": 11
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 12,
+              "framework::eval::decl_error": 1
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 218,
+              "[unresolved]": 113,
+              "<framework::eval::Evaluator>::set_declared_variable": 86,
+              "<framework::eval::slots::Frame>::insert_at": 58,
+              "<framework::eval::Evaluator>::apply_var": 48,
+              "core::ptr::drop_glue::<framework::value::Value>": 44,
+              "framework::diag::split_lines": 39,
+              "HashMap/HashSet": 38
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 325,
+              "framework::eval::split_commas": 86,
+              "framework::eval::normalize_selector_slow": 82,
+              "framework::eval::find_stray_selector_char": 50,
+              "[unresolved]": 43,
+              "framework::eval::tokenize_complex": 40,
+              "framework::eval::complex_selector_is_bogus": 37,
+              "framework::eval::copy_name": 34
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 80,
+              "[unresolved]": 49,
+              "framework::ryu::format64": 45,
+              "framework::value::push_num": 44,
+              "<framework::eval::Evaluator>::eval_decl": 35,
+              "<framework::eval::Evaluator>::eval_template_parts": 31,
+              "<framework::value::Value>::write_css": 18,
+              "core::str::converts::from_utf8": 17
+            },
+            "extend": {
+              "[unresolved]": 182,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 130,
+              "framework::selector::extend_complex_breaks": 125,
+              "framework::selector::parse::read_ident": 89,
+              "framework::eval::rewrite_with_scopes": 87,
+              "framework::selector::parse::split_top": 85,
+              "<alloc::vec::Vec<framework::selector::ComplexComponent> as core::clone::Clone>::clone": 78,
+              "HashMap/HashSet": 75
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1547,
+              "[unresolved]": 410,
+              "<framework::value::Value>::without_slash": 401,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 360,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 285,
+              "HashMap/HashSet": 269,
+              "<framework::eval::Evaluator>::eval_if_function": 202,
+              "<framework::eval::Evaluator>::dimensional_binary::{closure#0}": 181
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 169,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 78,
+              "<alloc::string::String as core::iter::traits::collect::Extend<char>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<char>>>": 67,
+              "framework::value::push_quoted_with_styled": 55,
+              "framework::builtins::call_dispatched": 38,
+              "framework::value::push_unquoted": 33,
+              "<framework::value::Value as core::clone::Clone>::clone": 29,
+              "[unresolved]": 25
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 80,
+              "framework::eval::specialize::execute": 66,
+              "framework::builtins::global_builtin_replacement": 58,
+              "functions::f7": 58,
+              "[unresolved]": 34,
+              "HashMap/HashSet": 32,
+              "core::ptr::drop_glue::<framework::value::Value>": 16,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 8
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 146,
+              "<framework::eval::Evaluator>::set_declared_variable": 108,
+              "[unresolved]": 108,
+              "<framework::eval::Evaluator>::apply_var": 68,
+              "<framework::eval::slots::Frame>::insert_at": 50,
+              "core::ptr::drop_glue::<framework::value::Value>": 36,
+              "<framework::eval::slots::Frame>::get_mut": 34,
+              "<framework::eval::Evaluator>::absent_function": 13
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 25,
+              "framework::eval::normalize_arg_name": 10,
+              "<framework::eval::Evaluator>::exec_include": 9,
+              "[unresolved]": 8,
+              "HashMap/HashSet": 7,
+              "<framework::eval::Evaluator>::push_scope": 7,
+              "<framework::eval::Evaluator>::leave_module_file": 6,
+              "core::slice::memchr::memchr_aligned": 5
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 238,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 15,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 13,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 11,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 10,
+              "<framework::value::Value>::without_slash": 5,
+              "[unresolved]": 3,
+              "<framework::eval::Evaluator>::eval_template_shared": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 87,
+              "<framework::eval::Evaluator>::enter_callable": 48,
+              "<framework::eval::slots::Frame>::insert_at": 46,
+              "<framework::eval::Evaluator>::leave_callable": 28,
+              "<framework::eval::Evaluator>::pop_scope": 26,
+              "core::ptr::drop_glue::<framework::value::Value>": 16,
+              "framework::value::drop_work": 10,
+              "[unresolved]": 6
+            }
+          }
+        },
+        "before": {
+          "iterations": 14,
+          "samples": 17745,
+          "rooted": 17734,
+          "call_tree": 10577,
+          "exclusive": {
+            "pipeline": 205,
+            "parse": 2795,
+            "emit": 323,
+            "validate": 11,
+            "statements": 1377,
+            "rules": 1190,
+            "declarations": 519,
+            "extend": 1943,
+            "modules": 0,
+            "expressions": 6586,
+            "builtins": 839,
+            "functions": 447,
+            "function_body": 765,
+            "mixins": 95,
+            "arguments": 324,
+            "bindings": 315
+          },
+          "inclusive": {
+            "compile": 17734,
+            "compile_inner": 17733,
+            "parse_inner": 2795,
+            "emit": 323,
+            "validate_declarations": 11,
+            "eval_sheet": 17195,
+            "exec": 15230,
+            "eval_style_rule": 7360,
+            "eval_decl": 1420,
+            "eval_custom_decl": 1167,
+            "apply_extends": 1943,
+            "load_module": 0,
+            "eval_expr_inner": 9150,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 839,
+            "call_module": 0,
+            "call_function": 5248,
+            "run_fn_body": 4982,
+            "exec_include": 9229,
+            "run_mixin": 9215,
+            "eval_call_args_inner": 1738,
+            "bind_evaled_into_scope": 828,
+            "enter_callable": 66,
+            "leave_callable": 103
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 57,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 29,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 28,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 25,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 14,
+              "core::ptr::drop_glue::<framework::ast::Template>": 11,
+              "<alloc::rc::Rc<str>>::drop_slow": 10,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 9
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 477,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 277,
+              "<framework::parser::Parser>::parse_statements_into": 267,
+              "<framework::parser::Parser>::scan_ident_into_scratch::<true>": 192,
+              "<framework::parser::Parser>::parse_template_mode": 178,
+              "<framework::parser::Parser>::try_keyword": 137,
+              "<framework::parser::Parser>::skip_ws_inline": 121,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 93
+            },
+            "emit": {
+              "[unresolved]": 87,
+              "framework::emit::emit_item_expanded": 63,
+              "framework::emit::emit_node_expanded": 45,
+              "<framework::selector::Complex>::render": 28,
+              "core::slice::memchr::memchr_aligned": 16,
+              "framework::emit::write_selector_list": 12,
+              "alloc::fmt::format::format_inner": 10,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 8
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 11
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 182,
+              "[unresolved]": 106,
+              "<framework::eval::Evaluator>::set_declared_variable": 94,
+              "<framework::eval::slots::Frame>::insert_at": 60,
+              "<framework::eval::Evaluator>::apply_var": 47,
+              "framework::diag::split_lines": 41,
+              "core::ptr::drop_glue::<framework::value::Value>": 41,
+              "<framework::eval::Evaluator>::pop_scope": 39
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 324,
+              "framework::eval::normalize_selector_slow": 85,
+              "framework::eval::split_commas": 68,
+              "framework::eval::find_stray_selector_char": 49,
+              "framework::eval::tokenize_complex": 42,
+              "framework::eval::normalize_selector_facts": 35,
+              "[unresolved]": 35,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 33
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 57,
+              "<framework::eval::Evaluator>::eval_decl": 50,
+              "framework::ryu::format64": 47,
+              "framework::value::push_num": 45,
+              "<framework::eval::Evaluator>::eval_template_parts": 42,
+              "[unresolved]": 40,
+              "core::ptr::drop_glue::<framework::value::Value>": 18,
+              "<framework::eval::Evaluator>::intern_current_file": 14
+            },
+            "extend": {
+              "[unresolved]": 180,
+              "framework::selector::extend_complex_breaks": 143,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 111,
+              "HashMap/HashSet": 91,
+              "framework::eval::rewrite_with_scopes": 88,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 86,
+              "framework::selector::parse::read_ident": 81,
+              "framework::selector::parse::split_top": 73
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1375,
+              "<framework::value::Value>::without_slash": 827,
+              "[unresolved]": 523,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 465,
+              "framework::eval::binop::eval_binary": 456,
+              "HashMap/HashSet": 296,
+              "<framework::eval::Evaluator>::residual": 254,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 232
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 164,
+              "<alloc::string::String as core::iter::traits::collect::Extend<char>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<char>>>": 78,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 75,
+              "framework::value::push_quoted_with_styled": 56,
+              "framework::builtins::call_dispatched": 34,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 31,
+              "framework::value::push_unquoted": 27,
+              "[unresolved]": 26
+            },
+            "functions": {
+              "framework::eval::specialize::execute": 88,
+              "framework::builtins::global_builtin_replacement": 77,
+              "<framework::eval::Evaluator>::call_function": 75,
+              "functions::f7": 55,
+              "HashMap/HashSet": 50,
+              "[unresolved]": 33,
+              "core::ptr::drop_glue::<framework::value::Value>": 15,
+              "<framework::eval::Evaluator>::leave_call": 13
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 180,
+              "<framework::eval::Evaluator>::set_declared_variable": 161,
+              "<framework::eval::Evaluator>::apply_var": 117,
+              "[unresolved]": 52,
+              "core::ptr::drop_glue::<framework::value::Value>": 36,
+              "<framework::eval::slots::Frame>::get_mut": 29,
+              "<framework::eval::slots::Frame>::insert_at": 29,
+              "<framework::eval::Evaluator>::set_local": 16
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 20,
+              "<framework::eval::Evaluator>::exec_include": 11,
+              "core::slice::memchr::memchr_aligned": 10,
+              "<framework::eval::Evaluator>::leave_module_file": 10,
+              "HashMap/HashSet": 9,
+              "<framework::eval::Evaluator>::push_scope": 7,
+              "framework::eval::normalize_arg_name": 7,
+              "[unresolved]": 7
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 253,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 19,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 19,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 10,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 7,
+              "<framework::value::Value>::without_slash": 4,
+              "<framework::eval::Evaluator>::residual": 2,
+              "<framework::eval::Evaluator>::absent_function": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 69,
+              "<framework::eval::slots::Frame>::insert_at": 54,
+              "<framework::eval::Evaluator>::enter_callable": 48,
+              "<framework::eval::Evaluator>::leave_callable": 44,
+              "<framework::eval::Evaluator>::pop_scope": 24,
+              "core::ptr::drop_glue::<framework::value::Value>": 15,
+              "<framework::eval::Evaluator>::enter_origin_file": 13,
+              "[unresolved]": 10
+            }
+          }
+        }
+      },
+      "cycles:u": {
+        "after": {
+          "iterations": 14,
+          "samples": 13955,
+          "rooted": 13942,
+          "call_tree": 6976,
+          "exclusive": {
+            "pipeline": 611,
+            "parse": 1558,
+            "emit": 778,
+            "validate": 21,
+            "statements": 1415,
+            "rules": 1151,
+            "declarations": 469,
+            "extend": 1966,
+            "modules": 0,
+            "expressions": 4103,
+            "builtins": 525,
+            "functions": 253,
+            "function_body": 481,
+            "mixins": 88,
+            "arguments": 264,
+            "bindings": 259
+          },
+          "inclusive": {
+            "compile": 13942,
+            "compile_inner": 13929,
+            "parse_inner": 1558,
+            "emit": 778,
+            "validate_declarations": 21,
+            "eval_sheet": 12538,
+            "exec": 10535,
+            "eval_style_rule": 5407,
+            "eval_decl": 1168,
+            "eval_custom_decl": 881,
+            "apply_extends": 1966,
+            "load_module": 0,
+            "eval_expr_inner": 5736,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 525,
+            "call_module": 0,
+            "call_function": 3024,
+            "run_fn_body": 2856,
+            "exec_include": 6125,
+            "run_mixin": 6108,
+            "eval_call_args_inner": 1352,
+            "bind_evaled_into_scope": 605,
+            "enter_callable": 48,
+            "leave_callable": 73
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 150,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 83,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 73,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 69,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 40,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 35,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 29,
+              "core::ptr::drop_glue::<framework::ast::Template>": 28
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 187,
+              "<framework::parser::Parser>::parse_statements_into": 172,
+              "<framework::parser::Parser>::parse_template_mode": 99,
+              "<framework::parser::Parser>::skip_ws_inline": 96,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 86,
+              "<framework::parser::Parser>::scan_ident_into_scratch::<true>": 74,
+              "<framework::parser::Parser>::skip_trivia": 71,
+              "[unresolved]": 70
+            },
+            "emit": {
+              "[unresolved]": 205,
+              "framework::emit::emit_node_expanded": 145,
+              "framework::emit::emit_item_expanded": 123,
+              "framework::emit::write_selector_list": 61,
+              "<framework::selector::Complex>::render": 53,
+              "core::slice::memchr::memchr_aligned": 25,
+              "framework::emit::emit_decl_value_expanded": 19,
+              "<framework::selector::Simple>::render": 16
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 21
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 160,
+              "[unresolved]": 116,
+              "<framework::eval::Evaluator>::set_declared_variable": 74,
+              "HashMap/HashSet": 56,
+              "<framework::eval::slots::Frame>::insert_at": 42,
+              "framework::value::drop_work": 41,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 40,
+              "<framework::eval::Evaluator>::apply_var": 36
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 344,
+              "framework::eval::normalize_selector_slow": 55,
+              "framework::eval::split_commas": 47,
+              "[unresolved]": 44,
+              "<framework::eval::ResolvedSelectors>::push_owned": 38,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 33,
+              "framework::eval::find_stray_selector_char": 30,
+              "<framework::eval::Sink>::flush_rule_block": 28
+            },
+            "declarations": {
+              "[unresolved]": 52,
+              "framework::value::push_num": 46,
+              "framework::value::push_unquoted": 38,
+              "<framework::eval::Evaluator>::eval_decl": 31,
+              "<framework::eval::Evaluator>::eval_template_parts": 25,
+              "framework::ryu::format64": 25,
+              "core::ptr::drop_glue::<framework::value::Value>": 23,
+              "<framework::value::Value>::write_css": 19
+            },
+            "extend": {
+              "[unresolved]": 273,
+              "framework::eval::rewrite_with_scopes": 241,
+              "<framework::eval::MediaWalk>::nodes": 132,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 92,
+              "HashMap/HashSet": 91,
+              "framework::selector::extend_complex_breaks": 74,
+              "core::slice::memchr::memchr_aligned": 69,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 68
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1030,
+              "[unresolved]": 332,
+              "<framework::value::Value>::without_slash": 259,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 256,
+              "HashMap/HashSet": 205,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 176,
+              "<framework::eval::Evaluator>::eval_if_function": 129,
+              "<framework::eval::Evaluator>::residual": 107
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 104,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 41,
+              "framework::builtins::call_dispatched": 33,
+              "<alloc::string::String as core::iter::traits::collect::Extend<char>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<char>>>": 31,
+              "<framework::value::Value as core::clone::Clone>::clone": 24,
+              "[unresolved]": 20,
+              "framework::builtins::color::try_call": 20,
+              "framework::value::push_unquoted": 18
+            },
+            "functions": {
+              "<framework::eval::Evaluator>::call_function": 55,
+              "framework::builtins::global_builtin_replacement": 41,
+              "functions::f7": 32,
+              "framework::eval::specialize::execute": 32,
+              "[unresolved]": 20,
+              "HashMap/HashSet": 11,
+              "core::ptr::drop_glue::<framework::value::Value>": 8,
+              "core::ptr::drop_glue::<core::option::Option<alloc::string::String>>": 8
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::run_fn_body": 101,
+              "<framework::eval::Evaluator>::set_declared_variable": 93,
+              "[unresolved]": 60,
+              "<framework::eval::Evaluator>::apply_var": 54,
+              "<framework::eval::slots::Frame>::insert_at": 29,
+              "core::ptr::drop_glue::<framework::value::Value>": 28,
+              "<framework::eval::slots::Frame>::get_mut": 19,
+              "<framework::eval::Evaluator>::absent_function": 13
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::run_mixin": 18,
+              "HashMap/HashSet": 14,
+              "framework::eval::body_uses_content": 11,
+              "<framework::eval::Evaluator>::exec_include": 9,
+              "framework::eval::normalize_arg_name": 6,
+              "core::slice::memchr::memchr_aligned": 5,
+              "[unresolved]": 5,
+              "<framework::eval::Evaluator>::leave_module_file": 5
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 222,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 9,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 7,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 6,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 6,
+              "[unresolved]": 5,
+              "<framework::eval::Evaluator>::absent_function": 2,
+              "<framework::value::Value>::without_slash": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 65,
+              "<framework::eval::slots::Frame>::insert_at": 47,
+              "<framework::eval::Evaluator>::enter_callable": 41,
+              "<framework::eval::Evaluator>::leave_callable": 28,
+              "core::ptr::drop_glue::<framework::value::Value>": 20,
+              "<framework::eval::Evaluator>::pop_scope": 14,
+              "core::slice::memchr::memchr_aligned": 6,
+              "<framework::eval::Evaluator>::enter_origin_file": 6
+            }
+          }
+        },
+        "before": {
+          "iterations": 14,
+          "samples": 14743,
+          "rooted": 14733,
+          "call_tree": 7695,
+          "exclusive": {
+            "pipeline": 626,
+            "parse": 1560,
+            "emit": 789,
+            "validate": 14,
+            "statements": 1495,
+            "rules": 1132,
+            "declarations": 461,
+            "extend": 1989,
+            "modules": 0,
+            "expressions": 4705,
+            "builtins": 597,
+            "functions": 295,
+            "function_body": 470,
+            "mixins": 108,
+            "arguments": 251,
+            "bindings": 241
+          },
+          "inclusive": {
+            "compile": 14733,
+            "compile_inner": 14724,
+            "parse_inner": 1560,
+            "emit": 789,
+            "validate_declarations": 14,
+            "eval_sheet": 13304,
+            "exec": 11269,
+            "eval_style_rule": 5621,
+            "eval_decl": 1180,
+            "eval_custom_decl": 898,
+            "apply_extends": 1989,
+            "load_module": 0,
+            "eval_expr_inner": 6417,
+            "eval_builtin_module_call": 0,
+            "call_dispatched": 597,
+            "call_module": 0,
+            "call_function": 3444,
+            "run_fn_body": 3253,
+            "exec_include": 6762,
+            "run_mixin": 6731,
+            "eval_call_args_inner": 1347,
+            "bind_evaled_into_scope": 598,
+            "enter_callable": 52,
+            "leave_callable": 67
+          },
+          "leaf": {
+            "pipeline": {
+              "core::ptr::drop_glue::<framework::ast::Expr>": 148,
+              "core::ptr::drop_glue::<framework::eval::OutItem>": 105,
+              "core::ptr::drop_glue::<framework::eval::OutNode>": 81,
+              "core::ptr::drop_glue::<framework::ast::Stmt>": 55,
+              "core::ptr::drop_glue::<alloc::vec::Vec<framework::selector::ComplexComponent>>": 37,
+              "core::ptr::drop_glue::<alloc::vec::Vec<alloc::string::String>>": 35,
+              "<alloc::rc::Rc<str>>::drop_slow": 32,
+              "core::ptr::drop_glue::<framework::selector::Simple>": 28
+            },
+            "parse": {
+              "<framework::parser::Parser>::scan_ident_to_scratch": 208,
+              "<framework::parser::Parser>::parse_statements_into": 171,
+              "<framework::parser::Parser>::parse_template_mode": 116,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 100,
+              "<framework::parser::Parser>::skip_ws_inline": 85,
+              "<framework::parser::Parser>::try_keyword": 79,
+              "<framework::parser::Parser>::scan_ident_into_scratch::<true>": 67,
+              "[unresolved]": 59
+            },
+            "emit": {
+              "[unresolved]": 231,
+              "framework::emit::emit_node_expanded": 132,
+              "framework::emit::emit_item_expanded": 108,
+              "framework::emit::write_selector_list": 65,
+              "<framework::selector::Complex>::render": 53,
+              "core::slice::memchr::memchr_aligned": 29,
+              "framework::emit::emit_decl_value_expanded": 25,
+              "<framework::selector::Simple>::render": 19
+            },
+            "validate": {
+              "framework::eval::validate_decl_scope": 14
+            },
+            "statements": {
+              "<framework::eval::Evaluator>::exec": 226,
+              "[unresolved]": 141,
+              "<framework::eval::Evaluator>::set_declared_variable": 73,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 43,
+              "<core::hash::BuildHasherDefault<framework::fxhash::FxHasher> as core::hash::BuildHasher>::hash_one::<&(&str, alloc::string::String, alloc::rc::Rc<str>, u32, u32)>": 39,
+              "framework::ast_writer::walk_expr": 38,
+              "HashMap/HashSet": 38,
+              "<framework::eval::slots::Frame>::insert_at": 38
+            },
+            "rules": {
+              "<framework::eval::Evaluator>::eval_style_rule": 307,
+              "[unresolved]": 57,
+              "framework::eval::normalize_selector_slow": 57,
+              "framework::eval::split_commas": 48,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 41,
+              "<framework::eval::ResolvedSelectors>::push_owned": 31,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 29,
+              "framework::eval::complex_selector_is_bogus": 29
+            },
+            "declarations": {
+              "framework::value::push_unquoted": 50,
+              "framework::value::push_num": 43,
+              "[unresolved]": 43,
+              "<framework::eval::Evaluator>::eval_decl": 35,
+              "framework::ryu::format64": 30,
+              "<framework::eval::Evaluator>::eval_template_parts": 26,
+              "core::ptr::drop_glue::<framework::value::Value>": 19,
+              "<framework::value::Value>::write_css": 18
+            },
+            "extend": {
+              "framework::eval::rewrite_with_scopes": 254,
+              "[unresolved]": 242,
+              "<framework::eval::MediaWalk>::nodes": 115,
+              "core::slice::memchr::memchr_aligned": 96,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 91,
+              "framework::selector::extend_complex_breaks": 91,
+              "HashMap/HashSet": 88,
+              "<core::hash::BuildHasherDefault<framework::fxhash::FxHasher> as core::hash::BuildHasher>::hash_one::<&(alloc::rc::Rc<alloc::vec::Vec<alloc::string::String>>, alloc::vec::Vec<bool>,": 61
+            },
+            "modules": {},
+            "expressions": {
+              "<framework::eval::Evaluator>::eval_expr_inner": 1018,
+              "<framework::value::Value>::without_slash": 480,
+              "[unresolved]": 408,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 330,
+              "framework::eval::binop::eval_binary": 229,
+              "HashMap/HashSet": 210,
+              "<framework::eval::Evaluator>::emit_call_deprecations_with": 199,
+              "<framework::eval::Evaluator>::residual": 182
+            },
+            "builtins": {
+              "framework::builtins::call_body_from": 123,
+              "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter": 44,
+              "<alloc::string::String as core::iter::traits::collect::Extend<char>>::extend::<core::iter::adapters::cloned::Cloned<core::slice::iter::Iter<char>>>": 32,
+              "<framework::value::Value as core::clone::Clone>::clone": 31,
+              "[unresolved]": 25,
+              "framework::builtins::call_dispatched": 21,
+              "framework::value::push_quoted_with_styled": 21,
+              "framework::builtins::color::try_call": 20
+            },
+            "functions": {
+              "framework::eval::specialize::execute": 66,
+              "<framework::eval::Evaluator>::call_function": 50,
+              "functions::f7": 39,
+              "framework::builtins::global_builtin_replacement": 28,
+              "[unresolved]": 25,
+              "HashMap/HashSet": 17,
+              "core::ptr::drop_glue::<framework::value::Value>": 9,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 8
+            },
+            "function_body": {
+              "<framework::eval::Evaluator>::set_declared_variable": 96,
+              "<framework::eval::Evaluator>::run_fn_body": 91,
+              "<framework::eval::Evaluator>::apply_var": 69,
+              "[unresolved]": 36,
+              "<framework::eval::slots::Frame>::insert_at": 32,
+              "core::ptr::drop_glue::<framework::value::Value>": 15,
+              "<framework::eval::slots::Frame>::get_mut": 14,
+              "<framework::eval::Evaluator>::pop_scope": 12
+            },
+            "mixins": {
+              "<framework::eval::Evaluator>::exec_include": 15,
+              "<framework::eval::Evaluator>::run_mixin": 14,
+              "framework::eval::body_uses_content": 11,
+              "[unresolved]": 10,
+              "HashMap/HashSet": 10,
+              "framework::eval::normalize_arg_name": 9,
+              "core::slice::memchr::memchr_aligned": 9,
+              "<framework::eval::Evaluator>::leave_module_file": 5
+            },
+            "arguments": {
+              "<framework::eval::Evaluator>::eval_call_args_inner": 196,
+              "<framework::eval::Evaluator>::read_site::<framework::value::Value, <framework::value::Value as core::clone::Clone>::clone>": 13,
+              "<alloc::raw_vec::RawVecInner>::finish_grow": 12,
+              "__rustc::__rust_no_alloc_shim_is_unstable_v2": 10,
+              "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc": 6,
+              "<framework::eval::Evaluator>::lookup_function": 3,
+              "<framework::eval::Evaluator>::residual": 2,
+              "<framework::eval::Evaluator>::absent_function": 2
+            },
+            "bindings": {
+              "<framework::eval::Evaluator>::bind_evaled_into_scope": 51,
+              "<framework::eval::slots::Frame>::insert_at": 44,
+              "<framework::eval::Evaluator>::enter_callable": 34,
+              "<framework::eval::Evaluator>::leave_callable": 27,
+              "<framework::eval::Evaluator>::enter_origin_file": 16,
+              "<framework::eval::Evaluator>::pop_scope": 14,
+              "core::ptr::drop_glue::<framework::value::Value>": 13,
+              "[unresolved]": 6
+            }
+          }
+        }
+      }
+    }
+  }
+}

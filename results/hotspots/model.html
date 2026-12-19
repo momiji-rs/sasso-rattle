@@ -1,0 +1,1173 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasso · Compile profile</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142737;--muted:#53657a;--blue:#6479b1;--teal:#007663;--line:#d5dfe5}
+body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1080px,94%);margin:32px auto}
+header,nav,.controls,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,nav{justify-content:space-between}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.04em;margin:0 0 8px}
+small{font-weight:700;letter-spacing:.1em;color:var(--teal)}
+select,button{padding:8px 10px;border:1px solid #bfccd5;border-radius:6px;background:white;color:inherit;font:inherit;cursor:pointer}
+button:hover,select:hover{background:#eaf5f2;border-color:var(--teal)}
+button:focus-visible,select:focus-visible{outline:3px solid #de7615}
+.controls select{font-weight:600}
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#38505c;border-radius:12px;overflow:hidden;margin:15px 0 22px}
+section div{background:#162e3d;color:#dce9f0;padding:15px 20px;font-size:14px}
+output{display:block;font-size:30px;letter-spacing:-.03em;font-weight:700;color:white}
+section div:nth-child(3) output{color:#80ead0}
+article{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+nav{padding:16px}
+.legend span:before{display:inline-block;content:"";height:10px;width:10px;margin-right:6px;background:var(--blue);border-radius:2px}
+.legend span+span:before{background:var(--teal)}
+nav,footer,p{font-size:14px;color:var(--muted)}
+p{margin:0 16px 14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:8px 16px;text-align:right;border-top:1px solid var(--line)}
+th:first-child{text-align:left}
+thead{background:#eef3f6;color:#435564}
+tbody th{font-weight:600}
+td:nth-child(3){color:var(--teal);font-weight:650}
+td:nth-child(4){width:34%}
+td select{width:85px;padding:5px}
+i{display:block;background:var(--blue);height:7px;border-radius:2px}
+i+i{background:var(--teal);margin-top:3px}
+footer{margin:14px 4px}footer b{color:var(--ink)}
+@media(max-width:740px){
+main{margin:18px auto}section{grid-template-columns:repeat(2,1fr)}
+section div{padding:10px;font-size:12px}output{font-size:23px}
+nav,select,button{font-size:13px}nav{padding:12px}
+th,td{font-size:12px;padding:7px 4px}
+th:nth-child(4),td:nth-child(4){display:none}
+td select{width:64px}p{font-size:13px;margin-left:12px}
+th:first-child{padding-left:10px}
+}
+</style>
+<main>
+<header><div><small>SASSO-RATTLE / EXPERIMENT 27</small><h1>Where compile work goes</h1></div>
+<div class="controls">
+<select id="sheet" aria-label="Workload"></select><select id="cpu" aria-label="CPU"></select>
+<select id="metric" aria-label="Event"><option value="cycles">User cycles</option><option value="instructions">User instructions</option></select>
+</div></header>
+<section aria-live="polite">
+<div>Measured vs stock<output id="measured"></output></div>
+<div>Model vs experiment 26<output id="gain"></output></div>
+<div>Model vs stock<output id="modeled"></output></div>
+<div>Remaining cut for 10×<output id="gap"></output></div>
+</section>
+<article>
+<nav><div class="legend"><span>Experiment 20</span><span>Experiment 26</span></div>
+<div class="controls">
+<button data-action="reset">Reset</button>
+<button data-action="selectors">Rules + extend 2×</button>
+<button data-action="eval">Evaluator 10×</button>
+<button data-action="free">Free evaluator</button>
+</div></nav>
+<p id="caption"></p>
+<table>
+<thead><tr><th scope="col">Phase</th><th scope="col">Exp. 20</th><th scope="col">Exp. 26</th><th scope="col" style="text-align:left">Estimated work per compile</th><th scope="col">Model</th></tr></thead>
+<tbody></tbody>
+</table>
+</article>
+<footer>
+<b id="samples"></b>
+<p style="margin:6px 0">Shares come from samples inside compile. Bar lengths use the same scale for both builds, multiplying each share by that build’s median event count. The model changes experiment 26 while holding all other work fixed. Evaluator presets cover expressions through extension, including statements and style rules. Free removes the selected cost entirely.</p>
+<div id="note"></div>
+</footer>
+</main>
+<script id="profiles" type="application/json">{
+  "cases": {
+    "bootstrap": {
+      "9": {
+        "cycles": {
+          "stock": 230940520.1666667,
+          "before": {
+            "total": 107644226.83333334,
+            "shares": {
+              "Parse and validate": 0.10972999102271942,
+              "Expressions": 0.3177266763345073,
+              "Builtins": 0.042469442718044335,
+              "Functions and mixins": 0.09253504592224295,
+              "Statements and modules": 0.13679994475519647,
+              "Style rules": 0.07844762102064774,
+              "@extend": 0.1344520406049306,
+              "Emit CSS": 0.05027277121745736,
+              "Pipeline": 0.03756646640425385
+            },
+            "rooted": 14481,
+            "samples": 14500,
+            "call_tree": 0.5336648021545474,
+            "bindings": 0.016228161038602307,
+            "observer": 0.014976189441439969
+          },
+          "after": {
+            "total": 107333952.16666666,
+            "shares": {
+              "Parse and validate": 0.11678335939093196,
+              "Expressions": 0.29617293181972676,
+              "Builtins": 0.039630208687376794,
+              "Functions and mixins": 0.0973421249405207,
+              "Statements and modules": 0.13853578954523826,
+              "Style rules": 0.07878458296512814,
+              "@extend": 0.1408469852491333,
+              "Emit CSS": 0.05302154850112161,
+              "Pipeline": 0.03888246890082252
+            },
+            "rooted": 14711,
+            "samples": 14732,
+            "call_tree": 0.5115219903473591,
+            "bindings": 0.01549860648494324,
+            "observer": -0.01993245184907788
+          }
+        },
+        "instructions": {
+          "stock": 621297646.5,
+          "before": {
+            "total": 241206329.3333333,
+            "shares": {
+              "Parse and validate": 0.15190735694822888,
+              "Expressions": 0.3728996366939146,
+              "Builtins": 0.04808128973660309,
+              "Functions and mixins": 0.10581289736603088,
+              "Statements and modules": 0.11307901907356949,
+              "Style rules": 0.06664396003633061,
+              "@extend": 0.11154632152588556,
+              "Emit CSS": 0.018278837420526793,
+              "Pipeline": 0.011750681198910082
+            },
+            "rooted": 17616,
+            "samples": 17619,
+            "call_tree": 0.5990009082652135,
+            "bindings": 0.01952770208900999,
+            "observer": 0.03687958917960299
+          },
+          "after": {
+            "total": 226015253.16666666,
+            "shares": {
+              "Parse and validate": 0.16555530006898136,
+              "Expressions": 0.33576684295240283,
+              "Builtins": 0.050298919291791214,
+              "Functions and mixins": 0.10525408139802253,
+              "Statements and modules": 0.1237640836974017,
+              "Style rules": 0.07363761784318235,
+              "@extend": 0.11542883421476201,
+              "Emit CSS": 0.018280064382616694,
+              "Pipeline": 0.012014256150839273
+            },
+            "rooted": 17396,
+            "samples": 17401,
+            "call_tree": 0.5750747298229478,
+            "bindings": 0.01770521959071051,
+            "observer": 0.03490395178852235
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 336416416.3333334,
+          "before": {
+            "total": 164498363.0,
+            "shares": {
+              "Parse and validate": 0.10683499626688386,
+              "Expressions": 0.3193511165410982,
+              "Builtins": 0.04052127876196294,
+              "Functions and mixins": 0.09264915495825697,
+              "Statements and modules": 0.13276318468743636,
+              "Style rules": 0.0768343175184959,
+              "@extend": 0.13500305436774587,
+              "Emit CSS": 0.05355324781103645,
+              "Pipeline": 0.04248964908708342
+            },
+            "rooted": 14733,
+            "samples": 14743,
+            "call_tree": 0.5222968845448992,
+            "bindings": 0.016357836150139145,
+            "observer": -0.00488806789321472
+          },
+          "after": {
+            "total": 155438754.5,
+            "shares": {
+              "Parse and validate": 0.11325491321187778,
+              "Expressions": 0.29429063262085786,
+              "Builtins": 0.0376560034428346,
+              "Functions and mixins": 0.09647109453450008,
+              "Statements and modules": 0.13513125806914358,
+              "Style rules": 0.08255630469086214,
+              "@extend": 0.14101276717831016,
+              "Emit CSS": 0.055802610816238704,
+              "Pipeline": 0.04382441543537512
+            },
+            "rooted": 13942,
+            "samples": 13955,
+            "call_tree": 0.5003586286042174,
+            "bindings": 0.01857696169846507,
+            "observer": 0.0037888363291023186
+          }
+        },
+        "instructions": {
+          "stock": 621297965.3333333,
+          "before": {
+            "total": 241206568.8333333,
+            "shares": {
+              "Parse and validate": 0.15822713431825872,
+              "Expressions": 0.37137701590165784,
+              "Builtins": 0.04731025149430473,
+              "Functions and mixins": 0.10973271681515732,
+              "Statements and modules": 0.10691327393707004,
+              "Style rules": 0.0671027404984775,
+              "@extend": 0.1095635502424721,
+              "Emit CSS": 0.018213600992443894,
+              "Pipeline": 0.01155971580015789
+            },
+            "rooted": 17734,
+            "samples": 17745,
+            "call_tree": 0.5964249464305853,
+            "bindings": 0.017762490131949926,
+            "observer": 0.036878785583488005
+          },
+          "after": {
+            "total": 226015435.0,
+            "shares": {
+              "Parse and validate": 0.16611965221396902,
+              "Expressions": 0.34392813957505614,
+              "Builtins": 0.051189036678758564,
+              "Functions and mixins": 0.10272355616974722,
+              "Statements and modules": 0.11613980537801577,
+              "Style rules": 0.07237864916220418,
+              "@extend": 0.11700351240859101,
+              "Emit CSS": 0.018368169516899867,
+              "Pipeline": 0.01214947889675822
+            },
+            "rooted": 17367,
+            "samples": 17377,
+            "call_tree": 0.5730984050210168,
+            "bindings": 0.01750446248632464,
+            "observer": 0.034903845541935485
+          }
+        }
+      }
+    },
+    "bulma": {
+      "9": {
+        "cycles": {
+          "stock": 819178838.0,
+          "before": {
+            "total": 266379414.1666667,
+            "shares": {
+              "Parse and validate": 0.06343787217149663,
+              "Expressions": 0.27137753076617704,
+              "Builtins": 0.06018261214767765,
+              "Functions and mixins": 0.15609368797141723,
+              "Statements and modules": 0.1704247717348154,
+              "Style rules": 0.06728860658991663,
+              "@extend": 0.11524414450178642,
+              "Emit CSS": 0.055101230647082174,
+              "Pipeline": 0.04084954346963081
+            },
+            "rooted": 25190,
+            "samples": 25210,
+            "call_tree": 0.558237395791981,
+            "bindings": 0.011830091306073839,
+            "observer": 0.01590229865641768
+          },
+          "after": {
+            "total": 259798024.33333334,
+            "shares": {
+              "Parse and validate": 0.06560943770246096,
+              "Expressions": 0.23212299956486002,
+              "Builtins": 0.06657641541362472,
+              "Functions and mixins": 0.1608567422520911,
+              "Statements and modules": 0.1819852052410192,
+              "Style rules": 0.07029927960160519,
+              "@extend": 0.12067881835323696,
+              "Emit CSS": 0.05671324275975439,
+              "Pipeline": 0.04515785911134748
+            },
+            "rooted": 20683,
+            "samples": 20694,
+            "call_tree": 0.5427645892762172,
+            "bindings": 0.010926848136150462,
+            "observer": -0.07709250439732307
+          }
+        },
+        "instructions": {
+          "stock": 1676812411.6666667,
+          "before": {
+            "total": 464941035.1666666,
+            "shares": {
+              "Parse and validate": 0.09871087779918931,
+              "Expressions": 0.311748288922852,
+              "Builtins": 0.06365871486477506,
+              "Functions and mixins": 0.16645624293973021,
+              "Statements and modules": 0.15014286663565685,
+              "Style rules": 0.07056947305468803,
+              "@extend": 0.11033955744567746,
+              "Emit CSS": 0.016977872283872684,
+              "Pipeline": 0.011396106053558376
+            },
+            "rooted": 30098,
+            "samples": 30104,
+            "call_tree": 0.6226659578709549,
+            "bindings": 0.011927702837397833,
+            "observer": 0.0352770303316432
+          },
+          "after": {
+            "total": 428901125.5,
+            "shares": {
+              "Parse and validate": 0.11118030273998851,
+              "Expressions": 0.26168806284728874,
+              "Builtins": 0.06586510825828702,
+              "Functions and mixins": 0.1766621958229546,
+              "Statements and modules": 0.15204062080858402,
+              "Style rules": 0.07070319984671393,
+              "@extend": 0.12100019160758765,
+              "Emit CSS": 0.024477869323625216,
+              "Pipeline": 0.0163824487449703
+            },
+            "rooted": 20876,
+            "samples": 20884,
+            "call_tree": 0.5821517532094271,
+            "bindings": 0.011400651465798045,
+            "observer": 0.036023649542354486
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 903343345.5,
+          "before": {
+            "total": 291905913.5,
+            "shares": {
+              "Parse and validate": 0.06116929945054945,
+              "Expressions": 0.2707331730769231,
+              "Builtins": 0.05674793956043956,
+              "Functions and mixins": 0.1501974587912088,
+              "Statements and modules": 0.16942822802197802,
+              "Style rules": 0.06709306318681318,
+              "@extend": 0.12208104395604395,
+              "Emit CSS": 0.0571771978021978,
+              "Pipeline": 0.04537259615384615
+            },
+            "rooted": 23296,
+            "samples": 23314,
+            "call_tree": 0.5439131181318682,
+            "bindings": 0.01253434065934066,
+            "observer": 0.054429444323904175
+          },
+          "after": {
+            "total": 276499021.1666666,
+            "shares": {
+              "Parse and validate": 0.06796116504854369,
+              "Expressions": 0.2252517920333908,
+              "Builtins": 0.06333363578622629,
+              "Functions and mixins": 0.16173668451138734,
+              "Statements and modules": 0.17757009345794392,
+              "Style rules": 0.07308774158424826,
+              "@extend": 0.12444424280918247,
+              "Emit CSS": 0.059023682061518916,
+              "Pipeline": 0.0475909627075583
+            },
+            "rooted": 22042,
+            "samples": 22068,
+            "call_tree": 0.5230015425097541,
+            "bindings": 0.01147808728790491,
+            "observer": 0.03547888569469304
+          }
+        },
+        "instructions": {
+          "stock": 1676812467.3333335,
+          "before": {
+            "total": 464941172.3333334,
+            "shares": {
+              "Parse and validate": 0.10379105718713384,
+              "Expressions": 0.3098612843481876,
+              "Builtins": 0.060513285708886116,
+              "Functions and mixins": 0.16815965528971538,
+              "Statements and modules": 0.14468760630456967,
+              "Style rules": 0.0679215330536342,
+              "@extend": 0.11286238046641721,
+              "Emit CSS": 0.019352156329137848,
+              "Pipeline": 0.0128510413123181
+            },
+            "rooted": 26457,
+            "samples": 26466,
+            "call_tree": 0.6118985523679934,
+            "bindings": 0.01171712590240768,
+            "observer": 0.035277177291813455
+          },
+          "after": {
+            "total": 428901252.1666666,
+            "shares": {
+              "Parse and validate": 0.10701276791534067,
+              "Expressions": 0.2628733560829723,
+              "Builtins": 0.06479812890610023,
+              "Functions and mixins": 0.17875081476937235,
+              "Statements and modules": 0.1519113530922894,
+              "Style rules": 0.07461370346229056,
+              "@extend": 0.1274107587899237,
+              "Emit CSS": 0.01959280702427054,
+              "Pipeline": 0.013036309957440283
+            },
+            "rooted": 26081,
+            "samples": 26089,
+            "call_tree": 0.5818411870710479,
+            "bindings": 0.013688125455312295,
+            "observer": 0.03602391169361607
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "9": {
+        "cycles": {
+          "stock": 32052875.85714286,
+          "before": {
+            "total": 29649249.285714287,
+            "shares": {
+              "Parse and validate": 0.254516317016317,
+              "Expressions": 0.20381701631701632,
+              "Builtins": 0.02607808857808858,
+              "Functions and mixins": 0.036567599067599064,
+              "Statements and modules": 0.20541958041958042,
+              "Style rules": 0.16826923076923078,
+              "@extend": 0.027389277389277388,
+              "Emit CSS": 0.04705710955710956,
+              "Pipeline": 0.030885780885780884
+            },
+            "rooted": 6864,
+            "samples": 6875,
+            "call_tree": 0.06118881118881119,
+            "bindings": 0.004662004662004662,
+            "observer": 0.006707558411078951
+          },
+          "after": {
+            "total": 29926653.375,
+            "shares": {
+              "Parse and validate": 0.2767179487179487,
+              "Expressions": 0.21846153846153846,
+              "Builtins": 0.024615384615384615,
+              "Functions and mixins": 0.032615384615384616,
+              "Statements and modules": 0.20348717948717948,
+              "Style rules": 0.16574358974358974,
+              "@extend": 0.021948717948717947,
+              "Emit CSS": 0.033846153846153845,
+              "Pipeline": 0.022564102564102566
+            },
+            "rooted": 4875,
+            "samples": 4886,
+            "call_tree": 0.06441025641025641,
+            "bindings": 0.0036923076923076922,
+            "observer": 0.00874362300793008
+          }
+        },
+        "instructions": {
+          "stock": 51033396.21428572,
+          "before": {
+            "total": 49407017.21428572,
+            "shares": {
+              "Parse and validate": 0.34505672609400323,
+              "Expressions": 0.17990275526742303,
+              "Builtins": 0.027552674230145867,
+              "Functions and mixins": 0.03354943273905997,
+              "Statements and modules": 0.17941653160453808,
+              "Style rules": 0.14100486223662884,
+              "@extend": 0.005348460291734198,
+              "Emit CSS": 0.046191247974068074,
+              "Pipeline": 0.0419773095623987
+            },
+            "rooted": 6170,
+            "samples": 6174,
+            "call_tree": 0.04781199351701783,
+            "bindings": 0.0043760129659643435,
+            "observer": 0.029831864210277725
+          },
+          "after": {
+            "total": 49353711.4375,
+            "shares": {
+              "Parse and validate": 0.327438370846731,
+              "Expressions": 0.18180600214362272,
+              "Builtins": 0.03242229367631297,
+              "Functions and mixins": 0.03536977491961415,
+              "Statements and modules": 0.17778670953912112,
+              "Style rules": 0.15072347266881028,
+              "@extend": 0.00669882100750268,
+              "Emit CSS": 0.04608788853161844,
+              "Pipeline": 0.041666666666666664
+            },
+            "rooted": 7464,
+            "samples": 7466,
+            "call_tree": 0.04890139335476956,
+            "bindings": 0.0049571275455519825,
+            "observer": 0.030108025703026398
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 34033259.42857143,
+          "before": {
+            "total": 32202643.785714284,
+            "shares": {
+              "Parse and validate": 0.23894202032277345,
+              "Expressions": 0.19142259414225943,
+              "Builtins": 0.022414823670053794,
+              "Functions and mixins": 0.03571428571428571,
+              "Statements and modules": 0.20606694560669456,
+              "Style rules": 0.16019127316198445,
+              "@extend": 0.03646144650328751,
+              "Emit CSS": 0.06664674237895996,
+              "Pipeline": 0.04213986849970114
+            },
+            "rooted": 6692,
+            "samples": 6703,
+            "call_tree": 0.06276150627615062,
+            "bindings": 0.005080693365212194,
+            "observer": 0.016158360538157446
+          },
+          "after": {
+            "total": 33111161.5,
+            "shares": {
+              "Parse and validate": 0.24245089416593374,
+              "Expressions": 0.19730284374083845,
+              "Builtins": 0.022867194371152155,
+              "Functions and mixins": 0.04016417472881853,
+              "Statements and modules": 0.2060979184989739,
+              "Style rules": 0.15537965406039284,
+              "@extend": 0.03283494576370566,
+              "Emit CSS": 0.0595133391967165,
+              "Pipeline": 0.043389035473468195
+            },
+            "rooted": 6822,
+            "samples": 6834,
+            "call_tree": 0.06347112283787745,
+            "bindings": 0.00454412195836998,
+            "observer": -0.051277437066047926
+          }
+        },
+        "instructions": {
+          "stock": 51033395.28571428,
+          "before": {
+            "total": 49407062.35714286,
+            "shares": {
+              "Parse and validate": 0.34290271132376393,
+              "Expressions": 0.18806485911749068,
+              "Builtins": 0.027777777777777776,
+              "Functions and mixins": 0.04319510898458267,
+              "Statements and modules": 0.1814194577352472,
+              "Style rules": 0.13197767145135567,
+              "@extend": 0.007309941520467836,
+              "Emit CSS": 0.03907496012759171,
+              "Pipeline": 0.03827751196172249
+            },
+            "rooted": 7524,
+            "samples": 7528,
+            "call_tree": 0.06087187666135035,
+            "bindings": 0.006512493354598618,
+            "observer": 0.029832201273515713
+          },
+          "after": {
+            "total": 49362879.42857143,
+            "shares": {
+              "Parse and validate": 0.32574118844636724,
+              "Expressions": 0.20015269118208423,
+              "Builtins": 0.029902023158162615,
+              "Functions and mixins": 0.03715485430716376,
+              "Statements and modules": 0.18335666115281843,
+              "Style rules": 0.1420027993383382,
+              "@extend": 0.006871103193790558,
+              "Emit CSS": 0.039445222038427284,
+              "Pipeline": 0.03537345718284769
+            },
+            "rooted": 7859,
+            "samples": 7864,
+            "call_tree": 0.05166051660516605,
+            "bindings": 0.004707978114263901,
+            "observer": 0.030100900921049334
+          }
+        }
+      }
+    },
+    "large": {
+      "9": {
+        "cycles": {
+          "stock": 72303690.75,
+          "before": {
+            "total": 64872353.625,
+            "shares": {
+              "Parse and validate": 0.015834348355663823,
+              "Expressions": 0.19488428745432398,
+              "Builtins": 0.03978887535525782,
+              "Functions and mixins": 0.026187576126674786,
+              "Statements and modules": 0.33597239139261065,
+              "Style rules": 0.25395858708891594,
+              "@extend": 0.02050345107592367,
+              "Emit CSS": 0.08181079983759643,
+              "Pipeline": 0.031059683313032885
+            },
+            "rooted": 4926,
+            "samples": 4932,
+            "call_tree": 0.5499390986601705,
+            "bindings": 0.0036540803897685747,
+            "observer": 0.0349000325020965
+          },
+          "after": {
+            "total": 64255483.0,
+            "shares": {
+              "Parse and validate": 0.01628595600676819,
+              "Expressions": 0.1924703891708968,
+              "Builtins": 0.03468697123519458,
+              "Functions and mixins": 0.027495769881556685,
+              "Statements and modules": 0.3293147208121827,
+              "Style rules": 0.23582910321489,
+              "@extend": 0.024746192893401017,
+              "Emit CSS": 0.10384940778341793,
+              "Pipeline": 0.03532148900169205
+            },
+            "rooted": 4728,
+            "samples": 4734,
+            "call_tree": 0.5289763113367174,
+            "bindings": 0.005499153976311337,
+            "observer": 0.02230759824807471
+          }
+        },
+        "instructions": {
+          "stock": 92083272.25,
+          "before": {
+            "total": 85172248.375,
+            "shares": {
+              "Parse and validate": 0.028196043696486567,
+              "Expressions": 0.19117212872748746,
+              "Builtins": 0.036462946560377914,
+              "Functions and mixins": 0.023619722468261,
+              "Statements and modules": 0.35237673457336877,
+              "Style rules": 0.23088278712725124,
+              "@extend": 0.00974313551815766,
+              "Emit CSS": 0.09315028048420432,
+              "Pipeline": 0.03439622084440508
+            },
+            "rooted": 6774,
+            "samples": 6776,
+            "call_tree": 0.5479775612636552,
+            "bindings": 0.004281074697372306,
+            "observer": 0.03222200073804271
+          },
+          "after": {
+            "total": 84939642.625,
+            "shares": {
+              "Parse and validate": 0.027393310265282585,
+              "Expressions": 0.18843713956170705,
+              "Builtins": 0.04065743944636678,
+              "Functions and mixins": 0.024798154555940023,
+              "Statements and modules": 0.3546712802768166,
+              "Style rules": 0.2301038062283737,
+              "@extend": 0.009659746251441753,
+              "Emit CSS": 0.09054209919261823,
+              "Pipeline": 0.03373702422145329
+            },
+            "rooted": 6936,
+            "samples": 6940,
+            "call_tree": 0.5410899653979239,
+            "bindings": 0.004757785467128028,
+            "observer": 0.03285019119186572
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 74357211.5,
+          "before": {
+            "total": 67048746.375,
+            "shares": {
+              "Parse and validate": 0.013324538258575198,
+              "Expressions": 0.15725593667546175,
+              "Builtins": 0.032321899736147755,
+              "Functions and mixins": 0.02216358839050132,
+              "Statements and modules": 0.24722955145118733,
+              "Style rules": 0.1937994722955145,
+              "@extend": 0.04656992084432718,
+              "Emit CSS": 0.19683377308707123,
+              "Pipeline": 0.09050131926121371
+            },
+            "rooted": 7580,
+            "samples": 7592,
+            "call_tree": 0.41160949868073876,
+            "bindings": 0.00474934036939314,
+            "observer": 0.014591121055840928
+          },
+          "after": {
+            "total": 66799964.75,
+            "shares": {
+              "Parse and validate": 0.013102871480345692,
+              "Expressions": 0.1604404795093393,
+              "Builtins": 0.034569277948146085,
+              "Functions and mixins": 0.024533035963200445,
+              "Statements and modules": 0.2529969333705046,
+              "Style rules": 0.18567047672149428,
+              "@extend": 0.04641761918037357,
+              "Emit CSS": 0.19598550320602173,
+              "Pipeline": 0.0862838026205743
+            },
+            "rooted": 7174,
+            "samples": 7183,
+            "call_tree": 0.424310008363535,
+            "bindings": 0.0059938667410092,
+            "observer": 0.03279096603116094
+          }
+        },
+        "instructions": {
+          "stock": 92083273.625,
+          "before": {
+            "total": 85172368.25,
+            "shares": {
+              "Parse and validate": 0.021106094808126412,
+              "Expressions": 0.19785553047404064,
+              "Builtins": 0.04469525959367946,
+              "Functions and mixins": 0.026072234762979683,
+              "Statements and modules": 0.3607223476297968,
+              "Style rules": 0.2425507900677201,
+              "@extend": 0.009029345372460496,
+              "Emit CSS": 0.07121896162528217,
+              "Pipeline": 0.02674943566591422
+            },
+            "rooted": 8860,
+            "samples": 8863,
+            "call_tree": 0.567607223476298,
+            "bindings": 0.004401805869074492,
+            "observer": 0.03222147547834564
+          },
+          "after": {
+            "total": 84939749.25,
+            "shares": {
+              "Parse and validate": 0.024701195219123506,
+              "Expressions": 0.2100929614873838,
+              "Builtins": 0.03904382470119522,
+              "Functions and mixins": 0.028552456839309428,
+              "Statements and modules": 0.3397078353253652,
+              "Style rules": 0.23306772908366533,
+              "@extend": 0.009296148738379814,
+              "Emit CSS": 0.08406374501992032,
+              "Pipeline": 0.03147410358565737
+            },
+            "rooted": 7530,
+            "samples": 7535,
+            "call_tree": 0.550066401062417,
+            "bindings": 0.006640106241699867,
+            "observer": 0.032850054298930065
+          }
+        }
+      }
+    },
+    "extend_heavy": {
+      "9": {
+        "cycles": {
+          "stock": 32878283.92857143,
+          "before": {
+            "total": 30808516.1875,
+            "shares": {
+              "Parse and validate": 0.028376664552948638,
+              "Expressions": 0.007450856055802156,
+              "Builtins": 0.004121750158528852,
+              "Functions and mixins": 0.0007926442612555486,
+              "Statements and modules": 0.022352568167406467,
+              "Style rules": 0.019023462270133164,
+              "@extend": 0.8792010145846544,
+              "Emit CSS": 0.02631578947368421,
+              "Pipeline": 0.012365250475586557
+            },
+            "rooted": 6308,
+            "samples": 6317,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": 0.0013437538584477604
+          },
+          "after": {
+            "total": 30983790.5,
+            "shares": {
+              "Parse and validate": 0.030683212873312424,
+              "Expressions": 0.007909450429564981,
+              "Builtins": 0.004909314059729988,
+              "Functions and mixins": 0.001227328514932497,
+              "Statements and modules": 0.023182871948724943,
+              "Style rules": 0.017182599209054957,
+              "@extend": 0.8813582435565253,
+              "Emit CSS": 0.022773762443747445,
+              "Pipeline": 0.010773216964407473
+            },
+            "rooted": 7333,
+            "samples": 7346,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": -0.00712632764726262
+          }
+        },
+        "instructions": {
+          "stock": 49810512.0,
+          "before": {
+            "total": 45280592.0,
+            "shares": {
+              "Parse and validate": 0.04472309299895507,
+              "Expressions": 0.003134796238244514,
+              "Builtins": 0.002716823406478579,
+              "Functions and mixins": 0.0008359456635318704,
+              "Statements and modules": 0.01818181818181818,
+              "Style rules": 0.019958202716823407,
+              "@extend": 0.8915360501567398,
+              "Emit CSS": 0.01400208986415883,
+              "Pipeline": 0.004911180773249739
+            },
+            "rooted": 9570,
+            "samples": 9575,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": 0.05462288898519696
+          },
+          "after": {
+            "total": 45292520.21428572,
+            "shares": {
+              "Parse and validate": 0.04711919757406111,
+              "Expressions": 0.0043153720550501515,
+              "Builtins": 0.00244926522043387,
+              "Functions and mixins": 0.000583158385817588,
+              "Statements and modules": 0.019827385117797993,
+              "Style rules": 0.019827385117797993,
+              "@extend": 0.8852344296710987,
+              "Emit CSS": 0.014345696291112667,
+              "Pipeline": 0.006298110566829951
+            },
+            "rooted": 8574,
+            "samples": 8578,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": 0.05461034473583992
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 33461460.64285714,
+          "before": {
+            "total": 31376209.785714284,
+            "shares": {
+              "Parse and validate": 0.027660785429709733,
+              "Expressions": 0.008537279453614115,
+              "Builtins": 0.0038702333523050656,
+              "Functions and mixins": 0.00022766078542970974,
+              "Statements and modules": 0.024928856004553215,
+              "Style rules": 0.019237336368810472,
+              "@extend": 0.8694365395560615,
+              "Emit CSS": 0.03164484917472965,
+              "Pipeline": 0.014456459874786567
+            },
+            "rooted": 8785,
+            "samples": 8802,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": -0.01782886290847785
+          },
+          "after": {
+            "total": 32448522.85714286,
+            "shares": {
+              "Parse and validate": 0.02774327122153209,
+              "Expressions": 0.009420289855072464,
+              "Builtins": 0.004451345755693582,
+              "Functions and mixins": 0.0009316770186335404,
+              "Statements and modules": 0.02474120082815735,
+              "Style rules": 0.015424430641821946,
+              "@extend": 0.8696687370600414,
+              "Emit CSS": 0.03250517598343685,
+              "Pipeline": 0.015113871635610766
+            },
+            "rooted": 9660,
+            "samples": 9671,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": -0.03478919093213406
+          }
+        },
+        "instructions": {
+          "stock": 49810546.35714285,
+          "before": {
+            "total": 45289636.07142857,
+            "shares": {
+              "Parse and validate": 0.046222871452420704,
+              "Expressions": 0.004799666110183639,
+              "Builtins": 0.002921535893155259,
+              "Functions and mixins": 0.00031302170283806343,
+              "Statements and modules": 0.018989983305509182,
+              "Style rules": 0.017007512520868115,
+              "@extend": 0.8881469115191987,
+              "Emit CSS": 0.015964106844741234,
+              "Pipeline": 0.005634390651085142
+            },
+            "rooted": 9584,
+            "samples": 9588,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": 0.054612399852028704
+          },
+          "after": {
+            "total": 45292543.071428575,
+            "shares": {
+              "Parse and validate": 0.04692019282271023,
+              "Expressions": 0.004499196572040707,
+              "Builtins": 0.0023567220139260846,
+              "Functions and mixins": 0.00010712372790573112,
+              "Statements and modules": 0.01981788966256026,
+              "Style rules": 0.018425281199785752,
+              "@extend": 0.8891269416175683,
+              "Emit CSS": 0.012961971076593465,
+              "Pipeline": 0.00578468130690948
+            },
+            "rooted": 9335,
+            "samples": 9338,
+            "call_tree": 0.0,
+            "bindings": 0.0,
+            "observer": 0.05460913438947146
+          }
+        }
+      }
+    },
+    "outer_write": {
+      "9": {
+        "cycles": {
+          "stock": 23917417.111111112,
+          "before": {
+            "total": 2072151.0675675676,
+            "shares": {
+              "Parse and validate": 0.04178498985801217,
+              "Expressions": 0.7081812035158891,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0014874915483434753,
+              "Statements and modules": 0.23718728870858688,
+              "Style rules": 0.002704530087897228,
+              "@extend": 0.0025693035835023664,
+              "Emit CSS": 0.000676132521974307,
+              "Pipeline": 0.005409060175794456
+            },
+            "rooted": 7395,
+            "samples": 7705,
+            "call_tree": 0.944421906693712,
+            "bindings": 0.0005409060175794456,
+            "observer": 0.021827050476121324
+          },
+          "after": {
+            "total": 2245605.8208955224,
+            "shares": {
+              "Parse and validate": 0.036586976621318185,
+              "Expressions": 0.7441553295469555,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0014529124290054154,
+              "Statements and modules": 0.21106855105005945,
+              "Style rules": 0.001981244221371021,
+              "@extend": 0.0009245806366398098,
+              "Emit CSS": 0.0007924976885484084,
+              "Pipeline": 0.003037907806102232
+            },
+            "rooted": 7571,
+            "samples": 7828,
+            "call_tree": 0.9544313829084665,
+            "bindings": 0.0007924976885484084,
+            "observer": 0.018912743620891792
+          }
+        },
+        "instructions": {
+          "stock": 80796955.22222222,
+          "before": {
+            "total": 5247646.6013513515,
+            "shares": {
+              "Parse and validate": 0.03710737764791819,
+              "Expressions": 0.7364499634769905,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0005843681519357195,
+              "Statements and modules": 0.22337472607742878,
+              "Style rules": 0.0004382761139517896,
+              "@extend": 0.00014609203798392987,
+              "Emit CSS": 0.00029218407596785974,
+              "Pipeline": 0.0016070124178232286
+            },
+            "rooted": 6845,
+            "samples": 7107,
+            "call_tree": 0.958217677136596,
+            "bindings": 0.0005843681519357195,
+            "observer": 0.037493619227873864
+          },
+          "after": {
+            "total": 5416794.082089553,
+            "shares": {
+              "Parse and validate": 0.03526845230881105,
+              "Expressions": 0.7290025451460429,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0006059871530723549,
+              "Statements and modules": 0.2333050539328566,
+              "Style rules": 0.0004847897224578839,
+              "@extend": 0.0,
+              "Emit CSS": 0.00012119743061447097,
+              "Pipeline": 0.0012119743061447098
+            },
+            "rooted": 8251,
+            "samples": 8551,
+            "call_tree": 0.9608532299115259,
+            "bindings": 0.00012119743061447097,
+            "observer": 0.038618228673115595
+          }
+        }
+      },
+      "5": {
+        "cycles": {
+          "stock": 24322420.277777776,
+          "before": {
+            "total": 2071078.0547945206,
+            "shares": {
+              "Parse and validate": 0.03805970149253731,
+              "Expressions": 0.7138592750533049,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0019189765458422175,
+              "Statements and modules": 0.23667377398720682,
+              "Style rules": 0.003304904051172708,
+              "@extend": 0.0013859275053304905,
+              "Emit CSS": 0.0007462686567164179,
+              "Pipeline": 0.004051172707889125
+            },
+            "rooted": 9380,
+            "samples": 9749,
+            "call_tree": 0.9518123667377398,
+            "bindings": 0.0009594882729211088,
+            "observer": 0.020125621427072415
+          },
+          "after": {
+            "total": 2223584.792857143,
+            "shares": {
+              "Parse and validate": 0.033360128617363344,
+              "Expressions": 0.7557609860664523,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.0010718113612004287,
+              "Statements and modules": 0.2020364415862808,
+              "Style rules": 0.0017416934619506968,
+              "@extend": 0.0013397642015005359,
+              "Emit CSS": 0.0008038585209003215,
+              "Pipeline": 0.003885316184351554
+            },
+            "rooted": 7464,
+            "samples": 7740,
+            "call_tree": 0.9569935691318328,
+            "bindings": 0.0006698821007502679,
+            "observer": 0.019655037665995856
+          }
+        },
+        "instructions": {
+          "stock": 80797045.1111111,
+          "before": {
+            "total": 5247724.04109589,
+            "shares": {
+              "Parse and validate": 0.03669112741827885,
+              "Expressions": 0.7490326884589726,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.000133422281521014,
+              "Statements and modules": 0.21200800533689126,
+              "Style rules": 0.00066711140760507,
+              "@extend": 0.000133422281521014,
+              "Emit CSS": 0.0,
+              "Pipeline": 0.00133422281521014
+            },
+            "rooted": 7495,
+            "samples": 7777,
+            "call_tree": 0.9599733155436958,
+            "bindings": 0.000133422281521014,
+            "observer": 0.03749418387783554
+          },
+          "after": {
+            "total": 5416528.664285714,
+            "shares": {
+              "Parse and validate": 0.032916392363396975,
+              "Expressions": 0.7664252797893351,
+              "Builtins": 0.0,
+              "Functions and mixins": 0.001053324555628703,
+              "Statements and modules": 0.19644502962475313,
+              "Style rules": 0.0005266622778143515,
+              "@extend": 0.00013166556945358788,
+              "Emit CSS": 0.0005266622778143515,
+              "Pipeline": 0.0019749835418038184
+            },
+            "rooted": 7595,
+            "samples": 7887,
+            "call_tree": 0.9627386438446346,
+            "bindings": 0.0006583278472679394,
+            "observer": 0.03861997734176126
+          }
+        }
+      }
+    }
+  },
+  "evaluator": [
+    "Expressions",
+    "Builtins",
+    "Functions and mixins",
+    "Statements and modules",
+    "Style rules",
+    "@extend"
+  ]
+}</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const {cases, evaluator} = JSON.parse(el("profiles").textContent);
+const names = {bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  extend_heavy:"Heavy @extend",outer_write:"Outer writes"};
+const sheet=el("sheet"), cpu=el("cpu"), metric=el("metric"), controls=new Map();
+const record=()=>cases[sheet.value][cpu.value][metric.value];
+const percent=v=>(100*v).toFixed(1)+"%";
+const ratio=v=>Number.isFinite(v)?v.toFixed(2)+"×":"∞";
+function update(){
+  const {stock,after}=record();
+  const base=stock/after.total;
+  let left=0;
+  for(const [phase,menu] of controls) if(+menu.value) left+=after.shares[phase]/+menu.value;
+  el("measured").value=ratio(base);
+  el("gain").value=ratio(1/left);
+  el("modeled").value=ratio(base/left);
+  el("gap").value=left<=base/10?"Reached":percent(1-base/(10*left));
+}
+function show(){
+  const {before,after}=record(), body=document.querySelector("tbody");
+  const maximum=Math.max(...[before,after].flatMap(r=>Object.values(r.shares).map(v=>v*r.total)));
+  const unit=metric.value==="cycles"?"user cycles":"user instructions";
+  body.replaceChildren();
+  controls.clear();
+  for(const key of Object.keys(after.shares)){
+    const row=body.insertRow(), head=document.createElement("th");
+    head.scope="row";head.textContent=key;row.append(head);
+    for(const r of [before,after]) row.insertCell().textContent=percent(r.shares[key]);
+    const chart=row.insertCell(), input=document.createElement("select");
+    for(const r of [before,after]){
+      const bar=document.createElement("i"), work=r.shares[key]*r.total;
+      bar.style.width=percent(work/maximum);
+      bar.title=Math.round(work).toLocaleString("en-US")+" estimated "+unit;
+      chart.append(bar);
+    }
+    input.setAttribute("aria-label",key+" reduction factor");
+    for(const n of [1,1.25,1.5,2,3,5,10,20,50,0]) input.add(new Option(n?n+"×":"Free",n));
+    input.onchange=update;row.insertCell().append(input);controls.set(key,input);
+  }
+  el("caption").textContent="Each percentage is a share of that build’s "+unit+". Choose a factor to reduce a phase’s cost.";
+  el("samples").textContent="Samples inside compile · "+before.rooted.toLocaleString("en-US")+" before and "+after.rooted.toLocaleString("en-US")+" after";
+  el("note").textContent="Ratios compare "+unit+" per compile. Elapsed time may differ. Stock is sasso 0.23.3 compiled with matching flags.";
+  update();
+}
+for(const button of document.querySelectorAll("button"))button.onclick=()=>{
+  const action=button.dataset.action;
+  for(const [key,input] of controls){
+    const pick=action==="selectors"?["Style rules","@extend"].includes(key):evaluator.includes(key);
+    input.value=pick?({reset:1,selectors:2,eval:10,free:0})[action]:1;
+  }
+  update();
+};
+for(const key of Object.keys(names))sheet.add(new Option(names[key],key));
+for(const id of Object.keys(cases.bootstrap).sort((a,b)=>b-a))cpu.add(new Option("CPU "+id,id));
+sheet.onchange=cpu.onchange=metric.onchange=show;
+show();
+</script>
+</html>

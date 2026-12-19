@@ -57,10 +57,10 @@ def summarize(trace):
                 leaf={k: dict(hot[k].most_common(8)) for k in GROUPS})
 
 
-def sample(binary, mode, path, n, css):
+def sample(binary, mode, path, n, css, event="cycles:u"):
     with TemporaryDirectory(dir=BUILD) as tmp:
         data = Path(tmp) / "samples"
-        p = sp.run(["perf", "record", "-q", "-e", "cycles:u", "-c", str(PERIOD),
+        p = sp.run(["perf", "record", "-q", "-e", event, "-c", str(PERIOD),
                     "--call-graph", "fp", "--user-callchains", "-o", data, "--",
                     binary, mode, path, str(n)], capture_output=True)
         if p.returncode:

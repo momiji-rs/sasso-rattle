@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasso · Compile profile</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142737;--muted:#53657a;--blue:#6479b1;--teal:#007663;--line:#d5dfe5}
+body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1080px,94%);margin:32px auto}
+header,nav,.controls,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,nav{justify-content:space-between}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.04em;margin:0 0 8px}
+small{font-weight:700;letter-spacing:.1em;color:var(--teal)}
+select,button{padding:8px 10px;border:1px solid #bfccd5;border-radius:6px;background:white;color:inherit;font:inherit;cursor:pointer}
+button:hover,select:hover{background:#eaf5f2;border-color:var(--teal)}
+button:focus-visible,select:focus-visible{outline:3px solid #de7615}
+.controls select{font-weight:600}
+section{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#38505c;border-radius:12px;overflow:hidden;margin:15px 0 22px}
+section div{background:#162e3d;color:#dce9f0;padding:15px 20px;font-size:14px}
+output{display:block;font-size:30px;letter-spacing:-.03em;font-weight:700;color:white}
+section div:nth-child(3) output{color:#80ead0}
+article{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+nav{padding:16px}
+.legend span:before{display:inline-block;content:"";height:10px;width:10px;margin-right:6px;background:var(--blue);border-radius:2px}
+.legend span+span:before{background:var(--teal)}
+nav,footer,p{font-size:14px;color:var(--muted)}
+p{margin:0 16px 14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:8px 16px;text-align:right;border-top:1px solid var(--line)}
+th:first-child{text-align:left}
+thead{background:#eef3f6;color:#435564}
+tbody th{font-weight:600}
+td:nth-child(3){color:var(--teal);font-weight:650}
+td:nth-child(4){width:34%}
+td select{width:85px;padding:5px}
+i{display:block;background:var(--blue);height:7px;border-radius:2px}
+i+i{background:var(--teal);margin-top:3px}
+footer{margin:14px 4px}footer b{color:var(--ink)}
+@media(max-width:740px){
+main{margin:18px auto}section{grid-template-columns:repeat(2,1fr)}
+section div{padding:10px;font-size:12px}output{font-size:23px}
+nav,select,button{font-size:13px}nav{padding:12px}
+th,td{font-size:12px;padding:7px 4px}
+th:nth-child(4),td:nth-child(4){display:none}
+td select{width:64px}p{font-size:13px;margin-left:12px}
+th:first-child{padding-left:10px}
+}
+</style>
+<main>
+<header><div><small>SASSO-RATTLE / EXPERIMENT 27</small><h1>Where compile work goes</h1></div>
+<div class="controls">
+<select id="sheet" aria-label="Workload"></select><select id="cpu" aria-label="CPU"></select>
+<select id="metric" aria-label="Event"><option value="cycles">User cycles</option><option value="instructions">User instructions</option></select>
+</div></header>
+<section aria-live="polite">
+<div>Measured vs stock<output id="measured"></output></div>
+<div>Model vs experiment 26<output id="gain"></output></div>
+<div>Model vs stock<output id="modeled"></output></div>
+<div>Remaining cut for 10×<output id="gap"></output></div>
+</section>
+<article>
+<nav><div class="legend"><span>Experiment 20</span><span>Experiment 26</span></div>
+<div class="controls">
+<button data-action="reset">Reset</button>
+<button data-action="selectors">Rules + extend 2×</button>
+<button data-action="eval">Evaluator 10×</button>
+<button data-action="free">Free evaluator</button>
+</div></nav>
+<p id="caption"></p>
+<table>
+<thead><tr><th scope="col">Phase</th><th scope="col">Exp. 20</th><th scope="col">Exp. 26</th><th scope="col" style="text-align:left">Estimated work per compile</th><th scope="col">Model</th></tr></thead>
+<tbody></tbody>
+</table>
+</article>
+<footer>
+<b id="samples"></b>
+<p style="margin:6px 0">Shares come from samples inside compile. Bar lengths use the same scale for both builds, multiplying each share by that build’s median event count. The model changes experiment 26 while holding all other work fixed. Evaluator presets cover expressions through extension, including statements and style rules. Free removes the selected cost entirely.</p>
+<div id="note"></div>
+</footer>
+</main>
+<script id="profiles" type="application/json">__CAPTURES__</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const {cases, evaluator} = JSON.parse(el("profiles").textContent);
+const names = {bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  extend_heavy:"Heavy @extend",outer_write:"Outer writes"};
+const sheet=el("sheet"), cpu=el("cpu"), metric=el("metric"), controls=new Map();
+const record=()=>cases[sheet.value][cpu.value][metric.value];
+const percent=v=>(100*v).toFixed(1)+"%";
+const ratio=v=>Number.isFinite(v)?v.toFixed(2)+"×":"∞";
+function update(){
+  const {stock,after}=record();
+  const base=stock/after.total;
+  let left=0;
+  for(const [phase,menu] of controls) if(+menu.value) left+=after.shares[phase]/+menu.value;
+  el("measured").value=ratio(base);
+  el("gain").value=ratio(1/left);
+  el("modeled").value=ratio(base/left);
+  el("gap").value=left<=base/10?"Reached":percent(1-base/(10*left));
+}
+function show(){
+  const {before,after}=record(), body=document.querySelector("tbody");
+  const maximum=Math.max(...[before,after].flatMap(r=>Object.values(r.shares).map(v=>v*r.total)));
+  const unit=metric.value==="cycles"?"user cycles":"user instructions";
+  body.replaceChildren();
+  controls.clear();
+  for(const key of Object.keys(after.shares)){
+    const row=body.insertRow(), head=document.createElement("th");
+    head.scope="row";head.textContent=key;row.append(head);
+    for(const r of [before,after]) row.insertCell().textContent=percent(r.shares[key]);
+    const chart=row.insertCell(), input=document.createElement("select");
+    for(const r of [before,after]){
+      const bar=document.createElement("i"), work=r.shares[key]*r.total;
+      bar.style.width=percent(work/maximum);
+      bar.title=Math.round(work).toLocaleString("en-US")+" estimated "+unit;
+      chart.append(bar);
+    }
+    input.setAttribute("aria-label",key+" reduction factor");
+    for(const n of [1,1.25,1.5,2,3,5,10,20,50,0]) input.add(new Option(n?n+"×":"Free",n));
+    input.onchange=update;row.insertCell().append(input);controls.set(key,input);
+  }
+  el("caption").textContent="Each percentage is a share of that build’s "+unit+". Choose a factor to reduce a phase’s cost.";
+  el("samples").textContent="Samples inside compile · "+before.rooted.toLocaleString("en-US")+" before and "+after.rooted.toLocaleString("en-US")+" after";
+  el("note").textContent="Ratios compare "+unit+" per compile. Elapsed time may differ. Stock is sasso 0.23.3 compiled with matching flags.";
+  update();
+}
+for(const button of document.querySelectorAll("button"))button.onclick=()=>{
+  const action=button.dataset.action;
+  for(const [key,input] of controls){
+    const pick=action==="selectors"?["Style rules","@extend"].includes(key):evaluator.includes(key);
+    input.value=pick?({reset:1,selectors:2,eval:10,free:0})[action]:1;
+  }
+  update();
+};
+for(const key of Object.keys(names))sheet.add(new Option(names[key],key));
+for(const id of Object.keys(cases.bootstrap).sort((a,b)=>b-a))cpu.add(new Option("CPU "+id,id));
+sheet.onchange=cpu.onchange=metric.onchange=show;
+show();
+</script>
+</html>

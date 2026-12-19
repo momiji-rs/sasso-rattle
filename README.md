@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 27 · Where does compile time go after the evaluator changes?
+
+From experiment 20 to 26, user instructions fell **6.30% on Bootstrap** and **7.75% on Bulma** without a consistent wall-time gain. Expressions still account for about 30% and 23% of user cycles, respectively. Style rules and `@extend` together take about a fifth of each profile.
+
+If the whole evaluator ran 10× faster, the model estimates stock-to-candidate cycle ratios of **7.42–7.48× on Bootstrap** and **12.58–12.71× on Bulma**. Download the model and open it locally to adjust individual costs.
+
+[Measurements and limitations](results/hotspots/README.md) · [Interactive model](results/hotspots/model.html) · [Selector decisions](results/hotspots/hotspots-selectors.json)
 
 ## Experiment 26 · Can we borrow numbers with the same unit?
 
@@ -309,6 +317,7 @@ make test
 | `make test-fusion-visits`, `make test-fusion-spec`, `make test-fusion-timed-spec`, `make bench-fusion` | Compare evaluator visits, diagnostics and compile times across six expression shortcuts. |
 | `make test-dispatch`, `make test-dispatch-spec`, `make test-dispatch-timed-spec`, `make bench-dispatch` | Check parser classifications and measure allocations, parsing and full compiles. |
 | `make test-dimensions`, `make test-dimensions-spec`, `make test-dimensions-timed-spec`, `make bench-dimensions`, `make bench-dimensions-total` | Verify unit handling and compare against experiment 25 and stock sasso. |
+| `make test-hotspots`, `make test-hotspots-selectors`, `make bench-hotspots` | Remeasure six full compiles and attribute CPU cycles, instructions and allocations by phase. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

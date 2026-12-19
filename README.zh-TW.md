@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗二十七 · 求值器優化後，時間花在哪裡？
+
+重新量測實驗二十和二十六。Bootstrap 和 Bulma 的使用者態指令數分別減少 **6.30%** 和 **7.75%**，但完整編譯耗時沒有穩定改善。運算式仍占 Bootstrap 約 30%、Bulma 約 23% 的使用者態 CPU 週期。樣式規則和 `@extend` 合計約占兩成。
+
+假設整個求值器加速 10 倍，模型估計相對原始 sasso，Bootstrap 完整編譯的 CPU 週期比為 **7.42–7.48 倍**，Bulma 為 **12.58–12.71 倍**。可下載互動模型，在本機開啟後調整各階段的成本。
+
+[量測與限制](results/hotspots/README.md) · [互動模型](results/hotspots/model.html) · [選擇器統計](results/hotspots/hotspots-selectors.json)
 
 ## 實驗二十六 · 同單位的數字能直接運算嗎？
 
@@ -285,6 +293,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-fusion-visits`、`make test-fusion-spec`、`make test-fusion-timed-spec`、`make bench-fusion` | 比對六種運算式融合的求值次數、診斷和完整編譯耗時。 |
 | `make test-dispatch`、`make test-dispatch-spec`、`make test-dispatch-timed-spec`、`make bench-dispatch` | 比對解析時分類的記憶體成本、求值路徑、解析與完整編譯時間。 |
 | `make test-dimensions`、`make test-dimensions-spec`、`make test-dimensions-timed-spec`、`make bench-dimensions`、`make bench-dimensions-total` | 驗證單位運算，和前一版及原始 sasso 比較效能。 |
+| `make test-hotspots`、`make test-hotspots-selectors`、`make bench-hotspots` | 重測六組完整編譯，分階段統計 CPU 週期、指令與配置請求。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

@@ -1,0 +1,114 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "identical.breaks": 189,
+      "identical.one": 180,
+      "list.identical": 152,
+      "rule.cached": 17,
+      "rule.extend": 122,
+      "rule.independent": 369,
+      "rule.media_check": 2544,
+      "rule.media_parse": 5,
+      "rule.media_visit": 2544,
+      "rule.parse": 491,
+      "rule.unrelated": 2036,
+      "rule.visited": 2544
+    },
+    "compressed": {
+      "identical.breaks": 189,
+      "identical.one": 180,
+      "list.identical": 152,
+      "rule.cached": 17,
+      "rule.extend": 122,
+      "rule.independent": 369,
+      "rule.media_check": 2544,
+      "rule.media_parse": 5,
+      "rule.media_visit": 2544,
+      "rule.parse": 491,
+      "rule.unrelated": 2036,
+      "rule.visited": 2544
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "identical.breaks": 157,
+      "identical.one": 113,
+      "list.identical": 130,
+      "rule.cached": 6,
+      "rule.empty": 2283,
+      "rule.extend": 124,
+      "rule.independent": 270,
+      "rule.parse": 394,
+      "rule.unrelated": 1550,
+      "rule.visited": 4233
+    },
+    "compressed": {
+      "identical.breaks": 157,
+      "identical.one": 113,
+      "list.identical": 130,
+      "rule.cached": 6,
+      "rule.empty": 2283,
+      "rule.extend": 124,
+      "rule.independent": 270,
+      "rule.parse": 394,
+      "rule.unrelated": 1550,
+      "rule.visited": 4233
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "rule.drop": 1,
+      "rule.empty": 2014,
+      "rule.extend": 1,
+      "rule.parse": 1,
+      "rule.visited": 2015
+    },
+    "compressed": {
+      "rule.drop": 1,
+      "rule.empty": 2014,
+      "rule.extend": 1,
+      "rule.parse": 1,
+      "rule.visited": 2015
+    }
+  },
+  "large": {
+    "expanded": {
+      "rule.empty": 6000,
+      "rule.visited": 6000
+    },
+    "compressed": {
+      "rule.empty": 6000,
+      "rule.visited": 6000
+    }
+  },
+  "extend_heavy": {
+    "expanded": {
+      "rule.extend": 63,
+      "rule.media_check": 142,
+      "rule.media_parse": 4,
+      "rule.media_visit": 142,
+      "rule.parse": 63,
+      "rule.unrelated": 79,
+      "rule.visited": 142
+    },
+    "compressed": {
+      "rule.extend": 63,
+      "rule.media_check": 142,
+      "rule.media_parse": 4,
+      "rule.media_visit": 142,
+      "rule.parse": 63,
+      "rule.unrelated": 79,
+      "rule.visited": 142
+    }
+  },
+  "outer_write": {
+    "expanded": {
+      "rule.empty": 1,
+      "rule.visited": 1
+    },
+    "compressed": {
+      "rule.empty": 1,
+      "rule.visited": 1
+    }
+  }
+}

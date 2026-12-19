@@ -32,7 +32,8 @@ GROUPS = list(dict.fromkeys(METHODS.values()))
 def generate(version, meter):
     label = "meter" if meter else "stack"
     dest = BUILD / f"audit-{version}-{label}-src"
-    source = BUILD / ("eval-upstream/src" if version == "stock" else "directory-src")
+    source = BUILD / {"stock": "eval-upstream/src", "current": "directory-src",
+                      "dimensions": "dimensions-src"}[version]
     shutil.copytree(source, dest, dirs_exist_ok=True)
     if version == "stock":
         (dest / "framework.rs").write_text((source / "lib.rs").read_text() +
