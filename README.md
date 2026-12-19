@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [CPU profile](results/profile32/README.md) · [Global dependencies](results/dependencies/README.md) · [Function result cache](results/pathmemo/README.md) · [Callable plans](results/plans/README.md) · [Selector lists](results/lists/README.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Loop invariants](results/licm/README.md) · [CPU profile](results/profile32/README.md) · [Global dependencies](results/dependencies/README.md) · [Function result cache](results/pathmemo/README.md) · [Callable plans](results/plans/README.md) · [Selector lists](results/lists/README.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 33 · Can a loop reuse its first few assignments?
+
+Reusing six statements in Bootstrap's `generate-utility` saved **14,239 expression evaluations** and **3.56% of full-compile instructions** against experiment 30. User cycles fell by 2.9–3.4% in a four-way comparison. Wall time moved in both directions across CPUs.
+
+A stable 1,024-item loop compiled **2.73–2.84× faster**. Bulma had no eligible loops. Experiment 30 remains the framework reference.
+
+[Measurements and limitations](results/licm/README.md) · [Loop guards](licm/plan.rs) · [Replay counts](results/licm/licm-counts.json)
 
 ## Experiment 32 · Which Sass bodies cost the most?
 
@@ -363,6 +371,7 @@ make test
 | `make test-pathmemo`, `make test-pathmemo-units`, `make test-pathmemo-spec`, `make test-pathmemo-timed-spec`, `make bench-pathmemo`, `make bench-pathmemo-stock` | Check result reuse and compare against experiment 29 and stock sasso |
 | `make test-dependencies`, `make test-dependencies-units`, `make test-dependencies-spec`, `make test-dependencies-timed-spec`, `make bench-dependencies` | Compare lexical dependency checks and adaptive backoff |
 | `make test-profile32`, `make test-profile32-owners`, `make bench-profile32`, `make bench-profile32-focus` | Compare experiments 26 and 30 with stock sasso and sample selected Sass bodies |
+| `make test-licm`, `make test-licm-units`, `make test-licm-spec`, `make test-licm-timed-spec`, `make bench-licm`, `make bench-licm-cycles` | Check and time reuse of loop-invariant assignments |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

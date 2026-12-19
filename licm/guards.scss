@@ -1,0 +1,40 @@
+$source: (key: one);
+.test {
+  @each $i in () {
+    $unused: map-get($source, key);
+    $never: nth((), 1);
+  }
+  @each $i in (1,) {
+    $once: map-get($source, key);
+    once: $once;
+  }
+  @each $i in 1 2 3 4 {
+    $x: map-get($source, key);
+    @if type-of($x) == "string" { $x: append((), $x); }
+    $first: nth($x, 1);
+    $label: if(map-has-key($source, label), map-get($source, label), $first);
+    $label: if($label == null, "", $label);
+    $step: $i;
+    item: $x $first $label $step;
+    $x: wrong;
+    $first: wrong;
+    $label: wrong;
+    @if $i == 2 { @warn "here"; }
+    @if $i == 3 { @warn "here"; $source: (key: two, label: updated) !global; }
+  }
+  @each $i in key absent key {
+    $v: map-get($source, $i);
+    dynamic: inspect($v);
+  }
+  $outer: initial;
+  @each $i in 1 2 {
+    $outer: map-get($source, key);
+    before: $outer;
+    $outer: changed;
+  }
+  after: $outer;
+  @each $source in (key: a), (key: b) {
+    $item: map-get($source, key);
+    local: $item;
+  }
+}

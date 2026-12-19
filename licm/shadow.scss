@@ -1,0 +1,12 @@
+$calls: 0;
+@function map-get($map, $key) {
+  $calls: $calls + 1 !global;
+  @return $calls;
+}
+$source: (key: one);
+.test {
+  @each $i in 1 2 3 {
+    $x: map-get($source, key);
+    item: $x;
+  }
+}

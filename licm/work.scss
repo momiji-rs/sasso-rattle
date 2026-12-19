@@ -1,0 +1,15 @@
+$source: (property: width, class: size, state: hover);
+.test {
+  @for $batch from 1 through BATCHES {
+    @each $i in ITEMS {
+      $props: map-get($source, property);
+      @if type-of($props) == "string" { $props: append((), $props); }
+      $label: if(map-has-key($source, class), map-get($source, class), nth($props, 1));
+      $label: if($label == null, "", $label);
+      $var: if(map-has-key($source, custom), map-get($source, custom), map-get($source, class));
+      $state: if(map-has-key($source, state), map-get($source, state), ());
+      item: $props $label $var $state $i;
+      UPDATE
+    }
+  }
+}

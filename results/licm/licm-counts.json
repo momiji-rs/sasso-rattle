@@ -1,0 +1,406 @@
+{
+  "inputs": 137,
+  "errors": {
+    "version": "1.104.1",
+    "dart": [
+      [
+        "\"rejected\"",
+        5,
+        22
+      ],
+      [
+        "\"rejected\"",
+        5,
+        22
+      ]
+    ]
+  },
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 188344,
+          "expr.if/0": 13456,
+          "expr.map-get/0": 10686
+        },
+        "first": {
+          "expr.all/0": 187254,
+          "expr.if/0": 13456,
+          "expr.map-get/0": 9596,
+          "loop.capture/1": 232,
+          "loop.replay/1": 1090
+        },
+        "prefix": {
+          "expr.all/0": 174105,
+          "expr.if/0": 9096,
+          "expr.map-get/0": 8513,
+          "loop.capture/6": 232,
+          "loop.replay/6": 1090
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 188344,
+          "expr.if/0": 13456,
+          "expr.map-get/0": 10686
+        },
+        "first": {
+          "expr.all/0": 187254,
+          "expr.if/0": 13456,
+          "expr.map-get/0": 9596,
+          "loop.capture/1": 232,
+          "loop.replay/1": 1090
+        },
+        "prefix": {
+          "expr.all/0": 174105,
+          "expr.if/0": 9096,
+          "expr.map-get/0": 8513,
+          "loop.capture/6": 232,
+          "loop.replay/6": 1090
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        },
+        "first": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        },
+        "prefix": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        },
+        "first": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        },
+        "prefix": {
+          "expr.all/0": 240705,
+          "expr.if/0": 93
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        },
+        "first": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        },
+        "prefix": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        },
+        "first": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        },
+        "prefix": {
+          "expr.all/0": 23124,
+          "expr.if/0": 116
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 38812
+        },
+        "first": {
+          "expr.all/0": 38812
+        },
+        "prefix": {
+          "expr.all/0": 38812
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 38812
+        },
+        "first": {
+          "expr.all/0": 38812
+        },
+        "prefix": {
+          "expr.all/0": 38812
+        }
+      }
+    },
+    "licm_guards": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 151,
+          "expr.if/0": 8,
+          "expr.map-get/0": 12
+        },
+        "first": {
+          "expr.all/0": 149,
+          "expr.if/0": 8,
+          "expr.map-get/0": 10,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1,
+          "loop.replay/1": 2
+        },
+        "prefix": {
+          "expr.all/0": 125,
+          "expr.if/0": 4,
+          "expr.map-get/0": 10,
+          "loop.capture/5": 1,
+          "loop.invalid/5": 1,
+          "loop.replay/5": 2
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 151,
+          "expr.if/0": 8,
+          "expr.map-get/0": 12
+        },
+        "first": {
+          "expr.all/0": 149,
+          "expr.if/0": 8,
+          "expr.map-get/0": 10,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1,
+          "loop.replay/1": 2
+        },
+        "prefix": {
+          "expr.all/0": 125,
+          "expr.if/0": 4,
+          "expr.map-get/0": 10,
+          "loop.capture/5": 1,
+          "loop.invalid/5": 1,
+          "loop.replay/5": 2
+        }
+      }
+    },
+    "licm_shadow": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        },
+        "first": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        },
+        "prefix": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        },
+        "first": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        },
+        "prefix": {
+          "expr.all/0": 26,
+          "expr.map-get/0": 3
+        }
+      }
+    },
+    "licm_long": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 19466,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 18443,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1025,
+          "loop.capture/1": 1,
+          "loop.replay/1": 1023
+        },
+        "prefix": {
+          "expr.all/0": 7190,
+          "expr.if/0": 4,
+          "expr.map-get/0": 2,
+          "loop.capture/6": 1,
+          "loop.replay/6": 1023
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 19466,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 18443,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1025,
+          "loop.capture/1": 1,
+          "loop.replay/1": 1023
+        },
+        "prefix": {
+          "expr.all/0": 7190,
+          "expr.if/0": 4,
+          "expr.map-get/0": 2,
+          "loop.capture/6": 1,
+          "loop.replay/6": 1023
+        }
+      }
+    },
+    "licm_short": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 19977,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 19465,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1536,
+          "loop.capture/1": 512,
+          "loop.replay/1": 512
+        },
+        "prefix": {
+          "expr.all/0": 13833,
+          "expr.if/0": 2048,
+          "expr.map-get/0": 1024,
+          "loop.capture/6": 512,
+          "loop.replay/6": 512
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 19977,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 19465,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1536,
+          "loop.capture/1": 512,
+          "loop.replay/1": 512
+        },
+        "prefix": {
+          "expr.all/0": 13833,
+          "expr.if/0": 2048,
+          "expr.map-get/0": 1024,
+          "loop.capture/6": 512,
+          "loop.replay/6": 512
+        }
+      }
+    },
+    "licm_late": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 20751,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 19984,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1281,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1,
+          "loop.replay/1": 767
+        },
+        "prefix": {
+          "expr.all/0": 11547,
+          "expr.if/0": 1028,
+          "expr.map-get/0": 514,
+          "loop.capture/6": 1,
+          "loop.invalid/6": 1,
+          "loop.replay/6": 767
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 20751,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 19984,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 1281,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1,
+          "loop.replay/1": 767
+        },
+        "prefix": {
+          "expr.all/0": 11547,
+          "expr.if/0": 1028,
+          "expr.map-get/0": 514,
+          "loop.capture/6": 1,
+          "loop.invalid/6": 1,
+          "loop.replay/6": 767
+        }
+      }
+    },
+    "licm_early": {
+      "expanded": {
+        "off": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1
+        },
+        "prefix": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048,
+          "loop.capture/6": 1,
+          "loop.invalid/6": 1
+        }
+      },
+      "compressed": {
+        "off": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048
+        },
+        "first": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048,
+          "loop.capture/1": 1,
+          "loop.invalid/1": 1
+        },
+        "prefix": {
+          "expr.all/0": 21518,
+          "expr.if/0": 4096,
+          "expr.map-get/0": 2048,
+          "loop.capture/6": 1,
+          "loop.invalid/6": 1
+        }
+      }
+    }
+  }
+}

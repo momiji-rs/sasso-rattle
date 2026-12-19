@@ -1,0 +1,9 @@
+$source: (key: one);
+.test {
+  @each $i in 1 2 3 4 {
+    $x: map-get($source, key);
+    @if $x == null { @error "rejected"; }
+    ok: $x;
+    @if $i == 2 { $source: (other: two) !global; }
+  }
+}
