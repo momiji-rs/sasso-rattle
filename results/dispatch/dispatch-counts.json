@@ -1,0 +1,1205 @@
+{
+  "bootstrap": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        87,
+        325626,
+        1593,
+        10800390960878856656
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 87,
+        "parse_allocs": 44120,
+        "parse_bytes": 2633218,
+        "allocs": 258720,
+        "requested": 18598366
+      },
+      "binary": {
+        "all": 59889
+      },
+      "hits": {
+        "fused.leaf/0": 6973,
+        "fused.pair/0": 4137,
+        "fused.type/0": 3258,
+        "numeric.unitless/2": 12511
+      }
+    },
+    "dispatch": {
+      "fallback": {
+        "%>number": 8,
+        "em*number": 2,
+        "number-em": 1,
+        "number>=px": 1,
+        "px*number": 2,
+        "px-number": 15,
+        "px-px": 1200,
+        "px>=px": 1209,
+        "px>number": 19,
+        "rem*number": 779,
+        "rem+rem": 2,
+        "rem-number": 13,
+        "rem-rem": 6354,
+        "rem>=number": 18,
+        "rem>=rem": 6968,
+        "rem>number": 791,
+        "s*number": 1,
+        "string+string": 1349
+      },
+      "inputs": [
+        87,
+        325626,
+        1593,
+        10800390960878856656
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 87,
+        "parse_allocs": 44120,
+        "parse_bytes": 2633218,
+        "allocs": 258720,
+        "requested": 18598366
+      },
+      "binary": {
+        "leaf": 6973,
+        "numeric": 31243,
+        "ordinary": 18415,
+        "type": 3258
+      },
+      "hits": {
+        "fused.leaf/0": 6973,
+        "fused.pair/0": 4137,
+        "fused.type/0": 3258,
+        "numeric.unitless/2": 12511
+      }
+    }
+  },
+  "bulma": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        73,
+        289147,
+        1337,
+        6020121751205106830
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 73,
+        "parse_allocs": 49387,
+        "parse_bytes": 2820327,
+        "allocs": 584824,
+        "requested": 41770007
+      },
+      "binary": {
+        "all": 53825
+      },
+      "hits": {
+        "fused.channel/0": 9261,
+        "fused.leaf/0": 7050,
+        "fused.predicate/0": 9261,
+        "fused.product/0": 3477,
+        "fused.type/0": 3571,
+        "numeric.unitless/2": 12022
+      }
+    },
+    "dispatch": {
+      "fallback": {
+        "%%number": 42,
+        "number*px": 3,
+        "number+string": 108,
+        "rem*number": 83
+      },
+      "inputs": [
+        73,
+        289147,
+        1337,
+        6020121751205106830
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 73,
+        "parse_allocs": 49387,
+        "parse_bytes": 2820327,
+        "allocs": 584824,
+        "requested": 41770007
+      },
+      "binary": {
+        "channel": 9261,
+        "leaf": 7050,
+        "numeric": 12258,
+        "ordinary": 8947,
+        "predicate": 9261,
+        "product": 3477,
+        "type": 3571
+      },
+      "hits": {
+        "fused.channel/0": 9261,
+        "fused.leaf/0": 7050,
+        "fused.predicate/0": 9261,
+        "fused.product/0": 3477,
+        "fused.type/0": 3571,
+        "numeric.unitless/2": 12022
+      }
+    }
+  },
+  "fontawesome": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        14,
+        180427,
+        2596,
+        10832664920736423309
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 14,
+        "parse_allocs": 17796,
+        "parse_bytes": 2106586,
+        "allocs": 61194,
+        "requested": 6871956
+      },
+      "binary": {
+        "all": 1587
+      },
+      "hits": {
+        "fused.leaf/0": 348,
+        "numeric.unitless/2": 735
+      }
+    },
+    "dispatch": {
+      "fallback": {
+        "em*number": 3,
+        "em-number": 8,
+        "em>=number": 11,
+        "em>number": 6,
+        "number+em": 3
+      },
+      "inputs": [
+        14,
+        180427,
+        2596,
+        10832664920736423309
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 14,
+        "parse_allocs": 17796,
+        "parse_bytes": 2106586,
+        "allocs": 61194,
+        "requested": 6871956
+      },
+      "binary": {
+        "leaf": 348,
+        "numeric": 766,
+        "ordinary": 473
+      },
+      "hits": {
+        "fused.leaf/0": 348,
+        "numeric.unitless/2": 735
+      }
+    }
+  },
+  "large": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        9303,
+        5,
+        16235351770014838522
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 2414,
+        "parse_bytes": 148288,
+        "allocs": 76578,
+        "requested": 10292594
+      },
+      "binary": {},
+      "hits": {}
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        9303,
+        5,
+        16235351770014838522
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 2414,
+        "parse_bytes": 148288,
+        "allocs": 76578,
+        "requested": 10292594
+      },
+      "binary": {},
+      "hits": {}
+    }
+  },
+  "outer_write": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        1830,
+        2,
+        13622183312863277094
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 443,
+        "parse_bytes": 55292,
+        "allocs": 723,
+        "requested": 89645
+      },
+      "binary": {
+        "all": 8192
+      },
+      "hits": {
+        "numeric.unitless/2": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        1830,
+        2,
+        13622183312863277094
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 443,
+        "parse_bytes": 55292,
+        "allocs": 723,
+        "requested": 89645
+      },
+      "binary": {
+        "numeric": 4096,
+        "ordinary": 4096
+      },
+      "hits": {
+        "numeric.unitless/2": 4096
+      }
+    }
+  },
+  "fusion_guards": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        1549,
+        14,
+        17750453002178049171
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 573,
+        "parse_bytes": 25741,
+        "allocs": 1340,
+        "requested": 132913
+      },
+      "binary": {
+        "all": 88
+      },
+      "hits": {
+        "fused.channel/0": 8,
+        "fused.leaf/0": 40,
+        "fused.pair/0": 9,
+        "fused.predicate/0": 8,
+        "fused.product/0": 1,
+        "fused.type/0": 20
+      }
+    },
+    "dispatch": {
+      "fallback": {
+        "in*number": 1,
+        "px*number": 1
+      },
+      "inputs": [
+        1,
+        1549,
+        14,
+        17750453002178049171
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 573,
+        "parse_bytes": 25741,
+        "allocs": 1340,
+        "requested": 132913
+      },
+      "binary": {
+        "channel": 12,
+        "leaf": 40,
+        "numeric": 2,
+        "ordinary": 3,
+        "predicate": 8,
+        "product": 3,
+        "type": 20
+      },
+      "hits": {
+        "fused.channel/0": 8,
+        "fused.leaf/0": 40,
+        "fused.pair/0": 9,
+        "fused.predicate/0": 8,
+        "fused.product/0": 1,
+        "fused.type/0": 20
+      }
+    }
+  },
+  "fusion_shadow": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        288,
+        6,
+        3297917335032432757
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 114,
+        "parse_bytes": 5849,
+        "allocs": 292,
+        "requested": 39499
+      },
+      "binary": {
+        "all": 1
+      },
+      "hits": {}
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        288,
+        6,
+        3297917335032432757
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 114,
+        "parse_bytes": 5849,
+        "allocs": 292,
+        "requested": 39499
+      },
+      "binary": {
+        "type": 1
+      },
+      "hits": {}
+    }
+  },
+  "leaf": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        246,
+        12,
+        11920880841923844955
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 76,
+        "parse_bytes": 6059,
+        "allocs": 138,
+        "requested": 10879
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {
+        "fused.leaf/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        246,
+        12,
+        11920880841923844955
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 76,
+        "parse_bytes": 6059,
+        "allocs": 138,
+        "requested": 10879
+      },
+      "binary": {
+        "leaf": 4096
+      },
+      "hits": {
+        "fused.leaf/0": 4096
+      }
+    }
+  },
+  "type": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        264,
+        12,
+        17265543029432802844
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 83,
+        "parse_bytes": 6530,
+        "allocs": 146,
+        "requested": 11406
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {
+        "fused.type/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        264,
+        12,
+        17265543029432802844
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 83,
+        "parse_bytes": 6530,
+        "allocs": 146,
+        "requested": 11406
+      },
+      "binary": {
+        "type": 4096
+      },
+      "hits": {
+        "fused.type/0": 4096
+      }
+    }
+  },
+  "predicate": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        267,
+        12,
+        11007624126006520971
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 84,
+        "parse_bytes": 6582,
+        "allocs": 148,
+        "requested": 11616
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {
+        "fused.predicate/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        267,
+        12,
+        11007624126006520971
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 84,
+        "parse_bytes": 6582,
+        "allocs": 148,
+        "requested": 11616
+      },
+      "binary": {
+        "predicate": 4096
+      },
+      "hits": {
+        "fused.predicate/0": 4096
+      }
+    }
+  },
+  "channel": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        317,
+        12,
+        3918309688305641630
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 99,
+        "parse_bytes": 7146,
+        "allocs": 169,
+        "requested": 12426
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {
+        "fused.channel/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        317,
+        12,
+        3918309688305641630
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 99,
+        "parse_bytes": 7146,
+        "allocs": 169,
+        "requested": 12426
+      },
+      "binary": {
+        "channel": 4096
+      },
+      "hits": {
+        "fused.channel/0": 4096
+      }
+    }
+  },
+  "product": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        268,
+        12,
+        16509216777407944033
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 86,
+        "parse_bytes": 6639,
+        "allocs": 150,
+        "requested": 11651
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {
+        "fused.product/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        268,
+        12,
+        16509216777407944033
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 86,
+        "parse_bytes": 6639,
+        "allocs": 150,
+        "requested": 11651
+      },
+      "binary": {
+        "product": 4096
+      },
+      "hits": {
+        "fused.product/0": 4096
+      }
+    }
+  },
+  "pair": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        287,
+        12,
+        9911739184153960491
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 117,
+        "parse_bytes": 7597,
+        "allocs": 307,
+        "requested": 43178
+      },
+      "binary": {},
+      "hits": {
+        "fused.pair/0": 4096
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        287,
+        12,
+        9911739184153960491
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 117,
+        "parse_bytes": 7597,
+        "allocs": 307,
+        "requested": 43178
+      },
+      "binary": {},
+      "hits": {
+        "fused.pair/0": 4096
+      }
+    }
+  },
+  "dispatch_changing": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        517,
+        7,
+        4004826507097835950
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 189,
+        "parse_bytes": 10165,
+        "allocs": 467,
+        "requested": 55331
+      },
+      "binary": {
+        "all": 30
+      },
+      "hits": {
+        "fused.leaf/0": 4,
+        "fused.pair/0": 4,
+        "fused.predicate/0": 4,
+        "fused.product/0": 2,
+        "fused.type/0": 4,
+        "numeric.unitless/2": 2
+      }
+    },
+    "dispatch": {
+      "fallback": {
+        "in*number": 1,
+        "in+number": 1,
+        "px*number": 1,
+        "px+number": 1
+      },
+      "inputs": [
+        1,
+        517,
+        7,
+        4004826507097835950
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 189,
+        "parse_bytes": 10165,
+        "allocs": 467,
+        "requested": 55331
+      },
+      "binary": {
+        "leaf": 4,
+        "numeric": 6,
+        "ordinary": 8,
+        "predicate": 4,
+        "product": 4,
+        "type": 4
+      },
+      "hits": {
+        "fused.leaf/0": 4,
+        "fused.pair/0": 4,
+        "fused.predicate/0": 4,
+        "fused.product/0": 2,
+        "fused.type/0": 4,
+        "numeric.unitless/2": 2
+      }
+    }
+  },
+  "cold": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        33816,
+        2050,
+        9712592064235896650
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 13337,
+        "parse_bytes": 1316167,
+        "allocs": 15431,
+        "requested": 1355781
+      },
+      "binary": {
+        "all": 3072
+      },
+      "hits": {
+        "fused.leaf/0": 1024,
+        "numeric.unitless/2": 1024
+      }
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        33816,
+        2050,
+        9712592064235896650
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 13337,
+        "parse_bytes": 1316167,
+        "allocs": 15431,
+        "requested": 1355781
+      },
+      "binary": {
+        "leaf": 1024,
+        "numeric": 1024,
+        "ordinary": 1024
+      },
+      "hits": {
+        "fused.leaf/0": 1024,
+        "numeric.unitless/2": 1024
+      }
+    }
+  },
+  "miss": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        73,
+        4,
+        6945810970693687675
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 26,
+        "parse_bytes": 1581,
+        "allocs": 74,
+        "requested": 5150
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {}
+    },
+    "dispatch": {
+      "fallback": {},
+      "inputs": [
+        1,
+        73,
+        4,
+        6945810970693687675
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 26,
+        "parse_bytes": 1581,
+        "allocs": 74,
+        "requested": 5150
+      },
+      "binary": {
+        "ordinary": 4096
+      },
+      "hits": {}
+    }
+  },
+  "variable_units": {
+    "fusion": {
+      "fallback": {},
+      "inputs": [
+        1,
+        81,
+        5,
+        8975778210739253195
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 30,
+        "parse_bytes": 2423,
+        "allocs": 79,
+        "requested": 6049
+      },
+      "binary": {
+        "all": 4096
+      },
+      "hits": {}
+    },
+    "dispatch": {
+      "fallback": {
+        "px+px": 4096
+      },
+      "inputs": [
+        1,
+        81,
+        5,
+        8975778210739253195
+      ],
+      "memory": {
+        "sizes": {
+          "Stmt": 80,
+          "Expr": 32,
+          "Template": 24,
+          "CallArg": 64,
+          "Value": 40,
+          "List": 32,
+          "Number": 32,
+          "String_Value": 64
+        },
+        "parse_calls": 1,
+        "parse_allocs": 30,
+        "parse_bytes": 2423,
+        "allocs": 79,
+        "requested": 6049
+      },
+      "binary": {
+        "numeric": 4096
+      },
+      "hits": {}
+    }
+  }
+}

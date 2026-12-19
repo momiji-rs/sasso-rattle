@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 25 · Can the parser choose the fast path?
+
+Tagging expressions during parsing lets the evaluator skip impossible matches. Compared with experiment 24, direct selection saved **0.69%** of user instructions on Bootstrap and **0.11%** on Bulma. Elapsed times varied too much to establish a reliable framework speedup.
+
+Replaying the parser inputs, including imported modules, cost 0.10% more instructions on Bootstrap and 0.06% more on Bulma. Node sizes, allocation counts and requested bytes stayed unchanged across 17 measured inputs.
+
+[Measurements and limitations](results/dispatch/README.md) · [Parser classification](dispatch/plan.rs) · [Execution paths](dispatch/execute.rs)
 
 ## Experiment 24 · How much does skipping expression visits save?
 
@@ -291,6 +299,7 @@ make test
 | `make test-reuse`, `make test-reuse-spec`, `make bench-reuse` | Check expression reuse and compare one cached key with eight. |
 | `make test-early`, `make test-early-spec`, `make bench-early` | Verify guarded module targets and time repeated qualified calls. |
 | `make test-fusion-visits`, `make test-fusion-spec`, `make test-fusion-timed-spec`, `make bench-fusion` | Compare evaluator visits, diagnostics and compile times across six expression shortcuts. |
+| `make test-dispatch`, `make test-dispatch-spec`, `make test-dispatch-timed-spec`, `make bench-dispatch` | Check parser classifications and measure allocations, parsing and full compiles. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

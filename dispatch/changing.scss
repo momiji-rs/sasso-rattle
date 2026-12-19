@@ -1,0 +1,18 @@
+@use "sass:map" as m;
+@use "sass:meta";
+@mixin evaluate($x, $data) {
+  .value {
+    unit: $x + 1;
+    type: meta.type-of($x) == "number";
+    equal: $x == 1in;
+    product: ($x * 2) + m.get($data, key);
+    test: m.has-key($data, absent) == false;
+    pair: if(map-has-key($data, key), map-get($data, key), 0);
+    lazy: true or $undefined;
+    skip: false and $undefined;
+  }
+}
+@include evaluate(12, (key: 3));
+@include evaluate(96px, (key: 2px));
+@include evaluate(1in, (key: 2in));
+@include evaluate(8, (key: 5));
