@@ -1,0 +1,10 @@
+$grid: 4px;
+$ink: #334455;
+@function spacing($size) {
+  @return $size * $grid;
+}
+.card {
+  padding: spacing(3);
+  color: $ink;
+  .caption { margin: spacing(2) 0; }
+}

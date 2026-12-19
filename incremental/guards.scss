@@ -1,0 +1,20 @@
+@use "sass:math";
+@function identity($x) { @return $x; }
+@function sign($x) { @return math.div(1, $x); }
+@function evaluate($x, $flag) {
+  @if $flag { @return $x + 1; }
+  @return $x - 1;
+}
+$gain: 10;
+@function scaled($n) { @return $gain * $n; }
+@function labeled($text, $n) { @return $text + $n; }
+.first {
+  units: identity(2rem) identity(2px) identity(2rem);
+  text: identity("tag") identity(tag) identity("tag");
+  sign: sign(0) sign(math.div(0, -1)) sign(0);
+  test: evaluate(5, true) evaluate(5, false) evaluate(5, true);
+  captured: scaled(3);
+  label: labeled("item", 4) labeled(item, 4) labeled("item", 4);
+}
+$gain: 20;
+.second { captured: scaled(3); a: identity(null); b: identity(null); }

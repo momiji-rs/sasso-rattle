@@ -1,0 +1,57 @@
+{
+  "bootstrap": {},
+  "bulma": {
+    "color.channel/3": 19858,
+    "eligible.bulmaColorLuminance/1": 10055,
+    "eligible.powerNumber/2": 537,
+    "hit.bulmaColorLuminance/1": 9834,
+    "hit.powerNumber/2": 174,
+    "map.get/2": 4209,
+    "map.has-key/2": 9261,
+    "map.merge/2": 663,
+    "math.div/2": 12155,
+    "meta.type-of/1": 3626
+  },
+  "fontawesome": {},
+  "repeat": {
+    "eligible.label/2": 1025,
+    "eligible.work/3": 1024,
+    "hit.label/2": 1009,
+    "hit.work/3": 1008,
+    "math.div/2": 16
+  },
+  "unique": {
+    "eligible.label/2": 1025,
+    "eligible.work/3": 1024,
+    "hit.label/2": 1,
+    "math.div/2": 1024
+  },
+  "guards": {
+    "eligible.evaluate/2": 3,
+    "eligible.identity/1": 8,
+    "eligible.labeled/2": 3,
+    "eligible.sign/1": 3,
+    "hit.evaluate/2": 1,
+    "hit.identity/1": 3,
+    "hit.labeled/2": 1,
+    "hit.sign/1": 1,
+    "math.div/2": 3
+  },
+  "colors": {
+    "color.channel/3": 5,
+    "eligible.extract/1": 3,
+    "eligible.helper/1": 3,
+    "eligible.opacity-value/1": 3,
+    "eligible.score/1": 2,
+    "hit.extract/1": 1,
+    "hit.helper/1": 1,
+    "hit.opacity-value/1": 1,
+    "hit.score/1": 1,
+    "map.get/2": 1,
+    "map.has-key/2": 2,
+    "map.merge/2": 1,
+    "math.div/2": 2,
+    "meta.type-of/1": 1
+  },
+  "loops": {}
+}

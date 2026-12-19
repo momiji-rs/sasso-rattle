@@ -1,0 +1,22 @@
+@use "sass:math";
+
+@function work($value, $n, $reverse) {
+  $total: 0px;
+  @for $i from 1 through $n {
+    @if $reverse { $total: $total - $value * $i; }
+    @else { $total: $total + $value * $i; }
+  }
+  @return math.div($total, 2);
+}
+
+@function label($prefix, $id) {
+  @return $prefix + $id;
+}
+
+$sum: 0px;
+@for $i from 0 to 1024 {
+  $id: $i % 16;
+  $sum: $sum + work($id * 1px, 24, $id % 3 == 1);
+  $name: label("badge-", $id);
+}
+.result { width: $sum; content: label("badge-", 2); }

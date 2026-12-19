@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗八 · 修改樣式後，多久能拿到新 CSS？
+
+入口檔先以具名 `@use` 載入 Bulma，後面接 4,000 條獨立的應用規則。修改所有規則共用的間距變數後，兩輪重編譯耗時 **6.44–7.46 ms**，完整編譯為 **67.80–87.75 ms**，加速比 **10.54–11.76×**。放大到 10,000 條規則後，單輪測得 3.95×。
+
+這個 Rust 原型只處理 CSS 輸出，第一次仍須完整編譯。每次修改都會重新解析匯入路徑並逐檔比對內容。依賴變動、應用程式引用模組成員或使用 `@extend` 時會回到完整編譯。另一個實驗把函式快取擴展到數值和字串等輸入，對重複運算有幫助，對三套框架沒有穩定改善。
+
+[完整量測與限制](results/incremental/README.md) · [跨次編譯快取](incremental/edit.rs) · [函式快取](incremental/scalars.rs) · [依賴變動測試](tools/edit_files.py)
 
 ## 實驗七 · 哪些函式呼叫能直接重用結果？
 
@@ -104,6 +112,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-vm` | 比較變數槽位和兩種位元碼策略。設定 `VM_CONFIRM=1` 會在三套框架與數值案例上加測組合版。 |
 | `make test-builtins test-builtins-units` | [安裝測試依賴](results/builtins/README.md#reproduce)後，比對 CSS 與診斷輸出，並執行上游單元測試。 |
 | `make bench-builtins` | 比較內建函式特化、單次編譯內的快取與整合版。設定 `CALL_CONFIRM=1` 會反轉版本順序並縮小測試集。 |
+| `make test-edits test-edits-units` | [安裝測試依賴](results/incremental/README.md#reproduce)後，驗證修改、還原、依賴失效與上游單元測試。 |
+| `make bench-edits` | 比較建立快取、重編譯與擴展函式快取的耗時。不同樣式規模的量測指令見實驗報告。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 08 · How fast can an edit be?
+
+A session can reuse CSS from one unchanged, namespaced `@use` when the following application rules are independent. With Bulma and 4,000 generated rules, changing a spacing variable used by every rule took **6.44–7.46 ms** versus **67.80–87.75 ms** for full compilation. That is a **10.54–11.76×** speedup. At 10,000 rules a single run measured 3.95×.
+
+This is a CSS-only edit experiment. The first build still evaluates the framework. The session rechecks import resolutions and file contents on every edit. A dependency change, a reference to a module member or `@extend` triggers full evaluation. A separate extension to scalar function caching helped a repeated numeric workload but showed little benefit on the frameworks.
+
+[Results and limits](results/incremental/README.md) · [Session](incremental/edit.rs) · [Scalar keys](incremental/scalars.rs) · [Dependency tests](tools/edit_files.py)
 
 ## Experiment 07 · Which calls can we skip?
 
@@ -128,6 +136,8 @@ make test
 | `make bench-vm` | Compare slots and two bytecode strategies. Set `VM_CONFIRM=1` to include the combined variant on the framework and series workloads. |
 | `make test-builtins test-builtins-units` | After [setup](results/builtins/README.md#reproduce), compare CSS and diagnostics and run upstream unit tests. |
 | `make bench-builtins` | Compare dispatch, within-compile caching and the combined compiler. Set `CALL_CONFIRM=1` for the shorter reverse-order run. |
+| `make test-edits test-edits-units` | After [setup](results/incremental/README.md#reproduce), check edit and revert sequences, dependency invalidation and upstream units. |
+| `make bench-edits` | Measure first builds, changed applications and scalar memoization. See the report for the rule-count sweep. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
