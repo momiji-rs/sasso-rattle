@@ -1,0 +1,35 @@
+{
+  "bootstrap": {
+    "version": "5.3.8",
+    "compile": {
+      "sasso": "f281e5fab766e93ea145e4d7197c425af047db365ba62b3e20a4e8527bc3cd6d",
+      "dart_sass": "f281e5fab766e93ea145e4d7197c425af047db365ba62b3e20a4e8527bc3cd6d"
+    },
+    "compile-c": {
+      "sasso": "d4ada691bfeb62f81436856fe89e38258e75df7720ca5199ce60a0ea5df8cf05",
+      "dart_sass": "17c8834918eedb36fd38bdc1eb2cd47955e472e0d64f1e98ebd2b7f102000d88"
+    }
+  },
+  "bulma": {
+    "version": "1.0.4",
+    "compile": {
+      "sasso": "01aab95da594f7665728804f3e7624ae06302296cd8354dac2f81b761576970d",
+      "dart_sass": "01aab95da594f7665728804f3e7624ae06302296cd8354dac2f81b761576970d"
+    },
+    "compile-c": {
+      "sasso": "7b92eb29aa9d0f0e9d08b142ccaefe24ae19dfce33613e54c6357fe9757d904b",
+      "dart_sass": "7b92eb29aa9d0f0e9d08b142ccaefe24ae19dfce33613e54c6357fe9757d904b"
+    }
+  },
+  "fontawesome": {
+    "version": "6.7.2",
+    "compile": {
+      "sasso": "489855e69e1900b4d739624f4578ba049cfaec9ca6ec2f60eb4519d3bb6758f6",
+      "dart_sass": "489855e69e1900b4d739624f4578ba049cfaec9ca6ec2f60eb4519d3bb6758f6"
+    },
+    "compile-c": {
+      "sasso": "af2a5e3c8faf9d65b420782b1c61027292b78c5e866eb2bb95dff3c45f0decde",
+      "dart_sass": "af2a5e3c8faf9d65b420782b1c61027292b78c5e866eb2bb95dff3c45f0decde"
+    }
+  }
+}

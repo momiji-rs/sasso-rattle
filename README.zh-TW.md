@@ -1,8 +1,22 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗五 · 哪些工作能快十倍？
+
+這次固定使用 Rust 和 sasso 的 `ScopedAlloc`，分別測量三種減少重複工作的方式。數字是兩次測量的完整編譯加速比。
+
+| 路徑 | 測試條件 | 加速比 |
+|---|---|---:|
+| 字串鍵延遲索引 | 8,192 筆 Map，逐鍵讀取 | 33.6–36.9× |
+| 整數迴圈特化 | 64 次函式呼叫，每次迴圈 31 次 | 11.9–15.3× |
+| 獨立元件共用 CSS 片段 | 400 個元件共用 16 種顏色，每次重新建立快取 | 21.5–25.5× |
+
+前兩項編譯器原型在 Bootstrap、Bulma 和 Font Awesome 都沒有同等幅度的改善。獨立計數顯示，60,426 次 Map 查找與 70,788 次函式檢查皆未命中這兩條快速路徑。第三項需要呼叫者保證元件彼此獨立，名稱只能用於直接插值。顏色增加到 400 種時，這項優勢消失。這些測試使用獨立的 sasso 原始碼副本，未改動正式編譯器。
+
+[完整量測、限制與重現方式](results/runtime/README.md) · [Map 實作](runtime/map-index.patch) · [迴圈特化](runtime/reduction.rs) · [元件產生器](runtime/components.rs)
 
 ## 實驗四 · SassScript 求值與完整編譯
 
@@ -67,6 +81,9 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-parser` | 執行實驗三，將解析耗時與記憶體用量寫入 `build/parser.json`。 |
 | `make bench-eval` | 量測求值與完整編譯，將耗時寫入 `build/eval.json`。 |
 | `make parity-eval` | [安裝固定版本](results/eval/README.md#reproduce)後，直接與 Dart Sass 1.104.1 比對。 |
+| `make test-runtime test-runtime-units` | 另外驗證實驗五的三個原型與上游單元測試，需要 GNU patch。 |
+| `make bench-runtime` | 量測實驗五的重複工作與對照組，寫入 `build/runtime.json`。 |
+| `make bench-frameworks` | [安裝三套框架](results/runtime/README.md#reproduce)後，量測包含實際檔案載入的完整編譯。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

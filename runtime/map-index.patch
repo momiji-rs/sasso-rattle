@@ -1,0 +1,117 @@
+--- a/value.rs
++++ b/value.rs
+@@ -1060,20 +1060,80 @@
+ /// sharing never lets one binding observe another's mutation.
+ #[derive(Debug, Clone)]
+ pub(crate) struct Map {
+-    pub entries: Rc<Vec<(Value, Value)>>,
++    pub entries: Rc<MapEntries>,
++}
++
++// Copy-on-write clones the ordered entries only. The first few lookups
++// remain linear so one-off queries pay no table construction cost.
++#[derive(Debug, Default)]
++pub(crate) struct MapEntries {
++    pairs: Vec<(Value, Value)>,
++    probes: std::cell::Cell<u8>,
++    strings: std::cell::OnceCell<crate::fxhash::FxHashMap<Rc<str>, usize>>,
++}
++
++impl Clone for MapEntries {
++    fn clone(&self) -> Self {
++        Self { pairs: self.pairs.clone(), ..Self::default() }
++    }
++}
++
++impl PartialEq for MapEntries {
++    fn eq(&self, other: &Self) -> bool {
++        self.pairs == other.pairs
++    }
++}
++
++impl std::ops::Deref for MapEntries {
++    type Target = Vec<(Value, Value)>;
++    fn deref(&self) -> &Self::Target {
++        &self.pairs
++    }
++}
++
++impl std::ops::DerefMut for MapEntries {
++    fn deref_mut(&mut self) -> &mut Self::Target {
++        self.strings.take();
++        self.probes.set(0);
++        &mut self.pairs
++    }
++}
++
++impl MapEntries {
++    fn lookup(&self, key: &Value) -> Option<&Value> {
++        if let Value::Str(s) = key {
++            if self.len() >= 64 {
++                if self.probes.get() >= 8 {
++                    let index = self.strings.get_or_init(|| {
++                        let mut index = crate::fxhash::FxHashMap::default();
++                        index.reserve(self.len());
++                        for (i, (k, _)) in self.iter().enumerate() {
++                            if let Value::Str(t) = k {
++                                index.entry(Rc::clone(&t.text)).or_insert(i);
++                            }
++                        }
++                        index
++                    });
++                    return index.get(s.text.as_ref()).map(|&i| &self.pairs[i].1);
++                }
++                self.probes.set(self.probes.get() + 1);
++            }
++        }
++        self.iter().find(|(k, _)| k.sass_eq(key)).map(|(_, v)| v)
++    }
+ }
+
+ impl Map {
+     /// Construct a map from an owned entry vector.
+     pub(crate) fn new(entries: Vec<(Value, Value)>) -> Self {
+         Map {
+-            entries: Rc::new(entries),
++            entries: Rc::new(MapEntries { pairs: entries, ..MapEntries::default() }),
+         }
+     }
+
+     /// Look up a value by key (Sass `==`), or `None` when absent.
+     pub(crate) fn get(&self, key: &Value) -> Option<&Value> {
+-        self.entries.iter().find(|(k, _)| k.sass_eq(key)).map(|(_, v)| v)
++        self.entries.lookup(key)
+     }
+
+     /// Insert or overwrite an entry, preserving the position of an existing
+--- a/eval/modules.rs
++++ b/eval/modules.rs
+@@ -626,7 +626,7 @@
+             // An empty literal `()` parses as an empty list, not a map.
+             Some(Value::List(l)) if l.items.is_empty() => {}
+             Some(Value::Map(m)) => {
+-                for (k, v) in m.entries.as_ref().clone() {
++                for (k, v) in m.entries.as_slice().to_vec() {
+                     let key = match k {
+                         Value::Str(s) => normalize_var_name(&s.text).into_owned(),
+                         other => {
+--- a/eval/control_flow.rs
++++ b/eval/control_flow.rs
+@@ -207,7 +207,7 @@
+                 // value acts as one positional arg; `null` spreads to nothing.
+                 match v {
+                     Value::Map(m) => {
+-                        for (k, val) in m.entries.as_ref().clone() {
++                        for (k, val) in m.entries.as_slice().to_vec() {
+                             let key = match &k {
+                                 Value::Str(s) => s.text.to_string(),
+                                 other => {
+@@ -1106,7 +1106,7 @@
+                         }
+                     }
+                     Value::Map(m) => {
+-                        for (k, v) in m.entries.as_ref().clone() {
++                        for (k, v) in m.entries.as_slice().to_vec() {
+                             let name = match k {
+                                 Value::Str(s) => s.text,
+                                 other => {

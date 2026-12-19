@@ -104,3 +104,5 @@ bench-eval: evaluator
 
 parity-eval: evaluator
 	DART_PARITY=1 $(PYTHON) tools/eval_bench.py
+
+include runtime/targets.mk

@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 05 · Where can we get 10×?
+
+Three **Rust** prototypes isolate the cost of repeated work. A lazy string index made 8,192 map probes **34–37×** faster over an entire compilation. Specializing a narrow integer loop made the scope workload **12–15×** faster. A separate generator for independent components reached **22–26×** on 400 rows sharing 16 colors, with a fresh cache each time. With 400 different colors its advantage disappeared.
+
+The compiler patches showed no comparable gain on Bootstrap, Bulma or Font Awesome. The component generator requires a trusted recipe and only targets CSS. All three remain experiments in this repository.
+
+[Framework results, controls and reproduction](results/runtime/README.md) · [Map patch](runtime/map-index.patch) · [Numeric specialization](runtime/reduction.rs) · [Component generator](runtime/components.rs)
 
 ## Experiment 04 · SassScript evaluation and compilation
 
@@ -97,6 +105,9 @@ make test
 | `make bench-parser` | Check and time experiment 03, including resident memory, writing `build/parser.json`. |
 | `make bench-eval` | Compare evaluation and full in-memory compilation on 11 inputs, writing `build/eval.json`. |
 | `make parity-eval` | Compare CSS with [a live Dart Sass installation](results/eval/README.md#reproduce). |
+| `make test-runtime test-runtime-units` | Check the separate Rust prototypes and their upstream core unit tests. Requires GNU patch. |
+| `make bench-runtime` | Run the focused Rust comparisons, writing `build/runtime.json`. |
+| `make bench-frameworks` | Measure three [pinned npm projects](results/runtime/README.md#reproduce) with file imports. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

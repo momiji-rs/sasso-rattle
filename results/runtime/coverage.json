@@ -1,0 +1,54 @@
+{
+  "index": {
+    "bootstrap": {
+      "attempts": 15945,
+      "hits": 0
+    },
+    "bulma": {
+      "attempts": 44481,
+      "hits": 0
+    },
+    "fontawesome": {
+      "attempts": 0,
+      "hits": 0
+    },
+    "scope": {
+      "attempts": 0,
+      "hits": 0
+    },
+    "large": {
+      "attempts": 0,
+      "hits": 0
+    },
+    "get_8192": {
+      "attempts": 8192,
+      "hits": 8184
+    }
+  },
+  "fold": {
+    "bootstrap": {
+      "attempts": 3652,
+      "hits": 0
+    },
+    "bulma": {
+      "attempts": 67020,
+      "hits": 0
+    },
+    "fontawesome": {
+      "attempts": 116,
+      "hits": 0
+    },
+    "scope": {
+      "attempts": 64,
+      "hits": 64
+    },
+    "large": {
+      "attempts": 0,
+      "hits": 0
+    },
+    "get_8192": {
+      "attempts": 0,
+      "hits": 0
+    }
+  }
+}
