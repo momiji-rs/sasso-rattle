@@ -1,0 +1,5 @@
+@function touch($a, $b) {
+  @warn $a;
+  @return $b;
+}
+.example { output: touch(touch(1, 2), touch(3, 4)); }

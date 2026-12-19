@@ -1,0 +1,2 @@
+@function unpack($a, $b) { @return $a + $b; }
+.bad { value: unpack(1, $missing); }

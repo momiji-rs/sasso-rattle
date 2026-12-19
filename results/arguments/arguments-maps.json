@@ -1,0 +1,120 @@
+{
+  "version": "1.104.1",
+  "combinations": 72,
+  "errors": [
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ],
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ]
+  ],
+  "sha256": {
+    "matrix.scss": {
+      "expanded": {
+        "css": "8ece772300f8b7b8cabe1304154859a075b536621cd05f76d376ebc949066bb6",
+        "mappings": "22fa0f9b361c7a4ea1327ffb7539947724b3f2b5d86500f47078c213e6ad8def"
+      },
+      "compressed": {
+        "css": "8b797a1fce607e7f5b92dc6901b842030091af811da9c70548fc23808bb5abaf",
+        "mappings": "bd9c9c2cceb587f6509f167f865be04acefb3f00370673f4f45f115fbcfa7c77"
+      }
+    },
+    "guards.scss": {
+      "expanded": {
+        "css": "97443b9d2038908badd4143eb0225e7718fc2419ecf9bd7028a11c522dad5d4c",
+        "mappings": "87a6de19cf76a46cb0b91701255a8c43aadeae0d8b46a6aed13b174da9371f54"
+      },
+      "compressed": {
+        "css": "78a8b0f1f3a476db8f79fab90d546df9960fc24f99f555111568bc21b7dcbf0b",
+        "mappings": "e7d51e91b5609aa5d5c68732aeeee9a5084ec886946e69a75ecf280e8b107d07"
+      }
+    },
+    "weave.scss": {
+      "expanded": {
+        "css": "1004bc3e3f458337c921596faeb89dbe62ddb6bc953258ed41c569287af47eb5",
+        "mappings": "cedd3c030d7390888a4f2b6ab85c6aeded6fee364d7f2a14f9c5269ca2229b54"
+      },
+      "compressed": {
+        "css": "f41eabf85d8bbab70bf37d2e596009ea72a18f13d69e8890d45e3281eb0a1bfd",
+        "mappings": "e11ce2a45c95b6974cf0330f25495c86000b9f5bea4918a914376c4ee8505506"
+      }
+    },
+    "parse.scss": {
+      "expanded": {
+        "css": "70ce9102ac0d5c73950a995a7f24068050eaee9f11bf2055ead8848e9a8dcbcf",
+        "mappings": "7f534d5f0b7fa2b840f634fa8d83c662c6b445c67ad2bfdfc686bc1f1299d266"
+      },
+      "compressed": {
+        "css": "c3e52051ad0d5285c5d48afed37303c4d27862fa9951938766e2361c5ad86bf5",
+        "mappings": "93936d932ecdbf27b5c1679413d714b38e8c3d754e3279831db13a38e548bfd5"
+      }
+    },
+    "calls.scss": {
+      "expanded": {
+        "css": "a037c91ddf909b9dccda5536b684aa28b42e6fb619f329df605b627770018384",
+        "mappings": "6a8d86e61851641cb8b62b3b90dc9dabb1c1a56ce06404b03a502b9b2116e5f2"
+      },
+      "compressed": {
+        "css": "103ee6f6e38b5960eaf955e132837f8272486e77f9d661cef3f1d8c67264e224",
+        "mappings": "44b4c28c30103b5585207d92092121292e4c8b95106543f3b9aa2f7e256f15f1"
+      }
+    },
+    "arg-guards.scss": {
+      "expanded": {
+        "css": "aff2692153c5d930d0e07d39f5656a5d65e72c7a99e997bed3d27d30586adb3d",
+        "mappings": "78aa5da3805d7be9349aa824b9b550ca74e2b018fa7f219911521238ae53b96f"
+      },
+      "compressed": {
+        "css": "7cbdabde76f1743b58abacf25301c67eb82dcf15b5ab42adf15f685a540dc445",
+        "mappings": "cc04755f34838d8ac5f2e6814a77af043d1ec93d2b004814f42fcfa2a9961da0"
+      }
+    },
+    "late.scss": {
+      "expanded": {
+        "css": "22f4bbc54104f87449d099ffad0fcc2566080f88e3cf249debcb022a2b4a2d61",
+        "mappings": "9b978fd9f05400455be9c130d90b59c384c62d79bc9883672652ed60a5c82c14"
+      },
+      "compressed": {
+        "css": "f02a61af56893daf2d7ae94207ababc5c4a97641eb0d753fb36cf02e9b3016ce",
+        "mappings": "ce7a8f8592287db4a8b1b40c244b32dbf8c85311456c239b9e2497efc09f68bf"
+      }
+    },
+    "global.scss": {
+      "expanded": {
+        "css": "1c00f18d6ab98781000cb77643f2bd1d2728542485303f5443aca93275b349ea",
+        "mappings": "98e7175c665419a81e4cb9a74c03c8b857c32a143ceee3f4e3a486f72ab3c8c2"
+      },
+      "compressed": {
+        "css": "6eb678152bed2cb9d26e3b89e5df18b432a8f2a85c66244dcb3add30c3559954",
+        "mappings": "d804e26787baf5b5e84abf9beda126b56a480bda37a23a25560481d7203a0f0e"
+      }
+    }
+  },
+  "undefined_argument": [
+    [
+      "Undefined variable.",
+      2,
+      25
+    ],
+    [
+      "Undefined variable.",
+      2,
+      25
+    ]
+  ],
+  "single_rest": [
+    {
+      "dart": ".demo {\n  rest: 1, 2, (3,), ();\n}",
+      "stock": ".demo {\n  rest: 1, 2, ((3,)), ();\n}"
+    },
+    {
+      "dart": ".demo{rest:1, 2, (3,), ()}",
+      "stock": ".demo{rest:1, 2, ((3,)), ()}"
+    }
+  ]
+}

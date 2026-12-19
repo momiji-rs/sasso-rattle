@@ -1,0 +1,21 @@
+// The original path still owns keyword checks, splat ordering and spans.
+// Skip the general loop only after checking the entire argument shape.
+if !track_spans && args.iter().all(|a| a.name.is_none() && !a.splat) {
+    #[cfg(argument_counts)]
+    {
+        crate::probe("calls", if want_spans { "user" } else { "other" }, args.len());
+        if explicit_pos.capacity() < args.len() {
+            crate::probe("growth", if want_spans { "user" } else { "other" }, args.len());
+        }
+    }
+    explicit_pos.reserve_exact(args.len());
+    for a in args {
+        explicit_pos.push(self.argument_value(&a.value, if want_spans { "user" } else { "other" })?);
+    }
+    return Ok((
+        (explicit_pos, Vec::new(), ListSep::Comma),
+        ArgSpans { positional: explicit_pos_spans, named: Vec::new() },
+    ));
+}
+#[cfg(argument_counts)]
+crate::probe("calls", "general", args.len());

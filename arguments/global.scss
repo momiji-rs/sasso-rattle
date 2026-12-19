@@ -1,0 +1,8 @@
+.sample {
+  @for $i from 1 through 512 {
+    plain: marker($i, a);
+    nested: frame(marker($i, b), bridge($i, 2px, auto));
+    slash: marker(1/2, $i);
+    long: tag(a, b, c, d);
+  }
+}

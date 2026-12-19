@@ -1,0 +1,30 @@
+@use "sass:list";
+@use "sass:math";
+@use "sass:meta";
+
+$state: 0;
+@function bump() {
+  $state: $state + 1 !global;
+  @return $state;
+}
+@function pack($a, $b: $a, $rest...) {
+  @return meta.inspect(($a, $b, $rest, meta.keywords($rest)));
+}
+@mixin place($key, $value: $key) {
+  #{$key}: $value;
+  @content($value);
+}
+.demo {
+  ordered: pack($state, bump(), $state, bump(), $state);
+  rest: pack(1, (2, 3, 4)...);
+  named: pack($b: 2px, $a: 1px, $extra: a);
+  splat: pack((a: 4, b: 5, extra: 6)...);
+  default: pack("quoted");
+  nulls: pack(null, false, true, solid);
+  module: math.div($state, 2);
+  @include place(size, 4px) using ($n) { copy: $n; }
+  @each $state in 3, 7 {
+    local: pack($state, "v#{$state}");
+  }
+  final: list.nth(($state, 99), 1);
+}

@@ -1,0 +1,1183 @@
+{
+  "inputs": 165,
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "hist": {
+          "calls.general/2": 58,
+          "calls.general/6": 2,
+          "calls.other/1": 3979,
+          "calls.other/2": 5129,
+          "calls.other/3": 690,
+          "calls.other/4": 4,
+          "calls.other/8": 1,
+          "calls.user/0": 69,
+          "calls.user/1": 1221,
+          "calls.user/2": 1666,
+          "calls.user/3": 326,
+          "calls.user/4": 11,
+          "expr.full/0": 121114,
+          "expr.leaf/0": 67230,
+          "general.call/0": 64,
+          "general.variable/0": 64,
+          "growth.other/1": 3979,
+          "growth.other/2": 5129,
+          "growth.other/3": 690,
+          "growth.other/4": 4,
+          "growth.other/8": 1,
+          "growth.user/1": 18,
+          "growth.user/2": 181,
+          "growth.user/3": 8,
+          "growth.user/4": 11,
+          "other.call/0": 1127,
+          "other.number/0": 1525,
+          "other.other/0": 3723,
+          "other.template/0": 1204,
+          "other.text/0": 166,
+          "other.variable/0": 8586,
+          "user.call/0": 747,
+          "user.number/0": 335,
+          "user.other/0": 417,
+          "user.scalar/0": 9,
+          "user.template/0": 18,
+          "user.text/0": 60,
+          "user.variable/0": 3989
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 228204,
+              "bytes": 17081361,
+              "realloc": 33123,
+              "copy_bytes": 1730195
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "calls": 13156
+          },
+          "pos": {
+            "total": {
+              "alloc": 228204,
+              "bytes": 17081361,
+              "realloc": 33123,
+              "copy_bytes": 1730195
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "calls": 13156
+          },
+          "scratch": {
+            "total": {
+              "alloc": 219724,
+              "bytes": 16523241,
+              "realloc": 33176,
+              "copy_bytes": 1732395
+            },
+            "arguments": {
+              "alloc": 1731,
+              "bytes": 137910,
+              "realloc": 138,
+              "copy_bytes": 8832
+            },
+            "calls": 13156
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.general/2": 58,
+          "calls.general/6": 2,
+          "calls.other/1": 3979,
+          "calls.other/2": 5129,
+          "calls.other/3": 690,
+          "calls.other/4": 4,
+          "calls.other/8": 1,
+          "calls.user/0": 69,
+          "calls.user/1": 1221,
+          "calls.user/2": 1666,
+          "calls.user/3": 326,
+          "calls.user/4": 11,
+          "expr.full/0": 121114,
+          "expr.leaf/0": 67230,
+          "general.call/0": 64,
+          "general.variable/0": 64,
+          "growth.other/1": 3979,
+          "growth.other/2": 5129,
+          "growth.other/3": 690,
+          "growth.other/4": 4,
+          "growth.other/8": 1,
+          "growth.user/1": 18,
+          "growth.user/2": 181,
+          "growth.user/3": 8,
+          "growth.user/4": 11,
+          "other.call/0": 1127,
+          "other.number/0": 1525,
+          "other.other/0": 3723,
+          "other.template/0": 1204,
+          "other.text/0": 166,
+          "other.variable/0": 8586,
+          "user.call/0": 747,
+          "user.number/0": 335,
+          "user.other/0": 417,
+          "user.scalar/0": 9,
+          "user.template/0": 18,
+          "user.text/0": 60,
+          "user.variable/0": 3989
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 229956,
+              "bytes": 16992346,
+              "realloc": 34219,
+              "copy_bytes": 1679945
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "calls": 13156
+          },
+          "pos": {
+            "total": {
+              "alloc": 229956,
+              "bytes": 16992346,
+              "realloc": 34219,
+              "copy_bytes": 1679945
+            },
+            "arguments": {
+              "alloc": 10211,
+              "bytes": 696030,
+              "realloc": 85,
+              "copy_bytes": 6632
+            },
+            "calls": 13156
+          },
+          "scratch": {
+            "total": {
+              "alloc": 221476,
+              "bytes": 16434226,
+              "realloc": 34272,
+              "copy_bytes": 1682145
+            },
+            "arguments": {
+              "alloc": 1731,
+              "bytes": 137910,
+              "realloc": 138,
+              "copy_bytes": 8832
+            },
+            "calls": 13156
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "hist": {
+          "calls.general/1": 4,
+          "calls.general/3": 221,
+          "calls.other/1": 74,
+          "calls.other/2": 14,
+          "calls.other/3": 1440,
+          "calls.other/4": 58,
+          "calls.user/0": 303,
+          "calls.user/1": 4514,
+          "calls.user/2": 3476,
+          "calls.user/3": 6359,
+          "calls.user/4": 1234,
+          "calls.user/6": 21,
+          "expr.full/0": 68401,
+          "expr.leaf/0": 66006,
+          "general.number/0": 28,
+          "general.other/0": 193,
+          "general.text/0": 225,
+          "general.variable/0": 221,
+          "growth.other/1": 74,
+          "growth.other/2": 14,
+          "growth.other/3": 1440,
+          "growth.other/4": 58,
+          "growth.user/1": 132,
+          "growth.user/2": 1230,
+          "growth.user/3": 851,
+          "growth.user/4": 1234,
+          "growth.user/6": 21,
+          "module.call/0": 2164,
+          "module.number/0": 521,
+          "module.other/0": 1352,
+          "module.template/0": 420,
+          "module.text/0": 453,
+          "module.variable/0": 6870,
+          "other.call/0": 85,
+          "other.number/0": 132,
+          "other.other/0": 4372,
+          "other.text/0": 2,
+          "other.variable/0": 63,
+          "user.call/0": 1831,
+          "user.number/0": 32,
+          "user.other/0": 1447,
+          "user.scalar/0": 1,
+          "user.template/0": 12062,
+          "user.text/0": 7111,
+          "user.variable/0": 13121
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 424460,
+              "bytes": 35851890,
+              "realloc": 38039,
+              "copy_bytes": 3352000
+            },
+            "arguments": {
+              "alloc": 5947,
+              "bytes": 681710,
+              "realloc": 797,
+              "copy_bytes": 87960
+            },
+            "calls": 17718
+          },
+          "pos": {
+            "total": {
+              "alloc": 424460,
+              "bytes": 35851890,
+              "realloc": 38039,
+              "copy_bytes": 3352000
+            },
+            "arguments": {
+              "alloc": 5947,
+              "bytes": 681710,
+              "realloc": 797,
+              "copy_bytes": 87960
+            },
+            "calls": 17718
+          },
+          "scratch": {
+            "total": {
+              "alloc": 422962,
+              "bytes": 35678290,
+              "realloc": 38040,
+              "copy_bytes": 3352040
+            },
+            "arguments": {
+              "alloc": 4449,
+              "bytes": 508110,
+              "realloc": 798,
+              "copy_bytes": 88000
+            },
+            "calls": 17718
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.general/1": 4,
+          "calls.general/3": 221,
+          "calls.other/1": 74,
+          "calls.other/2": 14,
+          "calls.other/3": 1440,
+          "calls.other/4": 58,
+          "calls.user/0": 303,
+          "calls.user/1": 4514,
+          "calls.user/2": 3476,
+          "calls.user/3": 6359,
+          "calls.user/4": 1234,
+          "calls.user/6": 21,
+          "expr.full/0": 68401,
+          "expr.leaf/0": 66006,
+          "general.number/0": 28,
+          "general.other/0": 193,
+          "general.text/0": 225,
+          "general.variable/0": 221,
+          "growth.other/1": 74,
+          "growth.other/2": 14,
+          "growth.other/3": 1440,
+          "growth.other/4": 58,
+          "growth.user/1": 132,
+          "growth.user/2": 1230,
+          "growth.user/3": 851,
+          "growth.user/4": 1234,
+          "growth.user/6": 21,
+          "module.call/0": 2164,
+          "module.number/0": 521,
+          "module.other/0": 1352,
+          "module.template/0": 420,
+          "module.text/0": 453,
+          "module.variable/0": 6870,
+          "other.call/0": 85,
+          "other.number/0": 132,
+          "other.other/0": 4372,
+          "other.text/0": 2,
+          "other.variable/0": 63,
+          "user.call/0": 1831,
+          "user.number/0": 32,
+          "user.other/0": 1447,
+          "user.scalar/0": 1,
+          "user.template/0": 12062,
+          "user.text/0": 7111,
+          "user.variable/0": 13121
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 426061,
+              "bytes": 35337743,
+              "realloc": 39154,
+              "copy_bytes": 3106240
+            },
+            "arguments": {
+              "alloc": 5947,
+              "bytes": 681710,
+              "realloc": 797,
+              "copy_bytes": 87960
+            },
+            "calls": 17718
+          },
+          "pos": {
+            "total": {
+              "alloc": 426061,
+              "bytes": 35337743,
+              "realloc": 39154,
+              "copy_bytes": 3106240
+            },
+            "arguments": {
+              "alloc": 5947,
+              "bytes": 681710,
+              "realloc": 797,
+              "copy_bytes": 87960
+            },
+            "calls": 17718
+          },
+          "scratch": {
+            "total": {
+              "alloc": 424563,
+              "bytes": 35164143,
+              "realloc": 39155,
+              "copy_bytes": 3106280
+            },
+            "arguments": {
+              "alloc": 4449,
+              "bytes": 508110,
+              "realloc": 798,
+              "copy_bytes": 88000
+            },
+            "calls": 17718
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "hist": {
+          "calls.other/1": 2222,
+          "calls.other/2": 81,
+          "calls.other/4": 6,
+          "calls.user/0": 4,
+          "calls.user/1": 6,
+          "calls.user/2": 26,
+          "calls.user/3": 90,
+          "expr.full/0": 6336,
+          "expr.leaf/0": 16788,
+          "growth.other/1": 2222,
+          "growth.other/2": 81,
+          "growth.other/4": 6,
+          "growth.user/2": 1,
+          "growth.user/3": 1,
+          "other.call/0": 19,
+          "other.number/0": 77,
+          "other.other/0": 26,
+          "other.template/0": 2034,
+          "other.text/0": 20,
+          "other.variable/0": 232,
+          "user.number/0": 28,
+          "user.other/0": 180,
+          "user.variable/0": 120
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 61191,
+              "bytes": 6871858,
+              "realloc": 1527,
+              "copy_bytes": 881148
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 2435
+          },
+          "pos": {
+            "total": {
+              "alloc": 61191,
+              "bytes": 6871858,
+              "realloc": 1527,
+              "copy_bytes": 881148
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 2435
+          },
+          "scratch": {
+            "total": {
+              "alloc": 58899,
+              "bytes": 6777298,
+              "realloc": 1528,
+              "copy_bytes": 881188
+            },
+            "arguments": {
+              "alloc": 19,
+              "bytes": 1960,
+              "realloc": 2,
+              "copy_bytes": 120
+            },
+            "calls": 2435
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.other/1": 2222,
+          "calls.other/2": 81,
+          "calls.other/4": 6,
+          "calls.user/0": 4,
+          "calls.user/1": 6,
+          "calls.user/2": 26,
+          "calls.user/3": 90,
+          "expr.full/0": 6336,
+          "expr.leaf/0": 16788,
+          "growth.other/1": 2222,
+          "growth.other/2": 81,
+          "growth.other/4": 6,
+          "growth.user/2": 1,
+          "growth.user/3": 1,
+          "other.call/0": 19,
+          "other.number/0": 77,
+          "other.other/0": 26,
+          "other.template/0": 2034,
+          "other.text/0": 20,
+          "other.variable/0": 232,
+          "user.number/0": 28,
+          "user.other/0": 180,
+          "user.variable/0": 120
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 57383,
+              "bytes": 6784488,
+              "realloc": 1533,
+              "copy_bytes": 873652
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 2435
+          },
+          "pos": {
+            "total": {
+              "alloc": 57383,
+              "bytes": 6784488,
+              "realloc": 1533,
+              "copy_bytes": 873652
+            },
+            "arguments": {
+              "alloc": 2311,
+              "bytes": 96520,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 2435
+          },
+          "scratch": {
+            "total": {
+              "alloc": 55091,
+              "bytes": 6689928,
+              "realloc": 1534,
+              "copy_bytes": 873692
+            },
+            "arguments": {
+              "alloc": 19,
+              "bytes": 1960,
+              "realloc": 2,
+              "copy_bytes": 120
+            },
+            "calls": 2435
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "hist": {
+          "calls.other/1": 2400,
+          "calls.other/2": 2000,
+          "calls.other/3": 400,
+          "calls.user/2": 400,
+          "expr.full/0": 16803,
+          "expr.leaf/0": 22009,
+          "growth.other/1": 2400,
+          "growth.other/2": 2000,
+          "growth.other/3": 400,
+          "growth.user/2": 1,
+          "other.call/0": 2400,
+          "other.number/0": 2400,
+          "other.other/0": 400,
+          "other.variable/0": 2400,
+          "user.variable/0": 800
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 76577,
+              "bytes": 10292538,
+              "realloc": 1741,
+              "copy_bytes": 1021897
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 5200
+          },
+          "pos": {
+            "total": {
+              "alloc": 76577,
+              "bytes": 10292538,
+              "realloc": 1741,
+              "copy_bytes": 1021897
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 5200
+          },
+          "scratch": {
+            "total": {
+              "alloc": 71779,
+              "bytes": 9988738,
+              "realloc": 1742,
+              "copy_bytes": 1021977
+            },
+            "arguments": {
+              "alloc": 3,
+              "bytes": 280,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 5200
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.other/1": 2400,
+          "calls.other/2": 2000,
+          "calls.other/3": 400,
+          "calls.user/2": 400,
+          "expr.full/0": 16803,
+          "expr.leaf/0": 22009,
+          "growth.other/1": 2400,
+          "growth.other/2": 2000,
+          "growth.other/3": 400,
+          "growth.user/2": 1,
+          "other.call/0": 2400,
+          "other.number/0": 2400,
+          "other.other/0": 400,
+          "other.variable/0": 2400,
+          "user.variable/0": 800
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 86477,
+              "bytes": 10350640,
+              "realloc": 6116,
+              "copy_bytes": 1021897
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 5200
+          },
+          "pos": {
+            "total": {
+              "alloc": 86477,
+              "bytes": 10350640,
+              "realloc": 6116,
+              "copy_bytes": 1021897
+            },
+            "arguments": {
+              "alloc": 4801,
+              "bytes": 304080,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 5200
+          },
+          "scratch": {
+            "total": {
+              "alloc": 81679,
+              "bytes": 10046840,
+              "realloc": 6117,
+              "copy_bytes": 1021977
+            },
+            "arguments": {
+              "alloc": 3,
+              "bytes": 280,
+              "realloc": 1,
+              "copy_bytes": 80
+            },
+            "calls": 5200
+          }
+        }
+      }
+    },
+    "arg_calls": {
+      "expanded": {
+        "hist": {
+          "calls.user/3": 2048,
+          "expr.full/0": 4096,
+          "expr.leaf/0": 9218,
+          "growth.user/3": 1025,
+          "user.call/0": 1024,
+          "user.number/0": 2048,
+          "user.text/0": 1024,
+          "user.variable/0": 2048
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 382394,
+              "realloc": 37,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          },
+          "pos": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 382394,
+              "realloc": 37,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          },
+          "scratch": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 382394,
+              "realloc": 37,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.user/3": 2048,
+          "expr.full/0": 4096,
+          "expr.leaf/0": 9218,
+          "growth.user/3": 1025,
+          "user.call/0": 1024,
+          "user.number/0": 2048,
+          "user.text/0": 1024,
+          "user.variable/0": 2048
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 378295,
+              "realloc": 36,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          },
+          "pos": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 378295,
+              "realloc": 36,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          },
+          "scratch": {
+            "total": {
+              "alloc": 8395,
+              "bytes": 378295,
+              "realloc": 36,
+              "copy_bytes": 89817
+            },
+            "arguments": {
+              "alloc": 1025,
+              "bytes": 123000,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 2048
+          }
+        }
+      }
+    },
+    "arg_guards": {
+      "expanded": {
+        "hist": {
+          "calls.general/1": 1,
+          "calls.general/2": 1,
+          "calls.general/3": 1,
+          "calls.user/0": 2,
+          "calls.user/1": 2,
+          "calls.user/2": 3,
+          "calls.user/4": 1,
+          "calls.user/5": 1,
+          "expr.full/0": 54,
+          "expr.leaf/0": 72,
+          "general.number/0": 3,
+          "general.other/0": 2,
+          "general.text/0": 1,
+          "growth.user/2": 1,
+          "growth.user/4": 1,
+          "growth.user/5": 1,
+          "module.number/0": 1,
+          "module.other/0": 9,
+          "module.variable/0": 8,
+          "user.call/0": 2,
+          "user.number/0": 1,
+          "user.scalar/0": 3,
+          "user.template/0": 2,
+          "user.text/0": 3,
+          "user.variable/0": 6
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60957,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          },
+          "pos": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60957,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          },
+          "scratch": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60957,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.general/1": 1,
+          "calls.general/2": 1,
+          "calls.general/3": 1,
+          "calls.user/0": 2,
+          "calls.user/1": 2,
+          "calls.user/2": 3,
+          "calls.user/4": 1,
+          "calls.user/5": 1,
+          "expr.full/0": 54,
+          "expr.leaf/0": 72,
+          "general.number/0": 3,
+          "general.other/0": 2,
+          "general.text/0": 1,
+          "growth.user/2": 1,
+          "growth.user/4": 1,
+          "growth.user/5": 1,
+          "module.number/0": 1,
+          "module.other/0": 9,
+          "module.variable/0": 8,
+          "user.call/0": 2,
+          "user.number/0": 1,
+          "user.scalar/0": 3,
+          "user.template/0": 2,
+          "user.text/0": 3,
+          "user.variable/0": 6
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60906,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          },
+          "pos": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60906,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          },
+          "scratch": {
+            "total": {
+              "alloc": 624,
+              "bytes": 60906,
+              "realloc": 35,
+              "copy_bytes": 3854
+            },
+            "arguments": {
+              "alloc": 16,
+              "bytes": 1743,
+              "realloc": 2,
+              "copy_bytes": 200
+            },
+            "calls": 12
+          }
+        }
+      }
+    },
+    "arg_late": {
+      "expanded": {
+        "hist": {
+          "calls.user/2": 3,
+          "expr.full/0": 3,
+          "expr.leaf/0": 10,
+          "growth.user/2": 2,
+          "user.call/0": 2,
+          "user.number/0": 4
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34241,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          },
+          "pos": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34241,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          },
+          "scratch": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34241,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.user/2": 3,
+          "expr.full/0": 3,
+          "expr.leaf/0": 10,
+          "growth.user/2": 2,
+          "user.call/0": 2,
+          "user.number/0": 4
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34234,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          },
+          "pos": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34234,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          },
+          "scratch": {
+            "total": {
+              "alloc": 218,
+              "bytes": 34234,
+              "realloc": 46,
+              "copy_bytes": 33
+            },
+            "arguments": {
+              "alloc": 2,
+              "bytes": 160,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3
+          }
+        }
+      }
+    },
+    "arg_global": {
+      "expanded": {
+        "hist": {
+          "calls.other/2": 2048,
+          "calls.other/3": 512,
+          "calls.other/4": 512,
+          "expr.full/0": 3584,
+          "expr.leaf/0": 7170,
+          "growth.other/2": 2048,
+          "growth.other/3": 512,
+          "growth.other/4": 512,
+          "other.call/0": 1024,
+          "other.number/0": 512,
+          "other.other/0": 512,
+          "other.text/0": 3584,
+          "other.variable/0": 2048
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 27323,
+              "bytes": 1277881,
+              "realloc": 4134,
+              "copy_bytes": 179950
+            },
+            "arguments": {
+              "alloc": 3072,
+              "bytes": 307200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3072
+          },
+          "pos": {
+            "total": {
+              "alloc": 27323,
+              "bytes": 1277881,
+              "realloc": 4134,
+              "copy_bytes": 179950
+            },
+            "arguments": {
+              "alloc": 3072,
+              "bytes": 307200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3072
+          },
+          "scratch": {
+            "total": {
+              "alloc": 25788,
+              "bytes": 1155081,
+              "realloc": 4646,
+              "copy_bytes": 220910
+            },
+            "arguments": {
+              "alloc": 1537,
+              "bytes": 184400,
+              "realloc": 512,
+              "copy_bytes": 40960
+            },
+            "calls": 3072
+          }
+        }
+      },
+      "compressed": {
+        "hist": {
+          "calls.other/2": 2048,
+          "calls.other/3": 512,
+          "calls.other/4": 512,
+          "expr.full/0": 3584,
+          "expr.leaf/0": 7170,
+          "growth.other/2": 2048,
+          "growth.other/3": 512,
+          "growth.other/4": 512,
+          "other.call/0": 1024,
+          "other.number/0": 512,
+          "other.other/0": 512,
+          "other.text/0": 3584,
+          "other.variable/0": 2048
+        },
+        "meters": {
+          "thin": {
+            "total": {
+              "alloc": 27323,
+              "bytes": 1269686,
+              "realloc": 4133,
+              "copy_bytes": 179950
+            },
+            "arguments": {
+              "alloc": 3072,
+              "bytes": 307200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3072
+          },
+          "pos": {
+            "total": {
+              "alloc": 27323,
+              "bytes": 1269686,
+              "realloc": 4133,
+              "copy_bytes": 179950
+            },
+            "arguments": {
+              "alloc": 3072,
+              "bytes": 307200,
+              "realloc": 0,
+              "copy_bytes": 0
+            },
+            "calls": 3072
+          },
+          "scratch": {
+            "total": {
+              "alloc": 25788,
+              "bytes": 1146886,
+              "realloc": 4645,
+              "copy_bytes": 220910
+            },
+            "arguments": {
+              "alloc": 1537,
+              "bytes": 184400,
+              "realloc": 512,
+              "copy_bytes": 40960
+            },
+            "calls": 3072
+          }
+        }
+      }
+    }
+  }
+}

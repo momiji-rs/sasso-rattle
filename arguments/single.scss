@@ -1,0 +1,5 @@
+@use "sass:meta";
+@function pack($a, $b, $rest...) {
+  @return meta.inspect(($a, $b, $rest, meta.keywords($rest)));
+}
+.demo { rest: pack(1, (2, 3)...); }

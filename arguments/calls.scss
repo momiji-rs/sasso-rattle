@@ -1,0 +1,11 @@
+@function measure($i, $step, $offset) {
+  @return $i * $step + $offset;
+}
+@mixin entry($i, $value, $mode) {
+  @if $mode == compact { padding: $value; }
+}
+.sample {
+  @for $i from 1 through 1024 {
+    @include entry($i, measure($i, 2px, 1px), compact);
+  }
+}
