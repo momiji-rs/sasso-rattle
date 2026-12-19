@@ -1,0 +1,5 @@
+@use "exports" as api;
+$values: blue, green;
+@for $i from 1 through 3 {
+  .cell { value: api.items-nth($values, $i); }
+}

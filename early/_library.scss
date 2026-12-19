@@ -1,0 +1,15 @@
+@use "sass:math" as shared;
+@use "tokens";
+
+@function label($name, $suffix: "") {
+  @return "#{tokens.$prefix}-#{$name}#{$suffix}";
+}
+@function twice($n) {
+  @return shared.div($n, 0.5);
+}
+@function pow-two($n) {
+  @return shared.pow(2, $n);
+}
+@mixin call-back {
+  .inside { local: shared.div(3, 2); @content; }
+}

@@ -1,0 +1,37 @@
+@use "sass:string" as shared;
+@use "sass:math" as m;
+@use "exports" as api;
+@use "library" as local;
+@use "tokens";
+@use "sass:meta";
+
+@function label($name) { @return initial; }
+@mixin emit($name) {
+  @include local.call-back {
+    text: shared.to_upper_case($name);
+    forwarded: api.pub_label($name);
+    builtin: api.str-to-upper-case($name);
+    canonical: api.str_to_upper_case($name);
+    variable: api.check-variable-exists("name");
+    changed: label($name);
+    other: local.twice(5);
+    via-ref: meta.call(meta.get-function("label", $module: "local"), $name);
+  }
+}
+@include emit("first");
+@include emit("second");
+tokens.$prefix: "after";
+@function label($name) { @return replaced; }
+@include emit("third");
+@for $i from 1 through 4 {
+  $str: "v#{$i}";
+  $args: $str, "!";
+  .entry {
+    tag: local.label($str);
+    keyword: local.label($name: $str);
+    unpack: local.label($args...);
+    expr: local.label(shared.to-upper-case($str));
+    ns: api.pub-pow-two($i);
+    root: m.sqrt($i);
+  }
+}

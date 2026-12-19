@@ -1,0 +1,241 @@
+{
+  "forward": {
+    "bootstrap": {},
+    "bulma": {
+      "builtin-hit.adjust/3": 219,
+      "builtin-hit.append/2": 1673,
+      "builtin-hit.channel/3": 19836,
+      "builtin-hit.div/2": 12128,
+      "builtin-hit.get/2": 4199,
+      "builtin-hit.has-key/2": 9260,
+      "builtin-hit.index/2": 3598,
+      "builtin-hit.length/1": 1737,
+      "builtin-hit.max/2": 209,
+      "builtin-hit.merge/2": 662,
+      "builtin-hit.min/2": 20,
+      "builtin-hit.nth/2": 130,
+      "builtin-hit.percentage/1": 168,
+      "builtin-hit.round/1": 339,
+      "builtin-hit.set/3": 1501,
+      "builtin-hit.slice/3": 5149,
+      "builtin-hit.type-of/1": 3620,
+      "builtin-resolve.adjust/3": 2,
+      "builtin-resolve.append/2": 1,
+      "builtin-resolve.channel/3": 22,
+      "builtin-resolve.div/2": 27,
+      "builtin-resolve.get/2": 10,
+      "builtin-resolve.has-key/2": 1,
+      "builtin-resolve.index/2": 7,
+      "builtin-resolve.length/1": 3,
+      "builtin-resolve.max/2": 1,
+      "builtin-resolve.merge/2": 1,
+      "builtin-resolve.min/2": 1,
+      "builtin-resolve.nth/2": 8,
+      "builtin-resolve.percentage/1": 14,
+      "builtin-resolve.round/1": 11,
+      "builtin-resolve.set/3": 8,
+      "builtin-resolve.slice/3": 2,
+      "builtin-resolve.type-of/1": 6,
+      "invalid.getVar/1": 16,
+      "user-hit.bulmaColorBrightness/1": 54,
+      "user-hit.bulmaColorLuminance/1": 10047,
+      "user-hit.bulmaStringToNumber/1": 1673,
+      "user-hit.getVar/1": 655,
+      "user-hit.getVar/3": 4502,
+      "user-resolve.bulmaColorBrightness/1": 1,
+      "user-resolve.bulmaColorLuminance/1": 7,
+      "user-resolve.bulmaFindColorInvert/1": 1,
+      "user-resolve.bulmaStringToNumber/1": 1,
+      "user-resolve.getVar/1": 1350,
+      "user-resolve.getVar/3": 165,
+      "user-resolve.getVarWithBackup/2": 2,
+      "user-resolve.mergeColorMaps/2": 2
+    },
+    "early_guards": {
+      "builtin-hit.call/2": 2,
+      "builtin-hit.div/2": 4,
+      "builtin-hit.get-function/2": 2,
+      "builtin-hit.pow/2": 3,
+      "builtin-hit.sqrt/1": 3,
+      "builtin-hit.to-upper-case/1": 3,
+      "builtin-hit.to_upper_case/1": 2,
+      "builtin-resolve.call/2": 1,
+      "builtin-resolve.div/2": 2,
+      "builtin-resolve.get-function/2": 1,
+      "builtin-resolve.pow/2": 1,
+      "builtin-resolve.sqrt/1": 1,
+      "builtin-resolve.to-upper-case/1": 1,
+      "builtin-resolve.to_upper_case/1": 1,
+      "forward-hit.check-variable-exists/1": 1,
+      "forward-hit.str-to-upper-case/1": 1,
+      "forward-hit.str_to_upper_case/1": 1,
+      "forward-resolve.check-variable-exists/1": 2,
+      "forward-resolve.str-to-upper-case/1": 2,
+      "forward-resolve.str_to_upper_case/1": 2,
+      "invalid.check-variable-exists/1": 1,
+      "invalid.pub_label/1": 1,
+      "invalid.str-to-upper-case/1": 1,
+      "invalid.str_to_upper_case/1": 1,
+      "invalid.twice/1": 1,
+      "user-hit.label/1": 12,
+      "user-hit.pub-pow-two/1": 3,
+      "user-hit.pub_label/1": 1,
+      "user-hit.twice/1": 1,
+      "user-resolve.label/1": 4,
+      "user-resolve.pub-pow-two/1": 1,
+      "user-resolve.pub_label/1": 2,
+      "user-resolve.twice/1": 2
+    },
+    "fontawesome": {},
+    "forwarded": {
+      "forward-hit.str-to-upper-case/1": 4095,
+      "forward-resolve.str-to-upper-case/1": 1
+    },
+    "label_changes": {
+      "user-hit.label/1": 4095,
+      "user-resolve.label/1": 1
+    },
+    "labels": {
+      "user-hit.label/1": 4095,
+      "user-resolve.label/1": 1
+    },
+    "large": {
+      "builtin-hit.div/2": 5597,
+      "builtin-resolve.div/2": 3
+    },
+    "math_calls": {
+      "builtin-hit.sqrt/1": 4095,
+      "builtin-resolve.sqrt/1": 1
+    },
+    "module_calls": {
+      "builtin-hit.div/2": 4095,
+      "builtin-resolve.div/2": 1
+    },
+    "one_shot": {
+      "user-resolve.label/1": 1024
+    },
+    "ratios": {
+      "builtin-hit.div/2": 4095,
+      "builtin-resolve.div/2": 1
+    }
+  },
+  "inline": {
+    "bootstrap": {},
+    "bulma": {
+      "builtin-hit.adjust/3": 219,
+      "builtin-hit.append/2": 1673,
+      "builtin-hit.channel/3": 19836,
+      "builtin-hit.div/2": 12128,
+      "builtin-hit.get/2": 4199,
+      "builtin-hit.has-key/2": 9260,
+      "builtin-hit.index/2": 3598,
+      "builtin-hit.length/1": 1737,
+      "builtin-hit.max/2": 209,
+      "builtin-hit.merge/2": 662,
+      "builtin-hit.min/2": 20,
+      "builtin-hit.nth/2": 130,
+      "builtin-hit.percentage/1": 168,
+      "builtin-hit.round/1": 339,
+      "builtin-hit.set/3": 1501,
+      "builtin-hit.slice/3": 5149,
+      "builtin-hit.type-of/1": 3620,
+      "builtin-resolve.adjust/3": 2,
+      "builtin-resolve.append/2": 1,
+      "builtin-resolve.channel/3": 22,
+      "builtin-resolve.div/2": 27,
+      "builtin-resolve.get/2": 10,
+      "builtin-resolve.has-key/2": 1,
+      "builtin-resolve.index/2": 7,
+      "builtin-resolve.length/1": 3,
+      "builtin-resolve.max/2": 1,
+      "builtin-resolve.merge/2": 1,
+      "builtin-resolve.min/2": 1,
+      "builtin-resolve.nth/2": 8,
+      "builtin-resolve.percentage/1": 14,
+      "builtin-resolve.round/1": 11,
+      "builtin-resolve.set/3": 8,
+      "builtin-resolve.slice/3": 2,
+      "builtin-resolve.type-of/1": 6,
+      "inline.getVar/1": 2004,
+      "invalid.getVar/1": 16,
+      "user-hit.bulmaColorBrightness/1": 54,
+      "user-hit.bulmaColorLuminance/1": 10047,
+      "user-hit.bulmaStringToNumber/1": 1673,
+      "user-hit.getVar/1": 655,
+      "user-hit.getVar/3": 4502,
+      "user-resolve.bulmaColorBrightness/1": 1,
+      "user-resolve.bulmaColorLuminance/1": 7,
+      "user-resolve.bulmaFindColorInvert/1": 1,
+      "user-resolve.bulmaStringToNumber/1": 1,
+      "user-resolve.getVar/1": 1350,
+      "user-resolve.getVar/3": 165,
+      "user-resolve.getVarWithBackup/2": 2,
+      "user-resolve.mergeColorMaps/2": 2
+    },
+    "early_guards": {
+      "builtin-hit.call/2": 2,
+      "builtin-hit.div/2": 4,
+      "builtin-hit.get-function/2": 2,
+      "builtin-hit.pow/2": 3,
+      "builtin-hit.sqrt/1": 3,
+      "builtin-hit.to-upper-case/1": 3,
+      "builtin-hit.to_upper_case/1": 2,
+      "builtin-resolve.call/2": 1,
+      "builtin-resolve.div/2": 2,
+      "builtin-resolve.get-function/2": 1,
+      "builtin-resolve.pow/2": 1,
+      "builtin-resolve.sqrt/1": 1,
+      "builtin-resolve.to-upper-case/1": 1,
+      "builtin-resolve.to_upper_case/1": 1,
+      "fallback.check-variable-exists/1": 3,
+      "fallback.str-to-upper-case/1": 3,
+      "fallback.str_to_upper_case/1": 3,
+      "inline.label/1": 4,
+      "inline.pub_label/1": 2,
+      "invalid.pub_label/1": 1,
+      "invalid.twice/1": 1,
+      "user-hit.label/1": 12,
+      "user-hit.pub-pow-two/1": 3,
+      "user-hit.pub_label/1": 1,
+      "user-hit.twice/1": 1,
+      "user-resolve.label/1": 4,
+      "user-resolve.pub-pow-two/1": 1,
+      "user-resolve.pub_label/1": 2,
+      "user-resolve.twice/1": 2
+    },
+    "fontawesome": {},
+    "forwarded": {
+      "fallback.str-to-upper-case/1": 4096
+    },
+    "label_changes": {
+      "inline.label/1": 4095,
+      "user-hit.label/1": 4095,
+      "user-resolve.label/1": 1
+    },
+    "labels": {
+      "inline.label/1": 4095,
+      "user-hit.label/1": 4095,
+      "user-resolve.label/1": 1
+    },
+    "large": {
+      "builtin-hit.div/2": 5597,
+      "builtin-resolve.div/2": 3
+    },
+    "math_calls": {
+      "builtin-hit.sqrt/1": 4095,
+      "builtin-resolve.sqrt/1": 1
+    },
+    "module_calls": {
+      "builtin-hit.div/2": 4095,
+      "builtin-resolve.div/2": 1
+    },
+    "one_shot": {
+      "inline.label/1": 1023,
+      "user-resolve.label/1": 1024
+    },
+    "ratios": {
+      "builtin-hit.div/2": 4095,
+      "builtin-resolve.div/2": 1
+    }
+  }
+}
