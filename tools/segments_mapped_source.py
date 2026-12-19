@@ -5,9 +5,9 @@ import sys
 from builtin_source import BUILD, ROOT
 
 label = sys.argv[1]
-sources = {"leaf": "leaf", "utility": "utility", "splice": "splice", "arg-scratch": "arg-scratch", "arguments": "arguments", "owned": "tailguard", "candidate": "segments",
+sources = {"prune": "prune", "leaf": "leaf", "utility": "utility", "splice": "splice", "arg-scratch": "arg-scratch", "arguments": "arguments", "owned": "tailguard", "candidate": "segments",
            "finish-reuse": "finish-reuse", "finish-direct": "finish-direct"}
-name = label if label in ("arguments", "arg-scratch", "splice", "utility", "leaf") or label.startswith("finish-") else f"segments-{label}"
+name = label if label in ("arguments", "arg-scratch", "splice", "utility", "leaf", "prune") or label.startswith("finish-") else f"segments-{label}"
 dest = BUILD / f"{name}-maps-src"
 shutil.copytree(BUILD / (sources[label] + "-src"), dest, dirs_exist_ok=True)
 file = dest / "selector/mod.rs"

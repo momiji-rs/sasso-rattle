@@ -1,0 +1,12 @@
+.a,
+.b { @extend .target; }
+.target { order: 1; }
+.a,
+.c { @extend .target; }
+.target { order: 2; }
+.target { @extend .target; }
+.a { @extend .target; }
+.target { order: 3; }
+%hidden { display: block; }
+.visible, .also { @extend %hidden; }
+.parent .item { @extend %hidden; }

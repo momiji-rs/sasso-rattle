@@ -1,0 +1,3 @@
+.target { order: 1; }
+.hit { @extend .target; }
+.missed { @extend .unrelated; }

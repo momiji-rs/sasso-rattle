@@ -1,0 +1,8 @@
+#one.tag { color: red; }
+#two { @extend .tag; }
+button.cta { color: green; }
+input { @extend .cta; }
+.accept { @extend .tag; @extend .cta; }
+.outer > .item + .next { order: 1; }
+.sidebar .link { @extend .item; }
+.icon { @extend .next; }

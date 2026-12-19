@@ -1,0 +1,6 @@
+@for $i from 1 through 24 {
+  .a1-#{$i}, .a2-#{$i} { @extend .a-#{$i}; }
+  .b1-#{$i}, .b2-#{$i} { @extend .b-#{$i}; }
+  .c1-#{$i}, .c2-#{$i} { @extend .c-#{$i}; }
+  .a-#{$i} .b-#{$i} .c-#{$i} { order: $i; }
+}

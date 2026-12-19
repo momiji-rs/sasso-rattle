@@ -1,0 +1,37 @@
+{
+  "version": "1.104.1",
+  "results": {
+    "libsass-todo-issues/issue_221260": {
+      "expanded": {
+        "error": "Expected expression."
+      },
+      "compressed": {
+        "error": "Expected expression."
+      }
+    },
+    "libsass-todo-issues/issue_221262": {
+      "expanded": {
+        "error": "expected \")\"."
+      },
+      "compressed": {
+        "error": "expected \")\"."
+      }
+    },
+    "libsass-todo-issues/issue_221264": {
+      "expanded": {
+        "error": "RangeError: Maximum call stack size exceeded"
+      },
+      "compressed": {
+        "error": "RangeError: Maximum call stack size exceeded"
+      }
+    },
+    "libsass-todo-issues/issue_221292": {
+      "expanded": {
+        "error": "expected \")\"."
+      },
+      "compressed": {
+        "error": "expected \")\"."
+      }
+    }
+  }
+}
