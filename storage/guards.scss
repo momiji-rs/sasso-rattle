@@ -1,0 +1,26 @@
+@use "sass:list";
+@use "sass:map";
+@use "sass:math";
+@use "sass:meta";
+
+@for $i from 1 through 3 {
+  $fixed: ("x": 1px, y: 2em, z: null, q: false);
+  $changed: map.set($fixed, "x", $i * 2px);
+  $dynamic: (x: 1px, y: 2em, z: null, q: $i);
+  $bracketed: [red, "red", true, 1.5em, null];
+  $copy: list.set-nth($bracketed, 1, $i);
+  .case-#{$i} {
+    fixed: meta.inspect($fixed);
+    changed: meta.inspect($changed);
+    varying: meta.inspect($dynamic);
+    before: meta.inspect($bracketed);
+    after: meta.inspect($copy);
+    state: [1, 2, 3, "#{$i}"];
+    nested: meta.inspect((1, 2, 3, (x: $i)));
+    ratio: 5/7;
+    unit: math.unit(math.div(2px * 3em, 1s));
+    cancel: math.div(2px * 3em, 1em);
+    arithmetic: (1in + 96px) * 2 - 1in;
+    mixed: calc(1em + 2px);
+  }
+}

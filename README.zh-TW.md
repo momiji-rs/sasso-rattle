@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十七 · 複製 Sass 值要花多少成本？
+
+編譯 Bulma 時，429,320 次 `Value::clone` 合計只要求配置 **7,732 bytes**。讓同一個 AST 節點重用常數清單和 map，Bulma 完整編譯少執行 **2.08%** 的指令，合成迴圈快 **5.42–5.72 倍**。只要最後一個元素改用迴圈變數，加速效果就消失。
+
+把 `Value` 從 40 bytes 縮到 32 bytes，搭配運算元連續配置、常數集合共享和單位重用，Bulma 的記憶體峰值從約 **54.3 MiB 降到 50.1 MiB**。框架編譯時間沒有穩定改善。固定版 sass-spec 的 13,841 份 SCSS 輸入中，CSS 與編譯成敗都相同，四份深層巢狀案例的堆疊溢位診斷有差異。
+
+[測量與診斷差異](results/storage/README.md) · [常數集合共享](storage/freeze.rs) · [單位重用](storage/pool.rs)
 
 ## 實驗十六 · `@extend` 的登記順序如何影響效能？
 
@@ -194,6 +202,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make profile-output`、`make bench-output` | 量測各階段成本，再個別比較選擇器篩選、mixin 特化及宣告合併。 |
 | `make test-extend test-extend-units test-extend-spec` | [安裝測試依賴](results/extend/README.md#reproduce)後，驗證兩個實驗程式、單元測試和固定版本的 SCSS 子集。 |
 | `make profile-extend`、`make bench-extend`、`make bench-extend-direct` | 量測延伸各階段成本，比較兩種登記順序。 |
+| `make test-storage test-storage-spec` | [安裝測試依賴](results/storage/README.md#reproduce)後，驗證八個執行檔，並比對固定版 sass-spec 的 UTF-8 SCSS 輸入。 |
+| `make profile-storage`、`make bench-storage`、`make bench-storage-follow` | 統計配置次數與容量，量測 AST 和 Sass 值的儲存方式。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

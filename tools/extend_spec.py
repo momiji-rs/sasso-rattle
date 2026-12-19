@@ -12,7 +12,7 @@ SPEC = BUILD / "ext-suite/spec"
 MODES = (*BASIC_MODES, "direct")
 
 
-def suite():
+def suite(*, all_scss=False):
     SPEC.mkdir(exist_ok=True, parents=True)
     for name in ("run_spec.py", "fetch.sh", "SPEC_VERSION.txt"):
         (SPEC / name).write_bytes(sp.check_output(["git", "-C", SASSO, "show", f"{PIN}:spec/{name}"]))
@@ -27,11 +27,13 @@ def suite():
     from run_spec import iter_all_cases
     cases = [c for c in iter_all_cases(root / "spec", root / "spec")
              if c.input_name == "input.scss" and c.input_bytes is None
-             and any("@extend" in s for s in (c.input_text, *c.extra_files.values()))]
+             and (all_scss or any("@extend" in s for s in (c.input_text, *c.extra_files.values())))]
     return pin, cases
 
 
-def check(tmp, cases):
+def check(tmp, cases, engines=None, on_diff=None):
+    if engines is None:
+        engines = {mode: (BUILD / "extend-spec", mode) for mode in MODES}
     paths = []
     for i, case in enumerate(cases):
         base = tmp / str(i)
@@ -48,7 +50,7 @@ def check(tmp, cases):
     data = ("\n".join(paths) + "\n").encode()
 
     def run(mode):
-        proc = sp.run([BUILD / "extend-spec", mode], input=data, capture_output=True)
+        proc = sp.run(engines[mode], input=data, capture_output=True)
         if proc.returncode:
             raise RuntimeError(proc.stderr[-1024:])
         lines = proc.stdout.splitlines()
@@ -57,11 +59,15 @@ def check(tmp, cases):
         return lines, proc.stderr
 
     expected, diagnostics = run("base")
-    for mode in MODES[1:]:
+    for mode in engines:
+        if mode == "base":
+            continue
         actual, log = run(mode)
         for j, (a, b) in enumerate(zip(expected, actual, strict=True)):
             if a != b:
-                raise ValueError((mode, cases[j // 2].name, j % 2, a[:500], b[:500]))
+                if on_diff is None:
+                    raise ValueError((mode, cases[j // 2].name, j % 2, a[:500], b[:500]))
+                on_diff(mode, cases[j // 2].name, j % 2, a, b)
         if diagnostics != log:
             raise ValueError(f"{mode} stderr differs")
     return {style: dict(ok=sum(s.startswith(b"Ok(") for s in expected[i::2]),

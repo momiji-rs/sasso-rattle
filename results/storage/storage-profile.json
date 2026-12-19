@@ -1,0 +1,3302 @@
+{
+  "sizes": {
+    "base": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 40,
+      "List": 32,
+      "Number": 32,
+      "String_Value": 64
+    },
+    "pairs": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 40,
+      "List": 32,
+      "Number": 32,
+      "String_Value": 64
+    },
+    "narrow": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 32,
+      "List": 32,
+      "Number": 24,
+      "String_Value": 56
+    },
+    "both": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 32,
+      "List": 32,
+      "Number": 24,
+      "String_Value": 56
+    },
+    "freeze": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 40,
+      "List": 32,
+      "Number": 32,
+      "String_Value": 64
+    },
+    "combined": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 32,
+      "List": 32,
+      "Number": 24,
+      "String_Value": 56
+    },
+    "once": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 40,
+      "List": 32,
+      "Number": 32,
+      "String_Value": 64
+    },
+    "pool": {
+      "Stmt": 80,
+      "Expr": 32,
+      "Template": 24,
+      "CallArg": 64,
+      "Value": 32,
+      "List": 32,
+      "Number": 24,
+      "String_Value": 56
+    }
+  },
+  "cases": {
+    "bootstrap": {
+      "base": {
+        "total": {
+          "alloc": 284544,
+          "requested_bytes": 20086921,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1743417
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151513,
+          "requested_bytes": 11994415,
+          "realloc": 17185,
+          "fallback_copy_bytes": 899527
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 44120,
+          "requested_bytes": 2596954,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258712
+        },
+        "clone": {
+          "calls": 138203,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 284024,
+          "requested_bytes": 20086921,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1743417
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151513,
+          "requested_bytes": 11994415,
+          "realloc": 17185,
+          "fallback_copy_bytes": 899527
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 43600,
+          "requested_bytes": 2596954,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258712
+        },
+        "clone": {
+          "calls": 138203,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 284891,
+          "requested_bytes": 19407121,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1741905
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151723,
+          "requested_bytes": 11312695,
+          "realloc": 17185,
+          "fallback_copy_bytes": 898239
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 44257,
+          "requested_bytes": 2598874,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258488
+        },
+        "clone": {
+          "calls": 138203,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 284371,
+          "requested_bytes": 19407121,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1741905
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151723,
+          "requested_bytes": 11312695,
+          "realloc": 17185,
+          "fallback_copy_bytes": 898239
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 43737,
+          "requested_bytes": 2598874,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258488
+        },
+        "clone": {
+          "calls": 138203,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 284461,
+          "requested_bytes": 20067641,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1743417
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151430,
+          "requested_bytes": 11975135,
+          "realloc": 17185,
+          "fallback_copy_bytes": 899527
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 44120,
+          "requested_bytes": 2596954,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258712
+        },
+        "clone": {
+          "calls": 138291,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 284288,
+          "requested_bytes": 19391241,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1741905
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151640,
+          "requested_bytes": 11296815,
+          "realloc": 17185,
+          "fallback_copy_bytes": 898239
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 43737,
+          "requested_bytes": 2598874,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258488
+        },
+        "clone": {
+          "calls": 138291,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 284574,
+          "requested_bytes": 20072161,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1743417
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151543,
+          "requested_bytes": 11979655,
+          "realloc": 17185,
+          "fallback_copy_bytes": 899527
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 44120,
+          "requested_bytes": 2596954,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258712
+        },
+        "clone": {
+          "calls": 138291,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 283876,
+          "requested_bytes": 19379705,
+          "realloc": 34822,
+          "fallback_copy_bytes": 1741905
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 151228,
+          "requested_bytes": 11285279,
+          "realloc": 17185,
+          "fallback_copy_bytes": 898239
+        },
+        "parse": {
+          "calls": 87,
+          "alloc": 43737,
+          "requested_bytes": 2598874,
+          "realloc": 2567,
+          "fallback_copy_bytes": 258488
+        },
+        "clone": {
+          "calls": 138291,
+          "alloc": 451,
+          "requested_bytes": 12552,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 84135,
+          "requested_bytes": 4557474,
+          "realloc": 12444,
+          "fallback_copy_bytes": 147415
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 4325,
+          "requested_bytes": 925526,
+          "realloc": 2626,
+          "fallback_copy_bytes": 437763
+        },
+        "insert": {
+          "calls": 976,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "bulma": {
+      "base": {
+        "total": {
+          "alloc": 674263,
+          "requested_bytes": 49846090,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3506793
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 409751,
+          "requested_bytes": 33483217,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1856955
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49387,
+          "requested_bytes": 2772951,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266816
+        },
+        "clone": {
+          "calls": 429320,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1652520,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 674011,
+          "requested_bytes": 49846090,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3506793
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 409751,
+          "requested_bytes": 33483217,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1856955
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49135,
+          "requested_bytes": 2772951,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266816
+        },
+        "clone": {
+          "calls": 429320,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1652520,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 693387,
+          "requested_bytes": 47790002,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3465593
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 428699,
+          "requested_bytes": 31742601,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1816075
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49563,
+          "requested_bytes": 2776247,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266496
+        },
+        "clone": {
+          "calls": 429320,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1333752,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 693135,
+          "requested_bytes": 47790002,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3465593
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 428699,
+          "requested_bytes": 31742601,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1816075
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49311,
+          "requested_bytes": 2776247,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266496
+        },
+        "clone": {
+          "calls": 429320,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1333752,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 670937,
+          "requested_bytes": 48440034,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3506793
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 406425,
+          "requested_bytes": 32077161,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1856955
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49387,
+          "requested_bytes": 2772951,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266816
+        },
+        "clone": {
+          "calls": 431031,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1652520,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 689809,
+          "requested_bytes": 46651754,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3465593
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 425373,
+          "requested_bytes": 30604353,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1816075
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49311,
+          "requested_bytes": 2776247,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266496
+        },
+        "clone": {
+          "calls": 431031,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1333752,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 671024,
+          "requested_bytes": 48443514,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3506793
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 406512,
+          "requested_bytes": 32080641,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1856955
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49387,
+          "requested_bytes": 2772951,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266816
+        },
+        "clone": {
+          "calls": 431031,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1652520,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 651917,
+          "requested_bytes": 45590778,
+          "realloc": 42557,
+          "fallback_copy_bytes": 3465593
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 387481,
+          "requested_bytes": 29543377,
+          "realloc": 19646,
+          "fallback_copy_bytes": 1816075
+        },
+        "parse": {
+          "calls": 73,
+          "alloc": 49311,
+          "requested_bytes": 2776247,
+          "realloc": 1345,
+          "fallback_copy_bytes": 266496
+        },
+        "clone": {
+          "calls": 431031,
+          "alloc": 197,
+          "requested_bytes": 7732,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 206732,
+          "requested_bytes": 9972523,
+          "realloc": 17282,
+          "fallback_copy_bytes": 431770
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5220,
+          "requested_bytes": 1957147,
+          "realloc": 3444,
+          "fallback_copy_bytes": 951252
+        },
+        "insert": {
+          "calls": 2172,
+          "alloc": 2976,
+          "requested_bytes": 1333752,
+          "realloc": 840,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "fontawesome": {
+      "base": {
+        "total": {
+          "alloc": 61194,
+          "requested_bytes": 6869404,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877564
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4740555,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401572
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17796,
+          "requested_bytes": 2103418,
+          "realloc": 162,
+          "fallback_copy_bytes": 466768
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 61169,
+          "requested_bytes": 6869404,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877564
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4740555,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401572
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17771,
+          "requested_bytes": 2103418,
+          "realloc": 162,
+          "fallback_copy_bytes": 466768
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 61214,
+          "requested_bytes": 6743300,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877516
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4614163,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401556
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17816,
+          "requested_bytes": 2103706,
+          "realloc": 162,
+          "fallback_copy_bytes": 466736
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 61189,
+          "requested_bytes": 6743300,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877516
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4614163,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401556
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17791,
+          "requested_bytes": 2103706,
+          "realloc": 162,
+          "fallback_copy_bytes": 466736
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 61194,
+          "requested_bytes": 6869404,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877564
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4740555,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401572
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17796,
+          "requested_bytes": 2103418,
+          "realloc": 162,
+          "fallback_copy_bytes": 466768
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 61189,
+          "requested_bytes": 6743300,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877516
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4614163,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401556
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17791,
+          "requested_bytes": 2103706,
+          "realloc": 162,
+          "fallback_copy_bytes": 466736
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 61197,
+          "requested_bytes": 6869524,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877564
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43338,
+          "requested_bytes": 4740675,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401572
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17796,
+          "requested_bytes": 2103418,
+          "realloc": 162,
+          "fallback_copy_bytes": 466768
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 61189,
+          "requested_bytes": 6743300,
+          "realloc": 1513,
+          "fallback_copy_bytes": 877516
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 43335,
+          "requested_bytes": 4614163,
+          "realloc": 1334,
+          "fallback_copy_bytes": 401556
+        },
+        "parse": {
+          "calls": 14,
+          "alloc": 17791,
+          "requested_bytes": 2103706,
+          "realloc": 162,
+          "fallback_copy_bytes": 466736
+        },
+        "clone": {
+          "calls": 15473,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 58,
+          "requested_bytes": 6791,
+          "realloc": 4,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 5,
+          "requested_bytes": 18640,
+          "realloc": 13,
+          "fallback_copy_bytes": 9224
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "large": {
+      "base": {
+        "total": {
+          "alloc": 76571,
+          "requested_bytes": 10291914,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 74156,
+          "requested_bytes": 10143858,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2414,
+          "requested_bytes": 148048,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24529,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 76571,
+          "requested_bytes": 10291914,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 74156,
+          "requested_bytes": 10143858,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2414,
+          "requested_bytes": 148048,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24529,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 79103,
+          "requested_bytes": 10144442,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 76684,
+          "requested_bytes": 9996290,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2418,
+          "requested_bytes": 148144,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24529,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 79103,
+          "requested_bytes": 10144442,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 76684,
+          "requested_bytes": 9996290,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2418,
+          "requested_bytes": 148144,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24529,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 76572,
+          "requested_bytes": 10291954,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 74157,
+          "requested_bytes": 10143898,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2414,
+          "requested_bytes": 148048,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24530,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 79104,
+          "requested_bytes": 10144474,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 76685,
+          "requested_bytes": 9996322,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2418,
+          "requested_bytes": 148144,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24530,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 76573,
+          "requested_bytes": 10291994,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 74158,
+          "requested_bytes": 10143938,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2414,
+          "requested_bytes": 148048,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24530,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 74050,
+          "requested_bytes": 10002962,
+          "realloc": 1741,
+          "fallback_copy_bytes": 1021897
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 71631,
+          "requested_bytes": 9854810,
+          "realloc": 1711,
+          "fallback_copy_bytes": 1004641
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 2418,
+          "requested_bytes": 148144,
+          "realloc": 14,
+          "fallback_copy_bytes": 17256
+        },
+        "clone": {
+          "calls": 24530,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 16,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "expressions": {
+      "base": {
+        "total": {
+          "alloc": 36934,
+          "requested_bytes": 3089843,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 32787,
+          "requested_bytes": 2135800,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 24646,
+          "requested_bytes": 3089843,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 20499,
+          "requested_bytes": 2135800,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 36936,
+          "requested_bytes": 3089875,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 32789,
+          "requested_bytes": 2135832,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 24648,
+          "requested_bytes": 3089875,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 20501,
+          "requested_bytes": 2135832,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 36934,
+          "requested_bytes": 3089843,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 32787,
+          "requested_bytes": 2135800,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 24648,
+          "requested_bytes": 3089875,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 20501,
+          "requested_bytes": 2135832,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 36934,
+          "requested_bytes": 3089843,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 32787,
+          "requested_bytes": 2135800,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 24648,
+          "requested_bytes": 3089875,
+          "realloc": 40,
+          "fallback_copy_bytes": 687481
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 4146,
+          "requested_bytes": 954035,
+          "realloc": 14,
+          "fallback_copy_bytes": 360121
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 20501,
+          "requested_bytes": 2135832,
+          "realloc": 12,
+          "fallback_copy_bytes": 327360
+        },
+        "clone": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 14,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "collections": {
+      "base": {
+        "total": {
+          "alloc": 19870,
+          "requested_bytes": 16451339,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 16426204,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 324,
+          "requested_bytes": 25127,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 5120,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 19870,
+          "requested_bytes": 16451339,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 16426204,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 324,
+          "requested_bytes": 25127,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 5120,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 19872,
+          "requested_bytes": 14354187,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14329020,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25159,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 5120,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 19872,
+          "requested_bytes": 14354187,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14329020,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25159,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 5120,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 9642,
+          "requested_bytes": 1437871,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 9317,
+          "requested_bytes": 1412736,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 324,
+          "requested_bytes": 25127,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 9644,
+          "requested_bytes": 1435807,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 9317,
+          "requested_bytes": 1410640,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25159,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 9642,
+          "requested_bytes": 1437871,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 9317,
+          "requested_bytes": 1412736,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 324,
+          "requested_bytes": 25127,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 9644,
+          "requested_bytes": 1435807,
+          "realloc": 46,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 9317,
+          "requested_bytes": 1410640,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25159,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "changing": {
+      "base": {
+        "total": {
+          "alloc": 19872,
+          "requested_bytes": 16446889,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 16421756,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25125,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 19872,
+          "requested_bytes": 16446889,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 16421756,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25125,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 19874,
+          "requested_bytes": 14349737,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14324572,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 328,
+          "requested_bytes": 25157,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 19874,
+          "requested_bytes": 14349737,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14324572,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 328,
+          "requested_bytes": 25157,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 19872,
+          "requested_bytes": 16446889,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 16421756,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25125,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 19874,
+          "requested_bytes": 14349737,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14324572,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 328,
+          "requested_bytes": 25157,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 19874,
+          "requested_bytes": 16446969,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19547,
+          "requested_bytes": 16421836,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 326,
+          "requested_bytes": 25125,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 19874,
+          "requested_bytes": 14349737,
+          "realloc": 45,
+          "fallback_copy_bytes": 185985
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19545,
+          "requested_bytes": 14324572,
+          "realloc": 21,
+          "fallback_copy_bytes": 179897
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 328,
+          "requested_bytes": 25157,
+          "realloc": 12,
+          "fallback_copy_bytes": 6088
+        },
+        "clone": {
+          "calls": 7168,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 12,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    },
+    "units": {
+      "base": {
+        "total": {
+          "alloc": 19603,
+          "requested_bytes": 1722534,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19543,
+          "requested_bytes": 1719673,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 59,
+          "requested_bytes": 2853,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pairs": {
+        "total": {
+          "alloc": 19600,
+          "requested_bytes": 1722534,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19543,
+          "requested_bytes": 1719673,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 56,
+          "requested_bytes": 2853,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "narrow": {
+        "total": {
+          "alloc": 21655,
+          "requested_bytes": 1804518,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 21591,
+          "requested_bytes": 1801561,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 63,
+          "requested_bytes": 2949,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "both": {
+        "total": {
+          "alloc": 21652,
+          "requested_bytes": 1804518,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 21591,
+          "requested_bytes": 1801561,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 60,
+          "requested_bytes": 2949,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "freeze": {
+        "total": {
+          "alloc": 19603,
+          "requested_bytes": 1722534,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19543,
+          "requested_bytes": 1719673,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 59,
+          "requested_bytes": 2853,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "combined": {
+        "total": {
+          "alloc": 21652,
+          "requested_bytes": 1804518,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 21591,
+          "requested_bytes": 1801561,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 60,
+          "requested_bytes": 2949,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "once": {
+        "total": {
+          "alloc": 19603,
+          "requested_bytes": 1722534,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 19543,
+          "requested_bytes": 1719673,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 59,
+          "requested_bytes": 2853,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      },
+      "pool": {
+        "total": {
+          "alloc": 18584,
+          "requested_bytes": 1714518,
+          "realloc": 38,
+          "fallback_copy_bytes": 179913
+        },
+        "compile": {
+          "calls": 1,
+          "alloc": 18523,
+          "requested_bytes": 1711561,
+          "realloc": 22,
+          "fallback_copy_bytes": 179905
+        },
+        "parse": {
+          "calls": 1,
+          "alloc": 60,
+          "requested_bytes": 2949,
+          "realloc": 3,
+          "fallback_copy_bytes": 8
+        },
+        "clone": {
+          "calls": 3072,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "extend": {
+          "calls": 1,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        },
+        "emit": {
+          "calls": 1,
+          "alloc": 1,
+          "requested_bytes": 8,
+          "realloc": 13,
+          "fallback_copy_bytes": 0
+        },
+        "insert": {
+          "calls": 0,
+          "alloc": 0,
+          "requested_bytes": 0,
+          "realloc": 0,
+          "fallback_copy_bytes": 0
+        }
+      }
+    }
+  }
+}
