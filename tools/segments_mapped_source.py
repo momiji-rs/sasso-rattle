@@ -5,9 +5,11 @@ import sys
 from builtin_source import BUILD, ROOT
 
 label = sys.argv[1]
-assert label in ("owned", "candidate")
-dest = BUILD / f"segments-{label}-maps-src"
-shutil.copytree(BUILD / ("tailguard-src" if label == "owned" else "segments-src"), dest, dirs_exist_ok=True)
+sources = {"owned": "tailguard", "candidate": "segments",
+           "finish-reuse": "finish-reuse", "finish-direct": "finish-direct"}
+name = label if label.startswith("finish-") else f"segments-{label}"
+dest = BUILD / f"{name}-maps-src"
+shutil.copytree(BUILD / (sources[label] + "-src"), dest, dirs_exist_ok=True)
 file = dest / "selector/mod.rs"
 text = file.read_text()
 # The pinned debug verifier keeps selectors in thread-local hash maps.

@@ -35,7 +35,8 @@ def generate(version, meter):
     source = BUILD / {"stock": "eval-upstream/src", "current": "directory-src",
                       "dimensions": "dimensions-src", "lists": "lists-src",
                       "pathmemo": "pathmemo-src", "tailguard": "tailguard-src",
-                      "segments": "segments-src"}[version]
+                      "segments": "segments-src", "finish-reuse": "finish-reuse-src",
+                      "finish-direct": "finish-direct-src"}[version]
     shutil.copytree(source, dest, dirs_exist_ok=True)
     if version == "stock":
         (dest / "framework.rs").write_text((source / "lib.rs").read_text() +

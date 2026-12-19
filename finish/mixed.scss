@@ -1,0 +1,15 @@
+@use "sass:selector";
+@use "sass:meta";
+
+%seed, .side, .skip:is(%gone), .keep:not(%gone) { color: red; }
+.a, .b { @extend %seed; }
+.outer > .item:is(.a, %gone), .x:not(%gone) + .a { color: blue; }
+.next { @extend .a; }
+
+.parts {
+  named: meta.inspect(selector.parse($selector: ".a + .b, li:hover"));
+  nested: meta.inspect(selector.parse(".a:not(.b, .c) > [dir=ltr]"));
+  spaced: meta.inspect(selector.parse((".a" ">" ".b", ".c")));
+  unicode: meta.inspect(selector.parse(".α ~ .β"));
+  percent: meta.inspect(selector.parse("[title='5%']"));
+}
