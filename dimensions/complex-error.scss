@@ -1,0 +1,4 @@
+@use "sass:math";
+$a: 12px;
+$b: math.div(4px, 2s);
+.invalid { test: $a >= $b; }

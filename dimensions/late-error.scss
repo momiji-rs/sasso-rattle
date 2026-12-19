@@ -1,0 +1,5 @@
+@mixin difference($a, $b) {
+  .out { value: $a - $b; }
+}
+@include difference(10px, 2px);
+@include difference(10px, 2s);

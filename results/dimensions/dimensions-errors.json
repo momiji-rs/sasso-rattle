@@ -1,0 +1,33 @@
+{
+  "version": "1.104.1",
+  "cases": {
+    "late-error.scss": {
+      "expanded": {
+        "message": "10px and 2s have incompatible units.",
+        "line": 2,
+        "rust_column": 20,
+        "dart_column": 17
+      },
+      "compressed": {
+        "message": "10px and 2s have incompatible units.",
+        "line": 2,
+        "rust_column": 20,
+        "dart_column": 17
+      }
+    },
+    "complex-error.scss": {
+      "expanded": {
+        "message": "12px and calc(2px / 1s) have incompatible units.",
+        "line": 4,
+        "rust_column": 23,
+        "dart_column": 18
+      },
+      "compressed": {
+        "message": "12px and calc(2px / 1s) have incompatible units.",
+        "line": 4,
+        "rust_column": 23,
+        "dart_column": 18
+      }
+    }
+  }
+}

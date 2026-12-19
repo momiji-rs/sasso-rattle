@@ -1,0 +1,49 @@
+@use "sass:math";
+@use "sass:meta";
+@mixin math-on($a, $b) {
+  .values {
+    add: $a + $b;
+    subtract: $a - $b;
+    same: $a - $a;
+    ge: $a >= $b;
+    gt: $a > $b;
+    le: $a <= $b;
+    lt: $a < $b;
+  }
+}
+@include math-on(4rem, 3rem);
+@include math-on(2px, 3px);
+@include math-on(6%, 6%);
+@include math-on(-2.5em, -3em);
+@include math-on(1in, 96px);
+@include math-on(1000ms, 1s);
+@include math-on(4, 1px);
+@include math-on(4px, 1);
+@include math-on(5, 7);
+@include math-on(1foo, 2foo);
+
+@mixin join($a, $b) {
+  .sum { value: $a + $b; }
+}
+@include join(1px, 2px);
+@include join("a", "b");
+@include join(2rem, 3rem);
+
+$a: 10px;
+$b: 3px;
+.literals {
+  left: 2px - $a;
+  right: $b + 2px;
+  both: 3px > 2px;
+  convert: 1in - $b;
+  fallback: $a * 2;
+  modulo: $a % $b;
+  calc: calc($a + $b);
+  lazy: true or $undefined;
+}
+$u: math.div(12px, 4s);
+$v: math.div(6px, 2s);
+.complex {
+  compare: $u >= $v;
+  delta: meta.inspect($u - $v);
+}
