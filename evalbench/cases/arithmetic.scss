@@ -1,0 +1,10 @@
+@use "sass:math";
+
+// Unit arithmetic, comparisons, division, modulo and rounding.
+$sum: 0px;
+@for $i from 1 through 1024 {
+  $width: math.div(($i * 3px + 1in), 7);
+  $sum: $sum + math.round($width) - ($i % 9) * 1px;
+  @if $width < 32px { $sum: $sum + 2px; }
+}
+.box { width: $sum; }

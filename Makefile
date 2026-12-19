@@ -8,10 +8,11 @@ GENERATED := replay/src/kernels.rs layout/src/main.rs numbers/src/kernels.rs
 
 .PHONY: test bench build proof mutation prepare layout clean numbers bench-numbers
 
-test: build numbers parser
+test: build numbers parser evaluator
 	$(PYTHON) tools/run.py
 	$(PYTHON) tools/dimensions.py
 	$(PYTHON) tools/parser_bench.py
+	$(PYTHON) tools/eval_bench.py
 
 bench: build
 	$(PYTHON) tools/run.py --bench $(BENCH_ARGS)
@@ -42,7 +43,7 @@ layout: prepare
 	@paste build/rust.sizes build/rattle.sizes
 
 clean:
-	rm -rf build parsebench/src/upstream
+	rm -rf build parsebench/src/upstream evalbench/src
 	rm -f $(GENERATED)
 
 numbers: prepare build/numbers
@@ -61,6 +62,7 @@ parser-source: $(PARSER_GENERATED)
 
 $(PARSER_GENERATED) &: tools/parser_source.py tools/prepare.py
 	$(PYTHON) tools/parser_source.py
+	touch build/parser-inputs/corpus/generated/large.scss
 
 build/parse-rust build/parse-arena &: parsebench/src/main.rs $(PARSER_GENERATED) rust-toolchain.toml Makefile
 	$(RUSTC) $(RUSTFLAGS) $< -o build/parse-rust
@@ -75,3 +77,30 @@ bench-parser: parser
 .PHONY: profile-parser
 profile-parser: parser-source
 	$(PYTHON) tools/parser_profile.py
+
+.PHONY: evaluator bench-eval parity-eval
+
+EVAL_SRC := build/eval-upstream/src/main.rs
+EVAL_ENV := CARGO_PKG_VERSION=0.23.3 CARGO_MANIFEST_DIR=$(abspath build/eval-upstream)
+
+$(EVAL_SRC) evalbench/src/main.rs build/eval-inputs/generated/large.scss &: tools/eval_source.py tools/eval_driver.rs tools/prepare.py
+	$(PYTHON) tools/eval_source.py
+	touch build/eval-inputs/generated/large.scss
+
+build/eval-rust: $(EVAL_SRC) rust-toolchain.toml Makefile
+	$(EVAL_ENV) $(RUSTC) $(RUSTFLAGS) $< -o $@
+
+build/eval-arena: $(EVAL_SRC) rust-toolchain.toml Makefile
+	$(EVAL_ENV) $(RUSTC) $(RUSTFLAGS) --cfg 'feature="arena"' $< -o $@
+
+build/eval-port: evalbench/src/main.rs rust-toolchain.toml Makefile
+	$(RUSTC) $(RUSTFLAGS) $< -o $@
+
+evaluator: build/eval-rust build/eval-arena build/eval-port build/eval-inputs/generated/large.scss
+	$(BAZEL) build //evalbench
+
+bench-eval: evaluator
+	$(PYTHON) tools/eval_bench.py --bench $(BENCH_ARGS)
+
+parity-eval: evaluator
+	DART_PARITY=1 $(PYTHON) tools/eval_bench.py

@@ -1,0 +1,46 @@
+{
+  "arithmetic.scss": {
+    "expanded": "928c359556c451a6d0d0fa821a7219f6bcfe7076459338fbe76cc4cf012f9e91",
+    "compressed": "db2b12bf359106bcb67d7db3122b4303095785f0ad6da4391ca353f88e381ed1"
+  },
+  "map_lookup.scss": {
+    "expanded": "07cc779923cabd302e052ec20070169d2e1abcb29fa65d23d473369fcb5e528d",
+    "compressed": "80860ef49184d2068f4c8ab90d2aaadab315057cffa17b0db43625a63bcc7e2d"
+  },
+  "scope.scss": {
+    "expanded": "67acdddaf839451d14e0ebd611eaf21a3659400a85c5d1c3ed7cafc4d98129fa",
+    "compressed": "1e8ecd6d75ee91f8e61ffd6c7561cfaf9ddb97a848415a671f9152e476b44dcb"
+  },
+  "large.scss": {
+    "expanded": "645d0c3f49df772259742425155f9b35742adf274aafe680e7f46056a6ec3346",
+    "compressed": "e1325382edcdf0b5839fd1bb85822d5c01daf9091ed7691150577e95d7c6002c"
+  },
+  "each_map.scss": {
+    "expanded": "9c80b263f3776825966b52966d5d2d38b07c8dfbb1f91d0638d2cddfa8f75ea0",
+    "compressed": "00c32517aab299704440238f9983d5b4c1f90fc656b57045f244dabea3baba84"
+  },
+  "extend_heavy.scss": {
+    "expanded": "2c6fd37f73e644f67a729ebd8d9ca7b10b162aef04cb1d4135c1a2daf06f9022",
+    "compressed": "6f8b45fc85ab359a7df4dfaf5646131f043fa08fd76e10d68e9f76eb35b572d8"
+  },
+  "large_map_literal.scss": {
+    "expanded": "9c80b263f3776825966b52966d5d2d38b07c8dfbb1f91d0638d2cddfa8f75ea0",
+    "compressed": "00c32517aab299704440238f9983d5b4c1f90fc656b57045f244dabea3baba84"
+  },
+  "legacy_deprecations.scss": {
+    "expanded": "c9205f107e4877d79ac2824297a78cf28e1ee1f81e88371851fbf628af2cd520",
+    "compressed": "5ab2469257ffde545f3f381cde6f8dab9564a059a9e6c7dbdbe900c0a9e49352"
+  },
+  "module_calls.scss": {
+    "expanded": "5342c83a2f16d9c0b2325e085fe3fd569c6a1ab0f2571e41de14e3d75f1d0178",
+    "compressed": "885c8112a4ab6195d6a9fada0cdbd56928e73cce4c730c1167558fb31a5dab2d"
+  },
+  "selector_lists.scss": {
+    "expanded": "def127c74afa1339f09f8b150664d4587264c0fd02580d0b09124f4b13f1f3e8",
+    "compressed": "f3291c6f049954220073be0cd2d7d5c7a47eaa0fcfb59f86abd73a2042046ad6"
+  },
+  "user_functions.scss": {
+    "expanded": "c452d4207d71ca249ce5e0071c91579b4e44f0a2cc5b41a087621c6f274a381c",
+    "compressed": "4c09708c99bffb45b68c0b9c4b58508b1453ff06fa04ae7fec34fe83b11f1273"
+  }
+}

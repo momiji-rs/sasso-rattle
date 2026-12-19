@@ -1,0 +1,22 @@
+// Global reads, parameter shadowing, loop-carried writes and block locals.
+$step: 3;
+$bias: 7;
+
+@function subtotal($step, $n) {
+  $sum: 0;
+  @for $i from 1 through $n {
+    $increment: $step + $bias;
+    @if $i % 2 == 0 {
+      $sum: $sum + $increment;
+    } @else {
+      $sum: $sum - $step;
+    }
+  }
+  @return $sum;
+}
+
+$total: 0;
+@for $i from 1 through 64 {
+  $total: $total + subtotal($i, 31);
+}
+.scope { value: $total; step: $step; bias: $bias; }

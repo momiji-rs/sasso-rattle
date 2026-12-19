@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
-How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We build the SCSS parser from [sasso](https://github.com/momiji-rs/sasso) with both toolchains and replay individual compiler functions. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
+How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 04 · SassScript evaluation and compilation
+
+Rattle reduced evaluation time by **18%** on the variable scope workload and **32%** on heavy selector extension. For full compilation against Rust with sasso’s CLI allocator, those gains were **19–20%** and **7–8%**. User-defined functions took **13–22% longer** to compile. These results favor retaining the Rust compiler and profiling specific hot paths.
+
+The evaluator and compiler paths matched Dart Sass 1.104.1 on **11 inputs in expanded and compressed CSS**. The benchmark builds a limited port for self-contained files. It excludes host callbacks and uses concrete module and callable references. These are differential checks. No proof establishes SassScript semantics.
+
+[Results and limitations](results/eval/README.md) · [Benchmark driver](tools/eval_driver.rs) · [Focused workloads](evalbench/cases)
 
 ## Experiment 03 · SCSS parser
 
@@ -83,10 +91,12 @@ make test
 |---|---|
 | `make proof` | Check selector, rounding and cursor proofs without collecting traces. |
 | `make mutation` | Check all three original proofs, then require each deliberately broken copy to fail. |
-| `make test` | Check 474,241 replay outputs and 1,632 parser results against Rust. |
+| `make test` | Check 474,241 replays, 1,632 parser results and 132 CSS comparisons, including saved Dart Sass digests. |
 | `make bench` | Check and time experiment 01, writing `build/results.json`. |
 | `make bench-numbers` | Check and time experiment 02, writing `build/numbers.json`. |
 | `make bench-parser` | Check and time experiment 03, including resident memory, writing `build/parser.json`. |
+| `make bench-eval` | Compare evaluation and full in-memory compilation on 11 inputs, writing `build/eval.json`. |
+| `make parity-eval` | Compare CSS with [a live Dart Sass installation](results/eval/README.md#reproduce). |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

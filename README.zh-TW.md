@@ -1,8 +1,14 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md)
 
-本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器，比較解析速度與記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗四 · SassScript 求值與完整編譯
+
+重用同一棵 AST 時，Rattle 在變數作用域案例的求值耗時少約 **18%**，大量 `@extend` 少約 **32%**。完整編譯與啟用 sasso CLI 配置器的 Rust 相比，這兩項分別少 **19–20%** 和 **7–8%**，使用者自訂函式則多 **13–22%**。大型 Map 字面值的完整編譯耗時少 **17–19%**，單看求值卻多 **10–12%**。大型樣式表與巢狀 Map 查找在兩輪的快慢方向不同，另做 12 輪交錯測試後差距都在 0.5% 以內。目前建議保留 Rust 主線，優先分析作用域與選擇器擴展。
+
+11 個測試檔分別以展開和壓縮格式輸出，CSS 都與 Dart Sass 1.104.1 逐位元組一致。這次的實驗版本支援自包含的測試檔案，將函式與模組參照換成具體型別，停用外部自訂函式。求值語義由差異測試檢查。詳見[量測方法與移植調整](results/eval/README.md)。
 
 ## 實驗三 · SCSS 解析器
 
@@ -47,17 +53,20 @@ make bench BENCH_ARGS="--cpu 4 --rounds 6"
 make bench-numbers BENCH_ARGS="--cpu 11 --rounds 6"
 make bench-parser BENCH_ARGS="--cpu 4 --rounds 6"
 make profile-parser
+make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 ```
 
 | 指令 | 內容 |
 |---|---|
-| `make test` | 執行三組實驗，比對 474,241 筆重播結果與 1,632 筆解析結果。預設目標。 |
+| `make test` | 執行四組實驗，涵蓋 474,241 筆重播、1,632 筆解析與 132 筆 CSS 比對，並核對 Dart Sass 輸出摘要。預設目標。 |
 | `make proof` | 單獨檢查選擇器、進位判斷和游標的合約、證明與型別，不需要先產生語料。 |
 | `make mutation` | 先確認證明成立，再分別讓暫存副本漏記百分號、錯過半數進位、換行後回到第 0 欄，確認三項證明皆失敗。 |
 | `make layout` | 列出 Rust 和 Rattle 的 AST 型別大小，單位為 bytes。 |
 | `make bench` | 實驗一先跑逐筆比對，再交錯計時，寫出 `build/results.json`。預設選第一個可用 CPU、四輪 ABBA。 |
 | `make bench-numbers` | 執行實驗二，將數字輸出耗時寫入 `build/numbers.json`。 |
 | `make bench-parser` | 執行實驗三，將解析耗時與記憶體用量寫入 `build/parser.json`。 |
+| `make bench-eval` | 量測求值與完整編譯，將耗時寫入 `build/eval.json`。 |
+| `make parity-eval` | [安裝固定版本](results/eval/README.md#reproduce)後，直接與 Dart Sass 1.104.1 比對。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

@@ -1,0 +1,13 @@
+@use "sass:map";
+
+// Look up nested keys and check that updates preserve the original map.
+$palette: (a: 1, b: 2, c: 3, d: 4, e: 5, f: 6, g: 7, h: 8);
+$theme: (colors: $palette, spacing: (s: 4px, m: 8px, l: 16px));
+$total: 0;
+@for $i from 1 through 128 {
+  $copy: map.set($theme, colors, h, $i);
+  @each $key, $value in $palette {
+    $total: $total + map.get($copy, colors, $key);
+  }
+}
+.theme { value: $total; original: map.get($theme, colors, h); }
