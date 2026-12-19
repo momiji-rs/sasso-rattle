@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗十一 · 每次啟動新程序，完整編譯能快多少？
+
+兩輪測試中，Bulma 1.0.4 的完整編譯時間從原版 sasso 的 **180.30–198.01 ms** 降到 **89.60–93.29 ms**。新版結合實驗七和這輪新增的字串模板優化。單獨比較新增的部分，使用者模式指令數減少 17.52%，新程序執行時間加速 1.19–1.23 倍。
+
+各次編譯都從原始碼開始，沒有沿用上一次的編譯狀態。Bulma 有 11,854 組巢狀函式呼叫可以合併成一次字串組合。Bootstrap 和 Font Awesome 都沒有符合條件的呼叫。另一項強制內聯實驗反而增加了指令數。
+
+[完整量測與限制](results/templates/README.md) · [字串模板實作](templates/plan.rs) · [獨立程序量測](tools/template_process.py)
 
 ## 實驗十 · 換一個模組變數，需要重算整個框架嗎？
 
@@ -134,6 +142,8 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make bench-rules` | 量測修改不同範圍、重建框架和第一次建立快取的成本。 |
 | `make test-modules test-modules-units` | [安裝測試依賴](results/modules/README.md#reproduce)後，驗證模組成員、快取失效與上游單元測試。 |
 | `make bench-modules` | 比較修改模組綁定、函式引數與建立快取的耗時。 |
+| `make test-templates test-templates-units` | [安裝測試依賴](results/templates/README.md#validation-and-reproduction)後，核對模板輸出、命中次數和單元測試。 |
+| `make bench-templates` | 量測記憶體內的完整編譯。另有[獨立程序量測](tools/template_process.py)。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

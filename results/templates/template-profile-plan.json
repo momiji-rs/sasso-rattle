@@ -1,0 +1,197 @@
+{
+  "bootstrap": {
+    "iterations": 20,
+    "top": [
+      {
+        "self_pct": 8.05,
+        "samples": 685,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 4.23,
+        "samples": 360,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 3.44,
+        "samples": 293,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 2.63,
+        "samples": 224,
+        "symbol": "<framework::eval::Evaluator>::eval_call_args_inner"
+      },
+      {
+        "self_pct": 2.44,
+        "samples": 208,
+        "symbol": "<framework::eval::Evaluator>::run_fn_body"
+      },
+      {
+        "self_pct": 1.89,
+        "samples": 161,
+        "symbol": "framework::selector::extend_selectors"
+      },
+      {
+        "self_pct": 1.82,
+        "samples": 155,
+        "symbol": "framework::eval::binop::eval_binary"
+      },
+      {
+        "self_pct": 1.69,
+        "samples": 144,
+        "symbol": "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc"
+      },
+      {
+        "self_pct": 1.61,
+        "samples": 137,
+        "symbol": "<framework::selector::Complex>::render"
+      },
+      {
+        "self_pct": 1.57,
+        "samples": 134,
+        "symbol": "framework::selector::extend_complex_breaks"
+      },
+      {
+        "self_pct": 1.55,
+        "samples": 132,
+        "symbol": "<framework::eval::Evaluator>::eval_style_rule"
+      },
+      {
+        "self_pct": 1.5,
+        "samples": 128,
+        "symbol": "framework::selector::extend_to_fixpoint_inner"
+      }
+    ]
+  },
+  "bulma": {
+    "iterations": 12,
+    "top": [
+      {
+        "self_pct": 6.22,
+        "samples": 434,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 5.94,
+        "samples": 415,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 5.59,
+        "samples": 390,
+        "symbol": "<framework::eval::Evaluator>::eval_builtin_module_call"
+      },
+      {
+        "self_pct": 3.28,
+        "samples": 229,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 2.13,
+        "samples": 149,
+        "symbol": "<framework::eval::Evaluator>::eval_style_rule"
+      },
+      {
+        "self_pct": 1.96,
+        "samples": 137,
+        "symbol": "<framework::eval::Evaluator>::call_function"
+      },
+      {
+        "self_pct": 1.95,
+        "samples": 136,
+        "symbol": "<framework::eval::Evaluator>::eval_call_args_inner"
+      },
+      {
+        "self_pct": 1.82,
+        "samples": 127,
+        "symbol": "core::ptr::drop_glue::<framework::value::Value>"
+      },
+      {
+        "self_pct": 1.6,
+        "samples": 112,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::insert"
+      },
+      {
+        "self_pct": 1.58,
+        "samples": 110,
+        "symbol": "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc"
+      },
+      {
+        "self_pct": 1.53,
+        "samples": 107,
+        "symbol": "framework::eval::binop::eval_binary"
+      },
+      {
+        "self_pct": 1.52,
+        "samples": 106,
+        "symbol": "framework::builtins::call_body_from"
+      }
+    ]
+  },
+  "fontawesome": {
+    "iterations": 140,
+    "top": [
+      {
+        "self_pct": 8.25,
+        "samples": 494,
+        "symbol": "<framework::eval::Evaluator>::eval_style_rule"
+      },
+      {
+        "self_pct": 7.08,
+        "samples": 424,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 4.64,
+        "samples": 278,
+        "symbol": "<framework::parser::Parser>::scan_ident_to_scratch"
+      },
+      {
+        "self_pct": 3.51,
+        "samples": 210,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 2.42,
+        "samples": 145,
+        "symbol": "framework::eval::rewrite_with_scopes"
+      },
+      {
+        "self_pct": 2.37,
+        "samples": 142,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::insert"
+      },
+      {
+        "self_pct": 2.32,
+        "samples": 139,
+        "symbol": "<hashbrown::raw::RawTable<(alloc::string::String, framework::value::Value)>>::reserve_rehash::<hashbrown::map::make_hasher<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>::{closure#0}>"
+      },
+      {
+        "self_pct": 2.19,
+        "samples": 131,
+        "symbol": "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter"
+      },
+      {
+        "self_pct": 1.9,
+        "samples": 114,
+        "symbol": "<framework::parser::Parser>::parse_map_after_first_key"
+      },
+      {
+        "self_pct": 1.85,
+        "samples": 111,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 1.77,
+        "samples": 106,
+        "symbol": "<hashbrown::raw::RawTable<(alloc::rc::Rc<str>, ())>>::reserve_rehash::<hashbrown::map::make_hasher<alloc::rc::Rc<str>, (), core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>::{closure#0}>"
+      },
+      {
+        "self_pct": 1.5,
+        "samples": 90,
+        "symbol": "<framework::parser::Parser>::parse_quoted_string"
+      }
+    ]
+  }
+}

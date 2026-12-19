@@ -1,0 +1,197 @@
+{
+  "bootstrap": {
+    "iterations": 20,
+    "top": [
+      {
+        "self_pct": 8.14,
+        "samples": 735,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 3.72,
+        "samples": 336,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 3.71,
+        "samples": 335,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 2.79,
+        "samples": 252,
+        "symbol": "<framework::eval::Evaluator>::eval_call_args_inner"
+      },
+      {
+        "self_pct": 2.59,
+        "samples": 234,
+        "symbol": "<framework::eval::Evaluator>::run_fn_body"
+      },
+      {
+        "self_pct": 2.25,
+        "samples": 203,
+        "symbol": "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc"
+      },
+      {
+        "self_pct": 1.99,
+        "samples": 180,
+        "symbol": "framework::selector::extend_selectors"
+      },
+      {
+        "self_pct": 1.79,
+        "samples": 162,
+        "symbol": "<framework::eval::Evaluator>::eval_style_rule"
+      },
+      {
+        "self_pct": 1.61,
+        "samples": 145,
+        "symbol": "<framework::selector::Complex>::render"
+      },
+      {
+        "self_pct": 1.61,
+        "samples": 145,
+        "symbol": "framework::eval::binop::eval_binary"
+      },
+      {
+        "self_pct": 1.49,
+        "samples": 135,
+        "symbol": "framework::builtins::call_body_from"
+      },
+      {
+        "self_pct": 1.48,
+        "samples": 134,
+        "symbol": "framework::selector::extend_complex_breaks"
+      }
+    ]
+  },
+  "bulma": {
+    "iterations": 12,
+    "top": [
+      {
+        "self_pct": 8.12,
+        "samples": 944,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 4.33,
+        "samples": 504,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 3.55,
+        "samples": 413,
+        "symbol": "<framework::eval::Evaluator>::eval_builtin_module_call"
+      },
+      {
+        "self_pct": 3.45,
+        "samples": 401,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 2.67,
+        "samples": 311,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::insert"
+      },
+      {
+        "self_pct": 2.6,
+        "samples": 302,
+        "symbol": "<framework::eval::Evaluator>::eval_call_args_inner"
+      },
+      {
+        "self_pct": 1.98,
+        "samples": 230,
+        "symbol": "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc"
+      },
+      {
+        "self_pct": 1.94,
+        "samples": 226,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, alloc::rc::Rc<framework::eval::UserCallable>, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 1.83,
+        "samples": 213,
+        "symbol": "core::ptr::drop_glue::<framework::value::Value>"
+      },
+      {
+        "self_pct": 1.75,
+        "samples": 204,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get_mut::<str>"
+      },
+      {
+        "self_pct": 1.69,
+        "samples": 196,
+        "symbol": "<framework::eval::Evaluator>::bind_evaled_into_scope"
+      },
+      {
+        "self_pct": 1.44,
+        "samples": 167,
+        "symbol": "<framework::eval::Evaluator>::call_function"
+      }
+    ]
+  },
+  "fontawesome": {
+    "iterations": 140,
+    "top": [
+      {
+        "self_pct": 7.25,
+        "samples": 603,
+        "symbol": "<framework::eval::Evaluator>::eval_style_rule"
+      },
+      {
+        "self_pct": 6.25,
+        "samples": 520,
+        "symbol": "<framework::eval::Evaluator>::eval_expr_inner"
+      },
+      {
+        "self_pct": 4.82,
+        "samples": 401,
+        "symbol": "<framework::parser::Parser>::scan_ident_to_scratch"
+      },
+      {
+        "self_pct": 3.18,
+        "samples": 265,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::get::<str>"
+      },
+      {
+        "self_pct": 3.18,
+        "samples": 265,
+        "symbol": "framework::eval::rewrite_with_scopes"
+      },
+      {
+        "self_pct": 2.98,
+        "samples": 248,
+        "symbol": "<alloc::vec::Vec<char> as alloc::vec::spec_from_iter_nested::SpecFromIterNested<char, core::str::iter::Chars>>::from_iter"
+      },
+      {
+        "self_pct": 2.52,
+        "samples": 210,
+        "symbol": "<hashbrown::map::HashMap<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>>::insert"
+      },
+      {
+        "self_pct": 2.22,
+        "samples": 185,
+        "symbol": "framework::emit::emit_node_expanded"
+      },
+      {
+        "self_pct": 2.14,
+        "samples": 178,
+        "symbol": "<framework::arena::ScopedAlloc as core::alloc::global::GlobalAlloc>::alloc"
+      },
+      {
+        "self_pct": 1.81,
+        "samples": 151,
+        "symbol": "<framework::value::Value>::without_slash"
+      },
+      {
+        "self_pct": 1.71,
+        "samples": 142,
+        "symbol": "<hashbrown::raw::RawTable<(alloc::string::String, framework::value::Value)>>::reserve_rehash::<hashbrown::map::make_hasher<alloc::string::String, framework::value::Value, core::hash::BuildHasherDefault<framework::fxhash::FxHasher>>::{closure#0}>"
+      },
+      {
+        "self_pct": 1.68,
+        "samples": 140,
+        "symbol": "<framework::value::Value as core::clone::Clone>::clone"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "bootstrap": {},
+  "bulma": {
+    "fused.getVar/1": 2089,
+    "fused.getVar/3": 9765,
+    "template.buildVarName/3": 5620
+  },
+  "fontawesome": {},
+  "arithmetic": {},
+  "map_lookup": {},
+  "scope": {},
+  "large": {},
+  "each_map": {},
+  "extend_heavy": {},
+  "large_map_literal": {},
+  "legacy_deprecations": {},
+  "module_calls": {},
+  "selector_lists": {},
+  "user_functions": {},
+  "repeat": {},
+  "unique": {},
+  "guards": {},
+  "series": {},
+  "loop_guards": {},
+  "tokens": {
+    "fused.token/3": 5000
+  },
+  "template_guards": {
+    "fused.token/1": 4,
+    "fused.token/3": 2,
+    "template.key/3": 5,
+    "template.title/1": 2,
+    "template.var/1": 1
+  },
+  "declarations": {
+    "fused.token/3": 2000
+  }
+}

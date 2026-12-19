@@ -1,0 +1,42 @@
+@use "settings" as cfg;
+
+@function key($a, $b, $c) {
+  @return "--#{cfg.$prefix}-#{$b}#{$a}#{$c}";
+}
+
+@function token($name, $prefix: "", $suffix: "-x") {
+  $label: key($name, $prefix, $suffix);
+  @return var(#{$label});
+}
+
+@function title($name, $rest: "!") {
+  @return "hello #{$name}#{$rest}";
+}
+
+$scale: 4;
+@function dynamic($n: $scale) { @return "size-#{$n}"; }
+@function capture($n) { @return "#{$n}-#{$scale}"; }
+@function rest($xs...) { @return "items-#{$xs}"; }
+
+.first {
+  a: token(plain);
+  b: token("quoted", "pre-", null);
+  c: token(42px);
+  d: token($name: named);
+  e: title("quoted");
+  f: title(1px 2px);
+  g: dynamic();
+  h: capture(1);
+  i: rest(1, 2, 3);
+  j: token("月");
+  k: token("line\a break");
+  l: token(red);
+  m: token(("spread", "begin-", "-end")...);
+}
+cfg.$prefix: "new";
+$scale: 5;
+.second { a: token(next); b: capture(2); c: dynamic(); }
+@function key($a, $b, $c) { @return "--replaced-#{$a}"; }
+.third { a: token(final); }
+@function var($x) { @return "override-#{$x}"; }
+.fourth { a: token(changed); }

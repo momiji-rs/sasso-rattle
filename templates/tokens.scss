@@ -1,0 +1,16 @@
+@use "settings" as config;
+
+@function key($item, $before, $after) {
+  @return "--#{config.$prefix}-#{$before}#{$item}#{$after}";
+}
+
+@function token($name, $prefix: "", $suffix: "") {
+  $key: key($name, $prefix, $suffix);
+  @return var(#{$key});
+}
+
+$last: null;
+@for $i from 1 through 5000 {
+  $last: token($i, "shade-", "-ink");
+}
+.result { color: $last; }

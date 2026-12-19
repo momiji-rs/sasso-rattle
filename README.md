@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 11 · How fast is a single compile in a fresh process?
+
+Bulma 1.0.4 took **89.60–93.29 ms** in the new build against **180.30–198.01 ms** in stock sasso across two runs. The new build combines experiment 07 with a string template optimizer. The optimizer alone reduced user instructions by 17.52% relative to experiment 07 and made the fresh process 1.19–1.23× faster.
+
+Every measured process started from source. No compiler state crossed runs. Bulma combined 11,854 pairs of calls into a single string builder. Bootstrap and Font Awesome never used that path. A separate test of forced inlining added instructions.
+
+[Measurements and limits](results/templates/README.md) · [Template plan](templates/plan.rs) · [Fresh-process harness](tools/template_process.py)
 
 ## Experiment 10 · Can we change module bindings without reloading the framework?
 
@@ -158,6 +166,8 @@ make test
 | `make bench-rules` | Measure sparse and broad edits, module reloads and the first build. |
 | `make test-modules test-modules-units` | After [setup](results/modules/README.md#reproduce), check module exports, dependency invalidation and compiler units. |
 | `make bench-modules` | Compare binding edits, new function arguments and initial session cost. |
+| `make test-templates test-templates-units` | After [setup](results/templates/README.md#validation-and-reproduction), check template evaluation, counters and compiler units. |
+| `make bench-templates` | Compare full compiles in memory. Use the [process harness](tools/template_process.py) for one compile per process. |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
