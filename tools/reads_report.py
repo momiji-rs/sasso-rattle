@@ -90,8 +90,8 @@ def validate(folder):
     return cases, sharing, phases
 
 
-def timing(folder, kind, sizes):
-    runs = [read(folder / f"reads-{kind}{suffix}.json") for suffix in ("", "-confirm")]
+def timing(folder, kind, sizes, label="reads", baseline="names", variants=MODES, extended=LONG):
+    runs = [read(folder / f"{label}-{kind}{suffix}.json") for suffix in ("", "-confirm")]
     assert runs[0]["cpu"] != runs[1]["cpu"]
     assert len({(r["rustc"], r["rounds"]) for r in runs}) == 1
     rows = {}
@@ -99,17 +99,17 @@ def timing(folder, kind, sizes):
         assert run["pin"] == PIN and list(run["cases"]) == order
         for name, data in run["cases"].items():
             assert data["iterations"] == sizes[name]
-            stock = kind == "time" and name in LONG
+            stock = kind == "time" and name in extended
             records = data["samples"]
-            assert set(records) == set(BIN) | ({"stock"} if stock else set())
+            assert set(records) == {baseline, *variants} | ({"stock"} if stock else set())
             for samples in records.values():
                 assert len(samples) == 2 * run["rounds"] > 0
                 assert all(set(s) == {"us", "cycles", "instructions"} and min(s.values()) > 0 for s in samples)
             results = rows.setdefault(name, {}).setdefault(run["cpu"], {})
-            for mode in MODES:
+            for mode in variants:
                 result = results[mode] = {}
                 for event in ("instructions", "cycles", "us"):
-                    ratios = [a[event]/b[event] for a, b in zip(records["names"], records[mode], strict=True)]
+                    ratios = [a[event]/b[event] for a, b in zip(records[baseline], records[mode], strict=True)]
                     result[event] = median([1 - 1/r for r in ratios])
                     result[event + "_ratio"] = median(ratios)
                     result[event + "_wins"] = sum(r > 1 for r in ratios)

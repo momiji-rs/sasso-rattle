@@ -1,0 +1,235 @@
+{
+  "inputs": 188,
+  "cases": {
+    "bulma": {
+      "expanded": {
+        "reuse": {
+          "wrapper": {
+            "calls": 1509,
+            "moved": 420,
+            "reuse": 1047,
+            "string": 8820
+          },
+          "builtins": {
+            "calculation": 147,
+            "color": 120,
+            "map": 2,
+            "number": 495,
+            "string": 15741,
+            "unitless": 9202
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 1509,
+            "reuse": 1467
+          },
+          "builtins": {
+            "calculation": 147,
+            "color": 120,
+            "map": 2,
+            "number": 495,
+            "string": 6921,
+            "unitless": 9202
+          }
+        }
+      },
+      "compressed": {
+        "reuse": {
+          "wrapper": {
+            "calls": 1509,
+            "moved": 420,
+            "reuse": 1047,
+            "string": 8820
+          },
+          "builtins": {
+            "calculation": 147,
+            "color": 120,
+            "map": 2,
+            "number": 495,
+            "string": 15741,
+            "unitless": 9202
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 1509,
+            "reuse": 1467
+          },
+          "builtins": {
+            "calculation": 147,
+            "color": 120,
+            "map": 2,
+            "number": 495,
+            "string": 6921,
+            "unitless": 9202
+          }
+        }
+      }
+    },
+    "grow": {
+      "expanded": {
+        "reuse": {
+          "wrapper": {
+            "calls": 512,
+            "reuse": 511
+          },
+          "builtins": {
+            "string": 1,
+            "unitless": 2
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 512,
+            "reuse": 511
+          },
+          "builtins": {
+            "string": 1,
+            "unitless": 2
+          }
+        }
+      },
+      "compressed": {
+        "reuse": {
+          "wrapper": {
+            "calls": 512,
+            "reuse": 511
+          },
+          "builtins": {
+            "string": 1,
+            "unitless": 2
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 512,
+            "reuse": 511
+          },
+          "builtins": {
+            "string": 1,
+            "unitless": 2
+          }
+        }
+      }
+    },
+    "aliases": {
+      "expanded": {
+        "reuse": {
+          "wrapper": {
+            "bool": 1,
+            "calls": 11,
+            "map": 3,
+            "moved": 7,
+            "reuse": 2,
+            "string": 14,
+            "unitless": 10
+          },
+          "builtins": {
+            "bool": 3,
+            "map": 8,
+            "string": 31,
+            "unitless": 17
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "bool": 1,
+            "calls": 11,
+            "map": 3,
+            "moved": 7,
+            "reuse": 2,
+            "string": 14,
+            "unitless": 10
+          },
+          "builtins": {
+            "bool": 3,
+            "map": 8,
+            "string": 31,
+            "unitless": 17
+          }
+        }
+      },
+      "compressed": {
+        "reuse": {
+          "wrapper": {
+            "bool": 1,
+            "calls": 11,
+            "map": 3,
+            "moved": 7,
+            "reuse": 2,
+            "string": 14,
+            "unitless": 10
+          },
+          "builtins": {
+            "bool": 3,
+            "map": 8,
+            "string": 31,
+            "unitless": 17
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "bool": 1,
+            "calls": 11,
+            "map": 3,
+            "moved": 7,
+            "reuse": 2,
+            "string": 14,
+            "unitless": 10
+          },
+          "builtins": {
+            "bool": 3,
+            "map": 8,
+            "string": 31,
+            "unitless": 17
+          }
+        }
+      }
+    },
+    "lookups": {
+      "expanded": {
+        "reuse": {
+          "wrapper": {
+            "calls": 5,
+            "moved": 5,
+            "string": 9,
+            "unitless": 9
+          },
+          "builtins": {
+            "string": 9,
+            "unitless": 9
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 5,
+            "reuse": 5
+          },
+          "builtins": {}
+        }
+      },
+      "compressed": {
+        "reuse": {
+          "wrapper": {
+            "calls": 5,
+            "moved": 5,
+            "string": 9,
+            "unitless": 9
+          },
+          "builtins": {
+            "string": 9,
+            "unitless": 9
+          }
+        },
+        "detach": {
+          "wrapper": {
+            "calls": 5,
+            "reuse": 5
+          },
+          "builtins": {}
+        }
+      }
+    }
+  }
+}

@@ -39,7 +39,8 @@ def generate(version, meter):
                       "finish-direct": "finish-direct-src", "arg-scratch": "arg-scratch-src",
                       "arguments": "arguments-src", "splice": "splice-src", "utility": "utility-src",
                       "leaf": "leaf-src", "prune": "prune-src", "coverage": "coverage-src",
-                      "coverage-names": "coverage-names-src"}[version]
+                      "coverage-names": "coverage-names-src", "reads": "reads-src",
+                      "callcost": "callcost-src"}[version]
     shutil.copytree(source, dest, dirs_exist_ok=True)
     if version == "stock":
         (dest / "framework.rs").write_text((source / "lib.rs").read_text() +

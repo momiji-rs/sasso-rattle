@@ -1,0 +1,44 @@
+{
+  "bulma": {
+    "expanded": {
+      "no_target": 0,
+      "strong_count": 0,
+      "weak_handle": 420,
+      "binding": 0
+    },
+    "compressed": {
+      "no_target": 0,
+      "strong_count": 0,
+      "weak_handle": 420,
+      "binding": 0
+    }
+  },
+  "aliases": {
+    "expanded": {
+      "no_target": 2,
+      "strong_count": 4,
+      "weak_handle": 0,
+      "binding": 1
+    },
+    "compressed": {
+      "no_target": 2,
+      "strong_count": 4,
+      "weak_handle": 0,
+      "binding": 1
+    }
+  },
+  "grow": {
+    "expanded": {
+      "no_target": 0,
+      "strong_count": 0,
+      "weak_handle": 0,
+      "binding": 0
+    },
+    "compressed": {
+      "no_target": 0,
+      "strong_count": 0,
+      "weak_handle": 0,
+      "binding": 0
+    }
+  }
+}

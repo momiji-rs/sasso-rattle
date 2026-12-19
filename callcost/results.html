@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map updates · Sasso experiment 49</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f4f5;color:#173044;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:32px 3vw}
+small{font-weight:700;letter-spacing:.1em;color:#056654}
+h1{font-size:clamp(25px,4vw,38px);margin:6px 0;line-height:1.2;letter-spacing:-.035em}
+p{font-size:14px;color:#455d6c;margin:10px 0}
+header,nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:18px}
+select{background:white;border:1px solid #b5c8cd;border-radius:6px;padding:9px;color:inherit;font:inherit}
+article{background:white;border:1px solid #cedde1;border-radius:12px;overflow:hidden}
+table{width:100%;table-layout:fixed;border-collapse:collapse}
+th,td{text-align:left;padding:12px 18px;border-bottom:1px solid #dce6e9}
+th{font-size:15px;font-weight:600}
+tr:last-child td,tr:last-child th{border:0}
+thead{color:white;background:#15364b}
+td{font-variant-numeric:tabular-nums;font-size:15px;font-weight:650}
+span{display:inline-block;margin-left:10px;color:#516477;font-size:12px;font-weight:400}
+.bar{height:7px;background:#e7eef1;margin-top:5px;border-radius:3px;overflow:hidden}
+i{display:block;height:100%;background:#5775ad}
+td:last-child i{background:#007b68}
+td.loss{color:#9a3e16}
+.loss i,td.loss:last-child i{background:#bf5b2c}
+@media(max-width:620px){
+main{padding:18px 10px}th,td{padding:10px 7px;font-size:13px;overflow-wrap:anywhere}
+span{display:block;margin:0}nav{gap:8px}select{font-size:14px}
+}
+h2{font-size:21px;margin:24px 0 4px}
+#timing td:last-child i{background:#007b68}
+#timing td.loss i{background:#bf5b2c}
+#counts td:last-child{background:#e5f5f0;color:#006050}
+#ops th:first-child,#counts th:first-child{width:36%;overflow-wrap:anywhere}
+#counts td{font-weight:500}
+@media(max-width:620px){#counts th:first-child{width:28%}#counts th,#counts td{font-size:12px;padding:8px 4px}}
+</style>
+<main>
+<small>SASSO-RATTLE / EXPERIMENT 49</small>
+<header><h1>The cost of map.set</h1><nav>
+<select id="sheet" aria-label="Workload"></select>
+<select id="batch" aria-label="Framework batch length"><option value="short">Short batch</option>
+<option value="long">Long batch</option></select>
+<select id="cpu" aria-label="Logical CPU"></select>
+</nav></header>
+<h2>Whole compile savings</h2>
+<p>Each version includes the changes to its left. Both compare with experiment 48’s cold build. Orange indicates a cost increase.</p>
+<article><table id="timing"><thead><tr><th>Event</th><th>Move arguments</th><th>Reuse local map</th></tr></thead><tbody></tbody></table></article>
+<p id="summary"></p>
+<h2>Work per compile</h2>
+<p>Separate runs count explicit Value clones and allocation requests. Strings have reference-counted storage.</p>
+<article><table id="counts"><thead><tr><th>Operation</th><th>Exp. 48</th><th>Move arguments</th><th>Reuse local map</th></tr></thead><tbody></tbody></table></article>
+<h2>Which builtins cloned values?</h2>
+<p>Each clone belongs to the innermost instrumented call. Wrapper rows cover work outside the builtin body, including direct updates. Only operations with clones are shown.</p>
+<article><table id="ops"><thead><tr><th>Operation</th><th>Exp. 48</th><th>Move arguments</th><th>Reuse local map</th></tr></thead><tbody></tbody></table></article>
+</main>
+<script>
+"use strict";
+const {cases,rows,long,passes}=__RESULTS__;
+const $=id=>document.getElementById(id),sheet=$("sheet"),cpu=$("cpu");
+const labels={bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  grow:"512 insertions","bootstrap-c":"Bootstrap · compressed","bulma-c":"Bulma · compressed"};
+for(const key of Object.keys(rows))sheet.add(new Option(labels[key],key));
+sheet.value="bulma";
+for(const id of Object.keys(rows.bootstrap).sort((a,b)=>b-a))cpu.add(new Option("CPU "+id,id));
+const fmt=n=>n.toLocaleString("en-US");
+const pct=n=>Math.abs(n)<.00005?"≈ 0%":(100*n).toFixed(2)+"%";
+function line(id,label,values){
+  const row=$(id).tBodies[0].insertRow(),head=document.createElement("th");
+  head.scope="row";head.textContent=label;row.append(head);
+  for(const value of values)row.insertCell().textContent=value;
+  return row;
+}
+function draw(){
+  for(const id of ["timing","counts","ops"])$(id).tBodies[0].replaceChildren();
+  const key=sheet.value,caseName=key.replace(/-c$/,""),style=key===caseName?"expanded":"compressed";
+  $("batch").disabled=!long[key];
+  if(!long[key])$("batch").value="short";
+  const source=$("batch").value==="short"?rows:long;
+  const series=Object.values(source[key][cpu.value]);
+  const events={instructions:"Instructions",cycles:"User cycles",us:"Elapsed time"};
+  const scale=Math.max(.0001,...series.flatMap(d=>Object.keys(events).map(k=>Math.abs(d[k]))));
+  for(const [event,title] of Object.entries(events)){
+    const row=line("timing",title,series.map(d=>pct(d[event])));
+    series.forEach((d,i)=>{
+      const cell=row.cells[i+1],wins=document.createElement("span");
+      wins.textContent=d[event+"_wins"]+"/"+passes+" wins";
+      if(d[event]<-.00005)cell.className="loss";
+      const bar=document.createElement("div"),fill=document.createElement("i");
+      bar.className="bar";fill.style.width=(Math.abs(d[event])*100/scale)+"%";
+      bar.append(fill);cell.append(wins,bar);
+    });
+  }
+  $("summary").textContent="Median savings across "+passes+" paired passes. A win uses less of the event than experiment 48. Switch CPUs to check repeatability.";
+  const records=Object.values(cases[caseName][style]);
+  function count(label,fn){line("counts",label,records.map(r=>fmt(fn(r))))}
+  const set=(r,field)=>r.operations["wrapper:map:set"]?.[field]||0;
+  const sum=obj=>Object.values(obj||{}).reduce((n,v)=>n+v,0);
+  count("Calls to map.set",r=>set(r,"calls"));
+  count("Moved without local reuse",r=>set(r,"moved"));
+  count("Reused local maps",r=>set(r,"reuse"));
+  count("Builtin string clones",r=>r.phases.builtins?.string||0);
+  count("All builtin clones",r=>sum(r.phases.builtins));
+  count("All Value clones",r=>Object.values(r.phases).reduce((n,p)=>n+sum(p),0));
+  count("Bytes requested by builtins",r=>r.builtins.bytes);
+  count("Bytes requested in total",r=>r.total.bytes);
+  const names=new Set(records.flatMap(r=>Object.keys(r.operations)));
+  const entries=[];
+  for(const name of names){
+    const totals=records.map(r=>{
+      const {calls,moved,reuse,...types}=r.operations[name]||{};
+      return sum(types);
+    });
+    if(totals.some(n=>n>0))entries.push([name,totals]);
+  }
+  if(!entries.length)line("ops","All operations",[0,0,0]);
+  for(const [name,totals] of entries.sort((a,b)=>b[1][0]-a[1][0]))
+    line("ops",name,totals.map(fmt));
+}
+sheet.onchange=cpu.onchange=$("batch").onchange=draw;
+draw();
+</script>
+</html>

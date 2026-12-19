@@ -1,0 +1,15 @@
+@use "sass:map";
+
+@mixin cache-check {
+  $dict: ("one": 1);
+  $key: next;
+  @for $i from 1 through 5 {
+    .step-#{$i} {
+      present: map.has-key($dict, $key);
+      prior: map.get($dict, $key);
+    }
+    $dict: map.set($dict, $key, $i);
+  }
+  .last { current: map.get($dict, $key); }
+}
+@include cache-check;

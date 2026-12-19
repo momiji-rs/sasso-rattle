@@ -151,3 +151,4 @@ include prune/targets.mk
 include profile46/targets.mk
 include coverage/targets.mk
 include reads/targets.mk
+include callcost/targets.mk

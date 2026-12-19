@@ -1,0 +1,15 @@
+@use "sass:map";
+@use "sass:list";
+
+@mixin grow($size) {
+  $m: ();
+  @for $i from 1 through $size {
+    $m: map.set($m, "k#{$i}", $i);
+  }
+  .result {
+    count: list.length($m);
+    first: map.get($m, k1);
+    last: map.get($m, "k#{$size}");
+  }
+}
+@include grow(512);

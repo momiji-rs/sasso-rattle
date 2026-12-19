@@ -1,0 +1,31 @@
+@use "sass:map" as m;
+@use "sass:meta";
+
+$source: (outside: true);
+@mixin updates {
+  $source: m.set($source, local, true);
+  $a: ("first": 1, last: 2);
+  $before: $a;
+  $a: m.set($a, first, 3);
+  $a: m.set($a, snapshot, $a);
+  $a: m.set($a, branch, m.set($a, child, true));
+  $a: m.set($a, branch, child, false);
+  $a: m.set($a, next, m.get($a, first));
+  $args: (splat, done);
+  $a: m.set($a, $args...);
+  $a: m.set($a, skipped, 22) !default;
+  $b: (first: 1, other: 2);
+  @if true {
+    $b: m.set($b, "first", 5);
+    $b: m.set($b, name, m.get($b, first));
+  }
+  .result {
+    old: meta.inspect($before);
+    new: meta.inspect($a);
+    local: meta.inspect($source);
+    changed: meta.inspect($b);
+    temporary: meta.inspect(m.set((key: 1), flag, true));
+  }
+}
+@include updates;
+.after { original: meta.inspect($source); }

@@ -8,9 +8,9 @@ from builtin_source import replace
 from reads_bench import BIN, BUILD, ROOT, inputs, observation, run, save
 
 
-def instrument():
-    dest = BUILD / "reads-phase-src"
-    shutil.copytree(BUILD / "audit-coverage-names-meter-src", dest, dirs_exist_ok=True)
+def instrument(source="coverage-names", label="reads"):
+    dest = BUILD / f"{label}-phase-src"
+    shutil.copytree(BUILD / f"audit-{source}-meter-src", dest, dirs_exist_ok=True)
     replace(dest, "framework.rs", "let css = run(); report_traffic();", "let css = run();")
     replace(dest, "value.rs", "#[derive(Debug, Clone, PartialEq)]\npub(crate) enum Value",
             "#[derive(Debug, PartialEq)]\npub(crate) enum Value")

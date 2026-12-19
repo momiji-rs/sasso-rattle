@@ -1,0 +1,3893 @@
+{
+  "inputs": 187,
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 196952,
+            "bytes": 15077933,
+            "realloc": 31342,
+            "copy_bytes": 1712272
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 196952,
+            "bytes": 15077933,
+            "realloc": 31342,
+            "copy_bytes": 1712272
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 196952,
+            "bytes": 15077933,
+            "realloc": 31342,
+            "copy_bytes": 1712272
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 198704,
+            "bytes": 14988918,
+            "realloc": 32438,
+            "copy_bytes": 1662022
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 198704,
+            "bytes": 14988918,
+            "realloc": 32438,
+            "copy_bytes": 1662022
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:append": {
+              "calculation": 2,
+              "calls": 492,
+              "color": 8,
+              "number": 8,
+              "string": 474,
+              "unitless": 60
+            },
+            "global:RGBA": {
+              "calls": 44
+            },
+            "global:abs": {
+              "calls": 211
+            },
+            "global:blue": {
+              "calls": 367
+            },
+            "global:brightness": {
+              "calls": 2
+            },
+            "global:comparable": {
+              "calls": 13
+            },
+            "global:counters": {
+              "calls": 1
+            },
+            "global:grayscale": {
+              "calls": 3
+            },
+            "global:green": {
+              "calls": 367
+            },
+            "global:index": {
+              "calls": 18
+            },
+            "global:inspect": {
+              "calls": 3
+            },
+            "global:invert": {
+              "calls": 2
+            },
+            "global:length": {
+              "calls": 91
+            },
+            "global:linear-gradient": {
+              "calls": 3
+            },
+            "global:map-keys": {
+              "calls": 32,
+              "string": 192
+            },
+            "global:map-merge": {
+              "calls": 964,
+              "color": 3,
+              "list": 68,
+              "map": 97,
+              "null": 1,
+              "number": 35,
+              "string": 4351,
+              "unitless": 3625
+            },
+            "global:map-values": {
+              "calls": 1,
+              "number": 5,
+              "unitless": 1
+            },
+            "global:max": {
+              "calls": 62,
+              "number": 8,
+              "unitless": 116
+            },
+            "global:mix": {
+              "calls": 369
+            },
+            "global:nth": {
+              "calls": 1197,
+              "list": 68,
+              "null": 98,
+              "number": 12,
+              "string": 296,
+              "unitless": 983
+            },
+            "global:opacity": {
+              "calls": 157
+            },
+            "global:percentage": {
+              "calls": 206
+            },
+            "global:quote": {
+              "calls": 1
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:red": {
+              "calls": 367
+            },
+            "global:rgba": {
+              "calls": 254,
+              "string": 188,
+              "unitless": 17
+            },
+            "global:rotate": {
+              "calls": 2
+            },
+            "global:scale": {
+              "calls": 3
+            },
+            "global:str-index": {
+              "calls": 471
+            },
+            "global:str-length": {
+              "calls": 194
+            },
+            "global:str-slice": {
+              "calls": 680
+            },
+            "global:translate": {
+              "calls": 2
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 16
+            },
+            "global:translateY": {
+              "calls": 14
+            },
+            "global:type-of": {
+              "calls": 289
+            },
+            "global:unit": {
+              "calls": 271
+            },
+            "global:unquote": {
+              "calls": 179
+            },
+            "global:url": {
+              "calls": 145
+            },
+            "global:var": {
+              "calls": 1059
+            },
+            "global:zip": {
+              "calls": 71,
+              "null": 168,
+              "string": 310
+            }
+          },
+          "phases": {
+            "expressions": {
+              "arglist": 270,
+              "bool": 2474,
+              "calculation": 51,
+              "color": 4802,
+              "function": 56,
+              "list": 4636,
+              "map": 7258,
+              "null": 5327,
+              "number": 4525,
+              "string": 16921,
+              "unitless": 7360
+            },
+            "statements": {
+              "bool": 34,
+              "color": 170,
+              "list": 2618,
+              "map": 3754,
+              "null": 4255,
+              "number": 647,
+              "string": 7929,
+              "unitless": 1102
+            },
+            "builtins": {
+              "calculation": 2,
+              "color": 11,
+              "list": 136,
+              "map": 97,
+              "null": 267,
+              "number": 68,
+              "string": 5811,
+              "unitless": 4802
+            },
+            "function_body": {
+              "calculation": 2,
+              "color": 157,
+              "list": 48,
+              "number": 140,
+              "string": 1420,
+              "unitless": 948
+            },
+            "arguments": {
+              "color": 10,
+              "list": 2,
+              "string": 116
+            },
+            "functions": {
+              "number": 57,
+              "unitless": 1550
+            }
+          },
+          "total": {
+            "alloc": 198704,
+            "bytes": 14988918,
+            "realloc": 32438,
+            "copy_bytes": 1662022
+          },
+          "builtins": {
+            "alloc": 15256,
+            "bytes": 1048632,
+            "realloc": 3985,
+            "copy_bytes": 0
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 1509,
+              "number": 4851,
+              "string": 37677
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 5325,
+              "string": 44535,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 329754,
+            "bytes": 31111014,
+            "realloc": 37410,
+            "copy_bytes": 3246345
+          },
+          "builtins": {
+            "alloc": 22019,
+            "bytes": 2995922,
+            "realloc": 4321,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 42,
+              "number": 21,
+              "string": 63
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509,
+              "moved": 1467,
+              "number": 4410,
+              "string": 35100
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 4905,
+              "string": 42021,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 329754,
+            "bytes": 31111014,
+            "realloc": 37410,
+            "copy_bytes": 3246345
+          },
+          "builtins": {
+            "alloc": 22019,
+            "bytes": 2995922,
+            "realloc": 4321,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 42,
+              "number": 21,
+              "string": 63
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509,
+              "moved": 420,
+              "reuse": 1047,
+              "string": 8820
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 495,
+              "string": 15741,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 327723,
+            "bytes": 29935614,
+            "realloc": 37053,
+            "copy_bytes": 3293385
+          },
+          "builtins": {
+            "alloc": 19988,
+            "bytes": 1820522,
+            "realloc": 3964,
+            "copy_bytes": 47040
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 1509,
+              "number": 4851,
+              "string": 37677
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 5325,
+              "string": 44535,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 331355,
+            "bytes": 30596867,
+            "realloc": 38525,
+            "copy_bytes": 3000585
+          },
+          "builtins": {
+            "alloc": 22019,
+            "bytes": 2995922,
+            "realloc": 4321,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 42,
+              "number": 21,
+              "string": 63
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509,
+              "moved": 1467,
+              "number": 4410,
+              "string": 35100
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 4905,
+              "string": 42021,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 331355,
+            "bytes": 30596867,
+            "realloc": 38525,
+            "copy_bytes": 3000585
+          },
+          "builtins": {
+            "alloc": 22019,
+            "bytes": 2995922,
+            "realloc": 4321,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:hsl": {
+              "calculation": 146,
+              "calls": 1414,
+              "string": 4096
+            },
+            "global:hsla": {
+              "calculation": 1,
+              "calls": 34,
+              "string": 110,
+              "unitless": 25
+            },
+            "color:adjust": {
+              "calls": 221
+            },
+            "global:abs": {
+              "calls": 55
+            },
+            "global:cubic-bezier": {
+              "calls": 1
+            },
+            "global:linear-gradient": {
+              "calls": 23
+            },
+            "global:max": {
+              "calls": 2,
+              "number": 4
+            },
+            "global:min": {
+              "calls": 4,
+              "number": 8
+            },
+            "global:minmax": {
+              "calls": 2
+            },
+            "global:rect": {
+              "calls": 1
+            },
+            "global:repeat": {
+              "calls": 3
+            },
+            "global:rotate": {
+              "calls": 9
+            },
+            "global:translate": {
+              "calls": 1
+            },
+            "global:translate3d": {
+              "calls": 1
+            },
+            "global:translateX": {
+              "calls": 3
+            },
+            "global:translateY": {
+              "calls": 5
+            },
+            "global:var": {
+              "calls": 4
+            },
+            "list:append": {
+              "calls": 1674,
+              "unitless": 6465
+            },
+            "list:index": {
+              "calls": 128
+            },
+            "list:length": {
+              "calls": 66
+            },
+            "list:nth": {
+              "calls": 138,
+              "color": 120,
+              "unitless": 60
+            },
+            "map:set": {
+              "calls": 42,
+              "number": 21,
+              "string": 63
+            },
+            "math:max": {
+              "calls": 210,
+              "number": 420
+            },
+            "math:min": {
+              "calls": 21,
+              "number": 42
+            },
+            "math:percentage": {
+              "calls": 182
+            },
+            "math:round": {
+              "calls": 350
+            },
+            "string:length": {
+              "calls": 21
+            },
+            "string:slice": {
+              "calls": 64
+            },
+            "wrapper:color:adjust": {
+              "calls": 221
+            },
+            "wrapper:color:channel": {
+              "calls": 165
+            },
+            "wrapper:list:append": {
+              "calls": 1674
+            },
+            "wrapper:list:index": {
+              "calls": 128
+            },
+            "wrapper:list:length": {
+              "calls": 66
+            },
+            "wrapper:list:nth": {
+              "calls": 138
+            },
+            "wrapper:map:get": {
+              "calls": 2,
+              "map": 2
+            },
+            "wrapper:map:merge": {
+              "calls": 663,
+              "string": 2652,
+              "unitless": 2652
+            },
+            "wrapper:map:set": {
+              "calls": 1509,
+              "moved": 420,
+              "reuse": 1047,
+              "string": 8820
+            },
+            "wrapper:math:div": {
+              "calls": 110
+            },
+            "wrapper:math:max": {
+              "calls": 210
+            },
+            "wrapper:math:min": {
+              "calls": 21
+            },
+            "wrapper:math:percentage": {
+              "calls": 182
+            },
+            "wrapper:math:round": {
+              "calls": 350
+            },
+            "wrapper:meta:type-of": {
+              "calls": 55
+            },
+            "wrapper:string:length": {
+              "calls": 21
+            },
+            "wrapper:string:slice": {
+              "calls": 64
+            }
+          },
+          "phases": {
+            "expressions": {
+              "bool": 2784,
+              "calculation": 9,
+              "color": 2229,
+              "list": 2133,
+              "map": 4187,
+              "null": 110,
+              "number": 6072,
+              "string": 33022,
+              "unitless": 7149
+            },
+            "statements": {
+              "bool": 16,
+              "calculation": 9,
+              "color": 2208,
+              "list": 244,
+              "map": 570,
+              "null": 4,
+              "number": 6931,
+              "string": 5262,
+              "unitless": 1987
+            },
+            "builtins": {
+              "calculation": 147,
+              "color": 120,
+              "map": 2,
+              "number": 495,
+              "string": 15741,
+              "unitless": 9202
+            },
+            "mixins": {
+              "calculation": 14,
+              "list": 15,
+              "number": 218,
+              "string": 30909,
+              "unitless": 52
+            },
+            "functions": {
+              "color": 932,
+              "string": 22289,
+              "unitless": 537
+            },
+            "function_body": {
+              "string": 663,
+              "unitless": 663
+            }
+          },
+          "total": {
+            "alloc": 329324,
+            "bytes": 29421467,
+            "realloc": 38168,
+            "copy_bytes": 3047625
+          },
+          "builtins": {
+            "alloc": 19988,
+            "bytes": 1820522,
+            "realloc": 3964,
+            "copy_bytes": 47040
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 49142,
+            "bytes": 5717788,
+            "realloc": 1525,
+            "copy_bytes": 881174
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 49142,
+            "bytes": 5717788,
+            "realloc": 1525,
+            "copy_bytes": 881174
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 49142,
+            "bytes": 5717788,
+            "realloc": 1525,
+            "copy_bytes": 881174
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 45334,
+            "bytes": 5630418,
+            "realloc": 1531,
+            "copy_bytes": 873678
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 45334,
+            "bytes": 5630418,
+            "realloc": 1531,
+            "copy_bytes": 873678
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:abs": {
+              "calls": 232
+            },
+            "global:cubic-bezier": {
+              "calls": 3
+            },
+            "global:rect": {
+              "calls": 2
+            },
+            "global:rotate": {
+              "calls": 15
+            },
+            "global:rotate3d": {
+              "calls": 1
+            },
+            "global:scale": {
+              "calls": 14
+            },
+            "global:steps": {
+              "calls": 1
+            },
+            "global:translateY": {
+              "calls": 7
+            },
+            "global:unquote": {
+              "calls": 1962
+            },
+            "global:var": {
+              "calls": 72
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2,
+              "list": 1,
+              "map": 2,
+              "number": 47,
+              "string": 10510,
+              "unitless": 627
+            },
+            "statements": {
+              "string": 3930,
+              "unitless": 6
+            }
+          },
+          "total": {
+            "alloc": 45334,
+            "bytes": 5630418,
+            "realloc": 1531,
+            "copy_bytes": 873678
+          },
+          "builtins": {
+            "alloc": 4830,
+            "bytes": 74961,
+            "realloc": 198,
+            "copy_bytes": 0
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 69777,
+            "bytes": 8383958,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 69777,
+            "bytes": 8383958,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 69777,
+            "bytes": 8383958,
+            "realloc": 1741,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 79677,
+            "bytes": 8442060,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 79677,
+            "bytes": 8442060,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "global:darken": {
+              "calls": 800
+            },
+            "global:lighten": {
+              "calls": 800
+            },
+            "global:mix": {
+              "calls": 400
+            },
+            "global:percentage": {
+              "calls": 2400
+            },
+            "global:rgba": {
+              "calls": 400
+            }
+          },
+          "phases": {
+            "expressions": {
+              "color": 2864,
+              "list": 1,
+              "map": 401,
+              "number": 6464,
+              "string": 3600,
+              "unitless": 7200
+            },
+            "statements": {
+              "color": 400,
+              "number": 1600,
+              "string": 2000
+            }
+          },
+          "total": {
+            "alloc": 79677,
+            "bytes": 8442060,
+            "realloc": 6116,
+            "copy_bytes": 1021897
+          },
+          "builtins": {
+            "alloc": 4800,
+            "bytes": 230400,
+            "realloc": 0,
+            "copy_bytes": 0
+          }
+        }
+      }
+    },
+    "grow": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 512,
+              "string": 131328,
+              "unitless": 131328
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 131328,
+              "unitless": 131329
+            }
+          },
+          "total": {
+            "alloc": 1736,
+            "bytes": 10532085,
+            "realloc": 525,
+            "copy_bytes": 328
+          },
+          "builtins": {
+            "alloc": 1061,
+            "bytes": 10509004,
+            "realloc": 511,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 1,
+              "string": 1,
+              "unitless": 1
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512,
+              "moved": 511,
+              "string": 130816,
+              "unitless": 130816
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 130817,
+              "unitless": 130818
+            }
+          },
+          "total": {
+            "alloc": 1736,
+            "bytes": 10532085,
+            "realloc": 525,
+            "copy_bytes": 328
+          },
+          "builtins": {
+            "alloc": 1061,
+            "bytes": 10509004,
+            "realloc": 511,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 1,
+              "string": 1,
+              "unitless": 1
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512,
+              "reuse": 511
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 1,
+              "unitless": 2
+            }
+          },
+          "total": {
+            "alloc": 721,
+            "bytes": 127645,
+            "realloc": 21,
+            "copy_bytes": 40968
+          },
+          "builtins": {
+            "alloc": 46,
+            "bytes": 104564,
+            "realloc": 7,
+            "copy_bytes": 40640
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 512,
+              "string": 131328,
+              "unitless": 131328
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 131328,
+              "unitless": 131329
+            }
+          },
+          "total": {
+            "alloc": 1736,
+            "bytes": 10532070,
+            "realloc": 525,
+            "copy_bytes": 328
+          },
+          "builtins": {
+            "alloc": 1061,
+            "bytes": 10509004,
+            "realloc": 511,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 1,
+              "string": 1,
+              "unitless": 1
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512,
+              "moved": 511,
+              "string": 130816,
+              "unitless": 130816
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 130817,
+              "unitless": 130818
+            }
+          },
+          "total": {
+            "alloc": 1736,
+            "bytes": 10532070,
+            "realloc": 525,
+            "copy_bytes": 328
+          },
+          "builtins": {
+            "alloc": 1061,
+            "bytes": 10509004,
+            "realloc": 511,
+            "copy_bytes": 0
+          }
+        },
+        "reuse": {
+          "operations": {
+            "list:length": {
+              "calls": 1
+            },
+            "map:set": {
+              "calls": 1,
+              "string": 1,
+              "unitless": 1
+            },
+            "wrapper:list:length": {
+              "calls": 1
+            },
+            "wrapper:map:get": {
+              "calls": 1,
+              "unitless": 1
+            },
+            "wrapper:map:set": {
+              "calls": 512,
+              "reuse": 511
+            }
+          },
+          "phases": {
+            "expressions": {
+              "list": 1,
+              "map": 514,
+              "unitless": 1028
+            },
+            "builtins": {
+              "string": 1,
+              "unitless": 2
+            }
+          },
+          "total": {
+            "alloc": 721,
+            "bytes": 127630,
+            "realloc": 21,
+            "copy_bytes": 40968
+          },
+          "builtins": {
+            "alloc": 46,
+            "bytes": 104564,
+            "realloc": 7,
+            "copy_bytes": 40640
+          }
+        }
+      }
+    },
+    "aliases": {
+      "expanded": {
+        "cold": {
+          "operations": {
+            "map:set": {
+              "bool": 6,
+              "calls": 11,
+              "map": 11,
+              "string": 46,
+              "unitless": 26
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:map:set": {
+              "calls": 11
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 6,
+              "map": 11,
+              "string": 46,
+              "unitless": 26
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 581,
+            "bytes": 57787,
+            "realloc": 65,
+            "copy_bytes": 3238
+          },
+          "builtins": {
+            "alloc": 163,
+            "bytes": 27927,
+            "realloc": 42,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "map:set": {
+              "bool": 2,
+              "calls": 2,
+              "map": 5,
+              "string": 17,
+              "unitless": 7
+            },
+            "wrapper:map:set": {
+              "bool": 1,
+              "calls": 11,
+              "map": 4,
+              "moved": 9,
+              "string": 19,
+              "unitless": 14
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 3,
+              "map": 9,
+              "string": 36,
+              "unitless": 21
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 580,
+            "bytes": 57987,
+            "realloc": 65,
+            "copy_bytes": 3318
+          },
+          "builtins": {
+            "alloc": 162,
+            "bytes": 28127,
+            "realloc": 42,
+            "copy_bytes": 80
+          }
+        },
+        "reuse": {
+          "operations": {
+            "map:set": {
+              "bool": 2,
+              "calls": 2,
+              "map": 5,
+              "string": 17,
+              "unitless": 7
+            },
+            "wrapper:map:set": {
+              "bool": 1,
+              "calls": 11,
+              "map": 3,
+              "moved": 7,
+              "reuse": 2,
+              "string": 14,
+              "unitless": 10
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 3,
+              "map": 8,
+              "string": 31,
+              "unitless": 17
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 576,
+            "bytes": 57507,
+            "realloc": 64,
+            "copy_bytes": 3318
+          },
+          "builtins": {
+            "alloc": 158,
+            "bytes": 27647,
+            "realloc": 41,
+            "copy_bytes": 80
+          }
+        }
+      },
+      "compressed": {
+        "cold": {
+          "operations": {
+            "map:set": {
+              "bool": 6,
+              "calls": 11,
+              "map": 11,
+              "string": 46,
+              "unitless": 26
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:map:set": {
+              "calls": 11
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 6,
+              "map": 11,
+              "string": 46,
+              "unitless": 26
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 581,
+            "bytes": 57755,
+            "realloc": 65,
+            "copy_bytes": 3238
+          },
+          "builtins": {
+            "alloc": 163,
+            "bytes": 27927,
+            "realloc": 42,
+            "copy_bytes": 0
+          }
+        },
+        "move": {
+          "operations": {
+            "map:set": {
+              "bool": 2,
+              "calls": 2,
+              "map": 5,
+              "string": 17,
+              "unitless": 7
+            },
+            "wrapper:map:set": {
+              "bool": 1,
+              "calls": 11,
+              "map": 4,
+              "moved": 9,
+              "string": 19,
+              "unitless": 14
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 3,
+              "map": 9,
+              "string": 36,
+              "unitless": 21
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 580,
+            "bytes": 57955,
+            "realloc": 65,
+            "copy_bytes": 3318
+          },
+          "builtins": {
+            "alloc": 162,
+            "bytes": 28127,
+            "realloc": 42,
+            "copy_bytes": 80
+          }
+        },
+        "reuse": {
+          "operations": {
+            "map:set": {
+              "bool": 2,
+              "calls": 2,
+              "map": 5,
+              "string": 17,
+              "unitless": 7
+            },
+            "wrapper:map:set": {
+              "bool": 1,
+              "calls": 11,
+              "map": 3,
+              "moved": 7,
+              "reuse": 2,
+              "string": 14,
+              "unitless": 10
+            },
+            "meta:inspect": {
+              "calls": 6
+            },
+            "wrapper:meta:inspect": {
+              "calls": 6
+            }
+          },
+          "phases": {
+            "builtins": {
+              "bool": 3,
+              "map": 8,
+              "string": 31,
+              "unitless": 17
+            },
+            "expressions": {
+              "list": 1,
+              "map": 19,
+              "unitless": 4
+            },
+            "statements": {
+              "map": 1
+            },
+            "arguments": {
+              "string": 2
+            }
+          },
+          "total": {
+            "alloc": 576,
+            "bytes": 57475,
+            "realloc": 64,
+            "copy_bytes": 3318
+          },
+          "builtins": {
+            "alloc": 158,
+            "bytes": 27647,
+            "realloc": 41,
+            "copy_bytes": 80
+          }
+        }
+      }
+    }
+  }
+}
