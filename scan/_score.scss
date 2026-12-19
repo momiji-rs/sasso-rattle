@@ -1,0 +1,16 @@
+@use "sass:color";
+@use "sass:math";
+
+@function measure($c) {
+  @return math.div(color.channel($c, "lightness", $space: hsl), 100%);
+}
+
+@function alternative($c) {
+  @return 1 - math.div(color.channel($c, "lightness", $space: hsl), 100%);
+}
+
+$calls: 0;
+@function observed($c) {
+  $calls: $calls + 1 !global;
+  @return measure($c);
+}

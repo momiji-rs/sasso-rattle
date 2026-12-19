@@ -1,0 +1,27 @@
+@use "sass:color";
+@use "sass:math";
+@use "score";
+$palette: (a: 10%, b: 40%, c: 90%);
+$h: 20deg;
+$s: 50%;
+$background: gray;
+$base: 0.6;
+.test {
+  @for $i from 1 through 3 {
+    @each $key, $item in $palette {
+      $fg: hsl($h, $s, $item);
+      $ratio: 0;
+      $light: false;
+      $value: score.measure($fg);
+      @if color.channel($fg, "lightness", $space: hsl) > color.channel($background, "lightness", $space: hsl) {
+        $light: true;
+        $ratio: math.div(($value + 1), ($base + 2));
+      } @else {
+        $ratio: math.div(($base + 3), ($value + 4));
+      }
+      @if $ratio > 0 {
+        @if $i == 3 and $key == b { @error "late scan"; }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+@use "sass:color";
+@use "sass:math";
+@use "score";
+$shades: (PALETTE);
+$h: 200deg;
+$s: 65%;
+$background: gray;
+$base: 0.4;
+.test {
+  $hits: 0;
+  @for $i from 1 through BATCHES {
+    @each $key, $item in $shades {
+      $fg: hsl($h, $s, $item);
+      $ratio: 0;
+      $light: false;
+      $value: score.FUNCTION($fg);
+      @if color.channel($fg, "lightness", $space: hsl) > color.channel($background, "lightness", $space: hsl) {
+        $light: true;
+        $ratio: math.div(($value + 0.05), ($base + 0.05));
+      } @else {
+        $ratio: math.div(($base + 0.05), ($value + 0.05));
+      }
+      @if $ratio > LIMIT {
+        $hits: $hits + 1;
+      }
+    }
+  }
+  total: $hits;
+  calls: score.$calls;
+}

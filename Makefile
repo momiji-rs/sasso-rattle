@@ -138,3 +138,4 @@ include profile32/targets.mk
 include licm/targets.mk
 include shades/targets.mk
 include contrast/targets.mk
+include scan/targets.mk

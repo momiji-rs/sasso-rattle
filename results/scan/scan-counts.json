@@ -1,0 +1,1444 @@
+{
+  "inputs": 148,
+  "errors": {
+    "version": "1.104.1",
+    "dart": [
+      [
+        "\"late scan\"",
+        23,
+        37
+      ],
+      [
+        "\"late scan\"",
+        23,
+        37
+      ]
+    ]
+  },
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "eager": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "lazy": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "rows": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "eager": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "lazy": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        },
+        "rows": {
+          "whole.exec/0": 13490,
+          "whole.expr/0": 188344,
+          "whole.scope/0": 16558
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 189417,
+          "whole.scope/0": 13199
+        },
+        "eager": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 9122,
+          "scan.compute/0": 9122,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        },
+        "lazy": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 1599,
+          "scan.compute/0": 9122,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        },
+        "rows": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 1599,
+          "scan.compute/0": 441,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.reset/0": 21,
+          "scan.reuse/0": 8681,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 4851,
+          "contrast.enter/0": 1674,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 7587,
+          "contrast.then/0": 4410,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 189417,
+          "whole.scope/0": 13199
+        },
+        "eager": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 9122,
+          "scan.compute/0": 9122,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        },
+        "lazy": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 1599,
+          "scan.compute/0": 9122,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        },
+        "rows": {
+          "contrast.enter/0": 75,
+          "contrast.plan/0": 441,
+          "contrast.skip/0": 64,
+          "contrast.then/0": 139,
+          "scan.bind/0": 1599,
+          "scan.compute/0": 441,
+          "scan.enter/0": 1599,
+          "scan.miss/0": 7,
+          "scan.plan/0": 441,
+          "scan.reset/0": 21,
+          "scan.reuse/0": 8681,
+          "scan.skip/0": 7523,
+          "scan.snapshot/0": 1918,
+          "whole.exec/0": 23749,
+          "whole.expr/0": 152929,
+          "whole.scope/0": 13199
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "eager": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "lazy": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "rows": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "eager": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "lazy": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        },
+        "rows": {
+          "whole.exec/0": 4050,
+          "whole.expr/0": 23124,
+          "whole.scope/0": 2270
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "off": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "eager": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "lazy": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "rows": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        }
+      },
+      "compressed": {
+        "off": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "eager": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "lazy": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        },
+        "rows": {
+          "whole.exec/0": 10801,
+          "whole.expr/0": 38812,
+          "whole.scope/0": 7201
+        }
+      }
+    },
+    "scan_guards": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 14,
+          "contrast.enter/0": 15,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "whole.exec/0": 30,
+          "whole.expr/0": 335,
+          "whole.scope/0": 36
+        },
+        "eager": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 8,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        },
+        "lazy": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 8,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        },
+        "rows": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 6,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.reset/0": 3,
+          "scan.reuse/0": 2,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 14,
+          "contrast.enter/0": 15,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "whole.exec/0": 30,
+          "whole.expr/0": 335,
+          "whole.scope/0": 36
+        },
+        "eager": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 8,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        },
+        "lazy": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 8,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        },
+        "rows": {
+          "contrast.else/0": 6,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 5,
+          "contrast.then/0": 1,
+          "scan.bind/0": 8,
+          "scan.compute/0": 6,
+          "scan.enter/0": 8,
+          "scan.guard/0": 1,
+          "scan.miss/0": 2,
+          "scan.plan/0": 5,
+          "scan.reset/0": 3,
+          "scan.reuse/0": 2,
+          "scan.snapshot/0": 10,
+          "whole.exec/0": 30,
+          "whole.expr/0": 303,
+          "whole.scope/0": 36
+        }
+      }
+    },
+    "scan_skip": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 1050,
+          "contrast.then/0": 500,
+          "whole.exec/0": 53,
+          "whole.expr/0": 4387,
+          "whole.scope/0": 73
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.compute/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.compute/0": 21,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 1050,
+          "contrast.then/0": 500,
+          "whole.exec/0": 53,
+          "whole.expr/0": 4387,
+          "whole.scope/0": 73
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.compute/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 21,
+          "contrast.then/0": 10,
+          "scan.compute/0": 21,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.skip/0": 1029,
+          "scan.snapshot/0": 49,
+          "whole.exec/0": 53,
+          "whole.expr/0": 271,
+          "whole.scope/0": 73
+        }
+      }
+    },
+    "scan_mixed": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "whole.exec/0": 403,
+          "whole.expr/0": 4737,
+          "whole.scope/0": 423
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 343,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 343,
+          "scan.compute/0": 21,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "whole.exec/0": 403,
+          "whole.expr/0": 4737,
+          "whole.scope/0": 423
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 343,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 7,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 14,
+          "contrast.then/0": 10,
+          "scan.bind/0": 343,
+          "scan.compute/0": 21,
+          "scan.enter/0": 343,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.skip/0": 686,
+          "scan.snapshot/0": 343,
+          "whole.exec/0": 403,
+          "whole.expr/0": 621,
+          "whole.scope/0": 423
+        }
+      }
+    },
+    "scan_enter": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 1050,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 500,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 5437,
+          "whole.scope/0": 1123
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 21,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 1050,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 500,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 5437,
+          "whole.scope/0": 1123
+        },
+        "eager": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        },
+        "lazy": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 1029,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        },
+        "rows": {
+          "contrast.else/0": 11,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 50,
+          "contrast.then/0": 10,
+          "scan.bind/0": 1029,
+          "scan.compute/0": 21,
+          "scan.enter/0": 1029,
+          "scan.guard/0": 1,
+          "scan.plan/0": 50,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1008,
+          "scan.snapshot/0": 1029,
+          "whole.exec/0": 1103,
+          "whole.expr/0": 1321,
+          "whole.scope/0": 1123
+        }
+      }
+    },
+    "scan_short": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 525,
+          "contrast.enter/0": 1050,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 525,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 5798,
+          "whole.scope/0": 1579
+        },
+        "eager": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 1048,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        },
+        "lazy": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 1048,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        },
+        "rows": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 2,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1046,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 525,
+          "contrast.enter/0": 1050,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 525,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 5798,
+          "whole.scope/0": 1579
+        },
+        "eager": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 1048,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        },
+        "lazy": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 1048,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        },
+        "rows": {
+          "contrast.else/0": 1,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 525,
+          "contrast.then/0": 1,
+          "scan.bind/0": 1048,
+          "scan.compute/0": 2,
+          "scan.enter/0": 1048,
+          "scan.guard/0": 1,
+          "scan.plan/0": 525,
+          "scan.reset/0": 1,
+          "scan.reuse/0": 1046,
+          "scan.snapshot/0": 1048,
+          "whole.exec/0": 1578,
+          "whole.expr/0": 1606,
+          "whole.scope/0": 1579
+        }
+      }
+    },
+    "scan_wide": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 528,
+          "contrast.enter/0": 336,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 704,
+          "contrast.then/0": 512,
+          "whole.exec/0": 355,
+          "whole.expr/0": 4913,
+          "whole.scope/0": 419
+        },
+        "eager": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 975,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        },
+        "lazy": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 315,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        },
+        "rows": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 315,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 528,
+          "contrast.enter/0": 336,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 704,
+          "contrast.then/0": 512,
+          "whole.exec/0": 355,
+          "whole.expr/0": 4913,
+          "whole.scope/0": 419
+        },
+        "eager": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 975,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        },
+        "lazy": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 315,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        },
+        "rows": {
+          "contrast.else/0": 33,
+          "contrast.enter/0": 21,
+          "contrast.plan/0": 16,
+          "contrast.skip/0": 44,
+          "contrast.then/0": 32,
+          "scan.bind/0": 315,
+          "scan.compute/0": 975,
+          "scan.enter/0": 315,
+          "scan.guard/0": 1,
+          "scan.plan/0": 16,
+          "scan.skip/0": 660,
+          "scan.snapshot/0": 315,
+          "whole.exec/0": 355,
+          "whole.expr/0": 1013,
+          "whole.scope/0": 419
+        }
+      }
+    },
+    "scan_observed": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "eager": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "lazy": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "rows": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "eager": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "lazy": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        },
+        "rows": {
+          "contrast.else/0": 550,
+          "contrast.enter/0": 350,
+          "contrast.plan/0": 50,
+          "contrast.skip/0": 700,
+          "contrast.then/0": 500,
+          "scan.guard/0": 50,
+          "scan.plan/0": 50,
+          "whole.exec/0": 403,
+          "whole.expr/0": 7887,
+          "whole.scope/0": 1473
+        }
+      }
+    },
+    "scan_outer": {
+      "expanded": {
+        "off": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "eager": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "lazy": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "rows": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "eager": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "lazy": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        },
+        "rows": {
+          "contrast.fallback/0": 12,
+          "contrast.plan/0": 6,
+          "whole.exec/0": 45,
+          "whole.expr/0": 135,
+          "whole.scope/0": 34
+        }
+      }
+    },
+    "scan_function": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 12,
+          "contrast.enter/0": 12,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 12,
+          "contrast.then/0": 12,
+          "whole.exec/0": 21,
+          "whole.expr/0": 155,
+          "whole.scope/0": 30
+        },
+        "eager": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 20,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        },
+        "lazy": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 10,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        },
+        "rows": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 10,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.reset/0": 10,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 12,
+          "contrast.enter/0": 12,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 12,
+          "contrast.then/0": 12,
+          "whole.exec/0": 21,
+          "whole.expr/0": 155,
+          "whole.scope/0": 30
+        },
+        "eager": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 20,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        },
+        "lazy": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 10,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        },
+        "rows": {
+          "contrast.else/0": 2,
+          "contrast.enter/0": 2,
+          "contrast.plan/0": 12,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 2,
+          "scan.bind/0": 10,
+          "scan.compute/0": 20,
+          "scan.enter/0": 10,
+          "scan.guard/0": 2,
+          "scan.plan/0": 12,
+          "scan.reset/0": 10,
+          "scan.skip/0": 10,
+          "scan.snapshot/0": 15,
+          "whole.exec/0": 21,
+          "whole.expr/0": 75,
+          "whole.scope/0": 30
+        }
+      }
+    },
+    "scan_nested": {
+      "expanded": {
+        "off": {
+          "contrast.else/0": 42,
+          "contrast.enter/0": 24,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 24,
+          "contrast.then/0": 6,
+          "whole.exec/0": 33,
+          "whole.expr/0": 329,
+          "whole.scope/0": 49
+        },
+        "eager": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 43,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        },
+        "lazy": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 21,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        },
+        "rows": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 21,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.reset/0": 22,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        }
+      },
+      "compressed": {
+        "off": {
+          "contrast.else/0": 42,
+          "contrast.enter/0": 24,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 24,
+          "contrast.then/0": 6,
+          "whole.exec/0": 33,
+          "whole.expr/0": 329,
+          "whole.scope/0": 49
+        },
+        "eager": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 43,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        },
+        "lazy": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 21,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        },
+        "rows": {
+          "contrast.else/0": 4,
+          "contrast.enter/0": 3,
+          "contrast.plan/0": 18,
+          "contrast.skip/0": 2,
+          "contrast.then/0": 1,
+          "scan.bind/0": 21,
+          "scan.compute/0": 43,
+          "scan.enter/0": 21,
+          "scan.guard/0": 1,
+          "scan.miss/0": 1,
+          "scan.plan/0": 18,
+          "scan.reset/0": 22,
+          "scan.skip/0": 22,
+          "scan.snapshot/0": 33,
+          "whole.exec/0": 33,
+          "whole.expr/0": 157,
+          "whole.scope/0": 49
+        }
+      }
+    }
+  }
+}
