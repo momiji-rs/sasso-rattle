@@ -126,3 +126,4 @@ include bindings/targets.mk
 include audit/targets.mk
 include reuse/targets.mk
 include early/targets.mk
+include fusion/targets.mk

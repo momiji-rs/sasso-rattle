@@ -1,0 +1,54 @@
+{
+  "bootstrap": {
+    "base": 245530,
+    "all": 219810
+  },
+  "bulma": {
+    "base": 407229,
+    "all": 341989
+  },
+  "channel": {
+    "base": 12302,
+    "all": 4110
+  },
+  "fontawesome": {
+    "base": 23820,
+    "all": 23124
+  },
+  "fusion_guards": {
+    "base": 365,
+    "all": 196
+  },
+  "fusion_shadow": {
+    "base": 18,
+    "all": 18
+  },
+  "large": {
+    "base": 38812,
+    "all": 38812
+  },
+  "leaf": {
+    "base": 12302,
+    "all": 4110
+  },
+  "outer_write": {
+    "base": 14472,
+    "all": 14472
+  },
+  "pair": {
+    "base": 12302,
+    "all": 4110
+  },
+  "predicate": {
+    "base": 12302,
+    "all": 4110
+  },
+  "product": {
+    "base": 12302,
+    "all": 4110
+  },
+  "type": {
+    "base": 12302,
+    "all": 4110
+  }
+}

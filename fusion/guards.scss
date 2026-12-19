@@ -1,0 +1,53 @@
+@use "sass:map" as m;
+@use "sass:meta" as meta;
+@use "sass:color" as c;
+@use "sass:math";
+
+@function unexpected() {
+  @error "unselected branch ran";
+}
+
+@mixin choose($data) {
+  .chosen {
+    present: if(map-has-key($data, key), map-get($data, "key"), unexpected());
+    missing: if(map-has-key($data, absent), map-get($data, absent), "fallback");
+    different: if(map-has-key($data, key), map-get($data, other), unexpected());
+    null: if(map-has-key($data, empty), map-get($data, empty), unexpected()) == null;
+  }
+}
+$data: (key: 5px, other: 3, empty: null);
+@include choose($data);
+@include choose(m.set($data, "key", 11px));
+@include choose(m.set($data, key, false));
+
+@each $x in null, false, "text", text, 1in, 96px, 96.000000000001px, #112233, (5 6), (a: 1) {
+  .compare {
+    a: $x == null;
+    b: $x != false;
+    c: $x == "text";
+    d: $x == 96px;
+    e: type-of($x) == "number";
+    f: meta.type-of($x) != string;
+  }
+}
+
+@each $a in #002233, #ff7733, hsl(42deg 77% 50%), oklch(60% 0.1 0.6turn) {
+  $b: #558899;
+  .tones {
+    gt: c.channel($a, "lightness", $space: hsl) > c.channel($b, "lightness", $space: hsl);
+    le: c.channel($a, "red", $space: rgb) <= c.channel($b, "red", $space: rgb);
+    mixed: c.channel($a, "red", $space: rgb) >= c.channel($b, "green", $space: rgb);
+  }
+}
+
+@each $k in key, other, empty, "absent" {
+  .check {
+    has: m.has-key($data, $k) == false;
+    missing: m.has-key($data, $k) != true;
+  }
+}
+@each $v in 5, 5px, 1in {
+  $k: key;
+  $digits: (key: 3);
+  .sum { value: $v * 10 + m.get($digits, $k); }
+}

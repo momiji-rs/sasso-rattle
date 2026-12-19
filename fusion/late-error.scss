@@ -1,0 +1,5 @@
+@mixin fetch($m) {
+  .test { p: if(map-has-key($m, data), map-get($m, data), $missing); }
+}
+@include fetch((data: 12));
+@include fetch((other: 1));

@@ -1,0 +1,46 @@
+{
+  "bootstrap": {
+    "fused.leaf/0": 6973,
+    "fused.pair/0": 4137,
+    "fused.type/0": 3258
+  },
+  "bulma": {
+    "fused.channel/0": 9261,
+    "fused.leaf/0": 7050,
+    "fused.predicate/0": 9261,
+    "fused.product/0": 3477,
+    "fused.type/0": 3571
+  },
+  "channel": {
+    "fused.channel/0": 4096
+  },
+  "fontawesome": {
+    "fused.leaf/0": 348
+  },
+  "fusion_guards": {
+    "fused.channel/0": 8,
+    "fused.leaf/0": 40,
+    "fused.pair/0": 9,
+    "fused.predicate/0": 8,
+    "fused.product/0": 1,
+    "fused.type/0": 20
+  },
+  "fusion_shadow": {},
+  "large": {},
+  "leaf": {
+    "fused.leaf/0": 4096
+  },
+  "outer_write": {},
+  "pair": {
+    "fused.pair/0": 4096
+  },
+  "predicate": {
+    "fused.predicate/0": 4096
+  },
+  "product": {
+    "fused.product/0": 4096
+  },
+  "type": {
+    "fused.type/0": 4096
+  }
+}

@@ -1,0 +1,9 @@
+@function type-of($v) { @return marker; }
+@function map-has-key($data, $key) { @return true; }
+@function map-get($data, $key) { @return override; }
+$x: 1px;
+$data: (key: 20px);
+.sample {
+  test: type-of($x) == marker;
+  selected: if(map-has-key($data, key), map-get($data, key), nope);
+}

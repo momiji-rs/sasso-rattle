@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗二十四 · 合併運算式能省下多少求值成本？
+
+把函式呼叫和外層運算合併後，Bulma 的求值次數從 407,229 降到 341,989，減少 **16.02%**。相較實驗二十三，完整編譯少執行 **2.89%** 的使用者態指令，兩輪加速比都是 **1.04 倍**。Bootstrap 的求值次數少了 10.48%，耗時改善則不穩定。
+
+使用計時版編譯旗標時，13,841 份 SCSS 的兩種輸出格式都和實驗二十三一致。一般最佳化測試版有四份深層巢狀輸入的堆疊溢位報錯位置改變，關閉融合時也會發生。
+
+[量測與限制](results/fusion/README.md) · [融合條件](fusion/operators.rs) · [求值次數](results/fusion/fusion-visits.json)
 
 ## 實驗二十三 · 模組函式可以只解析一次嗎？
 
@@ -258,6 +266,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-audit`、`python3 tools/audit_model.py --source results/audit --check` | 驗證量測版本，並以已發表的數據重算加速模型。 |
 | `make test-reuse`、`make test-reuse-spec`、`make bench-reuse` | 驗證運算式快取，並比較保留一個鍵和八個鍵的成本。 |
 | `make test-early`、`make test-early-spec`、`make bench-early` | 驗證命名空間和函式定義切換，量測重複呼叫模組函式的成本。 |
+| `make test-fusion-visits`、`make test-fusion-spec`、`make test-fusion-timed-spec`、`make bench-fusion` | 比對六種運算式融合的求值次數、診斷和完整編譯耗時。 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

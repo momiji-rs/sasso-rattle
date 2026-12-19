@@ -1,0 +1,6 @@
+$vars: (key: 21, empty: null);
+.sample {
+  type: type-of($vars) == "map";
+  selected: if(map-has-key($vars, key), map-get($vars, key), $missing);
+  other: if(map-has-key($vars, absent), map-get($vars, absent), 0);
+}
