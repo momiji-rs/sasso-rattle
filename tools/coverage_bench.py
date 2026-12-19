@@ -64,19 +64,19 @@ def check(paths):
     print("Matched stock in both styles across", len(paths), "inputs.", flush=True)
 
 
-def measure(args, paths):
+def measure(args, paths, binaries=BIN, short=CASES, extended=LONG, prefix="COVERAGE", store=save):
     os.sched_setaffinity(0, {args.cpu})
-    reverse = os.getenv("COVERAGE_CONFIRM") == "1"
-    long = os.getenv("COVERAGE_LONG") == "1"
-    sizes = LONG if long else CASES
+    reverse = os.getenv(prefix + "_CONFIRM") == "1"
+    long = os.getenv(prefix + "_LONG") == "1"
+    sizes = extended if long else short
     rows = {}
     for name in reversed(sizes) if reverse else sizes:
         key = name.removesuffix("-c")
         mode = "stream-c" if key != name else "stream"
         path, n = paths[key], sizes[name]
-        css, _ = run(BIN["stream"], path, mode)
-        commands = {k: (b, mode) for k, b in BIN.items()}
-        if not long and name in LONG:
+        css, _ = run(next(iter(binaries.values())), path, mode)
+        commands = {k: (b, mode) for k, b in binaries.items()}
+        if not long and name in extended:
             commands["stock"] = (BUILD / "audit-stock", "compile")
         samples = {k: [] for k in commands}
         for i in range(2 * args.rounds):
@@ -84,7 +84,7 @@ def measure(args, paths):
                 samples[label].append(batch(commands[label], path, n, css))
         rows[name] = dict(iterations=n, samples=samples)
         print(name, "done", flush=True)
-    save(("long" if long else "time") + ("-confirm" if reverse else ""),
+    store(("long" if long else "time") + ("-confirm" if reverse else ""),
          dict(cpu=args.cpu, pin=PIN, rounds=args.rounds, cases=rows,
               rustc=sp.check_output(["rustc", "-V"], text=True).strip()))
 

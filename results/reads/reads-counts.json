@@ -1,0 +1,5635 @@
+{
+  "inputs": 185,
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 449,
+            "bool": 12774,
+            "calculation": 94,
+            "color": 7822,
+            "function": 56,
+            "list": 7958,
+            "map": 10103,
+            "null": 6028,
+            "number": 8272,
+            "string": 39759,
+            "unitless": 24981
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "project": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "cold": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "text": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 27537,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 10832,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 43229,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 73,
+            "color": 4922,
+            "list": 4609,
+            "map": 8890,
+            "null": 5962,
+            "number": 39059,
+            "string": 21785,
+            "unitless": 20576
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94906,
+            "table": 8493,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "string": {
+            "hit": 4660,
+            "retry": 797
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 37772
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 449,
+            "bool": 12774,
+            "calculation": 94,
+            "color": 7822,
+            "function": 56,
+            "list": 7958,
+            "map": 10103,
+            "null": 6028,
+            "number": 8272,
+            "string": 39759,
+            "unitless": 24981
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "project": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "cold": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 32197,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 15492,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 42432,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 65,
+            "color": 4521,
+            "list": 4565,
+            "map": 8890,
+            "null": 5945,
+            "number": 38861,
+            "string": 21785,
+            "unitless": 20447
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94395,
+            "table": 8207,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 42432
+          }
+        },
+        "text": {
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 5437,
+            "string": 27537,
+            "unitless": 15762
+          },
+          "expr": {
+            "arglist": 270,
+            "bool": 1980,
+            "calculation": 51,
+            "color": 4518,
+            "list": 4484,
+            "map": 2544,
+            "null": 3158,
+            "number": 4384,
+            "string": 10832,
+            "unitless": 5551
+          },
+          "fallback": {
+            "Add:binary:binary": 1,
+            "Add:binary:call": 360,
+            "Add:binary:number": 2,
+            "Add:binary:paren": 298,
+            "Add:binary:text": 27,
+            "Add:binary:var": 726,
+            "Add:call:var": 1521,
+            "Add:paren:paren": 298,
+            "Add:text:call": 2,
+            "Add:var:call": 216,
+            "Add:var:number": 2,
+            "Add:var:text": 173,
+            "And:binary:binary": 3416,
+            "And:binary:call": 469,
+            "And:binary:paren": 970,
+            "And:call:var": 1,
+            "And:var:binary": 54,
+            "Eq:call:bool": 97,
+            "Eq:call:null": 91,
+            "Eq:call:number": 161,
+            "Eq:call:template": 1,
+            "Eq:call:text": 19,
+            "Eq:call:var": 8,
+            "Eq:var:calc": 1,
+            "Eq:var:call": 6,
+            "Eq:var:template": 2061,
+            "Eq:var:var": 118,
+            "Ge:var:binary": 56,
+            "Ge:var:var": 19,
+            "Gt:call:number": 37,
+            "Gt:var:number": 818,
+            "Le:call:var": 55,
+            "Lt:call:number": 894,
+            "Lt:call:var": 6,
+            "Lt:var:call": 18,
+            "Mul:binary:var": 59,
+            "Mul:call:number": 1051,
+            "Mul:paren:number": 5,
+            "Mul:var:call": 1,
+            "Mul:var:number": 788,
+            "Mul:var:unary": 4,
+            "Mul:var:var": 3,
+            "Neq:call:null": 72,
+            "Neq:call:text": 324,
+            "Neq:var:template": 6,
+            "Neq:var:var": 59,
+            "Or:binary:binary": 385,
+            "Or:binary:unary": 55,
+            "Or:call:binary": 586,
+            "Or:unary:binary": 86,
+            "Sub:call:var": 38,
+            "Sub:number:var": 2,
+            "Sub:var:number": 15,
+            "Sub:var:var": 14
+          },
+          "other": {
+            "bool": 528,
+            "calculation": 4,
+            "color": 632,
+            "function": 56,
+            "list": 2956,
+            "map": 4371,
+            "null": 6686,
+            "number": 996,
+            "string": 16543,
+            "unitless": 8661
+          },
+          "plan": {
+            "hit": 36295
+          },
+          "read": {
+            "expr": 43229,
+            "fusion": 8918,
+            "leaf": 4047,
+            "numeric": 46069,
+            "recipe": 4361,
+            "specialize": 1607
+          },
+          "read_type": {
+            "arglist": 270,
+            "bool": 2085,
+            "calculation": 73,
+            "color": 4922,
+            "list": 4609,
+            "map": 8890,
+            "null": 5962,
+            "number": 39059,
+            "string": 21785,
+            "unitless": 20576
+          },
+          "recipe": {
+            "map": 4194,
+            "null": 5,
+            "string": 162
+          },
+          "route": {
+            "direct": 94906,
+            "table": 8493,
+            "walk": 4832
+          },
+          "specialize": {
+            "number": 57,
+            "unitless": 1550
+          },
+          "string": {
+            "hit": 4660,
+            "retry": 797
+          },
+          "strip": {
+            "arglist": 179,
+            "bool": 10794,
+            "calculation": 43,
+            "color": 3304,
+            "function": 56,
+            "list": 3474,
+            "map": 3365,
+            "null": 2865,
+            "number": 3888,
+            "string": 24105,
+            "unitless": 19430
+          },
+          "visit": {
+            "binary": 52850,
+            "bool": 583,
+            "calc": 90,
+            "call": 24601,
+            "color": 242,
+            "division": 1,
+            "interpolation": 83,
+            "list": 3102,
+            "map": 1502,
+            "null": 381,
+            "number": 8261,
+            "paren": 11369,
+            "parent": 28,
+            "template": 3701,
+            "text": 6934,
+            "unary": 394,
+            "var": 37772
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 6356,
+            "calculation": 158,
+            "color": 2999,
+            "list": 5799,
+            "map": 8992,
+            "null": 145,
+            "number": 11579,
+            "string": 64416,
+            "unitless": 15217
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "project": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "cold": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "text": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 130363,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 20264,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 46208,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2669,
+            "calculation": 10,
+            "color": 3668,
+            "list": 2049,
+            "map": 4658,
+            "null": 111,
+            "number": 5965,
+            "string": 27443,
+            "unitless": 14127
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 54203,
+            "table": 1350,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "string": {
+            "hit": 6317,
+            "retry": 1961
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 37930
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 6356,
+            "calculation": 158,
+            "color": 2999,
+            "list": 5799,
+            "map": 8992,
+            "null": 145,
+            "number": 11579,
+            "string": 64416,
+            "unitless": 15217
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "project": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "cold": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 136680,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 26581,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 44247,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 3657,
+            "list": 2004,
+            "map": 4658,
+            "null": 111,
+            "number": 5772,
+            "string": 27443,
+            "unitless": 12422
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 52510,
+            "table": 1082,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 44247
+          }
+        },
+        "text": {
+          "clone": {
+            "bool": 2800,
+            "calculation": 179,
+            "color": 5489,
+            "list": 2392,
+            "map": 4759,
+            "null": 114,
+            "number": 18546,
+            "string": 130363,
+            "unitless": 19590
+          },
+          "expr": {
+            "bool": 2665,
+            "calculation": 7,
+            "color": 1020,
+            "list": 1984,
+            "map": 3320,
+            "null": 109,
+            "number": 3838,
+            "string": 20264,
+            "unitless": 4723
+          },
+          "fallback": {
+            "Add:binary:binary": 442,
+            "Add:binary:call": 24,
+            "Add:binary:paren": 110,
+            "Add:number:binary": 3,
+            "Add:paren:paren": 110,
+            "Add:text:var": 42,
+            "Add:var:binary": 420,
+            "Add:var:number": 34,
+            "Add:var:var": 108,
+            "And:module:module": 22,
+            "And:var:var": 23,
+            "Eq:call:text": 21,
+            "Eq:var:template": 49,
+            "Eq:var:var": 849,
+            "Gt:call:number": 67,
+            "Lt:call:call": 55,
+            "Lt:var:number": 33,
+            "Mod:var:number": 42,
+            "Mul:call:number": 1035,
+            "Mul:number:module": 1,
+            "Mul:number:var": 3,
+            "Mul:var:number": 104,
+            "Mul:var:unary": 216,
+            "Mul:var:var": 83,
+            "Or:call:binary": 43,
+            "Sub:call:var": 4,
+            "Sub:module:number": 131,
+            "Sub:module:var": 2,
+            "Sub:var:number": 20
+          },
+          "intrinsic": {
+            "map": 43,
+            "number": 1740,
+            "string": 43
+          },
+          "other": {
+            "bool": 135,
+            "calculation": 172,
+            "color": 2366,
+            "list": 408,
+            "map": 101,
+            "null": 5,
+            "number": 12902,
+            "string": 109470,
+            "unitless": 13304
+          },
+          "plan": {
+            "hit": 3251
+          },
+          "read": {
+            "expr": 46208,
+            "fusion": 447,
+            "intrinsic": 1826,
+            "numeric": 6328,
+            "recipe": 4422,
+            "shades": 932,
+            "specialize": 537
+          },
+          "read_type": {
+            "bool": 2669,
+            "calculation": 10,
+            "color": 3668,
+            "list": 2049,
+            "map": 4658,
+            "null": 111,
+            "number": 5965,
+            "string": 27443,
+            "unitless": 14127
+          },
+          "recipe": {
+            "color": 1171,
+            "map": 1295,
+            "number": 66,
+            "string": 586,
+            "unitless": 1026
+          },
+          "route": {
+            "direct": 54203,
+            "table": 1350,
+            "walk": 5147
+          },
+          "shades": {
+            "color": 932
+          },
+          "specialize": {
+            "unitless": 537
+          },
+          "string": {
+            "hit": 6317,
+            "retry": 1961
+          },
+          "strip": {
+            "bool": 3691,
+            "calculation": 151,
+            "color": 808,
+            "list": 3815,
+            "map": 4334,
+            "null": 36,
+            "number": 5935,
+            "string": 37206,
+            "unitless": 9468
+          },
+          "visit": {
+            "binary": 7347,
+            "bool": 1707,
+            "calc": 203,
+            "call": 25310,
+            "color": 207,
+            "division": 30,
+            "interpolation": 7259,
+            "list": 2483,
+            "map": 1373,
+            "module": 6923,
+            "null": 101,
+            "number": 5585,
+            "paren": 3300,
+            "template": 12596,
+            "text": 14366,
+            "unary": 1370,
+            "var": 37930
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 135,
+            "string": 17048,
+            "unitless": 1917
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "project": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "cold": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "text": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10424,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 6494,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11200,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 4,
+            "list": 2,
+            "map": 2,
+            "number": 88,
+            "string": 10510,
+            "unitless": 1843
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6621,
+            "walk": 292
+          },
+          "string": {
+            "hit": 4016,
+            "retry": 11
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 7173
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 135,
+            "string": 17048,
+            "unitless": 1917
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "project": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "cold": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 14440,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10510,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11189,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 81,
+            "string": 10510,
+            "unitless": 1842
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6610,
+            "walk": 292
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 11189
+          }
+        },
+        "text": {
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 10424,
+            "unitless": 633
+          },
+          "expr": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 47,
+            "string": 6494,
+            "unitless": 627
+          },
+          "fallback": {
+            "Add:var:var": 3,
+            "And:binary:binary": 232,
+            "Ge:var:var": 11,
+            "Gt:var:number": 6,
+            "Mul:call:number": 102,
+            "Mul:paren:number": 6,
+            "Mul:paren:var": 116,
+            "Mul:var:call": 1,
+            "Mul:var:number": 13,
+            "Sub:call:call": 6,
+            "Sub:var:var": 8
+          },
+          "other": {
+            "string": 3930,
+            "unitless": 6
+          },
+          "plan": {
+            "hit": 1083
+          },
+          "read": {
+            "expr": 11200,
+            "fusion": 348,
+            "numeric": 901
+          },
+          "read_type": {
+            "color": 4,
+            "list": 2,
+            "map": 2,
+            "number": 88,
+            "string": 10510,
+            "unitless": 1843
+          },
+          "route": {
+            "direct": 5536,
+            "table": 6621,
+            "walk": 292
+          },
+          "string": {
+            "hit": 4016,
+            "retry": 11
+          },
+          "strip": {
+            "number": 88,
+            "string": 6538,
+            "unitless": 1290
+          },
+          "visit": {
+            "binary": 1587,
+            "calc": 1,
+            "call": 2541,
+            "color": 2,
+            "interpolation": 15,
+            "list": 8,
+            "map": 3,
+            "number": 545,
+            "paren": 123,
+            "template": 2042,
+            "text": 5054,
+            "unary": 14,
+            "var": 7173
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 8000,
+            "list": 402,
+            "map": 400,
+            "number": 10800,
+            "string": 3604,
+            "unitless": 10000
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "project": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "cold": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "text": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 4800,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 2800,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "string": {
+            "hit": 800
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14001
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 8000,
+            "list": 402,
+            "map": 400,
+            "number": 10800,
+            "string": 3604,
+            "unitless": 10000
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "project": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "cold": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 5600,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 3600,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14801
+          }
+        },
+        "text": {
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 8064,
+            "string": 4800,
+            "unitless": 7200
+          },
+          "expr": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 3200,
+            "string": 2800,
+            "unitless": 4800
+          },
+          "other": {
+            "color": 464,
+            "map": 1,
+            "number": 1664,
+            "string": 2000
+          },
+          "read": {
+            "expr": 14801,
+            "recipe": 5600
+          },
+          "read_type": {
+            "color": 2800,
+            "list": 1,
+            "map": 400,
+            "number": 6400,
+            "string": 3600,
+            "unitless": 7200
+          },
+          "recipe": {
+            "number": 3200,
+            "unitless": 2400
+          },
+          "route": {
+            "direct": 19201,
+            "table": 401,
+            "walk": 799
+          },
+          "string": {
+            "hit": 800
+          },
+          "strip": {
+            "color": 5200,
+            "list": 401,
+            "number": 4400,
+            "string": 4,
+            "unitless": 2800
+          },
+          "visit": {
+            "call": 10400,
+            "color": 800,
+            "list": 4801,
+            "map": 1,
+            "number": 3604,
+            "paren": 401,
+            "template": 400,
+            "text": 3604,
+            "var": 14001
+          }
+        }
+      }
+    },
+    "expressions": {
+      "expanded": {
+        "names": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "project": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "cold": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "text": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "project": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "cold": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        },
+        "text": {
+          "fallback": {
+            "Add:number:number": 4096,
+            "Mul:paren:number": 4096,
+            "Sub:binary:number": 4096
+          },
+          "strip": {
+            "number": 24576,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 12288,
+            "number": 16384,
+            "paren": 4096
+          }
+        }
+      }
+    },
+    "outer_write": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 14337
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "project": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "cold": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "text": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 14337
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "project": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "cold": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        },
+        "text": {
+          "clone": {
+            "unitless": 2049
+          },
+          "expr": {
+            "unitless": 2049
+          },
+          "fallback": {
+            "Add:binary:paren": 2048,
+            "Add:var:paren": 2048
+          },
+          "plan": {
+            "hit": 4096
+          },
+          "read": {
+            "expr": 2049,
+            "numeric": 8192
+          },
+          "read_type": {
+            "unitless": 10241
+          },
+          "route": {
+            "direct": 10241
+          },
+          "strip": {
+            "unitless": 12288
+          },
+          "visit": {
+            "binary": 8192,
+            "bool": 64,
+            "number": 71,
+            "paren": 4096,
+            "var": 2049
+          }
+        }
+      }
+    },
+    "splice_raw": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "strip": {
+            "string": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "text": {
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "string": {
+            "hit": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "strip": {
+            "string": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 2048
+          },
+          "expr": {
+            "string": 2048
+          },
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1,
+            "var": 2048
+          }
+        },
+        "text": {
+          "read": {
+            "expr": 2048
+          },
+          "read_type": {
+            "string": 2048
+          },
+          "route": {
+            "table": 2048
+          },
+          "string": {
+            "hit": 2048
+          },
+          "visit": {
+            "interpolation": 1024,
+            "number": 2,
+            "template": 1024,
+            "text": 1
+          }
+        }
+      }
+    },
+    "splice_join": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "string": 2048,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "text": {
+          "clone": {
+            "unitless": 3072
+          },
+          "expr": {
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 7168
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 5120
+          },
+          "route": {
+            "direct": 5120,
+            "table": 2048
+          },
+          "string": {
+            "hit": 2048,
+            "retry": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 3072
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "string": 2048,
+            "unitless": 4096
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "expr": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 5120
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 3072
+          },
+          "route": {
+            "direct": 3072,
+            "table": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 5120
+          }
+        },
+        "text": {
+          "clone": {
+            "unitless": 3072
+          },
+          "expr": {
+            "unitless": 3072
+          },
+          "fallback": {
+            "Mul:var:number": 1024
+          },
+          "read": {
+            "expr": 7168
+          },
+          "read_type": {
+            "string": 2048,
+            "unitless": 5120
+          },
+          "route": {
+            "direct": 5120,
+            "table": 2048
+          },
+          "string": {
+            "hit": 2048,
+            "retry": 2048
+          },
+          "strip": {
+            "number": 1024,
+            "unitless": 1024
+          },
+          "visit": {
+            "binary": 1024,
+            "number": 1026,
+            "template": 2048,
+            "text": 1,
+            "var": 3072
+          }
+        }
+      }
+    },
+    "splice_nested": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 24,
+            "unitless": 1
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "text": {
+          "clone": {
+            "string": 18,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 9,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "string": {
+            "hit": 5
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 10
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 24,
+            "unitless": 1
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "project": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "cold": {
+          "clone": {
+            "string": 23,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 14,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 15
+          }
+        },
+        "text": {
+          "clone": {
+            "string": 18,
+            "unitless": 1
+          },
+          "expr": {
+            "string": 9,
+            "unitless": 1
+          },
+          "other": {
+            "string": 9
+          },
+          "plan": {
+            "hit": 2
+          },
+          "read": {
+            "expr": 15,
+            "numeric": 2
+          },
+          "read_type": {
+            "string": 14,
+            "unitless": 3
+          },
+          "route": {
+            "direct": 13,
+            "table": 3,
+            "walk": 1
+          },
+          "string": {
+            "hit": 5
+          },
+          "strip": {
+            "string": 10
+          },
+          "visit": {
+            "binary": 2,
+            "call": 15,
+            "interpolation": 3,
+            "number": 1,
+            "template": 5,
+            "text": 10,
+            "var": 10
+          }
+        }
+      }
+    },
+    "splice_values": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 4,
+            "string": 7
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "project": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "cold": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "text": {
+          "clone": {
+            "number": 2,
+            "string": 2
+          },
+          "expr": {
+            "number": 2,
+            "string": 2
+          },
+          "read": {
+            "expr": 8
+          },
+          "read_type": {
+            "number": 3,
+            "string": 5
+          },
+          "route": {
+            "direct": 5,
+            "table": 3
+          },
+          "string": {
+            "hit": 3,
+            "retry": 1
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 4
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 4,
+            "string": 7
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "project": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "cold": {
+          "clone": {
+            "number": 2,
+            "string": 5
+          },
+          "expr": {
+            "number": 2,
+            "string": 5
+          },
+          "read": {
+            "expr": 7
+          },
+          "read_type": {
+            "number": 2,
+            "string": 5
+          },
+          "route": {
+            "direct": 4,
+            "table": 3
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 7
+          }
+        },
+        "text": {
+          "clone": {
+            "number": 2,
+            "string": 2
+          },
+          "expr": {
+            "number": 2,
+            "string": 2
+          },
+          "read": {
+            "expr": 8
+          },
+          "read_type": {
+            "number": 3,
+            "string": 5
+          },
+          "route": {
+            "direct": 5,
+            "table": 3
+          },
+          "string": {
+            "hit": 3,
+            "retry": 1
+          },
+          "strip": {
+            "number": 2,
+            "string": 2
+          },
+          "visit": {
+            "calc": 1,
+            "call": 2,
+            "interpolation": 1,
+            "list": 1,
+            "null": 2,
+            "number": 3,
+            "template": 10,
+            "text": 5,
+            "var": 4
+          }
+        }
+      }
+    },
+    "read_bindings": {
+      "expanded": {
+        "names": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "bool": 3,
+            "list": 3,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 15,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "project": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "cold": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "text": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 3,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 36
+          },
+          "read_type": {
+            "bool": 6,
+            "list": 1,
+            "null": 6,
+            "number": 6,
+            "slash": 3,
+            "string": 14
+          },
+          "route": {
+            "direct": 34,
+            "table": 2
+          },
+          "string": {
+            "hit": 14,
+            "retry": 10
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 12
+          }
+        }
+      },
+      "compressed": {
+        "names": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "bool": 3,
+            "list": 3,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 15,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "project": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "cold": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 17,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 14
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 26
+          },
+          "read_type": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "slash": 2,
+            "string": 14
+          },
+          "route": {
+            "direct": 24,
+            "table": 2
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 26
+          }
+        },
+        "text": {
+          "clone": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3,
+            "string": 3,
+            "unitless": 6
+          },
+          "expr": {
+            "bool": 3,
+            "list": 1,
+            "null": 3,
+            "number": 3
+          },
+          "other": {
+            "string": 3,
+            "unitless": 6
+          },
+          "read": {
+            "expr": 36
+          },
+          "read_type": {
+            "bool": 6,
+            "list": 1,
+            "null": 6,
+            "number": 6,
+            "slash": 3,
+            "string": 14
+          },
+          "route": {
+            "direct": 34,
+            "table": 2
+          },
+          "string": {
+            "hit": 14,
+            "retry": 10
+          },
+          "strip": {
+            "list": 2,
+            "string": 1,
+            "unitless": 6
+          },
+          "visit": {
+            "bool": 1,
+            "call": 1,
+            "division": 3,
+            "interpolation": 5,
+            "list": 2,
+            "null": 1,
+            "number": 7,
+            "paren": 1,
+            "template": 16,
+            "text": 5,
+            "var": 12
+          }
+        }
+      }
+    }
+  }
+}

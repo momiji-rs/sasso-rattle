@@ -150,3 +150,4 @@ include leaf/targets.mk
 include prune/targets.mk
 include profile46/targets.mk
 include coverage/targets.mk
+include reads/targets.mk

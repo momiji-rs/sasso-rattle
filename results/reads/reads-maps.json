@@ -1,0 +1,88 @@
+{
+  "version": "1.104.1",
+  "combinations": 72,
+  "errors": [
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ],
+    [
+      "The target selector was not found.\nUse \"@extend .absent !optional\" to avoid this error.",
+      2,
+      10
+    ]
+  ],
+  "sha256": {
+    "matrix.scss": {
+      "expanded": {
+        "css": "8ece772300f8b7b8cabe1304154859a075b536621cd05f76d376ebc949066bb6",
+        "mappings": "22fa0f9b361c7a4ea1327ffb7539947724b3f2b5d86500f47078c213e6ad8def"
+      },
+      "compressed": {
+        "css": "8b797a1fce607e7f5b92dc6901b842030091af811da9c70548fc23808bb5abaf",
+        "mappings": "bd9c9c2cceb587f6509f167f865be04acefb3f00370673f4f45f115fbcfa7c77"
+      }
+    },
+    "guards.scss": {
+      "expanded": {
+        "css": "97443b9d2038908badd4143eb0225e7718fc2419ecf9bd7028a11c522dad5d4c",
+        "mappings": "87a6de19cf76a46cb0b91701255a8c43aadeae0d8b46a6aed13b174da9371f54"
+      },
+      "compressed": {
+        "css": "78a8b0f1f3a476db8f79fab90d546df9960fc24f99f555111568bc21b7dcbf0b",
+        "mappings": "e7d51e91b5609aa5d5c68732aeeee9a5084ec886946e69a75ecf280e8b107d07"
+      }
+    },
+    "weave.scss": {
+      "expanded": {
+        "css": "1004bc3e3f458337c921596faeb89dbe62ddb6bc953258ed41c569287af47eb5",
+        "mappings": "cedd3c030d7390888a4f2b6ab85c6aeded6fee364d7f2a14f9c5269ca2229b54"
+      },
+      "compressed": {
+        "css": "f41eabf85d8bbab70bf37d2e596009ea72a18f13d69e8890d45e3281eb0a1bfd",
+        "mappings": "e11ce2a45c95b6974cf0330f25495c86000b9f5bea4918a914376c4ee8505506"
+      }
+    },
+    "parse.scss": {
+      "expanded": {
+        "css": "70ce9102ac0d5c73950a995a7f24068050eaee9f11bf2055ead8848e9a8dcbcf",
+        "mappings": "7f534d5f0b7fa2b840f634fa8d83c662c6b445c67ad2bfdfc686bc1f1299d266"
+      },
+      "compressed": {
+        "css": "c3e52051ad0d5285c5d48afed37303c4d27862fa9951938766e2361c5ad86bf5",
+        "mappings": "93936d932ecdbf27b5c1679413d714b38e8c3d754e3279831db13a38e548bfd5"
+      }
+    },
+    "bindings.scss": {
+      "expanded": {
+        "css": "45c4409366204369a30194b407846d06018afb6b11e4676dd6bf846690dfb2bf",
+        "mappings": "c128b9f46784f9e59aec6b18f01d3454816602a5d2489fab92c5c795e1cf0359"
+      },
+      "compressed": {
+        "css": "1d66ed47b1c8ef4b2a018336747929438d786a208175ad0a6b42a4083306e796",
+        "mappings": "553decde002b1ff3126965255aea3ceccdaf0c0bd78e1771f13177fe05a362f3"
+      }
+    },
+    "raw.scss": {
+      "expanded": {
+        "css": "bad077e6700e021c8e57e303680932f451673a71032adf162d25e439279acd7c",
+        "mappings": "2ee072c47ff8a9ee344e2d9c5bc75fa9f4872e5f5edd9034717c9736886cdd25"
+      },
+      "compressed": {
+        "css": "3d7318017eff21d6760c4df2cc8a6ac3aa7cbd37687a888cd1431aca2a2784a8",
+        "mappings": "756e3da5ca0d607b880313ace023885f6c72b4ca687e7e8cdda76a5113e55f2f"
+      }
+    },
+    "values.scss": {
+      "expanded": {
+        "css": "2c52b841110428956b35c44ad007460b493bdb0e16af3ac5f4204c61a25051c2",
+        "mappings": "a880a4d2db08f42d92476363ff069cde51aa5fde6e99d6021edba807d7c78514"
+      },
+      "compressed": {
+        "css": "1d32521cfb1a6d6d72459dab8a074f26a12251ddbf799f5d1ab1b8cd053a3de7",
+        "mappings": "5496633d529892d12d64aee92838955015298eb80b4b79ead23fea9ebb8e5231"
+      }
+    }
+  }
+}

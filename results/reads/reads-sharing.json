@@ -1,0 +1,96 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "append": 3029,
+      "share": 1631
+    },
+    "compressed": {
+      "append": 3029,
+      "share": 1631
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "append": 5909,
+      "share": 408
+    },
+    "compressed": {
+      "append": 5909,
+      "share": 408
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "append": 2049,
+      "share": 1967
+    },
+    "compressed": {
+      "append": 2049,
+      "share": 1967
+    }
+  },
+  "large": {
+    "expanded": {
+      "append": 400,
+      "share": 400
+    },
+    "compressed": {
+      "append": 400,
+      "share": 400
+    }
+  },
+  "outer_write": {
+    "expanded": {},
+    "compressed": {}
+  },
+  "splice_raw": {
+    "expanded": {
+      "share": 2048
+    },
+    "compressed": {
+      "share": 2048
+    }
+  },
+  "splice_join": {
+    "expanded": {
+      "append": 2048
+    },
+    "compressed": {
+      "append": 2048
+    }
+  },
+  "expressions": {
+    "expanded": {},
+    "compressed": {}
+  },
+  "read_bindings": {
+    "expanded": {
+      "append": 9,
+      "share": 5
+    },
+    "compressed": {
+      "append": 9,
+      "share": 5
+    }
+  },
+  "splice_values": {
+    "expanded": {
+      "append": 1,
+      "share": 2
+    },
+    "compressed": {
+      "append": 1,
+      "share": 2
+    }
+  },
+  "splice_nested": {
+    "expanded": {
+      "append": 2,
+      "share": 3
+    },
+    "compressed": {
+      "append": 2,
+      "share": 3
+    }
+  }
+}

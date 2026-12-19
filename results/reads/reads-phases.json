@@ -1,0 +1,268 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "expressions": {
+        "arglist": 270,
+        "bool": 2474,
+        "calculation": 51,
+        "color": 4802,
+        "function": 56,
+        "list": 4636,
+        "map": 7258,
+        "null": 5327,
+        "number": 4525,
+        "string": 16921,
+        "unitless": 7360
+      },
+      "statements": {
+        "bool": 34,
+        "color": 170,
+        "list": 2618,
+        "map": 3754,
+        "null": 4255,
+        "number": 647,
+        "string": 7929,
+        "unitless": 1102
+      },
+      "builtins": {
+        "calculation": 2,
+        "color": 11,
+        "list": 136,
+        "map": 97,
+        "null": 267,
+        "number": 68,
+        "string": 5811,
+        "unitless": 4802
+      },
+      "function_body": {
+        "calculation": 2,
+        "color": 157,
+        "list": 48,
+        "number": 140,
+        "string": 1420,
+        "unitless": 948
+      },
+      "arguments": {
+        "color": 10,
+        "list": 2,
+        "string": 116
+      },
+      "functions": {
+        "number": 57,
+        "unitless": 1550
+      }
+    },
+    "compressed": {
+      "expressions": {
+        "arglist": 270,
+        "bool": 2474,
+        "calculation": 51,
+        "color": 4802,
+        "function": 56,
+        "list": 4636,
+        "map": 7258,
+        "null": 5327,
+        "number": 4525,
+        "string": 16921,
+        "unitless": 7360
+      },
+      "statements": {
+        "bool": 34,
+        "color": 170,
+        "list": 2618,
+        "map": 3754,
+        "null": 4255,
+        "number": 647,
+        "string": 7929,
+        "unitless": 1102
+      },
+      "builtins": {
+        "calculation": 2,
+        "color": 11,
+        "list": 136,
+        "map": 97,
+        "null": 267,
+        "number": 68,
+        "string": 5811,
+        "unitless": 4802
+      },
+      "function_body": {
+        "calculation": 2,
+        "color": 157,
+        "list": 48,
+        "number": 140,
+        "string": 1420,
+        "unitless": 948
+      },
+      "arguments": {
+        "color": 10,
+        "list": 2,
+        "string": 116
+      },
+      "functions": {
+        "number": 57,
+        "unitless": 1550
+      }
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "expressions": {
+        "bool": 2784,
+        "calculation": 9,
+        "color": 2229,
+        "list": 2133,
+        "map": 4187,
+        "null": 110,
+        "number": 6072,
+        "string": 33022,
+        "unitless": 7149
+      },
+      "statements": {
+        "bool": 16,
+        "calculation": 9,
+        "color": 2208,
+        "list": 244,
+        "map": 570,
+        "null": 4,
+        "number": 6931,
+        "string": 5262,
+        "unitless": 1987
+      },
+      "builtins": {
+        "calculation": 147,
+        "color": 120,
+        "map": 2,
+        "number": 5325,
+        "string": 44535,
+        "unitless": 9202
+      },
+      "mixins": {
+        "calculation": 14,
+        "list": 15,
+        "number": 218,
+        "string": 30909,
+        "unitless": 52
+      },
+      "functions": {
+        "color": 932,
+        "string": 22289,
+        "unitless": 537
+      },
+      "function_body": {
+        "string": 663,
+        "unitless": 663
+      }
+    },
+    "compressed": {
+      "expressions": {
+        "bool": 2784,
+        "calculation": 9,
+        "color": 2229,
+        "list": 2133,
+        "map": 4187,
+        "null": 110,
+        "number": 6072,
+        "string": 33022,
+        "unitless": 7149
+      },
+      "statements": {
+        "bool": 16,
+        "calculation": 9,
+        "color": 2208,
+        "list": 244,
+        "map": 570,
+        "null": 4,
+        "number": 6931,
+        "string": 5262,
+        "unitless": 1987
+      },
+      "builtins": {
+        "calculation": 147,
+        "color": 120,
+        "map": 2,
+        "number": 5325,
+        "string": 44535,
+        "unitless": 9202
+      },
+      "mixins": {
+        "calculation": 14,
+        "list": 15,
+        "number": 218,
+        "string": 30909,
+        "unitless": 52
+      },
+      "functions": {
+        "color": 932,
+        "string": 22289,
+        "unitless": 537
+      },
+      "function_body": {
+        "string": 663,
+        "unitless": 663
+      }
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "expressions": {
+        "color": 2,
+        "list": 1,
+        "map": 2,
+        "number": 47,
+        "string": 10510,
+        "unitless": 627
+      },
+      "statements": {
+        "string": 3930,
+        "unitless": 6
+      }
+    },
+    "compressed": {
+      "expressions": {
+        "color": 2,
+        "list": 1,
+        "map": 2,
+        "number": 47,
+        "string": 10510,
+        "unitless": 627
+      },
+      "statements": {
+        "string": 3930,
+        "unitless": 6
+      }
+    }
+  },
+  "large": {
+    "expanded": {
+      "expressions": {
+        "color": 2864,
+        "list": 1,
+        "map": 401,
+        "number": 6464,
+        "string": 3600,
+        "unitless": 7200
+      },
+      "statements": {
+        "color": 400,
+        "number": 1600,
+        "string": 2000
+      }
+    },
+    "compressed": {
+      "expressions": {
+        "color": 2864,
+        "list": 1,
+        "map": 401,
+        "number": 6464,
+        "string": 3600,
+        "unitless": 7200
+      },
+      "statements": {
+        "color": 400,
+        "number": 1600,
+        "string": 2000
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable reads · Sasso experiment 48</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f0f4f5;color:#173044;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:32px 3vw}
+small{font-weight:700;letter-spacing:.1em;color:#056654}
+h1{font-size:clamp(25px,4vw,38px);margin:6px 0;line-height:1.2;letter-spacing:-.035em}
+p{font-size:14px;color:#455d6c;margin:10px 0}
+header,nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:18px}
+select{background:white;border:1px solid #b5c8cd;border-radius:6px;padding:9px;color:inherit;font:inherit}
+article{background:white;border:1px solid #cedde1;border-radius:12px;overflow:hidden}
+table{width:100%;table-layout:fixed;border-collapse:collapse}
+th,td{text-align:left;padding:12px 18px;border-bottom:1px solid #dce6e9}
+th{font-size:15px;font-weight:600}
+tr:last-child td,tr:last-child th{border:0}
+thead{color:white;background:#15364b}
+td{font-variant-numeric:tabular-nums;font-size:15px;font-weight:650}
+span{display:inline-block;margin-left:10px;color:#516477;font-size:12px;font-weight:400}
+.bar{height:7px;background:#e7eef1;margin-top:5px;border-radius:3px;overflow:hidden}
+i{display:block;height:100%;background:#5775ad}
+td:last-child i{background:#007b68}
+td.loss{color:#9a3e16}
+.loss i,td.loss:last-child i{background:#bf5b2c}
+@media(max-width:620px){
+main{padding:18px 10px}th,td{padding:10px 7px;font-size:13px;overflow-wrap:anywhere}
+span{display:block;margin:0}nav{gap:8px}select{font-size:14px}
+}
+h2{font-size:21px;margin:24px 0 4px}
+#timing td:last-child i{background:#007b68}
+#timing td.loss i{background:#bf5b2c}
+#counts td:last-child{background:#e5f5f0;color:#006050}
+#counts th:first-child{width:36%}
+#counts td{font-weight:500}
+@media(max-width:620px){#counts th:first-child{width:28%}#counts th,#counts td{font-size:12px;padding:8px 4px}}
+</style>
+<main>
+<small>SASSO-RATTLE / EXPERIMENT 48</small>
+<header><h1>Variable reads and interpolation</h1><nav>
+<select id="sheet" aria-label="Workload"></select>
+<select id="batch" aria-label="Framework batch length"><option value="short">Short batch</option>
+<option value="long">Long batch</option></select>
+<select id="cpu" aria-label="Logical CPU"></select>
+</nav></header>
+<h2>Whole compile savings</h2>
+<p>Each version includes the changes to its left. All three compare with experiment 47’s combined compiler. Orange indicates a cost increase.</p>
+<article><table id="timing"><thead><tr><th>Event</th><th>Read binding</th><th>Cold path</th><th>Direct text</th></tr></thead><tbody></tbody></table></article>
+<p id="summary"></p>
+<h2>Work per compile</h2>
+<p>Separate runs count explicit Value clones and successful variable reads. An extra read can occur when the text shortcut encounters a non-string.</p>
+<article><table id="counts"><thead><tr><th>Operation</th><th>Exp. 47</th><th>Read binding</th><th>Cold path</th><th>Direct text</th></tr></thead><tbody></tbody></table></article>
+<p id="sharing"></p>
+<h2>What was cloned?</h2>
+<p>The most frequently copied value types across the full compile. A string clone increments a reference count. The counters exclude Rust moves.</p>
+<article><table id="types"><thead><tr><th>Type</th><th>Exp. 47</th><th>Direct text</th><th>Saved</th></tr></thead><tbody></tbody></table></article>
+<div id="phaseBox">
+<h2>Where did the baseline clone values?</h2>
+<p>Each clone belongs to the innermost marked phase in experiment 47. Totals include strings.</p>
+<article><table id="phaseTable"><thead><tr><th>Phase</th><th>All values</th><th>Strings</th><th>Share of all clones</th></tr></thead><tbody></tbody></table></article>
+</div>
+</main>
+<script>
+"use strict";
+const {cases,sharing,phases,rows,long,passes}=__RESULTS__;
+const $=id=>document.getElementById(id),sheet=$("sheet"),cpu=$("cpu");
+const labels={bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  outer_write:"Outer writes",splice_raw:"Single interpolation",splice_join:"Mixed interpolation",
+  expressions:"Expressions","bootstrap-c":"Bootstrap · compressed","bulma-c":"Bulma · compressed"};
+for(const key of Object.keys(rows))sheet.add(new Option(labels[key],key));
+for(const id of Object.keys(rows.bootstrap).sort((a,b)=>b-a))cpu.add(new Option("CPU "+id,id));
+const fmt=n=>n.toLocaleString("en-US");
+const pct=n=>Math.abs(n)<.00005?"≈ 0%":(100*n).toFixed(2)+"%";
+function line(id,label,values){
+  const row=$(id).tBodies[0].insertRow(),head=document.createElement("th");
+  head.scope="row";head.textContent=label;row.append(head);
+  for(const value of values)row.insertCell().textContent=value;
+  return row;
+}
+function draw(){
+  for(const id of ["timing","counts","types","phaseTable"])$(id).tBodies[0].replaceChildren();
+  const key=sheet.value,caseName=key.replace(/-c$/,""),style=key===caseName?"expanded":"compressed";
+  $("batch").disabled=!long[key];
+  if(!long[key])$("batch").value="short";
+  const source=$("batch").value==="short"?rows:long;
+  const series=Object.values(source[key][cpu.value]);
+  const events={instructions:"Instructions",cycles:"User cycles",us:"Elapsed time"};
+  const scale=Math.max(.0001,...series.flatMap(d=>Object.keys(events).map(k=>Math.abs(d[k]))));
+  for(const [event,title] of Object.entries(events)){
+    const row=line("timing",title,series.map(d=>pct(d[event])));
+    series.forEach((d,i)=>{
+      const cell=row.cells[i+1],wins=document.createElement("span");
+      wins.textContent=d[event+"_wins"]+"/"+passes+" wins";
+      if(d[event]<-.00005)cell.className="loss";
+      const bar=document.createElement("div"),fill=document.createElement("i");
+      bar.className="bar";fill.style.width=(Math.abs(d[event])*100/scale)+"%";
+      bar.append(fill);cell.append(wins,bar);
+    });
+  }
+  $("summary").textContent="Median savings across "+passes+" paired passes. A win uses less of the event than experiment 47. Switch CPUs to check repeatability.";
+  const records=Object.values(cases[caseName][style]);
+  const sum=(r,g)=>Object.values(r[g]||{}).reduce((n,v)=>n+v,0);
+  for(const [k,label] of Object.entries({visit:"Expressions",read:"Variable reads",expr:"Clones in expression reads",
+      clone:"All Value clones",strip:"Calls to without_slash",plan:"Binary plan hits",fallback:"Other binary operations"}))
+    line("counts",label,records.map(r=>fmt(sum(r,k))));
+  const detail=sharing[caseName][style];
+  $("sharing").textContent="Direct text appended "+fmt(detail.append||0)+" strings and reused "+fmt(detail.share||0)+
+    " shared handles. It retried "+fmt(records[3].string?.retry||0)+" times through the ordinary evaluator.";
+  $("phaseBox").hidden=!phases[caseName];
+  if(phases[caseName]){
+    const entries=Object.entries(phases[caseName][style]).map(([k,d])=>[k,Object.values(d).reduce((a,b)=>a+b),d.string||0]);
+    for(const [name,count,strings] of entries.sort((a,b)=>b[1]-a[1]))
+      line("phaseTable",name.replaceAll("_"," "),[fmt(count),fmt(strings),pct(count/sum(records[0],"clone"))]);
+  }
+  const types=Object.entries(records[0].clone||{}).sort((a,b)=>b[1]-a[1]);
+  if(!types.length)line("types","All types",[0,0,0]);
+  for(const [t,n] of types){
+    const end=records[3].clone?.[t]||0;
+    line("types",t,[fmt(n),fmt(end),fmt(n-end)]);
+  }
+}
+sheet.onchange=cpu.onchange=$("batch").onchange=draw;
+draw();
+</script>
+</html>

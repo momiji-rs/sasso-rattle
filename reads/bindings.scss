@@ -1,0 +1,25 @@
+@use "sass:meta";
+
+$label: "outer";
+@mixin show($label) {
+  text: "start #{$label} end";
+  raw: #{$label};
+  quoted: "#{$label}";
+}
+
+.rule {
+  @include show("雪");
+  @include show(12px);
+  @include show(false);
+  @include show(null);
+  @include show("nested #{$label}");
+  @each $label in "first", "second", "third" {
+    label: "#{$label} / #{$label}";
+  }
+  after: "#{$label}";
+  $half: 1/2;
+  $pair: (1/2 3/4);
+  half: $half;
+  pair: meta.inspect($pair);
+  ratio: "#{$half}";
+}

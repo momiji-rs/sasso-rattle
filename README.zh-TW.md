@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md) · [實驗三十五](results/contrast/README.md) · [實驗三十六](results/scan/README.md) · [實驗三十七](results/tailguard/README.md) · [實驗三十八](results/profile38/README.md) · [實驗三十九](results/segments/README.md) · [實驗四十](results/finish/README.md) · [實驗四十一](results/arguments/README.md) · [實驗四十二](results/splice/README.md) · [實驗四十三](results/utility/README.md) · [實驗四十四](results/leaf/README.md) · [實驗四十五](results/prune/README.md) · [實驗四十六](results/profile46/README.md) · [實驗四十七](results/coverage/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md) · [實驗三十一](results/dependencies/README.md) · [實驗三十二](results/profile32/README.md) · [實驗三十三](results/licm/README.md) · [實驗三十四](results/shades/README.md) · [實驗三十五](results/contrast/README.md) · [實驗三十六](results/scan/README.md) · [實驗三十七](results/tailguard/README.md) · [實驗三十八](results/profile38/README.md) · [實驗三十九](results/segments/README.md) · [實驗四十](results/finish/README.md) · [實驗四十一](results/arguments/README.md) · [實驗四十二](results/splice/README.md) · [實驗四十三](results/utility/README.md) · [實驗四十四](results/leaf/README.md) · [實驗四十五](results/prune/README.md) · [實驗四十六](results/profile46/README.md) · [實驗四十七](results/coverage/README.md) · [實驗四十八](results/reads/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗四十八 · 讀取 Sass 變數的成本
+
+Bootstrap 每次完整編譯有 107,434 次成功的變數讀取，其中 46,069 次來自已借用運算元的數值運算。讀取變數時直接取出斜線除法的商，並把少見的清理工作移出常用路徑後，相較實驗四十七合併版，Bootstrap 的指令數減少 **0.48%**，Bulma 減少 **0.47%**。
+
+再讓插值直接讀取字串，兩者的指令數降幅增至 **0.78%** 和 **0.62%**，但 Bulma 的兩次長批次測試都變慢了。建議下一輪以只改斜線處理的 `cold` 版為基準。三版在 13,841 個 SCSS 案例的兩種輸出格式中均與前一輪一致。
+
+[量測結果與限制](results/reads/README.md) · [互動比較，下載後開啟](results/reads/reads.html)
 
 ## 實驗四十七 · 選擇器比較可以省掉多少複製？
 
@@ -474,6 +482,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-prune`、`make test-prune-units`、`make test-prune-spec`、`make test-prune-timed-spec`、`make test-prune-maps`、`make bench-prune`、`make bench-prune-stock`、`make bench-prune-memory` | 量測提前排除無關目標、直接替換與逐組產生選擇器的成本 |
 | `make test-profile46`、`make test-profile46-trim`、`make bench-profile46`、`make bench-profile46-focus`、`make bench-profile46-extend` | 比較實驗三十七與四十五的編譯階段、Sass 呼叫、配置和選擇器裁剪成本 |
 | `make test-coverage`、`make test-coverage-units`、`make test-coverage-spec`、`make test-coverage-timed-spec`、`make test-coverage-maps`、`make bench-coverage` | 比較借用選擇器組件及偽類名稱前後的完整編譯成本 |
+| `make test-reads`、`make test-reads-units`、`make test-reads-spec`、`make test-reads-timed-spec`、`make test-reads-maps`、`make test-reads-sharing`、`make test-reads-phases`、`make bench-reads` | 量測變數讀取、值複製、斜線除法與插值的成本 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 
