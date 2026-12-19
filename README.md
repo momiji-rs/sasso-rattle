@@ -6,11 +6,19 @@
 [![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
 [![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
 
-[繁體中文](README.zh-TW.md) · [Function result cache](results/pathmemo/README.md) · [Callable plans](results/plans/README.md) · [Selector lists](results/lists/README.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+[繁體中文](README.zh-TW.md) · [Global dependencies](results/dependencies/README.md) · [Function result cache](results/pathmemo/README.md) · [Callable plans](results/plans/README.md) · [Selector lists](results/lists/README.md) · [Updated CPU profile](results/hotspots/README.md) · [Same-unit arithmetic](results/dimensions/README.md) · [Parse-time dispatch](results/dispatch/README.md) · [Expression fusion](results/fusion/README.md) · [Qualified calls](results/early/README.md) · [Expression reuse](results/reuse/README.md) · [Runtime profile](results/audit/README.md) · [Variable lookup](results/bindings/README.md) · [Builtin intrinsics](results/intrinsic/README.md) · [Partial evaluation](results/partial/README.md) · [AST and value storage](results/storage/README.md) · [Extension indexes](results/extend/README.md) · [Selectors and output](results/output/README.md) · [Native functions](results/functions/README.md) · [Native loops](results/aot/README.md) · [Value layout](results/values/README.md) · [String templates](results/templates/README.md) · [Module exports](results/modules/README.md) · [Rule dependencies](results/rules/README.md) · [Edit latency](results/incremental/README.md) · [Built-ins and caching](results/builtins/README.md) · [Bytecode](results/vm/README.md) · [Runtime](results/runtime/README.md) · [Evaluator](results/eval/README.md) · [SCSS parser](results/parser/README.md) · [CSS numbers](results/numbers/README.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
 
 How fast is [Rattle](https://github.com/anthropics/rattle) on real Sass workloads, and what can it prove? We benchmark [sasso](https://github.com/momiji-rs/sasso) from individual compiler functions through in-memory SCSS compilation. Three machine-checked contracts cover selector classification, decimal rounding decisions and source positions.
 
 **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## Experiment 31 · What if a cached function reads a global?
+
+Checking global values before reuse sped up a repeated string loop **19.66–21.80×** against experiment 30. Updating the global every 64 calls still gave **9.01–9.64×**. With a new value on every call, pausing repeated checks reduced the instruction penalty from 27.17% to 1.93%.
+
+Bootstrap and Bulma gained **no new cache hits**. Experiment 30 remains the framework baseline.
+
+[Measurements and limitations](results/dependencies/README.md) · [Policy](dependencies/policy.rs) · [Invalidations and retries](results/dependencies/dependencies-counts.json)
 
 ## Experiment 30 · Can one safe branch make a function worth caching?
 
@@ -345,6 +353,7 @@ make test
 | `make test-lists`, `make test-lists-spec`, `make test-lists-timed-spec`, `make bench-lists` | Check selector lists, source maps and the cost of testing before or after cache lookup. |
 | `make test-plans`, `make test-plans-units`, `make test-plans-spec`, `make test-plans-timed-spec`, `make bench-plans` | Check function and mixin plans and measure their separate costs |
 | `make test-pathmemo`, `make test-pathmemo-units`, `make test-pathmemo-spec`, `make test-pathmemo-timed-spec`, `make bench-pathmemo`, `make bench-pathmemo-stock` | Check result reuse and compare against experiment 29 and stock sasso |
+| `make test-dependencies`, `make test-dependencies-units`, `make test-dependencies-spec`, `make test-dependencies-timed-spec`, `make bench-dependencies` | Compare lexical dependency checks and adaptive backoff |
 | `make profile-parser` | Measure three fresh Rattle application builds, writing `build/parser-profile.json`. |
 | `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
 | `make clean` | Remove generated sources and local results, keeping the Bazel cache. |

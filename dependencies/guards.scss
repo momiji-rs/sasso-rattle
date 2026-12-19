@@ -1,0 +1,62 @@
+@use "sass:string";
+
+$toggle: false;
+$step: 2;
+$alt: 7;
+@function choose($key) {
+  @if $key == "fixed" { @return 42; }
+  @if $toggle { @return $alt; }
+  @return $step + $step;
+}
+@function warn-if($key) {
+  @if $toggle { @warn $key; }
+  @return $step;
+}
+@function set-step($value) {
+  $step: $value !global;
+  @return "main";
+}
+.a {
+  first: choose("main") choose("main") choose("fixed");
+  before: warn-if("here") warn-if("here");
+  arg: choose(set-step(3)) choose("main");
+  $toggle: true !global;
+  next: choose("main") choose("fixed");
+  warnings: warn-if("here") warn-if("here");
+  $step: 5 !global;
+  unchanged: choose("main");
+  $alt: 8 !global;
+  changed: choose("main");
+}
+
+$label: "ab";
+@function length-of-label($unused) { @return string.length($label); }
+.labels {
+  a: length-of-label("x") length-of-label("x");
+  $label: ab !global;
+  b: length-of-label("x");
+  $label: "abc" !global;
+  c: length-of-label("x");
+}
+
+$factor: 1;
+@function precise($key) { @return $factor * 100000000000; }
+.exact {
+  a: precise("x");
+  $factor: 1.00000000001 !global;
+  b: precise("x");
+}
+
+$a: 1; $b: 2; $c: 3; $d: 4; $e: 5;
+@function four($key) { @return $a + $b + $c + $d; }
+@function five($key) { @return $a + $b + $c + $d + $e; }
+$maybe: null;
+@function flag($key) { @if $maybe { @return 1; } @return 0; }
+.limits {
+  a: four("x") four("x") five("x") five("x");
+  b: flag("x") flag("x");
+  $maybe: true !global;
+  c: flag("x");
+  $maybe: (a: 2) !global;
+  d: flag("x") flag("x");
+}

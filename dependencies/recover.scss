@@ -1,0 +1,8 @@
+$price: 1;
+@function cost($text) { @return $price + 5; }
+.test {
+  @for $i from 1 through 128 {
+    @if $i <= 12 { $price: $i !global; }
+    x: cost("a");
+  }
+}

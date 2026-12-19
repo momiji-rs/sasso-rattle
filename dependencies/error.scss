@@ -1,0 +1,10 @@
+$fail: false;
+@function checked($text) {
+  @if $fail { @error "rejected"; }
+  @return 42;
+}
+.test {
+  ok: checked("x") checked("x");
+  $fail: true !global;
+  bad: checked("x");
+}

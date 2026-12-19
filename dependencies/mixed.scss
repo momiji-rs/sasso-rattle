@@ -1,0 +1,14 @@
+$state: 1;
+@function mixed($text) {
+  @if $text == "fast" { @return 7; }
+  $state: $state + 1 !global;
+  @return $state;
+}
+.test {
+  first: mixed("fast");
+  @for $i from 1 through 64 {
+    x: mixed("slow");
+    @if $i % 8 == 0 { y: mixed("fast"); }
+  }
+  last: $state;
+}

@@ -1,0 +1,9 @@
+@use "settings";
+$weight: 1;
+.test {
+  first: settings.read("x") settings.read("x");
+  $weight: 2;
+  shadow: settings.read("x");
+  settings.$weight: 5;
+  second: settings.read("x") settings.read("x");
+}
