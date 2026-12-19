@@ -1,0 +1,344 @@
+{
+  "inputs": 131,
+  "errors": {
+    "version": "1.104.1",
+    "dart": [
+      [
+        "\"rejected\"",
+        6,
+        45
+      ],
+      [
+        "\"rejected\"",
+        6,
+        45
+      ]
+    ]
+  },
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.escape-svg/1": 2,
+          "miss.rfs-fluid-value/1": 17,
+          "miss.rfs-value/1": 17,
+          "miss.valid-radius/1": 78,
+          "rejected.escape-svg/1": 2,
+          "rejected.rfs-fluid-value/1": 17,
+          "rejected.rfs-value/1": 17,
+          "rejected.valid-radius/1": 78
+        },
+        "bounded": {
+          "miss.escape-svg/1": 2,
+          "miss.rfs-fluid-value/1": 17,
+          "miss.rfs-value/1": 17,
+          "miss.valid-radius/1": 78,
+          "rejected.escape-svg/1": 2,
+          "rejected.rfs-fluid-value/1": 17,
+          "rejected.rfs-value/1": 17,
+          "rejected.valid-radius/1": 78
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.escape-svg/1": 2,
+          "miss.rfs-fluid-value/1": 17,
+          "miss.rfs-value/1": 17,
+          "miss.valid-radius/1": 78,
+          "rejected.escape-svg/1": 2,
+          "rejected.rfs-fluid-value/1": 17,
+          "rejected.rfs-value/1": 17,
+          "rejected.valid-radius/1": 78
+        },
+        "bounded": {
+          "miss.escape-svg/1": 2,
+          "miss.rfs-fluid-value/1": 17,
+          "miss.rfs-value/1": 17,
+          "miss.valid-radius/1": 78,
+          "rejected.escape-svg/1": 2,
+          "rejected.rfs-fluid-value/1": 17,
+          "rejected.rfs-value/1": 17,
+          "rejected.valid-radius/1": 78
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "hit.bulmaStringToNumber/1": 27,
+          "miss.bulmaStringToNumber/1": 1647,
+          "stored.bulmaStringToNumber/1": 1647
+        },
+        "bounded": {
+          "hit.bulmaStringToNumber/1": 1653,
+          "miss.bulmaStringToNumber/1": 21,
+          "stored.bulmaStringToNumber/1": 21
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "hit.bulmaStringToNumber/1": 27,
+          "miss.bulmaStringToNumber/1": 1647,
+          "stored.bulmaStringToNumber/1": 1647
+        },
+        "bounded": {
+          "hit.bulmaStringToNumber/1": 1653,
+          "miss.bulmaStringToNumber/1": 21,
+          "stored.bulmaStringToNumber/1": 21
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "off": {},
+        "one": {},
+        "bounded": {}
+      },
+      "compressed": {
+        "off": {},
+        "one": {},
+        "bounded": {}
+      }
+    },
+    "large": {
+      "expanded": {
+        "off": {},
+        "one": {},
+        "bounded": {}
+      },
+      "compressed": {
+        "off": {},
+        "one": {},
+        "bounded": {}
+      }
+    },
+    "memo_guards": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "hit.probe/1": 3,
+          "hit.swap/1": 1,
+          "miss.condition/1": 2,
+          "miss.lazy/1": 2,
+          "miss.probe/1": 13,
+          "miss.swap/1": 2,
+          "rejected.condition/1": 2,
+          "rejected.lazy/1": 2,
+          "rejected.probe/1": 10,
+          "stored.probe/1": 3,
+          "stored.swap/1": 2
+        },
+        "bounded": {
+          "hit.probe/1": 4,
+          "hit.swap/1": 1,
+          "miss.condition/1": 2,
+          "miss.lazy/1": 2,
+          "miss.probe/1": 12,
+          "miss.swap/1": 2,
+          "rejected.condition/1": 2,
+          "rejected.lazy/1": 2,
+          "rejected.probe/1": 10,
+          "stored.probe/1": 2,
+          "stored.swap/1": 2
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "hit.probe/1": 3,
+          "hit.swap/1": 1,
+          "miss.condition/1": 2,
+          "miss.lazy/1": 2,
+          "miss.probe/1": 13,
+          "miss.swap/1": 2,
+          "rejected.condition/1": 2,
+          "rejected.lazy/1": 2,
+          "rejected.probe/1": 10,
+          "stored.probe/1": 3,
+          "stored.swap/1": 2
+        },
+        "bounded": {
+          "hit.probe/1": 4,
+          "hit.swap/1": 1,
+          "miss.condition/1": 2,
+          "miss.lazy/1": 2,
+          "miss.probe/1": 12,
+          "miss.swap/1": 2,
+          "rejected.condition/1": 2,
+          "rejected.lazy/1": 2,
+          "rejected.probe/1": 10,
+          "stored.probe/1": 2,
+          "stored.swap/1": 2
+        }
+      }
+    },
+    "memo_shadow": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.length/1": 3,
+          "miss.size/1": 3,
+          "rejected.length/1": 3,
+          "rejected.size/1": 3
+        },
+        "bounded": {
+          "miss.length/1": 3,
+          "miss.size/1": 3,
+          "rejected.length/1": 3,
+          "rejected.size/1": 3
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.length/1": 3,
+          "miss.size/1": 3,
+          "rejected.length/1": 3,
+          "rejected.size/1": 3
+        },
+        "bounded": {
+          "miss.length/1": 3,
+          "miss.size/1": 3,
+          "rejected.length/1": 3,
+          "rejected.size/1": 3
+        }
+      }
+    },
+    "memo_changing": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.inspect-state/1": 1024,
+          "rejected.inspect-state/1": 1024
+        },
+        "bounded": {
+          "miss.inspect-state/1": 1024,
+          "rejected.inspect-state/1": 1024
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.inspect-state/1": 1024,
+          "rejected.inspect-state/1": 1024
+        },
+        "bounded": {
+          "miss.inspect-state/1": 1024,
+          "rejected.inspect-state/1": 1024
+        }
+      }
+    },
+    "memo_same": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "hit.score/1": 1023,
+          "miss.score/1": 1,
+          "stored.score/1": 1
+        },
+        "bounded": {
+          "hit.score/1": 1023,
+          "miss.score/1": 1,
+          "stored.score/1": 1
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "hit.score/1": 1023,
+          "miss.score/1": 1,
+          "stored.score/1": 1
+        },
+        "bounded": {
+          "hit.score/1": 1023,
+          "miss.score/1": 1,
+          "stored.score/1": 1
+        }
+      }
+    },
+    "memo_rotate": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "hit.score/1": 1003,
+          "miss.score/1": 21,
+          "stored.score/1": 21
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "hit.score/1": 1003,
+          "miss.score/1": 21,
+          "stored.score/1": 21
+        }
+      }
+    },
+    "memo_unique": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "full.score/1": 992,
+          "miss.score/1": 32,
+          "stored.score/1": 32
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "full.score/1": 992,
+          "miss.score/1": 32,
+          "stored.score/1": 32
+        }
+      }
+    },
+    "memo_limit": {
+      "expanded": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "full.score/1": 31,
+          "hit.score/1": 961,
+          "miss.score/1": 32,
+          "stored.score/1": 32
+        }
+      },
+      "compressed": {
+        "off": {},
+        "one": {
+          "miss.score/1": 1024,
+          "stored.score/1": 1024
+        },
+        "bounded": {
+          "full.score/1": 31,
+          "hit.score/1": 961,
+          "miss.score/1": 32,
+          "stored.score/1": 32
+        }
+      }
+    }
+  }
+}

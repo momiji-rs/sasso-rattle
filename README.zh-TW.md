@@ -1,8 +1,16 @@
 # sasso-rattle
 
-[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md)
+[English](README.md) · [實驗一](results/README.md) · [實驗二](results/numbers/README.md) · [實驗三](results/parser/README.md) · [實驗四](results/eval/README.md) · [實驗五](results/runtime/README.md) · [實驗六](results/vm/README.md) · [實驗七](results/builtins/README.md) · [實驗八](results/incremental/README.md) · [實驗九](results/rules/README.md) · [實驗十](results/modules/README.md) · [實驗十一](results/templates/README.md) · [實驗十二](results/values/README.md) · [實驗十三](results/aot/README.md) · [實驗十四](results/functions/README.md) · [實驗十五](results/output/README.md) · [實驗十六](results/extend/README.md) · [實驗十七](results/storage/README.md) · [實驗十八](results/partial/README.md) · [實驗十九](results/intrinsic/README.md) · [實驗二十](results/bindings/README.md) · [實驗二十一](results/audit/README.md) · [實驗二十二](results/reuse/README.md) · [實驗二十三](results/early/README.md) · [實驗二十四](results/fusion/README.md) · [實驗二十五](results/dispatch/README.md) · [實驗二十六](results/dimensions/README.md) · [實驗二十七](results/hotspots/README.md) · [實驗二十八](results/lists/README.md) · [實驗二十九](results/plans/README.md) · [實驗三十](results/pathmemo/README.md)
 
 本專案用 Rust 和 [Rattle](https://github.com/anthropics/rattle) 建置 [sasso](https://github.com/momiji-rs/sasso) 的 SCSS 解析器與求值器，比較解析、求值及完整編譯速度與 AST 記憶體用量，也重播編譯器內部函式的真實輸入。三項形式化證明涵蓋選擇器判斷、小數進位決策與原始碼行列更新。需要把 SCSS 編譯為 CSS 時，請使用 [sasso](https://github.com/momiji-rs/sasso)。
+
+## 實驗三十 · 函式只有部分執行路徑能安全快取，還值得做嗎？
+
+Bulma 的 **1,674 次字串轉換只需執行 21 次**。逐次檢查實際執行的敘述，每個函式閉包最多保留 32 筆結果，完整編譯比實驗二十九減少 **11.52%** 使用者態指令，兩輪加速 1.07–1.21 倍。Bootstrap 的 114 次候選呼叫都未通過安全檢查。
+
+與原版 sasso 0.23.3 直接比較，累積加速在 Bulma 達到 **4.07–4.45 倍**，Bootstrap 達到 **1.93–1.99 倍**。輪流使用 21 種輸入的合成迴圈比實驗二十九快逾 10 倍。每次都讀取可變全域變數的案例則因反覆檢查多用 10% 指令。
+
+[量測與限制](results/pathmemo/README.md) · [快取與安全檢查](pathmemo/cache.rs) · [命中統計](results/pathmemo/pathmemo-counts.json)
 
 ## 實驗二十九 · 重複執行的函式與 mixin 可以預編譯嗎？
 
@@ -312,6 +320,7 @@ make bench-eval BENCH_ARGS="--cpu 14 --rounds 4"
 | `make test-hotspots`、`make test-hotspots-selectors`、`make bench-hotspots` | 重測六組完整編譯，分階段統計 CPU 週期、指令與配置請求。 |
 | `make test-lists`、`make test-lists-spec`、`make test-lists-timed-spec`、`make bench-lists` | 比較快取順序對選擇器解析、來源對應和完整編譯的影響。 |
 | `make test-plans`、`make test-plans-units`、`make test-plans-spec`、`make test-plans-timed-spec`、`make bench-plans` | 驗證函式與 mixin 執行計畫，分別量測成本 |
+| `make test-pathmemo`、`make test-pathmemo-units`、`make test-pathmemo-spec`、`make test-pathmemo-timed-spec`、`make bench-pathmemo`、`make bench-pathmemo-stock` | 驗證結果快取，與實驗二十九及原版 sasso 比較 |
 | `make profile-parser` | 量測三次 Rattle 建置耗時，寫入 `build/parser-profile.json`。 |
 | `make clean` | 移除本專案的 build 目錄及產生的原始碼，保留 Bazel 快取。 |
 

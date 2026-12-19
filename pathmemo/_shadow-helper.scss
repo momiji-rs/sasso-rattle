@@ -1,0 +1,5 @@
+$state: 0;
+@function length($value) {
+  $state: $state + 1 !global;
+  @return $state;
+}

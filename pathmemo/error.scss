@@ -1,0 +1,6 @@
+@use "sass:string";
+@function checked($text) {
+  @if $text == "bad" { @error "rejected"; }
+  @return string.length($text);
+}
+.test { values: checked("ok") checked("ok") checked("bad"); }

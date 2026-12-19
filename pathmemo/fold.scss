@@ -1,0 +1,11 @@
+@use "sass:string";
+@use "sass:map";
+@function score($text) {
+  $scores: ("a": 2, "b": 3, "c": 5);
+  $total: 0;
+  @for $i from 1 through string.length($text) {
+    $score: map.get($scores, string.slice($text, $i, $i));
+    @if $score { $total: $total + $score; }
+  }
+  @return $total;
+}

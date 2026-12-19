@@ -1,0 +1,35 @@
+@use "sass:string" as s;
+
+$external: 3;
+@function probe($text) {
+  @if $text == "write" {
+    $external: $external + 1 !global;
+    @return 1;
+  }
+  @if $text == "read" { @return $external; }
+  @if $text == "warn" { @warn $text; }
+  @if $text == "nested" { @return probe("safe"); }
+  @if $text == "other" { @return 1px; }
+  @return s.length($text);
+}
+@function swap($text) { @return s.length($text); }
+@function condition($text) {
+  @if $external == 3 { @return 0; }
+  @return 1;
+}
+@function lazy($text) { @return if(true, 2, $external); }
+@function defaults($text, $value: $external) { @return $value; }
+.a {
+  first: swap("x");
+  lengths: probe("safe") probe(safe) probe(safe) probe("safe") probe($text: "safe");
+  prior: probe("read") condition("same") defaults("d");
+  writes: probe("write") probe("write");
+  after: probe("read") condition("same") defaults("d");
+  warnings: probe("warn") probe("warn");
+  nested: probe("nested") probe("nested");
+  units: probe("other") probe("other");
+  lazy: lazy("x") lazy("x");
+  long: probe("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa");
+}
+@function swap($text) { @return 7; }
+.b { second: swap("x") swap("x"); }

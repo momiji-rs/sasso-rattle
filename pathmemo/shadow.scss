@@ -1,0 +1,5 @@
+@use "shadow-helper" as string;
+@function size($text) {
+  @return string.length($text);
+}
+.test { values: size("a") size("a") size("a"); }
