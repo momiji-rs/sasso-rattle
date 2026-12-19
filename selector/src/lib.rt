@@ -1,0 +1,39 @@
+// An independent implementation of sasso's canonical_plain fast path.
+#![targets("x86_64-linux")]
+
+#[total]
+fn ordinary(c: u8) -> bool
+    ensures { result ≡ specs.ordinary c }
+{
+    match c {
+        b'a'..=b'z' | b'A'..=b'Z' | b'0'..=b'9' | b'_' | b'-' | b'.' | b'#' | b':' => true,
+        _ => false,
+    }
+}
+
+/// None delegates to normalization. Some records whether a '%' occurred.
+#[total]
+pub fn classify(bytes: &[u8]) -> Option<bool>
+    ensures { result ≡ specs.scan true false bytes.now }
+{
+    // A virtual space before the first byte rules out leading spaces and
+    // empty input without indexing the slice.
+    let mut space = true;
+    let mut percent = false;
+    for &c in bytes {
+        if c == b' ' {
+            if space {
+                return None;
+            }
+            space = true;
+        } else {
+            if c == b'%' {
+                percent = true;
+            } else if !ordinary(c) {
+                return None;
+            }
+            space = false;
+        }
+    }
+    if space { None } else { Some(percent) }
+}

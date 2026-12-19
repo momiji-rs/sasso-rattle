@@ -1,0 +1,83 @@
+# sasso-rattle
+
+[![Experimental](https://img.shields.io/badge/status-experimental-d97706)](#what-we-measured)
+[![sasso 0.23.3](https://img.shields.io/badge/sasso-0.23.3-316baa)](https://github.com/momiji-rs/sasso/tree/e7d331a41739d2db008e5f58fa3f92bb03ccae2a)
+[![Selector proof in AnTT](https://img.shields.io/badge/selector_proof-AnTT-26765d)](selector/specs/Lib.antt)
+[![Linux x86_64](https://img.shields.io/badge/platform-Linux_x86__64-536173)](#reproduce-the-experiment)
+[![MIT or Apache 2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-6844a4)](#license)
+
+[繁體中文](README.zh-TW.md) · [Selector proof](#what-the-proof-covers) · [Benchmarks](#what-we-measured) · [Setup](#reproduce-the-experiment)
+
+Can [Rattle](https://github.com/anthropics/rattle) prove a Sass selector optimization correct? How fast is its generated code on real compiler inputs?
+
+This experiment records calls made by [sasso](https://github.com/momiji-rs/sasso), a Rust Sass compiler, and replays them through Rust and Rattle. It also includes an independently written Rattle selector scanner with a machine-checked contract. **For compiling SCSS to CSS, use [sasso](https://github.com/momiji-rs/sasso).** This repository runs the experiments.
+
+## What the proof covers
+
+The [scanner](selector/src/lib.rt) answers two questions in one pass. Does the selector fit a restricted ASCII grammar? If so, does it contain a percent sign?
+
+| Input | Result | Meaning |
+|---|---|---|
+| `.btn:hover` | `Some(false)` | Accepted, no percent sign |
+| `%base .item` | `Some(true)` | Accepted, percent sign present |
+| `a > b` or `a  b` | `None` | Defer to the full normalizer |
+
+The [AnTT specification](selector/specs/Lib.antt) defines the answer recursively over bytes. The [loop invariant](selector/proofs/Invariants.antt) says that processing the remaining bytes from the current state must give the same answer as processing the whole input from the start. Running `make mutation` deliberately breaks percent tracking in a temporary copy and checks that the proof fails.
+
+Under [Rattle’s assumptions](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/docs/THREAT_MODEL.md), the scanner terminates, avoids panics and meets that specification. Resource exhaustion can still abort execution. Whether the full normalizer preserves every accepted selector remains an open proof obligation. The other functions have differential tests. No proof establishes Dart Sass compatibility.
+
+## What we measured
+
+Both runs passed **289,575 item comparisons** against Rust sasso, including boundary cases. The count includes testing both scanners on the same inputs. For timing, we replayed calls from a 400-component stylesheet (`large`) and seven single-file compiler workloads (`gate`).
+
+Each cell shows the change in median elapsed time for Rattle relative to Rust across two runs. **Negative means less time.**
+
+| Function | large A | large B | gate A | gate B |
+|---|---:|---:|---:|---:|
+| Selector check, shared source | +7.8% | +4.8% | +9.8% | +8.8% |
+| Selector check, proved implementation | +27.6% | +3.8% | +3.6% | +2.9% |
+| Unquoted CSS strings | −44.3% | −44.3% | −38.9% | −38.9% |
+| Source map VLQ encoding | −4.2% | +0.5% | +1.4% | +1.9% |
+| Ryū float formatting | −10.8% | −11.5% | −13.2% | −13.5% |
+
+Ryū saved the most time in absolute terms. In run B, formatting 13,007 numbers from `large` took 382 µs in Rust and 338 µs in Rattle. The larger percentage gain on strings saved just 4 µs and covered only three distinct strings. Selector timings varied substantially in run A. The two scanners use different algorithms, so their timings cannot isolate the cost of verification.
+
+[Run A](results/2026-12-18-a.json) and [run B](results/2026-12-18-b.json) include the raw samples, toolchain revisions and host details. These measurements cover individual functions. They exclude the full Sass evaluator, file I/O and overall compilation time.
+
+## Reproduce the experiment
+
+Use x86-64 Linux with AVX2, Git, GNU Make 4.3+, Python 3.12+, rustup, and Bazel 9.3.1. The recorded runs used Rust 1.100.1 and Rattle [`3237c1496`](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56). Rattle is a research preview. Use trusted inputs and build tools.
+
+From an empty directory, keep the relative paths shown below so Bazel can find the local Rattle module.
+
+```sh
+git clone https://github.com/anthropics/rattle.git rattle
+git -C rattle checkout --detach 3237c1496bb7566637d2bacf51c67d8c984d4e56
+git clone https://github.com/momiji-rs/sasso.git momiji-rs/sasso
+git clone https://github.com/momiji-rs/sasso-rattle.git momiji-rs/sasso-rattle
+```
+
+Follow [Rattle’s bootstrap instructions](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/rattle/README.md#building-from-source) to produce `rattle/rattle/build/rattle`. Allow several hours for a first bootstrap. If Bazel is on your PATH, use the following commands. If the executable is already at `rattle/rattle/build/bazel`, omit the export.
+
+```sh
+cd momiji-rs/sasso-rattle
+export BAZEL="$(command -v bazel)"
+make test
+```
+
+| Command | What it does |
+|---|---|
+| `make proof` | Check the selector proof without collecting traces. |
+| `make mutation` | Check the original proof, then require the deliberately broken copy to fail. |
+| `make test` | Build both binaries and compare length-prefixed outputs item by item. |
+| `make bench` | Run the checks first, then write timings to `build/results.json`. |
+| `make layout` | Compare isolated AST type sizes in bytes. Heap storage is excluded. |
+| `make clean` | Remove generated sources and local results, keeping the Bazel cache. |
+
+[The capture script](tools/prepare.py) reads a Git archive of [sasso 0.23.3](https://github.com/momiji-rs/sasso/commit/e7d331a41739d2db008e5f58fa3f92bb03ccae2a). It instruments a temporary copy and compiles the inputs with expanded CSS, source maps and sasso’s scoped allocator. Local edits in the sasso checkout stay untouched. Set `SASSO_DIR` to use another checkout containing the pinned commit.
+
+[The replay driver](replay/src/main.rs) uses uninstrumented functions. Rust uses `-O`, thin LTO and one codegen unit. Rattle uses O3 with proofs enabled. Each process warms up once and reuses its output buffer. [The benchmark](tools/run.py) alternates Rust, Rattle, Rattle, Rust on one CPU. The recorded runs used `make bench BENCH_ARGS="--cpu 4 --rounds 6"`, yielding 12 samples per implementation per row. The default chooses the first available CPU and runs four rounds.
+
+## License
+
+Available under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. Rattle is built separately from its own repository.

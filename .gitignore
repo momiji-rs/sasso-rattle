@@ -1,0 +1,5 @@
+/bazel-*
+/build/
+/replay/src/kernels.rs
+__pycache__/
+/layout/src/main.rs

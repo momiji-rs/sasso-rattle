@@ -1,0 +1,13 @@
+from RattleGenerated.Prelude use ThisTarget
+mod invariants ⦃this_target : ThisTarget⦄ where
+
+from Rattle.selector.crate.given use classify-given
+from Rattle.selector.specs use scan
+from std.Bool use true, false
+from std.Path use ◌≡◌
+
+-- Processing the rest from the current state must give the original answer.
+abbrev pub classify {𝓁} : classify-given {𝓁, _}
+classify = record {
+  loop-c = λ now. scan now.space now.percent now.c-iterator ≡ scan true false now.args.bytes.now;
+}

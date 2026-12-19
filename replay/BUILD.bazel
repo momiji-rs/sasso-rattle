@@ -1,0 +1,10 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+rattle_binary(
+    name = "replay",
+    crate_edition = "2021",
+    debug_assertions = False,
+    o3 = True,
+    crate_features = ["proved_selector"],
+    deps = ["//selector", "@rattle//library/std"],
+)
