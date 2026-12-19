@@ -1,0 +1,8 @@
+@for $i from 1 through 96 {
+  .wrap-#{$i} .base-#{$i}:hover,
+  .wrap-#{$i} > .base-#{$i} + .end {
+    order: $i;
+  }
+  .context-#{$i} .extra-#{$i} { @extend .base-#{$i}; }
+  .alias-#{$i} { @extend .extra-#{$i}; }
+}

@@ -1,0 +1,12 @@
+@use "sass:selector";
+%base > .x, .wrap:not(%unused) + %base:hover { order: 1; }
+.first, .second { @extend %base; }
+.third { @extend .second; }
+.mid:is(.first, %dead) ~ .first { order: 2; }
+.alias { @extend .first; }
+.nested {
+  joined: selector.unify("div.a .b", ".c .d");
+  replaced: selector.replace(".a > .b", ".b", ".x");
+  extended: selector.extend(".parent .a", ".a", ".b");
+  parsed: selector.parse(".a.b [lang=en] + .c");
+}

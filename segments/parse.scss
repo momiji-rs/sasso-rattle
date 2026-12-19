@@ -1,0 +1,6 @@
+@use "sass:selector";
+.parsed {
+  @for $i from 1 through 512 {
+    value: selector.parse(".item-#{$i}.a:hover > .label + .end");
+  }
+}
