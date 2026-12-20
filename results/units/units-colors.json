@@ -1,0 +1,138 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "contrast-ratio": {
+        "first": {
+          "calls": 93,
+          "visits": 13246
+        },
+        "repeat": {
+          "calls": 56,
+          "visits": 7952
+        }
+      },
+      "luminance": {
+        "first": {
+          "calls": 58,
+          "visits": 3578
+        },
+        "repeat": {
+          "calls": 240,
+          "visits": 14640
+        }
+      },
+      "opaque": {
+        "first": {
+          "calls": 101,
+          "visits": 909
+        },
+        "repeat": {
+          "calls": 56,
+          "visits": 504
+        }
+      },
+      "to-rgb": {
+        "first": {
+          "calls": 36,
+          "visits": 252
+        },
+        "repeat": {
+          "calls": 25,
+          "visits": 175
+        }
+      }
+    },
+    "compressed": {
+      "contrast-ratio": {
+        "first": {
+          "calls": 93,
+          "visits": 13246
+        },
+        "repeat": {
+          "calls": 56,
+          "visits": 7952
+        }
+      },
+      "luminance": {
+        "first": {
+          "calls": 58,
+          "visits": 3578
+        },
+        "repeat": {
+          "calls": 240,
+          "visits": 14640
+        }
+      },
+      "opaque": {
+        "first": {
+          "calls": 101,
+          "visits": 909
+        },
+        "repeat": {
+          "calls": 56,
+          "visits": 504
+        }
+      },
+      "to-rgb": {
+        "first": {
+          "calls": 36,
+          "visits": 252
+        },
+        "repeat": {
+          "calls": 25,
+          "visits": 175
+        }
+      }
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "bulmaColorBrightness": {
+        "first": {
+          "calls": 2,
+          "visits": 96
+        },
+        "repeat": {
+          "calls": 53,
+          "visits": 2544
+        }
+      },
+      "bulmaColorLuminance": {
+        "first": {
+          "calls": 221,
+          "visits": 10924
+        }
+      },
+      "bulmaFindColorInvert": {
+        "first": {
+          "calls": 1,
+          "visits": 55
+        }
+      }
+    },
+    "compressed": {
+      "bulmaColorBrightness": {
+        "first": {
+          "calls": 2,
+          "visits": 96
+        },
+        "repeat": {
+          "calls": 53,
+          "visits": 2544
+        }
+      },
+      "bulmaColorLuminance": {
+        "first": {
+          "calls": 221,
+          "visits": 10924
+        }
+      },
+      "bulmaFindColorInvert": {
+        "first": {
+          "calls": 1,
+          "visits": 55
+        }
+      }
+    }
+  }
+}

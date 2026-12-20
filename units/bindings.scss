@@ -1,0 +1,35 @@
+@use "sass:meta";
+@function walk($x, $step) {
+  $sum: 0;
+  @while $x >= $step {
+    $x: $x - $step;
+    $sum: $sum + 1;
+  }
+  @return ($x, $sum);
+}
+@function change($x, $y) {
+  @while $x > 0 {
+    $x: $x - $x;
+    $y: $x;
+  }
+  @return $y;
+}
+@function multiply($n, $scale) {
+  $i: 1;
+  @while $i > 0 {
+    $n: $n * $scale;
+    $i: $i - 1;
+  }
+  @return $n;
+}
+.guard {
+  first: meta.inspect(walk(11px, 2px));
+  repeat: meta.inspect(walk(11px, 2px));
+  rem: meta.inspect(walk(11rem, 2rem));
+  bare: meta.inspect(walk(11, 2));
+  mixed: meta.inspect(walk(1in, 24px));
+  skipped: meta.inspect(walk(1px, 4px));
+  changed: change(3px, 4);
+  product: meta.inspect(multiply(2px, 4px));
+  scaled: multiply(2rem, 4);
+}

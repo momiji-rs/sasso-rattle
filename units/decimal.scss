@@ -1,0 +1,6 @@
+@use "../build/frameworks/node_modules/bootstrap/scss/functions" as f;
+$total: 0;
+@for $i from 1 through 96 {
+  $total: $total + f.divide(1.375rem, 0.06250000000000001rem);
+}
+.decimal { total: $total; }

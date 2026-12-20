@@ -1,0 +1,11 @@
+@use "../build/frameworks/node_modules/bootstrap/scss/functions" as f;
+@each $amount in 0, 0.75, -1.375, 1, 3.25 {
+  @each $digits in 0, 2, 10 {
+    .decimal {
+      bare: f.divide($amount, 7, $digits);
+      length: f.divide($amount * 1rem, 7rem, $digits);
+      ratio: f.divide($amount * 1px, 7, $digits);
+      repeat: f.divide($amount * 1rem, 7rem, $digits);
+    }
+  }
+}

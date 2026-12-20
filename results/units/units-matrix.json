@@ -1,0 +1,272 @@
+{
+  "units": {
+    "source": "63b17eb2a1276571a762559c6a2080032da25c3985dfd64a2b31190a380f0dbd",
+    "expanded": {
+      "css": "0f2a14dba5a00c4560965c71671cdbdc661700dd0cb8c82f7b390cb57af4646e",
+      "counts": {
+        "attempt": {
+          "ok": 144
+        },
+        "calls": {
+          "owned": 5881
+        },
+        "loop": {
+          "native": {
+            "1025": 1,
+            "119": 1,
+            "1333": 1,
+            "148": 2,
+            "175": 1,
+            "178": 1,
+            "204": 6,
+            "211": 1,
+            "246": 4,
+            "26": 4,
+            "28": 4,
+            "33": 1,
+            "374": 1,
+            "4": 9,
+            "430": 1,
+            "483": 1,
+            "512": 1,
+            "575": 1,
+            "605": 4,
+            "626": 1,
+            "738": 1,
+            "969": 1
+          }
+        },
+        "tags": {
+          "accepted": 144,
+          "replayed": 96
+        }
+      }
+    },
+    "compressed": {
+      "css": "3e4b68a45d23a35a0c099de2d8e1a255c3444f442374122128025aad79924d66",
+      "counts": {
+        "attempt": {
+          "ok": 144
+        },
+        "calls": {
+          "owned": 5881
+        },
+        "loop": {
+          "native": {
+            "1025": 1,
+            "119": 1,
+            "1333": 1,
+            "148": 2,
+            "175": 1,
+            "178": 1,
+            "204": 6,
+            "211": 1,
+            "246": 4,
+            "26": 4,
+            "28": 4,
+            "33": 1,
+            "374": 1,
+            "4": 9,
+            "430": 1,
+            "483": 1,
+            "512": 1,
+            "575": 1,
+            "605": 4,
+            "626": 1,
+            "738": 1,
+            "969": 1
+          }
+        },
+        "tags": {
+          "accepted": 144,
+          "replayed": 96
+        }
+      }
+    }
+  },
+  "capacity": {
+    "source": "7b5a4e38d1efa25479be35c45504e6ec80c6ea39afe3e0f5c13ef079c989cea7",
+    "expanded": {
+      "css": "e4b9d7ceae29cabc878f97ad9eeb361d547595c9cae50f21d1dfb9922a42195a",
+      "counts": {
+        "attempt": {
+          "miss": 1,
+          "ok": 50
+        },
+        "calls": {
+          "owned": 1517
+        },
+        "computed": {
+          "affine": 345
+        },
+        "loop": {
+          "vm": {
+            "100": 3,
+            "107": 3,
+            "114": 2,
+            "16": 3,
+            "2": 2,
+            "23": 3,
+            "30": 3,
+            "37": 3,
+            "44": 3,
+            "51": 3,
+            "58": 3,
+            "65": 3,
+            "72": 3,
+            "79": 3,
+            "86": 3,
+            "9": 3,
+            "93": 3
+          }
+        },
+        "reuse": {
+          "affine": 257
+        },
+        "tags": {
+          "accepted": 50,
+          "replayed": 1
+        }
+      }
+    },
+    "compressed": {
+      "css": "ba33657f0965245cefdac94ba1234513bc62b378a9a1e0f0f81c3f635bc09d0f",
+      "counts": {
+        "attempt": {
+          "miss": 1,
+          "ok": 50
+        },
+        "calls": {
+          "owned": 1517
+        },
+        "computed": {
+          "affine": 345
+        },
+        "loop": {
+          "vm": {
+            "100": 3,
+            "107": 3,
+            "114": 2,
+            "16": 3,
+            "2": 2,
+            "23": 3,
+            "30": 3,
+            "37": 3,
+            "44": 3,
+            "51": 3,
+            "58": 3,
+            "65": 3,
+            "72": 3,
+            "79": 3,
+            "86": 3,
+            "9": 3,
+            "93": 3
+          }
+        },
+        "reuse": {
+          "affine": 257
+        },
+        "tags": {
+          "accepted": 50,
+          "replayed": 1
+        }
+      }
+    }
+  },
+  "fuel": {
+    "source": "d9d827733871b90b26c5e37cc2d0e1669e9e8506d1b15e3550d5dcb9c09d70b6",
+    "expanded": {
+      "css": "980c6de0382c9f0c2e7d4b8f2fe6b9d48cfdbca0205712f4d6b83609e71f3c53",
+      "counts": {
+        "attempt": {
+          "miss": 1,
+          "ok": 1
+        },
+        "calls": {
+          "owned": 125018
+        },
+        "loop": {
+          "native": {
+            "0": 1,
+            "37": 1
+          }
+        },
+        "tags": {
+          "accepted": 2
+        }
+      }
+    },
+    "compressed": {
+      "css": "78ebdef0ec7d6d81f316e69308122f17f496fc3b8e9adb73d683167f9f1b2b72",
+      "counts": {
+        "attempt": {
+          "miss": 1,
+          "ok": 1
+        },
+        "calls": {
+          "owned": 125018
+        },
+        "loop": {
+          "native": {
+            "0": 1,
+            "37": 1
+          }
+        },
+        "tags": {
+          "accepted": 2
+        }
+      }
+    }
+  },
+  "flow": {
+    "source": "44f3d30c68048e2bad42243a101761ade75180fb48a8f1e5f4d24b7342c9ae57",
+    "expanded": {
+      "css": "d098dd2b65b7197af104bc01fae9e95e444460cdfb0d1cc13d5a29f13d3305af",
+      "counts": {
+        "attempt": {
+          "miss": 5,
+          "ok": 3
+        },
+        "calls": {
+          "owned": 85
+        },
+        "loop": {
+          "native": {
+            "9": 1
+          },
+          "vm": {
+            "18": 1,
+            "20": 1
+          }
+        },
+        "tags": {
+          "accepted": 2
+        }
+      }
+    },
+    "compressed": {
+      "css": "18494661b95228f0271b1c39a69a4655cb871bdbf72fab4006b254e42044713f",
+      "counts": {
+        "attempt": {
+          "miss": 5,
+          "ok": 3
+        },
+        "calls": {
+          "owned": 85
+        },
+        "loop": {
+          "native": {
+            "9": 1
+          },
+          "vm": {
+            "18": 1,
+            "20": 1
+          }
+        },
+        "tags": {
+          "accepted": 2
+        }
+      }
+    }
+  }
+}

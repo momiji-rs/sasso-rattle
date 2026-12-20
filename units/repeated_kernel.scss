@@ -1,0 +1,13 @@
+@function steps($x) {
+  $sum: 0;
+  @while $x > 0 {
+    $sum: $sum + 2;
+    $x: $x - 1;
+  }
+  @return $sum;
+}
+$total: 0;
+@for $i from 1 through 512 {
+  $total: $total + steps(1024);
+}
+.repeated { total: $total; }
