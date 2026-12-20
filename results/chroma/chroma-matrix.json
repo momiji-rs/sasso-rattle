@@ -1,0 +1,378 @@
+{
+  "table": {
+    "source": "d66b691ed23f1202ee1b293bc1c6c259d5ee05896951c2db4cf70875ff5754e2",
+    "expanded": {
+      "css": "10acbf0cf4a52ea77b252399210955ed150e5e4d4b4f470c3aa6a67537a7ab45",
+      "warnings": 1,
+      "counts": {
+        "calls": {
+          "owned": 601
+        },
+        "hits": {
+          "contrast-ratio": 2,
+          "luminance": 2
+        },
+        "list": {
+          "luminance": 2
+        },
+        "miss": {
+          "contrast-ratio": 2,
+          "luminance": 4,
+          "opaque": 2
+        },
+        "stale": {
+          "contrast-ratio": 1,
+          "luminance": 1
+        },
+        "stored": {
+          "contrast-ratio": 2,
+          "luminance": 4
+        }
+      }
+    },
+    "compressed": {
+      "css": "83c32b7a00b52c30f1c9c5c7b83e15586696977049ac63b110fe5e58da0c4350",
+      "warnings": 1,
+      "counts": {
+        "calls": {
+          "owned": 601
+        },
+        "hits": {
+          "contrast-ratio": 2,
+          "luminance": 2
+        },
+        "list": {
+          "luminance": 2
+        },
+        "miss": {
+          "contrast-ratio": 2,
+          "luminance": 4,
+          "opaque": 2
+        },
+        "stale": {
+          "contrast-ratio": 1,
+          "luminance": 1
+        },
+        "stored": {
+          "contrast-ratio": 2,
+          "luminance": 4
+        }
+      }
+    }
+  },
+  "helper": {
+    "source": "4c5eb7c19c0045ec0ca1fd503ad44dc54f3b5e8e60b343b81c59428bc1d50252",
+    "expanded": {
+      "css": "d6cfd7a6fd5ee825b8ebd8457315dd95e823b90711bf244745f6779f9d46f343",
+      "warnings": 1,
+      "counts": {
+        "calls": {
+          "owned": 623
+        },
+        "helper": {
+          "divide": 2
+        },
+        "hits": {
+          "contrast-ratio": 2,
+          "luminance": 2
+        },
+        "miss": {
+          "contrast-ratio": 2,
+          "luminance": 4,
+          "opaque": 2
+        },
+        "stale": {
+          "contrast-ratio": 1,
+          "luminance": 1
+        },
+        "stored": {
+          "contrast-ratio": 2,
+          "luminance": 4
+        }
+      }
+    },
+    "compressed": {
+      "css": "f24f8d7748b1d05fb5799d157c1009448318d9bde9bbe2f8bbe794cd914c9e83",
+      "warnings": 1,
+      "counts": {
+        "calls": {
+          "owned": 623
+        },
+        "helper": {
+          "divide": 2
+        },
+        "hits": {
+          "contrast-ratio": 2,
+          "luminance": 2
+        },
+        "miss": {
+          "contrast-ratio": 2,
+          "luminance": 4,
+          "opaque": 2
+        },
+        "stale": {
+          "contrast-ratio": 1,
+          "luminance": 1
+        },
+        "stored": {
+          "contrast-ratio": 2,
+          "luminance": 4
+        }
+      }
+    }
+  },
+  "shadow": {
+    "source": "edc84a0eabdc235f461022b153d89e7991f5237861a2becf3cb80dfe500397a0",
+    "expanded": {
+      "css": "51c6c845194d2e77d39e9713e85444b6ec3b763cf080ca76860b9b90850b53fb",
+      "warnings": 2,
+      "counts": {
+        "calls": {
+          "owned": 24
+        },
+        "hits": {
+          "lookup": 1
+        },
+        "miss": {
+          "lookup": 1
+        },
+        "shadow": {
+          "lookup": 1
+        },
+        "skip": {
+          "lookup": 2,
+          "red": 2
+        },
+        "stale": {
+          "lookup": 1
+        },
+        "stored": {
+          "lookup": 1
+        }
+      }
+    },
+    "compressed": {
+      "css": "a76b734f4bee863293f17517409ad1f3025f362f5b992825a0354f2f7b9e0697",
+      "warnings": 2,
+      "counts": {
+        "calls": {
+          "owned": 24
+        },
+        "hits": {
+          "lookup": 1
+        },
+        "miss": {
+          "lookup": 1
+        },
+        "shadow": {
+          "lookup": 1
+        },
+        "skip": {
+          "lookup": 2,
+          "red": 2
+        },
+        "stale": {
+          "lookup": 1
+        },
+        "stored": {
+          "lookup": 1
+        }
+      }
+    }
+  },
+  "repeated": {
+    "source": "72e8bca527225a6fa39ab5d8abd807469781ab198abf6b7cb1fe072bbdfcd3ee",
+    "expanded": {
+      "css": "7971405fe093b46a91112640718ec36864ba889a1ab9e7be56a4dae29b181d96",
+      "warnings": 2,
+      "counts": {
+        "calls": {
+          "owned": 16
+        },
+        "hits": {
+          "seen": 1
+        },
+        "miss": {
+          "seen": 1
+        },
+        "skip": {
+          "touch": 2
+        },
+        "stored": {
+          "seen": 1
+        }
+      }
+    },
+    "compressed": {
+      "css": "247fcdd9d995760190f17c117da19740491a49dfe393978420a63f5863735727",
+      "warnings": 2,
+      "counts": {
+        "calls": {
+          "owned": 16
+        },
+        "hits": {
+          "seen": 1
+        },
+        "miss": {
+          "seen": 1
+        },
+        "skip": {
+          "touch": 2
+        },
+        "stored": {
+          "seen": 1
+        }
+      }
+    }
+  },
+  "capacity": {
+    "source": "53b5fdec22614b89d0d426e775ada226781738735cc7e51b14d01967cdd53e47",
+    "expanded": {
+      "css": "d4d63d90faf20df0230af6cffb8ec4896b41dc7044087f902b9f03464d76bd33",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 2074
+        },
+        "full": {
+          "component": 2
+        },
+        "hits": {
+          "component": 2
+        },
+        "miss": {
+          "component": 256
+        },
+        "stored": {
+          "component": 256
+        }
+      }
+    },
+    "compressed": {
+      "css": "972c2044279506666586a554382f8e555c41fbe6fecc06e808daf8b29c417b5a",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 2074
+        },
+        "full": {
+          "component": 2
+        },
+        "hits": {
+          "component": 2
+        },
+        "miss": {
+          "component": 256
+        },
+        "stored": {
+          "component": 256
+        }
+      }
+    }
+  },
+  "exact": {
+    "source": "b8005e434d8da3f466ca477ffa37c3b17854c431375b71798270e4f73f77dc65",
+    "expanded": {
+      "css": "26798e5e8d3340d65b2baa7e114345246eb1455386b4c9c12f3a5c3d48b1cf29",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 40
+        },
+        "hits": {
+          "component": 2
+        },
+        "miss": {
+          "component": 5
+        },
+        "stored": {
+          "component": 5
+        }
+      }
+    },
+    "compressed": {
+      "css": "933e36da5bb8a613b49f32d3a212a8204651ec83e80127e3018c667ba36ee0ef",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 40
+        },
+        "hits": {
+          "component": 2
+        },
+        "miss": {
+          "component": 5
+        },
+        "stored": {
+          "component": 5
+        }
+      }
+    }
+  },
+  "default": {
+    "source": "d95248800b065b309255c88836a50339f48ebaf2340cfaaa8278a59e558b10be",
+    "expanded": {
+      "css": "736d32966399f76f3ccc199554ff16847ad82a4e44fbfc6e0496fc19bbd54398",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 24
+        },
+        "skip": {
+          "f": 2
+        }
+      }
+    },
+    "compressed": {
+      "css": "5e0bcb3d1c97bc81ff50d4f82b379d98d602b681b74734bc64dd79e24bf204a4",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 24
+        },
+        "skip": {
+          "f": 2
+        }
+      }
+    }
+  },
+  "order": {
+    "source": "a9607c28b68b9b63840aa8d81078d61844c4a41fb9dff6126d819366fb3cc237",
+    "expanded": {
+      "css": "f868fe0ec3a29e84e218db3871365e6c6e6a56b253b25e175ec31b2557a5ac4a",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 22
+        },
+        "hits": {
+          "delta": 2
+        },
+        "miss": {
+          "delta": 2
+        },
+        "stored": {
+          "delta": 2
+        }
+      }
+    },
+    "compressed": {
+      "css": "70c0cc86691d81805803f122d4b645240ddbb29669961084a98390442d15e085",
+      "warnings": 0,
+      "counts": {
+        "calls": {
+          "owned": 22
+        },
+        "hits": {
+          "delta": 2
+        },
+        "miss": {
+          "delta": 2
+        },
+        "stored": {
+          "delta": 2
+        }
+      }
+    }
+  }
+}

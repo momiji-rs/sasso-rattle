@@ -1,0 +1,20 @@
+$_luminance-list: 3 7;
+@function channel-value($c) {
+  @return nth($_luminance-list, red($c) + 1);
+}
+@function combine($c, $b: #000) {
+  @return channel-value($c) + channel-value($b);
+}
+.before {
+  a: combine(#010000, #000);
+  b: combine(#010000, #000);
+  c: channel-value(#010000);
+}
+$_luminance-list: 11 13;
+.after {
+  a: combine(#010000, #000);
+  b: channel-value(#010000);
+  c: combine(#010000);
+}
+@function channel-value($c) { @return 9; }
+.replaced { n: combine(#010000, #000); }

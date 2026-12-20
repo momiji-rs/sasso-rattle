@@ -158,3 +158,4 @@ include chains/targets.mk
 include truth/targets.mk
 include branch/targets.mk
 include units/targets.mk
+include chroma/targets.mk

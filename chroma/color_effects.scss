@@ -1,0 +1,13 @@
+$calls: 0;
+@function noisy($c) {
+  @warn "channel";
+  @return red($c);
+}
+@function update($c) {
+  $calls: $calls + 1 !global;
+  @return $calls + green($c);
+}
+@function outer($c) {
+  @return noisy($c) + update($c);
+}
+.a { a: outer(#123); b: outer(#123); calls: $calls; }

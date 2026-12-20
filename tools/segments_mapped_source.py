@@ -5,7 +5,7 @@ import sys
 from builtin_source import BUILD, ROOT
 
 label = sys.argv[1]
-sources = {"units": "units", "truth": "truth", "chains": "chains", "passargs": "passargs",
+sources = {"chroma": "chroma", "units": "units", "truth": "truth", "chains": "chains", "passargs": "passargs",
            "writeidx": "writeidx", "callcost": "callcost", "reads": "reads", "coverage-names": "coverage-names", "coverage": "coverage", "prune": "prune",
            "leaf": "leaf", "utility": "utility", "splice": "splice", "arg-scratch": "arg-scratch",
            "arguments": "arguments", "owned": "tailguard", "candidate": "segments",
