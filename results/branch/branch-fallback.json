@@ -1,0 +1,98 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "Eq:breakpoint-min(null):other(null)": 16,
+      "Eq:breakpoint-min(numberpx):other(null)": 75,
+      "Eq:color-contrast(color):var(color)": 8,
+      "Eq:length(number):literal(number)": 36,
+      "Eq:map-get(bool):other(bool)": 1,
+      "Eq:map-get(null):other(bool)": 96,
+      "Eq:str-index(number):literal(number)": 125,
+      "Eq:str-slice(string):other(string)": 1,
+      "Eq:unit(string):other(string)": 19,
+      "Eq:var(calculation):other(calculation)": 1,
+      "Eq:var(color):var(color)": 24,
+      "Eq:var(string):rfs-fluid-value(string)": 6,
+      "Eq:var(string):var(string)": 94,
+      "Ge:var(number):var(numberpx)": 1,
+      "Ge:var(numberrem):binary(numberrem)": 56,
+      "Ge:var(numberrem):var(number)": 18,
+      "Gt:length(number):literal(number)": 37,
+      "Gt:var(number%):literal(number)": 8,
+      "Gt:var(numberpx):literal(number)": 19,
+      "Gt:var(numberrem):literal(number)": 791,
+      "Le:abs(number):var(number)": 55,
+      "Lt:divide(number):literal(number)": 894,
+      "Lt:map-get(number):var(number)": 1,
+      "Lt:map-get(numberpx):var(number)": 5,
+      "Lt:var(number):length(number)": 18,
+      "Neq:nth(list):other(null)": 38,
+      "Neq:nth(list):other(string)": 19,
+      "Neq:nth(null):other(null)": 2,
+      "Neq:nth(string):other(null)": 32,
+      "Neq:nth(string):other(string)": 16,
+      "Neq:type-of(string):other(string)": 289,
+      "Neq:var(string):var(string)": 59
+    },
+    "compressed": {
+      "Eq:breakpoint-min(null):other(null)": 16,
+      "Eq:breakpoint-min(numberpx):other(null)": 75,
+      "Eq:color-contrast(color):var(color)": 8,
+      "Eq:length(number):literal(number)": 36,
+      "Eq:map-get(bool):other(bool)": 1,
+      "Eq:map-get(null):other(bool)": 96,
+      "Eq:str-index(number):literal(number)": 125,
+      "Eq:str-slice(string):other(string)": 1,
+      "Eq:unit(string):other(string)": 19,
+      "Eq:var(calculation):other(calculation)": 1,
+      "Eq:var(color):var(color)": 24,
+      "Eq:var(string):rfs-fluid-value(string)": 6,
+      "Eq:var(string):var(string)": 94,
+      "Ge:var(number):var(numberpx)": 1,
+      "Ge:var(numberrem):binary(numberrem)": 56,
+      "Ge:var(numberrem):var(number)": 18,
+      "Gt:length(number):literal(number)": 37,
+      "Gt:var(number%):literal(number)": 8,
+      "Gt:var(numberpx):literal(number)": 19,
+      "Gt:var(numberrem):literal(number)": 791,
+      "Le:abs(number):var(number)": 55,
+      "Lt:divide(number):literal(number)": 894,
+      "Lt:map-get(number):var(number)": 1,
+      "Lt:map-get(numberpx):var(number)": 5,
+      "Lt:var(number):length(number)": 18,
+      "Neq:nth(list):other(null)": 38,
+      "Neq:nth(list):other(string)": 19,
+      "Neq:nth(null):other(null)": 2,
+      "Neq:nth(string):other(null)": 32,
+      "Neq:nth(string):other(string)": 16,
+      "Neq:type-of(string):other(string)": 289,
+      "Neq:var(string):var(string)": 59
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "Eq:var(number%):var(number%)": 849,
+      "Gt:bulmaColorLuminance(number):literal(number)": 1,
+      "Gt:length(number):literal(number)": 66,
+      "Lt:abs(number):div(number)": 55,
+      "Lt:var(number%):literal(number%)": 33
+    },
+    "compressed": {
+      "Eq:var(number%):var(number%)": 849,
+      "Gt:bulmaColorLuminance(number):literal(number)": 1,
+      "Gt:length(number):literal(number)": 66,
+      "Lt:abs(number):div(number)": 55,
+      "Lt:var(number%):literal(number%)": 33
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "Ge:var(numberem):var(number)": 11,
+      "Gt:var(numberem):literal(number)": 6
+    },
+    "compressed": {
+      "Ge:var(numberem):var(number)": 11,
+      "Gt:var(numberem):literal(number)": 6
+    }
+  }
+}

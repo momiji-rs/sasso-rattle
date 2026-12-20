@@ -1,0 +1,143 @@
+{
+  "pairs": 144,
+  "source": "c9359d75c03578cadb4bd0cf0b16a8010cefae78cda46bc72d4582f1cade8710",
+  "errors": {
+    "condition": [
+      [
+        "Undefined variable.",
+        2,
+        12
+      ],
+      [
+        "Undefined variable.",
+        2,
+        12
+      ]
+    ],
+    "return": [
+      [
+        "Undefined variable.",
+        2,
+        11
+      ],
+      [
+        "Undefined variable.",
+        2,
+        11
+      ]
+    ],
+    "left": [
+      [
+        "Undefined variable.",
+        2,
+        5
+      ],
+      [
+        "Undefined variable.",
+        2,
+        5
+      ]
+    ],
+    "negation": [
+      [
+        "Undefined variable.",
+        2,
+        9
+      ],
+      [
+        "Undefined variable.",
+        2,
+        9
+      ]
+    ],
+    "call": [
+      [
+        "Undefined variable.",
+        2,
+        27
+      ],
+      [
+        "Undefined variable.",
+        2,
+        27
+      ]
+    ],
+    "nested": [
+      [
+        "Undefined variable.",
+        2,
+        27
+      ],
+      [
+        "Undefined variable.",
+        2,
+        27
+      ]
+    ],
+    "group": [
+      [
+        "Undefined variable.",
+        2,
+        22
+      ],
+      [
+        "Undefined variable.",
+        2,
+        22
+      ]
+    ],
+    "empty": [
+      [
+        "Undefined variable.",
+        2,
+        5
+      ],
+      [
+        "Undefined variable.",
+        2,
+        5
+      ]
+    ],
+    "mixed": [
+      [
+        "2s and 1px have incompatible units.",
+        2,
+        13
+      ],
+      [
+        "2s and 1px have incompatible units.",
+        2,
+        13
+      ]
+    ],
+    "ordered": [
+      [
+        "Undefined variable.",
+        2,
+        6
+      ],
+      [
+        "Undefined variable.",
+        2,
+        6
+      ]
+    ],
+    "template": [
+      [
+        "Undefined variable.",
+        2,
+        14
+      ],
+      [
+        "Undefined variable.",
+        2,
+        14
+      ]
+    ]
+  },
+  "expanded": "238177c824fcc655e4305104ca4da230170d726fbf9b0ce03082746268f47779",
+  "compressed": "ac48267d9c740a6e8fda42622a600a0d467c153607dfad8311d5c9db17b083ef",
+  "compiler_columns": {
+    "mixed": 17
+  }
+}

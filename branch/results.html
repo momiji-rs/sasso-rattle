@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparisons · Sasso experiment 54</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182e39;background:#f2f5f6;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:38px 3vw}
+small{letter-spacing:.12em;color:#056454;font-weight:700}
+h1{margin:5px 0;font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}
+p{margin:5px 0 15px;color:#4c6571}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:24px 0 20px}
+label{font-size:13px;font-weight:600;flex:1}
+label:first-child{flex:2}
+select{margin-top:4px;display:block;padding:10px 8px;background:white;color:#182e39;border:1px solid #b4c3c9;border-radius:7px;font:15px system-ui;width:100%}
+select:disabled{opacity:.65}
+article{background:white;border:1px solid #dae3e7;overflow:auto;border-radius:12px;margin-bottom:12px}
+table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:right}
+th,td{border-bottom:1px solid #dee6ea;padding:13px 16px;overflow-wrap:anywhere}
+th{font-weight:600}th:first-child{text-align:left;width:32%}
+thead{background:#17394b;color:#fff;font-size:14px}
+tr:last-child>*{border-bottom:0}
+tbody td:last-child{background:#f0faf7;color:#006552}
+#ratio td{font-size:18px;font-weight:650}
+#ratio td.loss{color:#a03b19;background:#fff9f6}
+span{font:12px/1.4 system-ui;display:block;color:#506671}
+.bar{display:block;background:#e8eff1;border-radius:3px;height:6px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;background:#5b77ac}
+td:last-child i{background:#088870}
+td.loss i{background:#c3502b}
+h2{margin:26px 0 4px;font-size:20px}
+#hint{padding:14px 18px;background:#e1ebef;color:#21475c;border-radius:10px}
+@media(max-width:680px){
+main{padding:20px 10px}nav{gap:10px}label,label:first-child{flex:1 0 43%}
+th,td{padding:10px 4px;font-size:12px}#ratio td{font-size:14px}span{font-size:11px}
+select{font-size:13px}body{font-size:14px}
+}
+#counts,#ratio,#routes{min-width:820px}
+#counts th:first-child,#ratio th:first-child{width:23%}
+#routes th:first-child{width:25%}
+#ratio td{font-size:16px}
+@media(max-width:680px){#counts,#ratio,#routes{min-width:710px}#ratio td{font-size:13px}}
+</style>
+<main>
+<small>SASSO-RATTLE / EXPERIMENT 54</small>
+<h1>What does a comparison cost?</h1>
+<p>Compare the original evaluator with direct boolean results, conditional jumps and a shortcut for empty strings.</p>
+<nav>
+<label>Workload<select id="sheet"></select></label>
+<label>Batch<select id="batch"><option value="time">Short</option><option value="long">Long</option></select></label>
+<label>Logical CPU<select id="cpu"></select></label>
+<label>Reference<select id="base"></select></label>
+</nav>
+<article><table id="ratio"></table></article>
+<p id="summary"></p>
+<div id="hint"></div>
+<h2>Cost per compilation</h2>
+<p>Time and hardware counters show medians for each build. The ratios above pair corresponding passes before taking the median.</p>
+<article><table id="counts"></table></article>
+<p>Elapsed time excludes warmup. User counters include startup and warmup. A separate executable counts evaluations, clones and branches.</p>
+<h2>Which comparisons changed?</h2>
+<p>Only Direct, Jump and Both separate boolean comparisons from general value evaluation. Jump and Both also count short circuits. A dash means that the counter is unavailable for that build.</p>
+<article><table id="routes"></table></article>
+<section id="remaining">
+<h2>What still uses the general evaluator?</h2>
+<p id="explain"></p>
+<article><table id="details"></table></article>
+</section>
+<h2>How to isolate each change</h2>
+<p><strong>Joined</strong> is experiment 52. <strong>Literal</strong> adds empty string equality to Joined. <strong>Group</strong> is experiment 53 with grouped truth tests. <strong>Direct</strong> adds boolean comparison plans to Group. <strong>Jump</strong> then loops through parentheses and right operands. <strong>Both</strong> combines Jump and Literal. Stock is the pinned sasso compiler.</p>
+</main>
+<script>
+"use strict";
+const {cases,runs,fallback}=__RESULTS__;
+const $=id=>document.getElementById(id);
+const names={joined:"Joined",literal:"Literal",group:"Group",direct:"Direct",jump:"Jump",both:"Both",stock:"Stock"};
+const labels={bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  compare:"Nested comparisons",empty:"Empty strings",
+  "bootstrap-c":"Bootstrap · compressed","bulma-c":"Bulma · compressed"};
+const modes=["joined","literal","group","direct","jump","both"];
+const median=a=>{const b=a.slice().sort((x,y)=>x-y);return (b[b.length/2]+b[b.length/2-1])/2};
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+for(const id of Object.keys(runs.time).sort((a,b)=>b-a))$("cpu").add(new Option("CPU "+id,id));
+for(const key of Object.keys(runs.time[$("cpu").value]))$("sheet").add(new Option(labels[key],key));
+$("sheet").value="bootstrap";
+for(const [id,label] of Object.entries(names))$("base").add(new Option(label,id));
+function line(table,label,values,header=false){
+  const row=document.createElement("tr");
+  for(const [i,value] of [label,...values].entries()){
+    const cell=document.createElement(header||!i?"th":"td");
+    if(header||!i)cell.scope=header?"col":"row";
+    cell.textContent=value;row.append(cell);
+  }
+  table.append(row);return row;
+}
+function prepare(id,columns){
+  const t=$(id);t.replaceChildren();
+  line(t.createTHead(),id==="ratio"?"Speedup":id==="routes"?"Operation":"Per compile",columns.map(k=>names[k]),true);
+  return t.createTBody();
+}
+function draw(){
+  const key=$("sheet").value,cpu=$("cpu").value;
+  $("batch").disabled=!runs.long[cpu][key];
+  if($("batch").disabled)$("batch").value="time";
+  const {iterations,samples}=runs[$("batch").value][cpu][key];
+  $("base").querySelector('[value="stock"]').disabled=!samples.stock;
+  if(!samples[$("base").value])$("base").value="joined";
+  const base=$("base").value,ref=samples[base],other=modes.filter(m=>m!==base);
+  const table=prepare("ratio",other);
+  const events={us:"Elapsed time",cycles:"User cycles",instructions:"Instructions"};
+  for(const [event,title] of Object.entries(events)){
+    const pairs=other.map(m=>ref.map((s,i)=>s[event]/samples[m][i][event]));
+    const ratios=pairs.map(median),max=Math.max(1,...ratios);
+    const row=line(table,title,ratios.map(n=>n.toFixed(3)+"×"));
+    ratios.forEach((n,i)=>{
+      const cell=row.cells[i+1],wins=document.createElement("span");
+      if(n<.9995)cell.className="loss";
+      const bar=document.createElement("div"),fill=document.createElement("i");
+      bar.className="bar";fill.style.width=(n*100/max)+"%";bar.append(fill);
+      wins.textContent=pairs[i].filter(v=>v>1).length+"/"+ref.length+" wins";cell.append(bar,wins);
+    });
+  }
+  $("summary").textContent=ref.length+" paired passes of "+iterations+" compiles. Above 1× means lower cost than "+names[base]+". Bars scale to the largest ratio in each row.";
+  const input=key.replace(/-c$/,""),data=cases[input][input===key?"expanded":"compressed"];
+  const sum=obj=>Object.values(obj||{}).reduce((n,v)=>n+v,0);
+  const count=(m,g,k)=>data[m][g]?.[k]||0;
+  const clones=m=>sum(data[m].clone);
+  $("hint").textContent="Both avoided "+fmt(data.joined.calls.owned-data.both.calls.owned)+
+    " ordinary evaluations and "+fmt(clones("joined")-clones("both"))+" whole-value clones per compile compared with Joined.";
+  const counts=prepare("counts",modes);
+  const metric=(name,f)=>line(counts,name,modes.map(m=>fmt(f(m))));
+  for(const [k,label] of Object.entries(events))metric(k==="us"?"Time (µs)":label,m=>median(samples[m].map(r=>r[k])));
+  metric("Value clones",clones);
+  metric("Owned evaluations",m=>data[m].calls.owned);
+  const routes=prepare("routes",modes);
+  const route=(label,active,g,k)=>line(routes,label,modes.map(m=>active.includes(m)?fmt(count(m,g,k)):"—"));
+  const fast=["direct","jump","both"],jumps=["jump","both"];
+  route("Empty string hits",["literal","both"],"branch","empty");
+  route("Numeric shortcuts",fast,"branch","number");
+  route("Other shortcuts",fast,"branch","other");
+  route("General comparisons",fast,"branch","general");
+  route("Parentheses",jumps,"jump","group");
+  route("Skipped right",jumps,"jump","skip");
+  route("Evaluated right",jumps,"jump","right");
+  const rest=fallback[input]?.[input===key?"expanded":"compressed"];
+  $("remaining").hidden=!rest;
+  if(rest){
+    const table=$("details");table.replaceChildren();
+    $("explain").textContent="Both evaluated "+fmt(sum(rest))+" comparisons with the general operator. These are the five most frequent shapes. Parentheses show the runtime types and units.";
+    line(table.createTHead(),"Left operand",["Operator","Right operand","Calls"],true);
+    const body=table.createTBody(),symbols={Eq:"==",Neq:"!=",Gt:">",Ge:">=",Lt:"<",Le:"<="};
+    for(const [shape,n] of Object.entries(rest).sort((a,b)=>b[1]-a[1]).slice(0,5)){
+      const [op,l,r]=shape.split(":");
+      const readable=x=>x.replace("(number","(number ").replace(" )",")");
+      line(body,readable(l),[symbols[op],readable(r),fmt(n)]);
+    }
+  }
+}
+for(const control of document.querySelectorAll("select"))control.onchange=draw;
+draw();
+</script>
+</html>

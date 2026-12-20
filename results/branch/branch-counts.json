@@ -1,0 +1,1165 @@
+{
+  "inputs": 204,
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 156554
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 21199,
+            "string": 32197
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 133315
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 2067
+          },
+          "calls": {
+            "owned": 152420
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 21199,
+            "string": 30130
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 4927,
+            "number": 9883,
+            "other": 8051
+          },
+          "calls": {
+            "owned": 110454
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 4927,
+            "number": 9883,
+            "other": 8051
+          },
+          "calls": {
+            "owned": 110454
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          },
+          "jump": {
+            "group": 10284,
+            "right": 2826,
+            "skip": 3196
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 2067,
+            "general": 2860,
+            "number": 9883,
+            "other": 10118
+          },
+          "calls": {
+            "owned": 106320
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 29501
+          },
+          "jump": {
+            "group": 10284,
+            "right": 2826,
+            "skip": 3196
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 156554
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 21199,
+            "string": 32197
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 133315
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 2067
+          },
+          "calls": {
+            "owned": 152420
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 2508,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11109,
+            "null": 9849,
+            "number": 21199,
+            "string": 30130
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 4927,
+            "number": 9883,
+            "other": 8051
+          },
+          "calls": {
+            "owned": 110454
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 4927,
+            "number": 9883,
+            "other": 8051
+          },
+          "calls": {
+            "owned": 110454
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 31568
+          },
+          "jump": {
+            "group": 10284,
+            "right": 2826,
+            "skip": 3196
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 2067,
+            "general": 2860,
+            "number": 9883,
+            "other": 10118
+          },
+          "calls": {
+            "owned": 106320
+          },
+          "clone": {
+            "arglist": 270,
+            "bool": 528,
+            "calculation": 55,
+            "color": 5150,
+            "function": 56,
+            "list": 7440,
+            "map": 11058,
+            "null": 6910,
+            "number": 20075,
+            "string": 29501
+          },
+          "jump": {
+            "group": 10284,
+            "right": 2826,
+            "skip": 3196
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 132898
+          },
+          "clone": {
+            "bool": 2800,
+            "calculation": 165,
+            "color": 5489,
+            "list": 2377,
+            "map": 4759,
+            "null": 114,
+            "number": 33036,
+            "string": 63342
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 126474
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 49
+          },
+          "calls": {
+            "owned": 132800
+          },
+          "clone": {
+            "bool": 2800,
+            "calculation": 165,
+            "color": 5489,
+            "list": 2377,
+            "map": 4759,
+            "null": 114,
+            "number": 33036,
+            "string": 63293
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 1053,
+            "number": 1900,
+            "other": 392
+          },
+          "calls": {
+            "owned": 123129
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 1053,
+            "number": 1900,
+            "other": 392
+          },
+          "calls": {
+            "owned": 123129
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          },
+          "jump": {
+            "group": 2723,
+            "right": 23,
+            "skip": 65
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 49,
+            "general": 1004,
+            "number": 1900,
+            "other": 441
+          },
+          "calls": {
+            "owned": 123031
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63293
+          },
+          "jump": {
+            "group": 2723,
+            "right": 23,
+            "skip": 65
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 132898
+          },
+          "clone": {
+            "bool": 2800,
+            "calculation": 165,
+            "color": 5489,
+            "list": 2377,
+            "map": 4759,
+            "null": 114,
+            "number": 33036,
+            "string": 63342
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 126474
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 49
+          },
+          "calls": {
+            "owned": 132800
+          },
+          "clone": {
+            "bool": 2800,
+            "calculation": 165,
+            "color": 5489,
+            "list": 2377,
+            "map": 4759,
+            "null": 114,
+            "number": 33036,
+            "string": 63293
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 1053,
+            "number": 1900,
+            "other": 392
+          },
+          "calls": {
+            "owned": 123129
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 1053,
+            "number": 1900,
+            "other": 392
+          },
+          "calls": {
+            "owned": 123129
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63342
+          },
+          "jump": {
+            "group": 2723,
+            "right": 23,
+            "skip": 65
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 49,
+            "general": 1004,
+            "number": 1900,
+            "other": 441
+          },
+          "calls": {
+            "owned": 123031
+          },
+          "clone": {
+            "bool": 139,
+            "calculation": 165,
+            "color": 5477,
+            "list": 2377,
+            "map": 4757,
+            "null": 70,
+            "number": 33033,
+            "string": 63293
+          },
+          "jump": {
+            "group": 2723,
+            "right": 23,
+            "skip": 65
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 23124
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 22892
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 23124
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          },
+          "jump": {
+            "right": 210,
+            "skip": 22
+          }
+        },
+        "both": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          },
+          "jump": {
+            "right": 210,
+            "skip": 22
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 23124
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 22892
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 23124
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          },
+          "jump": {
+            "right": 210,
+            "skip": 22
+          }
+        },
+        "both": {
+          "branch": {
+            "general": 17,
+            "number": 436,
+            "other": 348
+          },
+          "calls": {
+            "owned": 22091
+          },
+          "clone": {
+            "color": 2,
+            "list": 1,
+            "map": 2,
+            "number": 680,
+            "string": 14440
+          },
+          "jump": {
+            "right": 210,
+            "skip": 22
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "direct": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "jump": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "both": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "direct": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "jump": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        },
+        "both": {
+          "calls": {
+            "owned": 38812
+          },
+          "clone": {
+            "color": 3264,
+            "list": 1,
+            "map": 401,
+            "number": 15264,
+            "string": 5600
+          }
+        }
+      }
+    },
+    "compare": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 49159
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 16391
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 49159
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "direct": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "jump": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          },
+          "jump": {
+            "group": 20480,
+            "right": 8192,
+            "skip": 4096
+          }
+        },
+        "both": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          },
+          "jump": {
+            "group": 20480,
+            "right": 8192,
+            "skip": 4096
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 49159
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 16391
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "literal": {
+          "calls": {
+            "owned": 49159
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "direct": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          }
+        },
+        "jump": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          },
+          "jump": {
+            "group": 20480,
+            "right": 8192,
+            "skip": 4096
+          }
+        },
+        "both": {
+          "branch": {
+            "number": 8192,
+            "other": 4096
+          },
+          "calls": {
+            "owned": 4103
+          },
+          "clone": {
+            "number": 1
+          },
+          "jump": {
+            "group": 20480,
+            "right": 8192,
+            "skip": 4096
+          }
+        }
+      }
+    },
+    "empty": {
+      "expanded": {
+        "joined": {
+          "calls": {
+            "owned": 36870
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 32774
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 6144
+          },
+          "calls": {
+            "owned": 24582
+          },
+          "clone": {
+            "number": 1,
+            "string": 12288
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 6144
+          },
+          "calls": {
+            "owned": 26630
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 6144
+          },
+          "calls": {
+            "owned": 26630
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          },
+          "jump": {
+            "right": 2048,
+            "skip": 2048
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 6144,
+            "other": 6144
+          },
+          "calls": {
+            "owned": 14342
+          },
+          "clone": {
+            "number": 1,
+            "string": 12288
+          },
+          "jump": {
+            "right": 2048,
+            "skip": 2048
+          }
+        }
+      },
+      "compressed": {
+        "joined": {
+          "calls": {
+            "owned": 36870
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "group": {
+          "calls": {
+            "owned": 32774
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "literal": {
+          "branch": {
+            "empty": 6144
+          },
+          "calls": {
+            "owned": 24582
+          },
+          "clone": {
+            "number": 1,
+            "string": 12288
+          }
+        },
+        "direct": {
+          "branch": {
+            "general": 6144
+          },
+          "calls": {
+            "owned": 26630
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          }
+        },
+        "jump": {
+          "branch": {
+            "general": 6144
+          },
+          "calls": {
+            "owned": 26630
+          },
+          "clone": {
+            "number": 1,
+            "string": 18432
+          },
+          "jump": {
+            "right": 2048,
+            "skip": 2048
+          }
+        },
+        "both": {
+          "branch": {
+            "empty": 6144,
+            "other": 6144
+          },
+          "calls": {
+            "owned": 14342
+          },
+          "clone": {
+            "number": 1,
+            "string": 12288
+          },
+          "jump": {
+            "right": 2048,
+            "skip": 2048
+          }
+        }
+      }
+    }
+  }
+}

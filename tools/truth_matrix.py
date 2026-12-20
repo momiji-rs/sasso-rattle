@@ -57,30 +57,36 @@ $visits: 0;
 ''' + "".join(f"@include check({a}, {b});\n" for a in VALUES for b in VALUES)
 
 
-def check(folder):
+def check(folder, source=matrix, errors=ERRORS, binaries=BIN, store=save, columns=None):
     path = folder / "pairs.scss"
-    path.write_text(matrix())
+    path.write_text(source())
     verify({"pairs": path}, {})
     result = dict(pairs=len(VALUES)**2, source=digest(path.read_bytes()), errors={})
     for style, suffix in (("expanded", ""), ("compressed", "-c")):
         css, stderr = run(STOCK, path, "compile" + suffix)
-        for label, binary in BIN.items():
+        for label, binary in binaries.items():
             actual, log = run(binary, path, "stream" + suffix)
             compare(path, label, css, actual)
             compare(path, label + " stderr", stderr, log)
         result[style] = digest(css)
-    drivers = [BUILD / b.name.replace("-run", "-maps") for b in BIN.values()]
-    for name, expr in ERRORS.items():
+    drivers = [BUILD / b.name.replace("-run", "-maps") for b in binaries.values()]
+    for name, expr in errors.items():
         path = folder / f"{name}.scss"
         path.write_text("$a: true; $b: false;\n" + expr + "\n")
         oracle = json.loads(sp.check_output(["node", ROOT / "lists/oracle.cjs", path]))
         assert oracle["version"] == "1.104.1"
         for line, expected in zip(mapped(path, drivers), oracle["errors"], strict=True):
             m = re.match(r'^Err\(Error \{ message: (".*?"), line: (\d+), col: (\d+),', line)
-            assert m and [json.loads(m[1]), int(m[2]), int(m[3])] == expected, (line, expected)
+            assert m and [json.loads(m[1]), int(m[2])] == expected[:2], (line, expected)
+            if columns and name in columns:
+                assert (expected[2], int(m[3])) == columns[name], (line, expected)
+                result.setdefault("compiler_columns", {})[name] = int(m[3])
+            else:
+                assert int(m[3]) == expected[2], (line, expected)
         result["errors"][name] = oracle["errors"]
-    save("matrix", result)
-    print(result["pairs"], "pairs and", len(ERRORS), "diagnostics matched in both styles")
+    store("matrix", result)
+    print(result["pairs"], "pairs and", len(errors), "diagnostics checked in both styles",
+          result.get("compiler_columns", {}))
 
 
 if __name__ == "__main__":

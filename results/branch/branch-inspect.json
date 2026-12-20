@@ -1,0 +1,26 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "Eq:infix:quoted:empty": 438,
+      "Eq:property-class:quoted:empty": 1623,
+      "Neq:infix:quoted:empty": 6
+    },
+    "compressed": {
+      "Eq:infix:quoted:empty": 438,
+      "Eq:property-class:quoted:empty": 1623,
+      "Neq:infix:quoted:empty": 6
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "Eq:target:quoted:empty": 49
+    },
+    "compressed": {
+      "Eq:target:quoted:empty": 49
+    }
+  },
+  "fontawesome": {
+    "expanded": {},
+    "compressed": {}
+  }
+}

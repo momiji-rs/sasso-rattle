@@ -10,6 +10,7 @@ sources = {"truth": "truth", "chains": "chains", "passargs": "passargs",
            "leaf": "leaf", "utility": "utility", "splice": "splice", "arg-scratch": "arg-scratch",
            "arguments": "arguments", "owned": "tailguard", "candidate": "segments",
            "finish-reuse": "finish-reuse", "finish-direct": "finish-direct"}
+sources.update({f"branch-{m}": f"branch-{m}" for m in ("literal", "direct", "jump", "both")})
 name = label if sources[label] == label else f"segments-{label}"
 dest = BUILD / f"{name}-maps-src"
 shutil.copytree(BUILD / (sources[label] + "-src"), dest, dirs_exist_ok=True)

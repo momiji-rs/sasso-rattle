@@ -1,0 +1,35 @@
+@use "sass:math";
+@use "sass:meta";
+$seen: 0;
+@function tick($v) {
+  $seen: $seen + 1 !global;
+  @return $v;
+}
+@mixin guard($v) {
+  $ok: false;
+  @if (($v == "") and (tick(1in) >= 96px)) or (($v != '') and tick(true)) {
+    $ok: true;
+  }
+  .entry {
+    original: meta.inspect($v);
+    eq: $v == '';
+    neq: $v != "";
+    computed: $v == "#{tick(null)}";
+    ok: $ok;
+    calls: $seen;
+  }
+}
+@each $v in "", '', " ", 0, (), null, false, (x: 0), "#{null}", "草" {
+  @include guard($v);
+}
+$gate: "";
+@if $gate == "" or $missing { .a { yes: true; } }
+@if $gate != "" and $missing { .b { no: true; } }
+@while $gate == "" {
+  $gate: "set";
+  .once { v: $gate; }
+}
+$ratio: math.div(6px, 2s);
+@if $ratio <= math.div(9px, 3s) {
+  .ratio { hits: $seen; }
+}

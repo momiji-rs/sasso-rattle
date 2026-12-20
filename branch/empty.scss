@@ -1,0 +1,13 @@
+@mixin test($x, $y) {
+  $count: 0;
+  @for $i from 1 through 4096 {
+    @if $x == "" and $y != '' {
+      $count: $count + 1;
+    }
+    $old: $x;
+    $x: $y;
+    $y: $old;
+  }
+  .result { count: $count; }
+}
+@include test("", "abc");

@@ -1,0 +1,10 @@
+@mixin test($a, $b, $flag) {
+  $count: 0;
+  @for $i from 1 through 4096 {
+    @if (($a >= $b) and (($flag == true) or $missing)) and ($i > 0) {
+      $count: $count + 1;
+    }
+  }
+  .matched { count: $count; }
+}
+@include test(12px, 8px, true);

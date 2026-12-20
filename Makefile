@@ -156,3 +156,4 @@ include writeidx/targets.mk
 include passargs/targets.mk
 include chains/targets.mk
 include truth/targets.mk
+include branch/targets.mk
