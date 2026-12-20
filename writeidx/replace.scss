@@ -1,0 +1,19 @@
+@use "sass:map";
+@use "sass:list";
+
+@mixin replace {
+  $m: ();
+  @for $i from 1 through 256 {
+    $m: map.set($m, "k#{$i}", $i);
+  }
+  @for $i from 1 through 512 {
+    $m: map.set($m, k#{1 + ($i * 73 % 256)}, $i);
+  }
+  .result {
+    count: list.length($m);
+    first: map.get($m, k1);
+    last: map.get($m, "k256");
+    values: map.values($m);
+  }
+}
+@include replace;

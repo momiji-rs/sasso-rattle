@@ -1,0 +1,16 @@
+@use "sass:map";
+
+@mixin alternate {
+  $left: ();
+  $right: ();
+  @for $i from 1 through 256 {
+    $key: "k#{$i}";
+    $left: map.set($left, $key, $i);
+    $right: map.set($right, $key, $i * 2);
+  }
+  .result {
+    left: map.values($left);
+    right: map.values($right);
+  }
+}
+@include alternate;

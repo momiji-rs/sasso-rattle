@@ -24,9 +24,9 @@ def instrument(source):
         replace(dest, file, anchor, anchor + f"\n    let _op = crate::operation::Operation::enter({args});")
 
 
-def count(source, path, mode, reference):
+def count(source, path, mode, reference, prefix="callcost"):
     from segments_bench import observation
-    binary = BUILD / f"callcost-{source}-probe"
+    binary = BUILD / f"{prefix}-{source}-probe"
     rows = observation(binary, path, mode, reference, b"probe ")
     phases, operations = {}, {}
     for line in rows:

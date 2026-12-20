@@ -1,0 +1,38 @@
+@use "sass:map" as m;
+@use "sass:meta";
+@use "sass:list";
+
+@mixin guards {
+  $a: (1in: old, true: flag, "first": original);
+  @for $i from 1 through 75 {
+    $a: m.set($a, "k#{$i}", $i);
+  }
+  $key: last;
+  @for $i from 1 through 4 {
+    .before-#{$i} {
+      present: m.has-key($a, $key);
+      value: m.get($a, $key);
+    }
+    $a: m.set($a, $key, $i);
+  }
+  $a: m.set($a, first, changed);
+  $a: m.set($a, k75, final);
+  $a: m.set($a, 96px, new);
+  $a: m.set($a, "true", quoted);
+  $a: m.set($a, "λ", unicode);
+  @for $i from 1 through 8 {
+    $a: m.set($a, "extra#{$i}", $i);
+  }
+  $snapshot: $a;
+  $a: m.set($a, "last", m.get($a, k75));
+  $a: m.set($a, "tree", inner, value);
+  .after {
+    old: m.get($snapshot, last);
+    changed: m.get($a, last);
+    child: m.get($a, tree, inner);
+    count: list.length($a);
+    keys: meta.inspect(m.keys($a));
+    all: meta.inspect($a);
+  }
+}
+@include guards;
