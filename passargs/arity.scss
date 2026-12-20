@@ -1,0 +1,26 @@
+@function eight($a,$b,$c,$d,$e,$f,$g,$h) {
+  @return "--#{$a}-#{$b}-#{$c}-#{$d}-#{$e}-#{$f}-#{$g}-#{$h}";
+}
+@function nine($a,$b,$c,$d,$e,$f,$g,$h,$i) {
+  @return "--#{$a}-#{$b}-#{$c}-#{$d}-#{$e}-#{$f}-#{$g}-#{$h}-#{$i}";
+}
+@function composite($k) {
+  @return "#{eight($k,'b',3,'d',$k,6,'g',$k)}";
+}
+@mixin put($key, $value, $suffix: "z") {
+  $name: eight($key,$suffix,$key,$suffix,$key,$suffix,$key,$suffix);
+  #{$name}: #{$value};
+}
+@mixin many($pairs) {
+  @each $key, $value in $pairs { @include put($key, $value); }
+}
+@mixin over($key,$value) {
+  $name: nine($key,$key,$key,$key,$key,$key,$key,$key,$key);
+  #{$name}: #{$value};
+}
+.test {
+  content: composite(x);
+  @include many((a: 1, b: 2, c: 3));
+  @include put(d, 4, "override");
+  @include over(e, 5);
+}

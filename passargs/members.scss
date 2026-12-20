@@ -1,0 +1,30 @@
+@use "tokens";
+@use "bridge";
+
+@function label($x) { @return "#{tokens.$prefix}-#{$x}"; }
+@function via($x) { @return "#{bridge.$ui-prefix}-#{$x}"; }
+@function compose($x, $alt: "") {
+  $first: label($x);
+  @if ($alt) { $first: $alt; }
+  @return "#{$first}/#{label('tail')}/#{via($x)}";
+}
+@mixin emit($key, $value) {
+  $name: label($key);
+  #{$name}: #{$value};
+}
+@mixin group($values) {
+  @each $key, $value in $values { @include emit($key, $value); }
+}
+.one {
+  content: compose(alpha, false);
+  @include group((a: 1, b: 2));
+}
+tokens.$prefix: "更新";
+.two {
+  content: compose(beta, "override");
+  @include group((c: 3, d: 4));
+}
+tokens.$prefix: 12px;
+.three { content: compose(gamma, false); }
+tokens.$prefix: null;
+.four { content: label(last); }

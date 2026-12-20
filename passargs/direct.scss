@@ -1,0 +1,13 @@
+@use "tokens";
+@function key($x, $suffix: "") {
+  @return "#{tokens.$prefix}-#{$x}#{$suffix}";
+}
+@function joined($x) {
+  $a: key($x, "-a");
+  @return "#{$a}/#{key($x, '-b')}/#{key($x, '-c')}";
+}
+.series {
+  @for $i from 1 through 3000 {
+    content: joined($i);
+  }
+}
