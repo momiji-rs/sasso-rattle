@@ -1,0 +1,22 @@
+@use "sass:map";
+@function prop($key, $suffix) { @return "--item-#{$key}#{$suffix}"; }
+@mixin write($key, $val, $suffix: "") {
+  $p: prop($key, $suffix);
+  #{$p}: #{$val};
+}
+@mixin rows($m, $suffix) {
+  @each $k, $v in $m { @include write($k, $v, $suffix); }
+}
+@mixin generate($size) {
+  $m: ();
+  @for $i from 1 through $size {
+    $m: map.set($m, "k#{$i}", $i);
+  }
+  $old: $m;
+  $m: map.set($m, k2, 99);
+  .demo {
+    @include rows($m, "-new");
+    @include rows($old, "-old");
+  }
+}
+@include generate(256);

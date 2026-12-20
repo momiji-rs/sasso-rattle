@@ -1,0 +1,20 @@
+@function adjust($x) {
+  $part: $x + 1;
+  @if $part > 0 { @return $part; }
+  @return 0;
+}
+@mixin run($a, $b, $c, $d) {
+  $sum: 0;
+  @for $i from 1 through 2048 {
+    @if true {
+      @if true {
+        @if true {
+          $n: adjust($i);
+          $sum: $sum + $n + $a + $b + $c + $d;
+        }
+      }
+    }
+  }
+  .out { total: $sum; }
+}
+@include run(1, 2, 3, 4);

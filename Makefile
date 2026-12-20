@@ -154,3 +154,4 @@ include reads/targets.mk
 include callcost/targets.mk
 include writeidx/targets.mk
 include passargs/targets.mk
+include chains/targets.mk
