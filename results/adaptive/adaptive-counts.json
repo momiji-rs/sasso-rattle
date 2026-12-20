@@ -1,0 +1,1235 @@
+{
+  "inputs": 216,
+  "cases": {
+    "bootstrap": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 113329
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 97711
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59,
+            "opaque": 98
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 113329
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 97711
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 97711
+          },
+          "evict": {
+            "contrast-ratio": 59,
+            "opaque": 98
+          },
+          "grow": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 55,
+            "luminance": 128
+          },
+          "miss": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "skip": {
+            "to-rgb": 61
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 94,
+            "luminance": 60,
+            "opaque": 102
+          },
+          "table": {
+            "contrast-ratio": 54,
+            "luminance": 124
+          },
+          "window": {
+            "contrast-ratio": 1,
+            "luminance": 4
+          }
+        }
+      }
+    },
+    "bulma": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 132898
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 130354
+          },
+          "hits": {
+            "bulmaColorBrightness": 53
+          },
+          "miss": {
+            "bulmaColorBrightness": 2
+          },
+          "skip": {
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          },
+          "stored": {
+            "bulmaColorBrightness": 2
+          },
+          "window": {
+            "bulmaColorBrightness": 53
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 132898
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 132898
+          },
+          "skip": {
+            "bulmaColorBrightness": 55,
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 130354
+          },
+          "hits": {
+            "bulmaColorBrightness": 53
+          },
+          "miss": {
+            "bulmaColorBrightness": 2
+          },
+          "skip": {
+            "bulmaColorLuminance": 221,
+            "bulmaFindColorInvert": 1
+          },
+          "stored": {
+            "bulmaColorBrightness": 2
+          },
+          "window": {
+            "bulmaColorBrightness": 53
+          }
+        }
+      }
+    },
+    "fontawesome": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 23124
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 23124
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 23124
+          }
+        }
+      }
+    },
+    "large": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 38812
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 38812
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 38812
+          }
+        }
+      }
+    },
+    "palette": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 75565
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 75565
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 3145
+          },
+          "hits": {
+            "contrast-ratio": 510
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "window": {
+            "contrast-ratio": 510
+          }
+        }
+      }
+    },
+    "distinct": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 17758
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 17758
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 17758
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 17758
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 17758
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        }
+      }
+    },
+    "brightness": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 27140
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2660
+          },
+          "hits": {
+            "bulmaColorBrightness": 510
+          },
+          "miss": {
+            "bulmaColorBrightness": 2
+          },
+          "stored": {
+            "bulmaColorBrightness": 2
+          },
+          "window": {
+            "bulmaColorBrightness": 510
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 27140
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 27140
+          },
+          "skip": {
+            "bulmaColorBrightness": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2660
+          },
+          "hits": {
+            "bulmaColorBrightness": 510
+          },
+          "miss": {
+            "bulmaColorBrightness": 2
+          },
+          "stored": {
+            "bulmaColorBrightness": 2
+          },
+          "window": {
+            "bulmaColorBrightness": 510
+          }
+        }
+      }
+    },
+    "spacing": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 17790
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3150
+          },
+          "hits": {
+            "luminance": 240
+          },
+          "miss": {
+            "luminance": 16
+          },
+          "stored": {
+            "luminance": 16
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 17790
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 3882
+          },
+          "distant": {
+            "luminance": 1
+          },
+          "evict": {
+            "luminance": 12
+          },
+          "grow": {
+            "luminance": 1
+          },
+          "hits": {
+            "luminance": 228
+          },
+          "miss": {
+            "luminance": 28
+          },
+          "stored": {
+            "luminance": 28
+          },
+          "table": {
+            "luminance": 228
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 3882
+          },
+          "distant": {
+            "luminance": 1
+          },
+          "evict": {
+            "luminance": 12
+          },
+          "grow": {
+            "luminance": 1
+          },
+          "hits": {
+            "luminance": 228
+          },
+          "miss": {
+            "luminance": 28
+          },
+          "stored": {
+            "luminance": 28
+          },
+          "table": {
+            "luminance": 228
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 17790
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3150
+          },
+          "hits": {
+            "luminance": 240
+          },
+          "miss": {
+            "luminance": 16
+          },
+          "stored": {
+            "luminance": 16
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 17790
+          },
+          "evict": {
+            "luminance": 252
+          },
+          "miss": {
+            "luminance": 256
+          },
+          "stored": {
+            "luminance": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 3882
+          },
+          "distant": {
+            "luminance": 1
+          },
+          "evict": {
+            "luminance": 12
+          },
+          "grow": {
+            "luminance": 1
+          },
+          "hits": {
+            "luminance": 228
+          },
+          "miss": {
+            "luminance": 28
+          },
+          "stored": {
+            "luminance": 28
+          },
+          "table": {
+            "luminance": 228
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 3882
+          },
+          "distant": {
+            "luminance": 1
+          },
+          "evict": {
+            "luminance": 12
+          },
+          "grow": {
+            "luminance": 1
+          },
+          "hits": {
+            "luminance": 228
+          },
+          "miss": {
+            "luminance": 28
+          },
+          "stored": {
+            "luminance": 28
+          },
+          "table": {
+            "luminance": 228
+          }
+        }
+      }
+    },
+    "opaque": {
+      "expanded": {
+        "loops": {
+          "calls": {
+            "owned": 7431
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2841
+          },
+          "hits": {
+            "opaque": 510
+          },
+          "miss": {
+            "opaque": 2
+          },
+          "stored": {
+            "opaque": 2
+          },
+          "window": {
+            "opaque": 510
+          }
+        }
+      },
+      "compressed": {
+        "loops": {
+          "calls": {
+            "owned": 7431
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 7431
+          },
+          "miss": {
+            "opaque": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2841
+          },
+          "hits": {
+            "opaque": 510
+          },
+          "miss": {
+            "opaque": 2
+          },
+          "stored": {
+            "opaque": 2
+          },
+          "window": {
+            "opaque": 510
+          }
+        }
+      }
+    }
+  }
+}

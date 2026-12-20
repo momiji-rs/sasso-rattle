@@ -1,0 +1,7 @@
+$table: 10 20;
+@function component($c) { @return red($c) + nth($table, 1); }
+@each $c in #100, #200, #300, #400, #100, #500, #200 {
+  .sample { n: component($c); }
+}
+$table: 30 40;
+.sample { fresh: component(#100); repeat: component(#100); }

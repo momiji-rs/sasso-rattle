@@ -1,0 +1,4345 @@
+{
+  "table": {
+    "source": "d66b691ed23f1202ee1b293bc1c6c259d5ee05896951c2db4cf70875ff5754e2",
+    "expanded": {
+      "css": "10acbf0cf4a52ea77b252399210955ed150e5e4d4b4f470c3aa6a67537a7ab45",
+      "warnings": 1,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1007
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 592
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "83c32b7a00b52c30f1c9c5c7b83e15586696977049ac63b110fe5e58da0c4350",
+      "warnings": 1,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1007
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 601
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 592
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          },
+          "list": {
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          }
+        }
+      }
+    }
+  },
+  "helper": {
+    "source": "4c5eb7c19c0045ec0ca1fd503ad44dc54f3b5e8e60b343b81c59428bc1d50252",
+    "expanded": {
+      "css": "d6cfd7a6fd5ee825b8ebd8457315dd95e823b90711bf244745f6779f9d46f343",
+      "warnings": 1,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1067
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 614
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "f24f8d7748b1d05fb5799d157c1009448318d9bde9bbe2f8bbe794cd914c9e83",
+      "warnings": 1,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1067
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 623
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 2
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 614
+          },
+          "helper": {
+            "divide": 2
+          },
+          "hits": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          },
+          "miss": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "stale": {
+            "contrast-ratio": 1,
+            "luminance": 1
+          },
+          "stored": {
+            "contrast-ratio": 2,
+            "luminance": 4,
+            "opaque": 1
+          },
+          "window": {
+            "contrast-ratio": 2,
+            "luminance": 2,
+            "opaque": 1
+          }
+        }
+      }
+    }
+  },
+  "shadow": {
+    "source": "edc84a0eabdc235f461022b153d89e7991f5237861a2becf3cb80dfe500397a0",
+    "expanded": {
+      "css": "51c6c845194d2e77d39e9713e85444b6ec3b763cf080ca76860b9b90850b53fb",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 28
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "a76b734f4bee863293f17517409ad1f3025f362f5b992825a0354f2f7b9e0697",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 28
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 24
+          },
+          "hits": {
+            "lookup": 1
+          },
+          "miss": {
+            "lookup": 1
+          },
+          "shadow": {
+            "lookup": 1
+          },
+          "skip": {
+            "lookup": 2,
+            "red": 2
+          },
+          "stale": {
+            "lookup": 1
+          },
+          "stored": {
+            "lookup": 1
+          },
+          "window": {
+            "lookup": 1
+          }
+        }
+      }
+    }
+  },
+  "repeated": {
+    "source": "72e8bca527225a6fa39ab5d8abd807469781ab198abf6b7cb1fe072bbdfcd3ee",
+    "expanded": {
+      "css": "7971405fe093b46a91112640718ec36864ba889a1ab9e7be56a4dae29b181d96",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 18
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "247fcdd9d995760190f17c117da19740491a49dfe393978420a63f5863735727",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 18
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 16
+          },
+          "hits": {
+            "seen": 1
+          },
+          "miss": {
+            "seen": 1
+          },
+          "skip": {
+            "touch": 2
+          },
+          "stored": {
+            "seen": 1
+          },
+          "window": {
+            "seen": 1
+          }
+        }
+      }
+    }
+  },
+  "capacity": {
+    "source": "53b5fdec22614b89d0d426e775ada226781738735cc7e51b14d01967cdd53e47",
+    "expanded": {
+      "css": "d4d63d90faf20df0230af6cffb8ec4896b41dc7044087f902b9f03464d76bd33",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2078
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2074
+          },
+          "full": {
+            "component": 2
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "972c2044279506666586a554382f8e555c41fbe6fecc06e808daf8b29c417b5a",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2078
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2074
+          },
+          "full": {
+            "component": 2
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2074
+          },
+          "evict": {
+            "component": 253
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 258
+          },
+          "stored": {
+            "component": 258
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        }
+      }
+    }
+  },
+  "exact": {
+    "source": "b8005e434d8da3f466ca477ffa37c3b17854c431375b71798270e4f73f77dc65",
+    "expanded": {
+      "css": "26798e5e8d3340d65b2baa7e114345246eb1455386b4c9c12f3a5c3d48b1cf29",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 44
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 40
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "933e36da5bb8a613b49f32d3a212a8204651ec83e80127e3018c667ba36ee0ef",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 44
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 40
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 40
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 2
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 1
+          }
+        }
+      }
+    }
+  },
+  "default": {
+    "source": "d95248800b065b309255c88836a50339f48ebaf2340cfaaa8278a59e558b10be",
+    "expanded": {
+      "css": "736d32966399f76f3ccc199554ff16847ad82a4e44fbfc6e0496fc19bbd54398",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 24
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "5e0bcb3d1c97bc81ff50d4f82b379d98d602b681b74734bc64dd79e24bf204a4",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 24
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 24
+          },
+          "skip": {
+            "f": 2
+          }
+        }
+      }
+    }
+  },
+  "order": {
+    "source": "a9607c28b68b9b63840aa8d81078d61844c4a41fb9dff6126d819366fb3cc237",
+    "expanded": {
+      "css": "f868fe0ec3a29e84e218db3871365e6c6e6a56b253b25e175ec31b2557a5ac4a",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 32
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "70c0cc86691d81805803f122d4b645240ddbb29669961084a98390442d15e085",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 32
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 22
+          },
+          "hits": {
+            "delta": 2
+          },
+          "miss": {
+            "delta": 2
+          },
+          "stored": {
+            "delta": 2
+          },
+          "window": {
+            "delta": 2
+          }
+        }
+      }
+    }
+  },
+  "cycle_1": {
+    "source": "c5a6c3e8b2cc395cbd78c5dd3785264248953cf140bba3ff6969237b9ea0776e",
+    "expanded": {
+      "css": "008d2dc999d9412dd47234e4a76b7f789c8ce931721c15e9bdeb532dcc045a40",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 48
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "f373924dbc1f3ee1edfed11d209202907fca53c399d4b37aa5714f148e480707",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 48
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 42
+          },
+          "hits": {
+            "component": 3
+          },
+          "miss": {
+            "component": 1
+          },
+          "stored": {
+            "component": 1
+          },
+          "window": {
+            "component": 3
+          }
+        }
+      }
+    }
+  },
+  "cycle_2": {
+    "source": "bee0b8304267e706400c60f98b73388e0f2f92ec7bf33b73765c2042c4a1518d",
+    "expanded": {
+      "css": "2e6796f77060bfa8f1ab2e469fab61f67ce3417140217a633c8d2fa0b3efea81",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 84
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "2bf05efb36f6db5bd49d9d41e36564186a278f018eb5376d885af016de2c7576",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 84
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 72
+          },
+          "hits": {
+            "component": 6
+          },
+          "miss": {
+            "component": 2
+          },
+          "stored": {
+            "component": 2
+          },
+          "window": {
+            "component": 6
+          }
+        }
+      }
+    }
+  },
+  "cycle_4": {
+    "source": "223291df43b1b8b3338838123a2050af2f2b371af3a373630db63453c211a7ad",
+    "expanded": {
+      "css": "b47fd8351946dcdab9fbb63e3606d409842173e1b7a46b5ef1965eb18a721c14",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 156
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "1be3d6bc945a68843c9c2494e045458eca1bb4563a5eadf36db2034de19d28e6",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 156
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 132
+          },
+          "hits": {
+            "component": 12
+          },
+          "miss": {
+            "component": 4
+          },
+          "stored": {
+            "component": 4
+          },
+          "window": {
+            "component": 12
+          }
+        }
+      }
+    }
+  },
+  "cycle_5": {
+    "source": "920be29e64be831ded94288ea9ad7a85c7ac3845476d6fc6da589213602843f0",
+    "expanded": {
+      "css": "475224a80b8e42bff703ac2ef5eacbc015d5993f8077e2bb971bf7c101a9c9ca",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 192
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 162
+          },
+          "hits": {
+            "component": 15
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 192
+          },
+          "evict": {
+            "component": 16
+          },
+          "miss": {
+            "component": 20
+          },
+          "stored": {
+            "component": 20
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 164
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 1
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 14
+          },
+          "miss": {
+            "component": 6
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 14
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 164
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 1
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 14
+          },
+          "miss": {
+            "component": 6
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 14
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "a646a725daae9fc6df13b4be510502d5274241c7c3af4494051a6f533ab4dbd8",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 192
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 162
+          },
+          "hits": {
+            "component": 15
+          },
+          "miss": {
+            "component": 5
+          },
+          "stored": {
+            "component": 5
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 192
+          },
+          "evict": {
+            "component": 16
+          },
+          "miss": {
+            "component": 20
+          },
+          "stored": {
+            "component": 20
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 164
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 1
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 14
+          },
+          "miss": {
+            "component": 6
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 14
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 164
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 1
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 14
+          },
+          "miss": {
+            "component": 6
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 14
+          }
+        }
+      }
+    }
+  },
+  "cycle_8": {
+    "source": "9a8bebcc89a6d426cf8c98702bbae98f16343e281155b63990c9f8d30cd86708",
+    "expanded": {
+      "css": "3d0da3b30dd1cc3c4b6b1cdfb35fbc717fe423d534bdb8166b357131bd71bbec",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 300
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 252
+          },
+          "hits": {
+            "component": 24
+          },
+          "miss": {
+            "component": 8
+          },
+          "stored": {
+            "component": 8
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 300
+          },
+          "evict": {
+            "component": 28
+          },
+          "miss": {
+            "component": 32
+          },
+          "stored": {
+            "component": 32
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 260
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 4
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 20
+          },
+          "miss": {
+            "component": 12
+          },
+          "stored": {
+            "component": 12
+          },
+          "table": {
+            "component": 20
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 260
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 4
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 20
+          },
+          "miss": {
+            "component": 12
+          },
+          "stored": {
+            "component": 12
+          },
+          "table": {
+            "component": 20
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "5a27aed0e4c757530b2e66a4a8f10de63c3bd4294fc0452f3f5dab78ac1cd195",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 300
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 252
+          },
+          "hits": {
+            "component": 24
+          },
+          "miss": {
+            "component": 8
+          },
+          "stored": {
+            "component": 8
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 300
+          },
+          "evict": {
+            "component": 28
+          },
+          "miss": {
+            "component": 32
+          },
+          "stored": {
+            "component": 32
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 260
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 4
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 20
+          },
+          "miss": {
+            "component": 12
+          },
+          "stored": {
+            "component": 12
+          },
+          "table": {
+            "component": 20
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 260
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 4
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 20
+          },
+          "miss": {
+            "component": 12
+          },
+          "stored": {
+            "component": 12
+          },
+          "table": {
+            "component": 20
+          }
+        }
+      }
+    }
+  },
+  "cycle_16": {
+    "source": "81eab65561d4249ed943193b171a256ae318fd77fee394244c22ceee37b0d479",
+    "expanded": {
+      "css": "58f9c5b55bc1a8037766a3dc482094780437d8052dc064a489643ad9d8e92278",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 588
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 492
+          },
+          "hits": {
+            "component": 48
+          },
+          "miss": {
+            "component": 16
+          },
+          "stored": {
+            "component": 16
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 588
+          },
+          "evict": {
+            "component": 60
+          },
+          "miss": {
+            "component": 64
+          },
+          "stored": {
+            "component": 64
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 516
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 12
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 36
+          },
+          "miss": {
+            "component": 28
+          },
+          "stored": {
+            "component": 28
+          },
+          "table": {
+            "component": 36
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 516
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 12
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 36
+          },
+          "miss": {
+            "component": 28
+          },
+          "stored": {
+            "component": 28
+          },
+          "table": {
+            "component": 36
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "9920f07f820b7ffcd7bd01c1d5fe07e25b7d305df7cf219a5b5b602e34b67ede",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 588
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 492
+          },
+          "hits": {
+            "component": 48
+          },
+          "miss": {
+            "component": 16
+          },
+          "stored": {
+            "component": 16
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 588
+          },
+          "evict": {
+            "component": 60
+          },
+          "miss": {
+            "component": 64
+          },
+          "stored": {
+            "component": 64
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 516
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 12
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 36
+          },
+          "miss": {
+            "component": 28
+          },
+          "stored": {
+            "component": 28
+          },
+          "table": {
+            "component": 36
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 516
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 12
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 36
+          },
+          "miss": {
+            "component": 28
+          },
+          "stored": {
+            "component": 28
+          },
+          "table": {
+            "component": 36
+          }
+        }
+      }
+    }
+  },
+  "cycle_32": {
+    "source": "5e5a04c3c975ab6a382d5e7b9487e64bd3e0f86f4f5b173d1707378178678f80",
+    "expanded": {
+      "css": "d5ff9d678ef2f71049e4aaa866154fc989250b22fb728cdd697ad0fddab28d0d",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1164
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 972
+          },
+          "hits": {
+            "component": 96
+          },
+          "miss": {
+            "component": 32
+          },
+          "stored": {
+            "component": 32
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 1164
+          },
+          "evict": {
+            "component": 124
+          },
+          "miss": {
+            "component": 128
+          },
+          "stored": {
+            "component": 128
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 1028
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 28
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 68
+          },
+          "miss": {
+            "component": 60
+          },
+          "stored": {
+            "component": 60
+          },
+          "table": {
+            "component": 68
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 1028
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 28
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 68
+          },
+          "miss": {
+            "component": 60
+          },
+          "stored": {
+            "component": 60
+          },
+          "table": {
+            "component": 68
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "11b6c66288a99402931519b027ba26f8235e0b8aa8d36be1510d4f7f001424ea",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 1164
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 972
+          },
+          "hits": {
+            "component": 96
+          },
+          "miss": {
+            "component": 32
+          },
+          "stored": {
+            "component": 32
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 1164
+          },
+          "evict": {
+            "component": 124
+          },
+          "miss": {
+            "component": 128
+          },
+          "stored": {
+            "component": 128
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 1028
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 28
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 68
+          },
+          "miss": {
+            "component": 60
+          },
+          "stored": {
+            "component": 60
+          },
+          "table": {
+            "component": 68
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 1028
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 28
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 68
+          },
+          "miss": {
+            "component": 60
+          },
+          "stored": {
+            "component": 60
+          },
+          "table": {
+            "component": 68
+          }
+        }
+      }
+    }
+  },
+  "cycle_64": {
+    "source": "1af9c21335d3949928c4ac59adde5fa82ad31116bf7a20111c17ad789871c6c5",
+    "expanded": {
+      "css": "c1c740f5c064d9bb09216ff6a294648f4e3030831c2922c74e788794a4d168ad",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2316
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 1932
+          },
+          "hits": {
+            "component": 192
+          },
+          "miss": {
+            "component": 64
+          },
+          "stored": {
+            "component": 64
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2316
+          },
+          "evict": {
+            "component": 252
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2052
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 60
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 132
+          },
+          "miss": {
+            "component": 124
+          },
+          "stored": {
+            "component": 124
+          },
+          "table": {
+            "component": 132
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2052
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 60
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 132
+          },
+          "miss": {
+            "component": 124
+          },
+          "stored": {
+            "component": 124
+          },
+          "table": {
+            "component": 132
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "7b80f206e0c7b23e45f5609d473875e81554ecd4a78887abf9debca89701039f",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2316
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 1932
+          },
+          "hits": {
+            "component": 192
+          },
+          "miss": {
+            "component": 64
+          },
+          "stored": {
+            "component": 64
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2316
+          },
+          "evict": {
+            "component": 252
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2052
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 60
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 132
+          },
+          "miss": {
+            "component": 124
+          },
+          "stored": {
+            "component": 124
+          },
+          "table": {
+            "component": 132
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2052
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 60
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 132
+          },
+          "miss": {
+            "component": 124
+          },
+          "stored": {
+            "component": 124
+          },
+          "table": {
+            "component": 132
+          }
+        }
+      }
+    }
+  },
+  "cycle_68": {
+    "source": "65ec99ba033cabc9a53da38b61e8bcdebf0ea3cafad188fa34d15d4d7c57e820",
+    "expanded": {
+      "css": "97af6ad03ddeba16e7dc89d20ec0bfe32a5144781ad35a8cd6eb73f47f86fe80",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2460
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2052
+          },
+          "hits": {
+            "component": 204
+          },
+          "miss": {
+            "component": 68
+          },
+          "stored": {
+            "component": 68
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2460
+          },
+          "evict": {
+            "component": 268
+          },
+          "miss": {
+            "component": 272
+          },
+          "stored": {
+            "component": 272
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2180
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 64
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 140
+          },
+          "miss": {
+            "component": 132
+          },
+          "stored": {
+            "component": 132
+          },
+          "table": {
+            "component": 140
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2180
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 64
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 140
+          },
+          "miss": {
+            "component": 132
+          },
+          "stored": {
+            "component": 132
+          },
+          "table": {
+            "component": 140
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "bfb97ef9363344f41563fca6e85d038b686452ffe189c2265c9d6b201db970ba",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2460
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2052
+          },
+          "hits": {
+            "component": 204
+          },
+          "miss": {
+            "component": 68
+          },
+          "stored": {
+            "component": 68
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2460
+          },
+          "evict": {
+            "component": 268
+          },
+          "miss": {
+            "component": 272
+          },
+          "stored": {
+            "component": 272
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2180
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 64
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 140
+          },
+          "miss": {
+            "component": 132
+          },
+          "stored": {
+            "component": 132
+          },
+          "table": {
+            "component": 140
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2180
+          },
+          "distant": {
+            "component": 1
+          },
+          "evict": {
+            "component": 64
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 140
+          },
+          "miss": {
+            "component": 132
+          },
+          "stored": {
+            "component": 132
+          },
+          "table": {
+            "component": 140
+          }
+        }
+      }
+    }
+  },
+  "cycle_69": {
+    "source": "4132e8e145148a0c3e6d818b764f9637bf4f78cc2e7ee509e8a1a8092535e5d6",
+    "expanded": {
+      "css": "7f9c1fd7e0f4799cdd75005e4deb247093513d15075893c4c48a375bf59903e8",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2496
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2082
+          },
+          "hits": {
+            "component": 207
+          },
+          "miss": {
+            "component": 69
+          },
+          "stored": {
+            "component": 69
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "6ca2d59ff4291274eb70ffec84e26c7b7a306f64a5f9cd5deb84853fff6bcec2",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2496
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2082
+          },
+          "hits": {
+            "component": 207
+          },
+          "miss": {
+            "component": 69
+          },
+          "stored": {
+            "component": 69
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2496
+          },
+          "evict": {
+            "component": 272
+          },
+          "miss": {
+            "component": 276
+          },
+          "stored": {
+            "component": 276
+          }
+        }
+      }
+    }
+  },
+  "cycle_128": {
+    "source": "187124da80d5e9e8be21775ec9feb04000afeabe188f5a2f2f45401cf7ce9062",
+    "expanded": {
+      "css": "d225d3db95a786ac18657c85a2681d85d7289d0eafd92f7247ed74d62c34615e",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 4620
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3852
+          },
+          "hits": {
+            "component": 384
+          },
+          "miss": {
+            "component": 128
+          },
+          "stored": {
+            "component": 128
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "ea5003eb6bb930310d76a5aaecd33b64a9e2973fa23737cd85b2fd0fdcf78127",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 4620
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 3852
+          },
+          "hits": {
+            "component": 384
+          },
+          "miss": {
+            "component": 128
+          },
+          "stored": {
+            "component": 128
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 4620
+          },
+          "evict": {
+            "component": 508
+          },
+          "miss": {
+            "component": 512
+          },
+          "stored": {
+            "component": 512
+          }
+        }
+      }
+    }
+  },
+  "cycle_256": {
+    "source": "f55fef5e8bbeb9d1baa43ae1764baabe954cfa0a64ae1ce6d3b72b0177438811",
+    "expanded": {
+      "css": "33b26452205022149d7703a6d908e60d4cf5db00a30f29c09991942463de2e0f",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 9228
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 7692
+          },
+          "hits": {
+            "component": 768
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "6b4b8a6775fcd6a63ce6fc7c39a00f97c313c277c3327d37b83bce7ffdf69f3b",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 9228
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 7692
+          },
+          "hits": {
+            "component": 768
+          },
+          "miss": {
+            "component": 256
+          },
+          "stored": {
+            "component": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 9228
+          },
+          "evict": {
+            "component": 1020
+          },
+          "miss": {
+            "component": 1024
+          },
+          "stored": {
+            "component": 1024
+          }
+        }
+      }
+    }
+  },
+  "burst": {
+    "source": "87b980a0ef0726cfeaec678223252a2b4cd45089c48b0068764056f93e23ff43",
+    "expanded": {
+      "css": "fb3f97d21f66edfea3f076ec1fe03c0c7513671d6899f757747ba638b6c9ce38",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2069
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "a7e9a7ff0bf2a4efb3e55558ce52d2e626fc5b23fd65ee065963c0554c42f1a6",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 2069
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 2065
+          },
+          "full": {
+            "sample": 2
+          },
+          "grow": {
+            "sample": 1
+          },
+          "hits": {
+            "sample": 2
+          },
+          "miss": {
+            "sample": 256
+          },
+          "stored": {
+            "sample": 256
+          },
+          "table": {
+            "sample": 1
+          },
+          "window": {
+            "sample": 1
+          }
+        }
+      }
+    }
+  },
+  "returns": {
+    "source": "0ccc641c6ac825dde66c758657c747ed722b424a1f3a96dcf4297664e1050ac1",
+    "expanded": {
+      "css": "df6dc682f094009ef1b23a85a24753809e63cc527f09214e06be30559ee52153",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 65
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 47
+          },
+          "hits": {
+            "label": 2,
+            "paint": 2
+          },
+          "miss": {
+            "label": 2,
+            "paint": 2
+          },
+          "stored": {
+            "label": 2,
+            "paint": 2
+          },
+          "window": {
+            "label": 2,
+            "paint": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "acfe0120b52f648430a2c20ab7c1c95c8727909a481519a18282173f780bdb89",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 65
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 65
+          },
+          "miss": {
+            "paint": 4
+          },
+          "skip": {
+            "label": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 47
+          },
+          "hits": {
+            "label": 2,
+            "paint": 2
+          },
+          "miss": {
+            "label": 2,
+            "paint": 2
+          },
+          "stored": {
+            "label": 2,
+            "paint": 2
+          },
+          "window": {
+            "label": 2,
+            "paint": 2
+          }
+        }
+      }
+    }
+  },
+  "guard_change": {
+    "source": "c025815dfc46f6eeaf20e002f15a6051ad392d62db94b3ce5c8a0864b16d4c60",
+    "expanded": {
+      "css": "245b63c3189352667bfc39e8e65ef56ccc4af8227311b6cd118bfd8dac210ecd",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 86
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 68
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "bd6822159201c425773b8abab3021c6516a27b173ec29adbaff8603cdb3b6004",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 86
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 68
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 68
+          },
+          "grow": {
+            "component": 1
+          },
+          "hits": {
+            "component": 3
+          },
+          "list": {
+            "component": 1
+          },
+          "miss": {
+            "component": 6
+          },
+          "stale": {
+            "component": 1
+          },
+          "stored": {
+            "component": 6
+          },
+          "table": {
+            "component": 1
+          },
+          "window": {
+            "component": 2
+          }
+        }
+      }
+    }
+  },
+  "user_module": {
+    "source": "189f4f33d4fe584071ca341c5436eb4af687784a4ac9c1572465975973b50412",
+    "expanded": {
+      "css": "ce2b2527a2805a401b58a61467ac98d084f660351dfea12b90995defdc5674f6",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 19
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "18319fe6151fa23832f801be1af2da1203d91beaf214aadf2663f8e5c5714220",
+      "warnings": 2,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 19
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 19
+          },
+          "skip": {
+            "label": 2
+          }
+        }
+      }
+    }
+  },
+  "conditional": {
+    "source": "6d508d9936508004ab63f5d6e761fa815f31be3e5f0f5dedb6b7e8cd5e9517e4",
+    "expanded": {
+      "css": "522f4209a2031991aa7480f9933e32dd6aaf7be5c6ee26181a98d9786189b11a",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 33
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 23
+          },
+          "hits": {
+            "item": 2
+          },
+          "miss": {
+            "item": 2
+          },
+          "stored": {
+            "item": 2
+          },
+          "window": {
+            "item": 2
+          }
+        }
+      }
+    },
+    "compressed": {
+      "css": "6e94a3dbab6ef48acc1002df1954851969dc4d2f4129a9f3a51c5a5a8cae7f31",
+      "warnings": 0,
+      "counts": {
+        "loops": {
+          "calls": {
+            "owned": 33
+          }
+        },
+        "pairs": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "recent": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "history": {
+          "calls": {
+            "owned": 33
+          },
+          "miss": {
+            "item": 4
+          }
+        },
+        "more": {
+          "calls": {
+            "owned": 23
+          },
+          "hits": {
+            "item": 2
+          },
+          "miss": {
+            "item": 2
+          },
+          "stored": {
+            "item": 2
+          },
+          "window": {
+            "item": 2
+          }
+        }
+      }
+    }
+  }
+}

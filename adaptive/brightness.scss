@@ -1,0 +1,7 @@
+@use "../build/frameworks/node_modules/bulma/sass/utilities/functions" as f;
+$total: 0;
+@for $i from 1 through 256 {
+  @if f.bulmaColorBrightness(#123) == "dark" { $total: $total + 1; }
+  @if f.bulmaColorBrightness(#ffe) == "bright" { $total: $total + 1; }
+}
+.total { n: $total; }

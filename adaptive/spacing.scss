@@ -1,0 +1,8 @@
+@use "../build/frameworks/node_modules/bootstrap/scss/functions" as f;
+$total: 0;
+@for $round from 1 through 16 {
+  @for $i from 0 through 15 {
+    $total: $total + f.luminance(rgb($i * 16, 32, 64));
+  }
+}
+.total { n: $total; }

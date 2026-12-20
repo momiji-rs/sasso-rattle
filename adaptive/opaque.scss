@@ -1,0 +1,8 @@
+@use "../build/frameworks/node_modules/bootstrap/scss/functions" as f;
+$light: #fff;
+$dark: #000;
+@for $i from 1 through 256 {
+  $light: f.opaque(#fff, rgba(#123, .4));
+  $dark: f.opaque(#000, rgba(#fed, .8));
+}
+.swatches { color: $light; background: $dark; }

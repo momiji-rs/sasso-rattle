@@ -1,0 +1,6 @@
+$counter: 0;
+@function channel($color, $name, $space: rgb) {
+  $counter: $counter + 1 !global;
+  @warn "user module";
+  @return $counter;
+}
