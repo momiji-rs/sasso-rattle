@@ -1,0 +1,10 @@
+@mixin conditions($a, $b, $c, $d) {
+  $n: 0;
+  @for $i from 1 through 4096 {
+    @if $a and ($b or $c) and not $d {
+      $n: $n + 1;
+    }
+  }
+  .answer { count: $n; }
+}
+@include conditions(0, false, "", null);

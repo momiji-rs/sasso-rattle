@@ -1,0 +1,40 @@
+@use "sass:meta";
+@use "sass:math" as *;
+$visits: 0;
+@function touch($v) {
+  $visits: $visits + 1 !global;
+  @return $v;
+}
+@function guarded($gate, $fallback) {
+  @if $gate and not false { @return $gate or $undefined; }
+  @return $gate or touch($fallback);
+}
+@mixin exercise($v) {
+  $selected: ($v and touch($v)) or $v;
+  .choice {
+    first: meta.inspect(guarded($v, "fallback"));
+    second: meta.inspect($selected);
+    third: meta.inspect($v and $v);
+    fourth: meta.inspect($v or "other");
+    negated: not $v;
+    seen: $visits;
+  }
+}
+@each $v in false, null, 0, "", (), [], (a: 3), 0px, red, "false", (a, b) {
+  @include exercise($v);
+}
+$valid: true;
+@while $valid and $pi {
+  $valid: false;
+  .end { last: $pi or $undefined; }
+}
+@if false and $undefined { .wrong { x: 1; } }
+@if true or touch(0) { .done { n: $visits; } }
+$ratio: 12/4;
+@if (($ratio and (true or $undefined))) {
+  .quotient {
+    first: $ratio or $undefined;
+    fallback: if((false or $valid), $undefined, "ok");
+    modern: if(sass((not $valid) and 0): 7; else: 0);
+  }
+}

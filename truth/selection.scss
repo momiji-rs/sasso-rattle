@@ -1,0 +1,8 @@
+@mixin select($a, $b, $c, $d) {
+  $item: null;
+  @for $i from 1 through 4096 {
+    $item: ($a and $b) or ($c and $d);
+  }
+  .result { picked: $item; }
+}
+@include select(("one", "two"), null, (x: 7), "ok");

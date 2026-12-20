@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short circuits · Sasso experiment 53</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182e39;background:#f2f5f6;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:38px 3vw}
+small{letter-spacing:.12em;color:#056454;font-weight:700}
+h1{margin:5px 0;font-size:clamp(26px,4vw,38px);letter-spacing:-.04em}
+p{margin:5px 0 15px;color:#4c6571}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:24px 0 20px}
+label{font-size:13px;font-weight:600;flex:1}
+label:first-child{flex:2}
+select{margin-top:4px;display:block;padding:10px 8px;background:white;color:#182e39;border:1px solid #b4c3c9;border-radius:7px;font:15px system-ui;width:100%}
+select:disabled{opacity:.65}
+article{background:white;border:1px solid #dae3e7;overflow:auto;border-radius:12px;margin-bottom:12px}
+table{table-layout:fixed;width:100%;border-collapse:collapse;text-align:right}
+th,td{border-bottom:1px solid #dee6ea;padding:13px 16px;overflow-wrap:anywhere}
+th{font-weight:600}th:first-child{text-align:left;width:32%}
+thead{background:#17394b;color:#fff;font-size:14px}
+tr:last-child>*{border-bottom:0}
+tbody td:last-child{background:#f0faf7;color:#006552}
+#ratio td{font-size:18px;font-weight:650}
+#ratio td.loss{color:#a03b19;background:#fff9f6}
+span{font:12px/1.4 system-ui;display:block;color:#506671}
+.bar{display:block;background:#e8eff1;border-radius:3px;height:6px;margin:8px 0;overflow:hidden}
+.bar i{display:block;height:100%;background:#5b77ac}
+td:last-child i{background:#088870}
+td.loss i{background:#c3502b}
+h2{margin:26px 0 4px;font-size:20px}
+#hint{padding:14px 18px;background:#e1ebef;color:#21475c;border-radius:10px}
+@media(max-width:680px){
+main{padding:20px 10px}nav{gap:10px}label,label:first-child{flex:1 0 43%}
+th,td{padding:10px 4px;font-size:12px}#ratio td{font-size:14px}span{font-size:11px}
+select{font-size:13px}body{font-size:14px}
+}
+#counts,#ratio,#routes{min-width:580px}
+#counts th:first-child,#ratio th:first-child{width:23%}
+#routes th:first-child{width:32%}
+#ratio td{font-size:16px}
+@media(max-width:680px){#counts,#ratio,#routes{min-width:490px}#ratio td{font-size:13px}}
+</style>
+<main>
+<small>SASSO-RATTLE / EXPERIMENT 53</small>
+<h1>When does Sass need the value?</h1>
+<p>Compare truth tests with expressions that return a Sass value. Choose Group as the reference to isolate selective copying.</p>
+<nav>
+<label>Workload<select id="sheet"></select></label>
+<label>Batch<select id="batch"><option value="time">Short</option><option value="long">Long</option></select></label>
+<label>Logical CPU<select id="cpu"></select></label>
+<label>Reference<select id="base"></select></label>
+</nav>
+<article><table id="ratio"></table></article>
+<p id="summary"></p>
+<div id="hint"></div>
+<h2>Cost per compilation</h2>
+<p>Time and hardware counters show medians for each build. The ratios above pair corresponding passes before taking the median.</p>
+<article><table id="counts"></table></article>
+<p>Elapsed time excludes warmup. User counters include startup and warmup. Allocation and clone counts come from separate executables.</p>
+<h2>Which operand was evaluated?</h2>
+<p>Each logical operator selects one result. A short circuit skips the right operand. A borrowed test reads a variable without copying its value.</p>
+<article><table id="routes"></table></article>
+<h2>What changed?</h2>
+<p><strong>Joined</strong> is experiment 52. <strong>Predicate</strong> tests variables, literals and logical expressions directly. <strong>Group</strong> also handles parentheses in tests. <strong>Select</strong> adds conditional copying when the result must be a Sass value. Stock is the pinned sasso compiler.</p>
+</main>
+<script>
+"use strict";
+const {cases,runs}=__RESULTS__;
+const $=id=>document.getElementById(id);
+const names={joined:"Joined",predicate:"Predicate",group:"Group",select:"Select",stock:"Stock"};
+const labels={bootstrap:"Bootstrap",bulma:"Bulma",fontawesome:"Font Awesome",large:"Large stylesheet",
+  conditions:"Nested conditions",selection:"Value selection",logic:"Semantic checks",
+  "bootstrap-c":"Bootstrap · compressed","bulma-c":"Bulma · compressed"};
+const modes=["joined","predicate","group","select"];
+const median=a=>{const b=a.slice().sort((x,y)=>x-y);return (b[b.length/2]+b[b.length/2-1])/2};
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+for(const id of Object.keys(runs.time).sort((a,b)=>b-a))$("cpu").add(new Option("CPU "+id,id));
+for(const key of Object.keys(runs.time[$("cpu").value]))$("sheet").add(new Option(labels[key],key));
+$("sheet").value="bootstrap";
+for(const [id,label] of Object.entries(names))$("base").add(new Option(label,id));
+function line(table,label,values,header=false){
+  const row=document.createElement("tr");
+  for(const [i,value] of [label,...values].entries()){
+    const cell=document.createElement(header||!i?"th":"td");
+    if(header||!i)cell.scope=header?"col":"row";
+    cell.textContent=value;row.append(cell);
+  }
+  table.append(row);return row;
+}
+function prepare(id,columns){
+  const t=$(id);t.replaceChildren();
+  line(t.createTHead(),id==="ratio"?"Speedup":id==="routes"?"Operation":"Per compile",columns.map(k=>names[k]),true);
+  return t.createTBody();
+}
+function draw(){
+  const key=$("sheet").value,cpu=$("cpu").value;
+  $("batch").disabled=!runs.long[cpu][key];
+  if($("batch").disabled)$("batch").value="time";
+  const {iterations,samples}=runs[$("batch").value][cpu][key];
+  $("base").querySelector('[value="stock"]').disabled=!samples.stock;
+  if(!samples[$("base").value])$("base").value="joined";
+  const base=$("base").value,ref=samples[base],other=modes.filter(m=>m!==base);
+  const table=prepare("ratio",other);
+  const events={us:"Elapsed time",cycles:"User cycles",instructions:"Instructions"};
+  for(const [event,title] of Object.entries(events)){
+    const pairs=other.map(m=>ref.map((s,i)=>s[event]/samples[m][i][event]));
+    const ratios=pairs.map(median),max=Math.max(1,...ratios);
+    const row=line(table,title,ratios.map(n=>n.toFixed(3)+"×"));
+    ratios.forEach((n,i)=>{
+      const cell=row.cells[i+1],wins=document.createElement("span");
+      if(n<.9995)cell.className="loss";
+      const bar=document.createElement("div"),fill=document.createElement("i");
+      bar.className="bar";fill.style.width=(n*100/max)+"%";bar.append(fill);
+      wins.textContent=pairs[i].filter(v=>v>1).length+"/"+ref.length+" wins";cell.append(bar,wins);
+    });
+  }
+  $("summary").textContent=ref.length+" paired passes of "+iterations+" compiles. Above 1× means lower cost than "+names[base]+". Bars scale to the largest ratio in each row.";
+  const input=key.replace(/-c$/,""),data=cases[input][input===key?"expanded":"compressed"];
+  const sum=obj=>Object.values(obj||{}).reduce((n,v)=>n+v,0);
+  const hist=(m,group,kind)=>data[m].counters[group]?.[kind]||{};
+  const choices=(m,g,i)=>["and","or"].reduce((v,k)=>v+(hist(m,g,k)[i]||0),0);
+  const total=(m,g)=>choices(m,g,0)+choices(m,g,1);
+  const clones=m=>Object.values(data[m].phases).reduce((n,obj)=>n+sum(obj),0);
+  $("hint").textContent="Group handled "+fmt(total("group","predicate"))+" of "+fmt(total("joined","value"))+
+    " logical operations as tests. Select avoided "+fmt(hist("select","borrow","select")[0]||0)+" additional left operand copies.";
+  const counts=prepare("counts",modes);
+  const metric=(name,f)=>line(counts,name,modes.map(m=>fmt(f(m))));
+  for(const [k,label] of Object.entries(events))metric(k==="us"?"Time (µs)":label,m=>median(samples[m].map(r=>r[k])));
+  metric("Requested bytes",m=>data[m].total.bytes);
+  metric("Allocations",m=>data[m].total.alloc);
+  metric("Value clones",clones);
+  metric("Owned evaluations",m=>Object.values(data[m].counters.owned||{}).reduce((n,obj)=>n+sum(obj),0));
+  const routes=prepare("routes",modes);
+  const route=(label,f)=>line(routes,label,modes.map(m=>fmt(f(m))));
+  route("Truth-only operators",m=>total(m,"predicate"));
+  route("Value operators",m=>total(m,"value"));
+  route("Skipped right",m=>choices(m,"predicate",0)+choices(m,"value",0));
+  route("Evaluated right",m=>choices(m,"predicate",1)+choices(m,"value",1));
+  route("Borrowed tests",m=>sum(hist(m,"borrow","test")));
+  route("Grouped tests",m=>sum(hist(m,"test","group")));
+  route("Left copies avoided",m=>hist(m,"borrow","select")[0]||0);
+  route("Left values retained",m=>hist(m,"borrow","select")[1]||0);
+}
+for(const control of document.querySelectorAll("select"))control.onchange=draw;
+draw();
+</script>
+</html>

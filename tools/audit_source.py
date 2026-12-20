@@ -41,7 +41,7 @@ def generate(version, meter):
                       "leaf": "leaf-src", "prune": "prune-src", "coverage": "coverage-src",
                       "coverage-names": "coverage-names-src", "reads": "reads-src",
                       "callcost": "callcost-src", "writeidx": "writeidx-src",
-                      "passargs": "passargs-src", "chains": "chains-src"}[version]
+                      "passargs": "passargs-src", "truth": "truth-src", "chains": "chains-src"}[version]
     shutil.copytree(source, dest, dirs_exist_ok=True)
     if version == "stock":
         (dest / "framework.rs").write_text((source / "lib.rs").read_text() +

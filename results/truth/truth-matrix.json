@@ -1,0 +1,92 @@
+{
+  "pairs": 144,
+  "source": "e1871933f6601ea7529f405f55c8d88b90705308950340de7b7a3dcc8f51b0f2",
+  "errors": {
+    "condition": [
+      [
+        "Undefined variable.",
+        2,
+        12
+      ],
+      [
+        "Undefined variable.",
+        2,
+        12
+      ]
+    ],
+    "return": [
+      [
+        "Undefined variable.",
+        2,
+        11
+      ],
+      [
+        "Undefined variable.",
+        2,
+        11
+      ]
+    ],
+    "left": [
+      [
+        "Undefined variable.",
+        2,
+        5
+      ],
+      [
+        "Undefined variable.",
+        2,
+        5
+      ]
+    ],
+    "negation": [
+      [
+        "Undefined variable.",
+        2,
+        9
+      ],
+      [
+        "Undefined variable.",
+        2,
+        9
+      ]
+    ],
+    "call": [
+      [
+        "Undefined variable.",
+        2,
+        27
+      ],
+      [
+        "Undefined variable.",
+        2,
+        27
+      ]
+    ],
+    "nested": [
+      [
+        "Undefined variable.",
+        2,
+        27
+      ],
+      [
+        "Undefined variable.",
+        2,
+        27
+      ]
+    ],
+    "group": [
+      [
+        "Undefined variable.",
+        2,
+        22
+      ],
+      [
+        "Undefined variable.",
+        2,
+        22
+      ]
+    ]
+  },
+  "expanded": "eceb6d82f928c472a12b13c86e3b6413197b5f87e79d8fa503990020dd6d6626",
+  "compressed": "981e465d4d0f689247e286d5ef00fbc63df8181d858ac9b88386b58317e4964e"
+}

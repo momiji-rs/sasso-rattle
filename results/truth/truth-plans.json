@@ -1,0 +1,158 @@
+{
+  "bootstrap": {
+    "expanded": {
+      "general": {
+        "Eq:call:bool": 97,
+        "Eq:call:null": 91,
+        "Eq:call:number": 161,
+        "Eq:call:template": 1,
+        "Eq:call:text": 19,
+        "Eq:call:var": 8,
+        "Eq:var:calc": 1,
+        "Eq:var:call": 6,
+        "Eq:var:template": 2061,
+        "Eq:var:var": 118,
+        "Ge:var:binary": 56,
+        "Ge:var:var": 19,
+        "Gt:call:number": 37,
+        "Gt:var:number": 818,
+        "Le:call:var": 55,
+        "Lt:call:number": 894,
+        "Lt:call:var": 6,
+        "Lt:var:call": 18,
+        "Neq:call:null": 72,
+        "Neq:call:text": 324,
+        "Neq:var:template": 6,
+        "Neq:var:var": 59
+      },
+      "plan": {
+        "Eq:call:text": 1998,
+        "Eq:var:bool": 2691,
+        "Eq:var:null": 348,
+        "Eq:var:number": 368,
+        "Eq:var:text": 720,
+        "Ge:var:number": 678,
+        "Ge:var:var": 8326,
+        "Gt:var:number": 17,
+        "Gt:var:var": 201,
+        "Le:var:number": 1,
+        "Lt:var:number": 660,
+        "Neq:call:text": 170,
+        "Neq:var:bool": 4,
+        "Neq:var:null": 1461,
+        "Neq:var:number": 151,
+        "Neq:var:text": 140
+      }
+    },
+    "compressed": {
+      "general": {
+        "Eq:call:bool": 97,
+        "Eq:call:null": 91,
+        "Eq:call:number": 161,
+        "Eq:call:template": 1,
+        "Eq:call:text": 19,
+        "Eq:call:var": 8,
+        "Eq:var:calc": 1,
+        "Eq:var:call": 6,
+        "Eq:var:template": 2061,
+        "Eq:var:var": 118,
+        "Ge:var:binary": 56,
+        "Ge:var:var": 19,
+        "Gt:call:number": 37,
+        "Gt:var:number": 818,
+        "Le:call:var": 55,
+        "Lt:call:number": 894,
+        "Lt:call:var": 6,
+        "Lt:var:call": 18,
+        "Neq:call:null": 72,
+        "Neq:call:text": 324,
+        "Neq:var:template": 6,
+        "Neq:var:var": 59
+      },
+      "plan": {
+        "Eq:call:text": 1998,
+        "Eq:var:bool": 2691,
+        "Eq:var:null": 348,
+        "Eq:var:number": 368,
+        "Eq:var:text": 720,
+        "Ge:var:number": 678,
+        "Ge:var:var": 8326,
+        "Gt:var:number": 17,
+        "Gt:var:var": 201,
+        "Le:var:number": 1,
+        "Lt:var:number": 660,
+        "Neq:call:text": 170,
+        "Neq:var:bool": 4,
+        "Neq:var:null": 1461,
+        "Neq:var:number": 151,
+        "Neq:var:text": 140
+      }
+    }
+  },
+  "bulma": {
+    "expanded": {
+      "general": {
+        "Eq:var:template": 49,
+        "Eq:var:var": 849,
+        "Gt:call:number": 67,
+        "Lt:call:call": 55,
+        "Lt:var:number": 33
+      },
+      "plan": {
+        "Eq:call:text": 23,
+        "Eq:var:number": 43,
+        "Eq:var:text": 43,
+        "Gt:var:number": 1155,
+        "Gt:var:var": 55,
+        "Lt:var:number": 690,
+        "Neq:call:text": 242,
+        "Neq:var:null": 32,
+        "Neq:var:number": 1,
+        "Neq:var:text": 8
+      }
+    },
+    "compressed": {
+      "general": {
+        "Eq:var:template": 49,
+        "Eq:var:var": 849,
+        "Gt:call:number": 67,
+        "Lt:call:call": 55,
+        "Lt:var:number": 33
+      },
+      "plan": {
+        "Eq:call:text": 23,
+        "Eq:var:number": 43,
+        "Eq:var:text": 43,
+        "Gt:var:number": 1155,
+        "Gt:var:var": 55,
+        "Lt:var:number": 690,
+        "Neq:call:text": 242,
+        "Neq:var:null": 32,
+        "Neq:var:number": 1,
+        "Neq:var:text": 8
+      }
+    }
+  },
+  "fontawesome": {
+    "expanded": {
+      "general": {
+        "Ge:var:var": 11,
+        "Gt:var:number": 6
+      },
+      "plan": {
+        "Eq:var:number": 348,
+        "Gt:var:number": 436
+      }
+    },
+    "compressed": {
+      "general": {
+        "Ge:var:var": 11,
+        "Gt:var:number": 6
+      },
+      "plan": {
+        "Eq:var:number": 348,
+        "Gt:var:number": 436
+      }
+    }
+  }
+}
